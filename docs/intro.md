@@ -58,6 +58,9 @@ slug: /
   <tbody>
     
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=zm1TQoT3tHM"><img width="200px" src="http://img.youtube.com/vi/zm1TQoT3tHM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=zm1TQoT3tHM">官方通报杭州臭水来自藻类，媒体给出数据怀疑不能排除粪水；习近平罕见批评地方官员不懂装懂，做三拍干部；俄罗斯近日对年轻人提出新法案：要么约会，要么劳改【雪花每日新闻】</a></td>
+<td>Jul 20, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/1ppKIlHlcr0"><img width="200px" src="http://img.youtube.com/vi/1ppKIlHlcr0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/1ppKIlHlcr0">朝鮮全新「度假村」能吸引外國遊客嗎？－ BBC News 中文 #朝鮮  #俄羅斯</a></td>
 <td>Jul 19, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Jul 18, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/e6_ZQArW_D0"><img width="200px" src="http://img.youtube.com/vi/e6_ZQArW_D0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/e6_ZQArW_D0">台灣城鎮韌性演習亮點有哪些？－ BBC News 中文 #台灣</a></td>
-<td>Jul 17, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=fhGsLs1tBms"><img width="200px" src="http://img.youtube.com/vi/fhGsLs1tBms/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=fhGsLs1tBms">核武器：哪些國家擁有它們？這些國家是如何獲得的？－ BBC News 中文</a></td>
 <td>Jul 17, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
