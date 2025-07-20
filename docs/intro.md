@@ -13,6 +13,7 @@ slug: /
 <details open>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/07/20/2e53ac6e1a64/">Nuphy AIR 60 机械键盘 F 功能键问题</a>- by lozhu - Jul 20, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/20/%e8%87%aa%e6%9d%a5%e6%b0%b4/">自来水</a>- by onojyun - Jul 20, 2025</li>
 <li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/07/19/b0a04d6723ef/">curl 学习笔记</a>- by lozhu - Jul 19, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/18/%e6%81%90%e6%83%a7%e7%9a%84%e5%b0%bd%e5%a4%b4%e6%98%af%e6%84%a4%e6%80%92/">恐惧的尽头是愤怒</a>- by onojyun - Jul 18, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/while-parents-live-one-must-travel-far/?utm_source=rss&utm_medium=rss&utm_campaign=while-parents-live-one-must-travel-far">父母在，要远游</a>- by stephenleng - Jun 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/substitutes-for-religion-in-china/?utm_source=rss&utm_medium=rss&utm_campaign=substitutes-for-religion-in-china">论中国人的宗教代用品</a>- by stephenleng - May 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/why-kant-freud-and-einstein-delayed-graduation-of-their-phds/?utm_source=rss&utm_medium=rss&utm_campaign=why-kant-freud-and-einstein-delayed-graduation-of-their-phds">康德、弗洛伊德和爱因斯坦为什么博士延迟毕业？</a>- by stephenleng - May 23, 2025</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/institutional-reform-and-cultural-stagnation/?utm_source=rss&utm_medium=rss&utm_campaign=institutional-reform-and-cultural-stagnation">制度改革与文化停滞</a>- by stephenleng - May 19, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-04">A single Python function for both async/sync</a>- by est - May 14, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/institutional-reform-and-cultural-stagnation/?utm_source=rss&utm_medium=rss&utm_campaign=institutional-reform-and-cultural-stagnation">制度改革与文化停滞</a>- by stephenleng - May 19, 2025</li><!-- BLOG:END -->
 
 </details>
 
