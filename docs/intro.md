@@ -58,6 +58,12 @@ slug: /
   <tbody>
     
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/shorts/t7z040tBTjk"><img width="200px" src="http://img.youtube.com/vi/t7z040tBTjk/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/t7z040tBTjk">香港獨立書店為何舉行「另類書展」？－ BBC News 中文 #香港</a></td>
+<td>Jul 21, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=DdKIemqTT3w"><img width="200px" src="http://img.youtube.com/vi/DdKIemqTT3w/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=DdKIemqTT3w">特朗普與MAGA「翻臉」？愛潑斯坦案為何引發巨大爭議－ BBC News 中文</a></td>
+<td>Jul 21, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=dlsh_rU4KAk"><img width="200px" src="http://img.youtube.com/vi/dlsh_rU4KAk/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=dlsh_rU4KAk">越南下龍灣觀光船翻覆35人死亡 遇難者母親：「我情願死的是我」－ BBC News 中文</a></td>
 <td>Jul 21, 2025</td></tr>
@@ -81,13 +87,7 @@ slug: /
 <td>Jul 19, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=6YszlkvqSr0"><img width="200px" src="http://img.youtube.com/vi/6YszlkvqSr0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=6YszlkvqSr0">人工智慧如何消耗我們的飲用水？－ BBC News 中文</a></td>
-<td>Jul 19, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=vTIn_5F2PPU"><img width="200px" src="http://img.youtube.com/vi/vTIn_5F2PPU/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=vTIn_5F2PPU">杭州发生水污染事件，自来水臭如粪水；马云被拍摄到在杭州西湖边骑自行车；美国驻武汉总领馆宣布因物业“虐待“来申签的中国人，停止预约面试【雪花每日新闻】</a></td>
-<td>Jul 18, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/CrbKmroXxx0"><img width="200px" src="http://img.youtube.com/vi/CrbKmroXxx0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/CrbKmroXxx0">白宮稱特朗普有「慢性靜脈功能不全」－ BBC News 中文 #特朗普 #美國</a></td>
-<td>Jul 18, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Jul 19, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
