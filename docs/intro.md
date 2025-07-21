@@ -58,6 +58,15 @@ slug: /
   <tbody>
     
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=dlsh_rU4KAk"><img width="200px" src="http://img.youtube.com/vi/dlsh_rU4KAk/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=dlsh_rU4KAk">越南下龍灣觀光船翻覆35人死亡 遇難者母親：「我情願死的是我」－ BBC News 中文</a></td>
+<td>Jul 21, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/evRhWHxQzAY"><img width="200px" src="http://img.youtube.com/vi/evRhWHxQzAY/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/evRhWHxQzAY">阿波羅－聯盟測試計劃：為冷戰世界帶來希望的太空握手 － BBC News 中文</a></td>
+<td>Jul 21, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/d06TbZKtYvk"><img width="200px" src="http://img.youtube.com/vi/d06TbZKtYvk/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/d06TbZKtYvk">印度「鴨子部隊」遷徙清理土地－ BBC News 中文</a></td>
+<td>Jul 21, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/HZqmJCcQa1A"><img width="200px" src="http://img.youtube.com/vi/HZqmJCcQa1A/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/HZqmJCcQa1A">台灣女性如何「備戰」？－ BBC News 中文 #台灣</a></td>
 <td>Jul 21, 2025</td></tr>
@@ -78,15 +87,6 @@ slug: /
 <td>Jul 18, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/CrbKmroXxx0"><img width="200px" src="http://img.youtube.com/vi/CrbKmroXxx0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/CrbKmroXxx0">白宮稱特朗普有「慢性靜脈功能不全」－ BBC News 中文 #特朗普 #美國</a></td>
-<td>Jul 18, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=yJUS48VFP-o"><img width="200px" src="http://img.youtube.com/vi/yJUS48VFP-o/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=yJUS48VFP-o">避難包、急救班、體能訓練：台灣女性如何「備戰」？－ BBC News 中文</a></td>
-<td>Jul 18, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=-GI3m6zLWgE"><img width="200px" src="http://img.youtube.com/vi/-GI3m6zLWgE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=-GI3m6zLWgE">BBC專訪德國總理默茨：美國要與中國競爭而無暇顧及歐洲－ BBC News 中文</a></td>
-<td>Jul 18, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/EXmvZFx3Pkw"><img width="200px" src="http://img.youtube.com/vi/EXmvZFx3Pkw/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/EXmvZFx3Pkw">台灣師範大學「抽血換學分」事件引廣泛爭議－ BBC News 中文 #台灣</a></td>
 <td>Jul 18, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
