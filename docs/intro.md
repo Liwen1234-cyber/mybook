@@ -62,7 +62,7 @@ slug: /
 <td><a href="https://www.youtube.com/shorts/t7z040tBTjk">香港獨立書店為何舉行「另類書展」？－ BBC News 中文 #香港</a></td>
 <td>Jul 21, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=DdKIemqTT3w"><img width="200px" src="http://img.youtube.com/vi/DdKIemqTT3w/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=DdKIemqTT3w">特朗普與MAGA「翻臉」？愛潑斯坦案為何引發巨大爭議－ BBC News 中文</a></td>
+<td><a href="https://www.youtube.com/watch?v=DdKIemqTT3w">特朗普與支持者「翻臉」？愛潑斯坦案為何引發巨大爭議－ BBC News 中文</a></td>
 <td>Jul 21, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=dlsh_rU4KAk"><img width="200px" src="http://img.youtube.com/vi/dlsh_rU4KAk/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=dlsh_rU4KAk">越南下龍灣觀光船翻覆35人死亡 遇難者母親：「我情願死的是我」－ BBC News 中文</a></td>
