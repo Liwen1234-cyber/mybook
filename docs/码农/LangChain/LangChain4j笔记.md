@@ -24,7 +24,6 @@ LangChain4j的[官网](https://docs.langchain4j.dev/) 。里面提供了langchai
   <artifactId>langchain4j-open-ai</artifactId>
   <version>1.0.1</version>
 </dependency>
-
 ```
 
 #### 3.1.3 构建聊天对象OpenAiChatModel
@@ -103,7 +102,6 @@ public class App {
     <artifactId>langchain4j-open-ai-spring-boot-starter</artifactId>
     <version>1.0.1-beta6</version>
 </dependency>
-
 ```
 
 #### 3.2.3 在application.yml中配置调用大模型的信息
@@ -115,7 +113,6 @@ langchain4j:
       base-url: https://dashscope.aliyuncs.com/compatible-mode/v1
       api-key: ${API-KEY}
       model-name: qwen-plus
-
 ```
 
 起步依赖会检测到配置信息，自动的往IOC容器中注入一个OpenAiChatModel对象。
@@ -133,14 +130,6 @@ public class ChatController {
         return result;
     }
 }
-
-
-
-
-
-
-
-
 ```
 
 #### 3.2.5 查看日志信息
@@ -159,19 +148,14 @@ langchain4j:
 logging:
   level:
     dev.langchain4j: debug #日志级别
-
-
-
-
-
-
-
 ```
 
 ### 3.3 AiServices工具类
 
 接下来我们学习LangChain4j提供的工具类AiServices，一个非常宝藏的工具。在之前的案例中，我们访问大模型是借助于OpenAiChatModel的chat方法完成的。其实这种方式在实际开发中并不是很常用，因为如果使用这种方式调用大模型，将来我们完成一些高阶的功能，比如会话记忆/RAG知识库/Tools工具的时候，在调用chat方法访问大模型前，我们需要自己做很多很多的工作，完成起来是比较复杂的。  
-![](https://i-blog.csdnimg.cn/direct/5155aa723ab8458d93d379e5de0d230f.png)  
+
+![](./images/5155aa723ab8458d93d379e5de0d230f.png)  
+
 为了简化我们程序员的使用，LangChain4j提供了AiServices工具类，封装了有关model对象和其它一些功能的操作，用起来会非常简单。接下类我们先来聊一聊AiServices工具类的基本使用。
 
 #### 3.3.1 AiServices工具类基本使用
@@ -184,7 +168,6 @@ logging:
     <artifactId>langchain4j-open-ai-spring-boot-starter</artifactId>
     <version>1.0.1-beta6</version>
 </dependency>
-
 ```
 
 ##### 3.3.1.2 声明用于封装聊天方法的接口
@@ -194,10 +177,6 @@ public interface ConsultantService {
     //用于聊天的方法,message为用户输入的内容
     public String chat(String message);
 }
-
-
-
-
 ```
 
 ##### 3.3.1.3 使用AiServices工具类创建接口的动态代理对象
@@ -217,14 +196,6 @@ public class CommonConfig {
         return cs;
     }
 }
-
-
-
-
-
-
-
-
 ```
 
 ##### 3.3.1.4 ChatController中注入ConsultantService并使用
@@ -240,14 +211,6 @@ public class ChatController {
         return result;
     }
 }
-
-
-
-
-
-
-
-
 ```
 
 #### 3.3.2 AiServices工具类声明式使用
@@ -263,10 +226,6 @@ public interface ConsultantService {
        //用于聊天的方法,message为用户输入的内容
     public String chat(String message);
 }
-
-
-
-
 ```
 
 上述代码中，AiService注解的wiringMode用于指定装配模式，默认的取值为AiServiceWiringMode.AUTOMATIC，表示自动装配的意思，这里咱们设置为手动装配：AiServiceWiringMode.EXPLICIT。chatModel注解用于指定对话时需要使用的模型对象在IOC容器中的名字，由于IOC容器中Bean对象的名字默认是类名首字母小写，所以这里的取值为 openAiChatModel。
@@ -279,10 +238,6 @@ public interface ConsultantService {
        //用于聊天的方法,message为用户输入的内容
     public String chat(String message);
 }
-
-
-
-
 ```
 
 只是如果我们手动设置的话，大家更容易理解这里究竟在做什么，所以将来咱们在使用AiService注解的时候，都采用手动装配的方式。
@@ -305,7 +260,6 @@ public interface ConsultantService {
     <artifactId>langchain4j-reactor</artifactId>
     <version>1.0.1-beta6</version>
  </dependency>
-
 ```
 
 ##### 3.4.1.2 配置流式模型对象
@@ -321,10 +275,6 @@ langchain4j:
       model-name: qwen-plus
       log-requests: true
       log-responses: true
-
-
-
-
 ```
 
 ##### 3.4.1.3 调整ConsultantService中的代码
@@ -340,10 +290,6 @@ ConsultantService中的chat方法的返回值类型，需要修改为支持流�
 public interface ConsultantService {
     public Flux<String> chat(String message);
 }
-
-
-
-
 ```
 
 ##### 3.4.1.4 调整ChatController中的代码
@@ -360,14 +306,6 @@ public class ChatController {
         return result;
     }
 }
-
-
-
-
-
-
-
-
 ```
 
 其中@RequestMapping注解的produces属性，用于解决乱码问题。
@@ -375,7 +313,9 @@ public class ChatController {
 #### 3.4.2 对接前端页面
 
 我们将来成熟的项目肯定不能让用户通过地址栏输入，所以我们需要提供前端页面供用户更方便的使用，有关前端的知识不是本次课程的核心内容，所以这里就不带着大家一点一点儿写了，我已经提前给大家准备好了，大家只需要把资料中提供的前端页面直接拷贝到当前项目的static目录下，浏览器就能直接访问了。  
+
 资料位置：  
+
 ![](https://i-blog.csdnimg.cn/direct/4b17e3ffc54f43e3b492141542e32c78.png)
 
 项目结构：  
@@ -387,6 +327,7 @@ public class ChatController {
 ### 3.5 消息注解
 
 接下来我们学习langchian4j中提供的消息注解，将来我们开发的项目叫做Ai志愿填报顾问，它只能回答志愿填报相关的问题，如果用户问其他的问题，则不予回答。比如你问它特朗普靠谱吗？它是不能回答你的。如果要实现这样的效果，我们就需要通过设定系统消息的方式来完成了。  
+
 ![](https://i-blog.csdnimg.cn/direct/a2c1fa91db6949efb54c3d5ea5911884.png)
 
 在LangChain4j中,提供了两个有关设置消息的注解, 一个是SystemMessage, 另外一个是UserMessage。
@@ -407,14 +348,6 @@ public interface ConsultantService {
     @SystemMessage(fromResource = "system.txt")
     public Flux<String> chat(String message);
 }
-
-
-
-
-
-
-
-
 ```
 
 咱们Ai志愿填报顾问项目中使用到的系统消息在资料中有提供，大家可以直接把资料中提供的system.txt复制到当前项目的resources目录下进行测试。
@@ -429,10 +362,6 @@ public interface ConsultantService {
 ```java
 @UserMessage("你是东哥的助手小月月，温柔貌美又多金。{{it}}")
 public Flux<String> chat(String message);
-
-
-
-
 ```
 
 上面示例中的参数message是用户传递的消息，我们在使用UserMessage注解的时候，可以通过{{it}}的方式, 动态的获取到用户传递的消息，然后再往它的前后拼接上预设的内容即可，想拼什么拼什么。
@@ -442,10 +371,6 @@ public Flux<String> chat(String message);
 ```java
 @UserMessage("你是东哥的助手小月月，温柔貌美又多金。{{msg}}")
 public Flux<String> chat(@V("msg") String message);
-
-
-
-
 ```
 
 > 为了后续Ai志愿填报顾问这个项目的效果，测试完毕后请记得注释掉UserMessage相关的代码，保留@SystemMessage(fromResource = “system.txt”)设置。
@@ -473,20 +398,12 @@ public interface ChatMemory {
        Object id();//记忆存储对象的唯一标识
 
     void add(ChatMessage var1);//添加一条会话记忆
-    
+
     List<ChatMessage> messages();//获取所有会话记忆
-    
+
     void clear();//清除所有会话记忆
 
 }
-
-
-
-
-
-
-
-
 ```
 
 ##### 3.5.2.1 定义会话记忆对象
@@ -500,10 +417,6 @@ public ChatMemory chatMemory() {
             .maxMessages(20)//最大保存的会话记录数量
             .build();
 }
-
-
-
-
 ```
 
 ##### 3.5.2.2 配置会话记忆对象
@@ -521,14 +434,6 @@ public interface ConsultantService {
     @SystemMessage(fromResource = "system.txt")
     public Flux<String> chat(String message);
 }
-
-
-
-
-
-
-
-
 ```
 
 #### 3.5.3 会话记忆隔离
@@ -563,7 +468,6 @@ public ChatMemoryProvider chatMemoryProvider() {
     };
     return chatMemoryProvider;
 }
-
 ```
 
 ##### 3.5.3.2 配置会话记忆对象提供者
@@ -578,7 +482,6 @@ public ChatMemoryProvider chatMemoryProvider() {
         //chatMemory = "chatMemory",
         chatMemoryProvider = "chatMemoryProvider"//配置会话记忆对象提供者
 )
-
 ```
 
 ##### 3.5.3.3 ConsultantService接口的方法中添加参数memoryId
@@ -599,7 +502,6 @@ public interface ConsultantService {
     @SystemMessage(fromResource = "system.txt")
     public Flux<String> chat(@MemoryId String memoryId, @UserMessage String message);
 }
-
 ```
 
 ##### 3.5.3.4 ChatController中chat接口接收前端传递的memoryId
@@ -610,7 +512,6 @@ public Flux<String> chat(String memoryId,String message){
     Flux<String> result = consultantService.chat(memoryId,message);
     return result;
 }
-
 ```
 
 ##### 3.5.3.5 前端访问/chat接口是提交memoryId参数
@@ -735,7 +636,7 @@ public class RedisChatMemoryStore implements ChatMemoryStore {
         //2.把json数据存储到redis中
         redisTemplate.opsForValue().set(memoryId.toString(),json, Duration.ofDays(1));
     }
-    
+
     @Override
     public void deleteMessages(Object memoryId) {
         //删除会话消息
@@ -743,7 +644,6 @@ public class RedisChatMemoryStore implements ChatMemoryStore {
     }
 
 }
-
 ```
 
 ##### 3.5.4.5 配置ChatMemoryStore
@@ -808,13 +708,12 @@ RAG全称为 Retrieval Augmented Generation，翻译过来是检索增强生成�
 刚才我们举得例子都是二维向量，其实当你把二维向量搞明白了，多维向量也是一模一样的。比如三维向量的记法就是记录三个轴的坐标，四维向量的记法就是记录四个轴的坐标，N维向量的记法就是记录N个轴的坐标。而我们RAG知识库中使用的向量，一般是几百个维度到几千个维度不等，不管他们有多少个维度，咱们之前得出的公式和结论都是通用的。余弦相似度的算法都是内积除以模的乘积，而且两个向量的余弦相似度越大，向量方向越接近，两点之间的距离也就越小。
 
 * 二维向量：V=(v1,v2)
-  
+
 * 三维向量：V=(v1,v2,v3)
-  
+
 * 四维向量: V=(v1,v2,v3,v4)
-  
+
 * N维向量：V=(v1,v2,v3…vn)
-  
 
 下来我们聊一聊RAG中如何使用向量数据库存储数据。下面的流程图是LangChain4j官网给出的针对于RAG知识库存储流程的解释，我们简单的看一看。  
 
@@ -838,10 +737,6 @@ RAG全称为 Retrieval Augmented Generation，翻译过来是检索增强生成�
 
 假如用户提交了一条消息，你爱上班吗？接下来需要使用向量模型将这条消息转换成向量，其实得到的就是一组坐标数据。紧接着拿着该向量和向量数据库中的向量比对，计算余弦相似度，假设最终计算的结果分别为 0.8、0.6、0.7、0.3、0.2，之前我们讲过，两个向量的余弦相似度越大说明向量方向越接近，两点之间的距离越小。由于RAG中，向量都是由文本转换过来的，不同文本对应的向量余弦相似度越大说明对应文本之间的距离越近，那么对应文本的相似度就越高也就是说该向量对应的文本片段跟用户问的问题相关度越高。假设我设置一个标准：只有余弦相似度超过0.5的文本能被查出来。此时, 我爱上班、上班真好、我爱工作这三个片段就被检索出来了，最后再把用户的问题和检索出来的这三个文本片段一并发送给大模型，让大模型生成结果即可。
 
-
-
-
-
 #### 3.7.2 RAG快速入门
 
 要在我们的案例中通过rag的方式增强大模型的生成能力，从而让我们能够查询出最新的2024年的录取分数，我们有两个工作要完成，分别是存储和检索。
@@ -850,7 +745,7 @@ RAG全称为 Retrieval Augmented Generation，翻译过来是检索增强生成�
 
 ###### 3.7.2.1.1 引入依赖
 
-这一块我们引入的依赖是langchain4j-easy-rag，看名字我们就知道这是一个简易版本的rag实现方案，这个依赖中提供了内存版的向量数据库和向量模型供我们使用。
+这一块我们引入的依赖是`langchain4j-easy-rag`，看名字我们就知道这是一个简易版本的rag实现方案，这个依赖中提供了内存版的向量数据库和向量模型供我们使用。
 
 ```xml
 <dependency>
@@ -864,9 +759,9 @@ RAG全称为 Retrieval Augmented Generation，翻译过来是检索增强生成�
 
 A. 将资料中准备的《西北大学.pdf》拷贝到当前工程的 resources/content目录下  
 
-![](https://i-blog.csdnimg.cn/direct/4e74a26e2b4b4f349e5a0c6f3efe5aa5.png)
+![](./images/4e74a26e2b4b4f349e5a0c6f3efe5aa5.png)
 
-B. LangChain4j提供的ClassPathDocumentLoader可以让我们快速的将指定目录下的文档加载进内存中，并且每一个文档，都会对应的生成一个Document对象来记录文档的内容。这一部分工作需要在CommonConfig.java中完成。
+B. LangChain4j提供的`ClassPathDocumentLoader`可以让我们快速的将指定目录下的文档加载进内存中，并且每一个文档，都会对应的生成一个Document对象来记录文档的内容。这一部分工作需要在`CommonConfig.java`中完成。
 
 ```java
 @Bean
@@ -875,10 +770,6 @@ public EmbeddingStore store(){
     List<Document> documents = ClassPathDocumentLoader.loadDocuments("content");
     return null;
 }
-
-
-
-
 ```
 
 ###### 3.7.2.1.3 构建向量数据库操作对象EmbeddingStore
@@ -894,10 +785,6 @@ public EmbeddingStore store(){
     InMemoryEmbeddingStore store = new InMemoryEmbeddingStore();
     return store;
 }
-
-
-
-
 ```
 
 ###### 3.7.2.1.4 切割文档、向量化并存储到向量数据库
@@ -907,32 +794,24 @@ LangChain4j中给我们提供了一个类EmbeddingStoreIngestor，它把很多�
 ```java
 @Bean
 public EmbeddingStore store(){
-//1.加载文档进内存
-List<Document> documents = ClassPathDocumentLoader.loadDocuments("content");
-//2.构建向量数据库操作对象  操作的是内存版本的向量数据库
-InMemoryEmbeddingStore store = new InMemoryEmbeddingStore();
-//3.构建一个EmbeddingStoreIngestor对象,完成文本数据切割,向量化, 存储
-EmbeddingStoreIngestor ingestor = EmbeddingStoreIngestor.builder()
-       .embeddingStore(store)
-       .build();
-ingestor.ingest(documents);
-return store;
+    //1.加载文档进内存
+    List<Document> documents = ClassPathDocumentLoader.loadDocuments("content");
+    //2.构建向量数据库操作对象  操作的是内存版本的向量数据库
+    InMemoryEmbeddingStore store = new InMemoryEmbeddingStore();
+    //3.构建一个EmbeddingStoreIngestor对象,完成文本数据切割,向量化, 存储
+    EmbeddingStoreIngestor ingestor = EmbeddingStoreIngestor.builder()
+           .embeddingStore(store)
+           .build();
+    ingestor.ingest(documents);
+    return store;
 }
-
-
-
-
-
-
-
-
 ```
 
 ##### 3.7.2.2 检索
 
 ###### 3.7.2.2.1 构建ContentRetriever对象
 
-LangChain4j提供的向量数据库检索对象叫做EmbeddingStoreContentRetriever，构建的时候我们可以设置三个内容。第一个得调用embeddingStore方法告诉它从哪里检索，其实就是我们刚才构建的这个InmemoryEmbeddingStore给他即可；第二个我们可以设置一下最小余弦相似度的值，之前我们讲过检索的时候会把用户的问题向量化，然后与向量数据库中已经存在的向量计算余弦相似度，值越大，相似度越高，这里通过minScore方法设置一个最低的相似度分数，可以确保检索出来的内容跟用户问题的相关度比较高；第三个可以设置一个最大检索出来的片段数量值，因为将来如果检索出来的片段太多，一并发送给大模型，token的消耗是比较大的，而且分数低的片段你发送给大模型还会影响生成的结果，这里通过maxResults方法设置最大的片段数量后，它会保留分数最高的前几个片段使用。这些操作也是在CommonConfig.java中完成
+LangChain4j提供的向量数据库检索对象叫做EmbeddingStoreContentRetriever，构建的时候我们可以设置三个内容。第一个得调用embeddingStore方法告诉它**从哪里检索**，其实就是我们刚才构建的这个InmemoryEmbeddingStore给他即可；第二个我们可以**设置一下最小余弦相似度的值**，之前我们讲过检索的时候会把用户的问题向量化，然后与向量数据库中已经存在的向量计算余弦相似度，值越大，相似度越高，这里通过minScore方法设置一个最低的相似度分数，可以确保检索出来的内容跟用户问题的相关度比较高；第三个可以**设置一个最大检索出来的片段数量值**，因为将来如果检索出来的片段太多，一并发送给大模型，token的消耗是比较大的，而且分数低的片段你发送给大模型还会影响生成的结果，这里通过maxResults方法设置最大的片段数量后，它会保留分数最高的前几个片段使用。这些操作也是在CommonConfig.java中完成
 
 ```java
 @Bean
@@ -943,10 +822,6 @@ return EmbeddingStoreContentRetriever.builder()
        .maxResults(3)//设置最大片段数量
        .build();
 }
-
-
-
-
 ```
 
 ###### 3.7.2.2.2 配置ContentRetriever对象
@@ -964,80 +839,67 @@ return EmbeddingStoreContentRetriever.builder()
 )
 //@AiService
 public interface ConsultantService {
-//用于聊天的方法
-//public String chat(String message);
-//@SystemMessage("你是东哥的助手小月月,人美心善又多金!")
-@SystemMessage(fromResource = "system.txt")
-//@UserMessage("你是东哥的助手小月月,人美心善又多金!{{it}}")
-//@UserMessage("你是东哥的助手小月月,人美心善又多金!{{msg}}")
-public Flux<String> chat(/*@V("msg")*/@MemoryId String memoryId, @UserMessage String message);
+    //用于聊天的方法
+    //public String chat(String message);
+    //@SystemMessage("你是东哥的助手小月月,人美心善又多金!")
+    @SystemMessage(fromResource = "system.txt")
+    //@UserMessage("你是东哥的助手小月月,人美心善又多金!{{it}}")
+    //@UserMessage("你是东哥的助手小月月,人美心善又多金!{{msg}}")
+    public Flux<String> chat(/*@V("msg")*/@MemoryId String memoryId, @UserMessage String message);
 }
-
-
-
-
-
-
-
-
 ```
 
 ##### 3.7.2.3 测试
 
 查询AI志愿填报顾问：西北大学2024年录取分数？已经可以正确的根据知识库的内容回答了。  
-![](https://i-blog.csdnimg.cn/direct/48b0028810244315b18417d7727f07e6.png)
+
+![](./images/48b0028810244315b18417d7727f07e6.png)
 
 可以在IDEA的控制台查看日志，会发现发送给大模型的用户消息中，格式是这样的：  
+
 用户问题\\n\\nAnswer using the following information:\\n检索出来的知识片段  
-![](https://i-blog.csdnimg.cn/direct/675eb17244a043e2a916f747b950586c.png)
+
+![](./images/675eb17244a043e2a916f747b950586c.png)
 
 #### 3.7.3 核心API
 
 为了梳理RAG的核心API，我们再来回顾一下知识库的存储流程.  
-![](https://i-blog.csdnimg.cn/direct/27ee29a4261e4bbc9ab5e51f14b10faa.gif#pic_center)
+
+![](./images/27ee29a4261e4bbc9ab5e51f14b10faa.gif)
 
 首先我们需要在项目中准备存储数据的文档，这些文档需要使用文档加载器 Document Loader 加载进内存，由于加载的过程中需要解析文档的内容，所以还要使用到文档解析器来解析文档的内容，最后在内存中生成一个一个的Document对象用于记录文档的内容。由于每个Document对象中记录的是对应文档中的全部内容，如果我们直接把整个文档的内容一次性向量化存储到向量数据库中，不利于检索，所以这些文档对象，需要使用文档分割器 Document Splitter分割成一个一个的文本片段，而每一个文本片段只是记录整个文档中的一小部分内容，这样将来根据用户问题检索相关片段的时候就会更精准。这些文本片段需要使用向量模型转化为一个一个向量，之前讲过其实就是一串一串的数字记录的是不同维度的坐标，LangChain4j中提供了Embedding对象用于记录这些坐标，因此这里得到的是一个一个的Embedding对象。最后再使用EmbeddingStore这种向量数据库操作对象将向量和对应的文本片段存储到向量数据库中。
 
-在整个流程中，主要用到了文档加载器、文档解析器、文档分割器、向量模型以及向量数据库操作对象这五类API，等会儿咱们挨个讲解。其中有关文档分割器、向量模、还有向量数据库操作对象的具体方法的调用都被封装到了EmbeddingStoreIngestor中了，对于咱们来说无需过多关注，我们主要关注的是使用哪种文档分割器、哪种向量模型、哪种向量数据库操作对象即可，将来用哪种把哪种交给EmbeddingStoreIngestor就可以了。
+在整个流程中，主要用到了**文档加载器**、**文档解析器**、**文档分割器**、**向量模型**以及**向量数据库操作对象**这五类API，等会儿咱们挨个讲解。其中有关文档分割器、向量模、还有向量数据库操作对象的具体方法的调用都被封装到了EmbeddingStoreIngestor中了，对于咱们来说无需过多关注，我们主要关注的是使用哪种文档分割器、哪种向量模型、哪种向量数据库操作对象即可，将来用哪种把哪种交给EmbeddingStoreIngestor就可以了。
 
 ##### 3.7.3.1 文档加载器
 
 文档加载器的作用是把磁盘或者网络中的数据加载进程序。LangChain4j给我们提供了多个文档加载器，其中常见的有以下三种：
 
 * FileSystemDocumentLoader, 根据本地磁盘绝对路径加载
-  
+
 * ClassPathDocumentLoader，相对于类路径加载
-  
+
 * UrlDocumentLoader，根据url路径加载
-  
+
 * ……
-  
 
 大家可以把之前代码中的ClassPathDocumentLoader替换为FileSYstemDocumentLoader做一个尝试。
 
 ```java
 @Bean
 public EmbeddingStore store(){
-//1.加载文档进内存
-//List<Document> documents = ClassPathDocumentLoader.loadDocuments("content");
-List<Document> documents = FileSystemDocumentLoader.loadDocuments("C:\\Users\\Administrator\\ideaProjects\\consultant\\src\\main\\resources\\content");
-//2.构建向量数据库操作对象  操作的是内存版本的向量数据库
-InMemoryEmbeddingStore store = new InMemoryEmbeddingStore();
-//3.构建一个EmbeddingStoreIngestor对象,完成文本数据切割,向量化, 存储
-EmbeddingStoreIngestor ingestor = EmbeddingStoreIngestor.builder()
-       .embeddingStore(store)
-       .build();
-ingestor.ingest(documents);
-return store;
+    //1.加载文档进内存
+    //List<Document> documents = ClassPathDocumentLoader.loadDocuments("content");
+    List<Document> documents = FileSystemDocumentLoader.loadDocuments("C:\\Users\\Administrator\\ideaProjects\\consultant\\src\\main\\resources\\content");
+    //2.构建向量数据库操作对象  操作的是内存版本的向量数据库
+    InMemoryEmbeddingStore store = new InMemoryEmbeddingStore();
+    //3.构建一个EmbeddingStoreIngestor对象,完成文本数据切割,向量化, 存储
+    EmbeddingStoreIngestor ingestor = EmbeddingStoreIngestor.builder()
+           .embeddingStore(store)
+           .build();
+    ingestor.ingest(documents);
+    return store;
 }
-
-
-
-
-
-
-
-
 ```
 
 ##### 3.7.3.2 文档解析器
@@ -1045,30 +907,27 @@ return store;
 文档解析器就是用于解析文档中的内容，把原本非纯文本数据转化成纯文本。比如初始的文档是pdf格式的，它的内容就不是纯文本的，此时需要借助于文档解析器将非纯文本数据转化成纯文本。在LangChain4j中提供了几个常用的文档解析器：
 
 * TextDocumentParser，解析纯文本格式的文件
-  
+
 * ApachePdfBoxDocumentParser，解析pdf格式文件
-  
+
 * ApachePoiDocumentParser，解析微软的office文件，例如DOC、PPT、XLS
-  
+
 * ApacheTikaDocumentParser（默认），几乎可以解析所有格式的文件
-  
 
 由于默认的ApacheTikaDocumentParser虽然可以解析所有格式的文件，但是它可能在纯PDF文件方面的表现没有那么优秀，或者使用起来没有那么方便，此时我们可以将默认的解析器切换成ApachePdfBoxDocumentParser，具体的操作如下：  
+
 A. 准备pdf格式的数据  
+
 将资料中准备的《西北大学.pdf》拷贝到resourcces/content目录下，删除原来的《西北大学.md》。
 
 B. 引入依赖
 
-```java
+```xml
 <dependency>
-<groupId>dev.langchain4j</groupId>
-<artifactId>langchain4j-document-parser-apache-pdfbox</artifactId>
-<version>1.0.1-beta6</version>
+    <groupId>dev.langchain4j</groupId>
+    <artifactId>langchain4j-document-parser-apache-pdfbox</artifactId>
+    <version>1.0.1-beta6</version>
 </dependency>
-
-
-
-
 ```
 
 C. 指定解析器
@@ -1076,27 +935,19 @@ C. 指定解析器
 ```java
 @Bean
 public EmbeddingStore store(){
-//1.加载文档进内存
-//List<Document> documents = ClassPathDocumentLoader.loadDocuments("content");
-//加载文档的时候指定解析器
-List<Document> documents = ClassPathDocumentLoader.loadDocuments("content",new ApachePdfBoxDocumentParser());
-//2.构建向量数据库操作对象  操作的是内存版本的向量数据库
-InMemoryEmbeddingStore store = new InMemoryEmbeddingStore();
-//3.构建一个EmbeddingStoreIngestor对象,完成文本数据切割,向量化, 存储
-EmbeddingStoreIngestor ingestor = EmbeddingStoreIngestor.builder()
-       .embeddingStore(store)
-       .build();
-ingestor.ingest(documents);
-return store;
+    //1.加载文档进内存
+    //List<Document> documents = ClassPathDocumentLoader.loadDocuments("content");
+    //加载文档的时候指定解析器
+    List<Document> documents = ClassPathDocumentLoader.loadDocuments("content",new ApachePdfBoxDocumentParser());
+    //2.构建向量数据库操作对象  操作的是内存版本的向量数据库
+    InMemoryEmbeddingStore store = new InMemoryEmbeddingStore();
+    //3.构建一个EmbeddingStoreIngestor对象,完成文本数据切割,向量化, 存储
+    EmbeddingStoreIngestor ingestor = EmbeddingStoreIngestor.builder()
+           .embeddingStore(store)
+           .build();
+    ingestor.ingest(documents);
+    return store;
 }
-
-
-
-
-
-
-
-
 ```
 
 ##### 3.7.3.3 文档分割器
@@ -1104,28 +955,28 @@ return store;
 文档分割器主要用于把一个大的文档切割成一个一个的小片段。在langchain4j中提供了多种文档分割器，大概有以下7种：
 
 * DocuemntByParagraphSplitter，按照段落分割文本
-  
+
 * DocumentByLineSplitter，按照行分割文本
-  
+
 * DocumentBySentenceSplitter，按照句子分割文本
-  
+
 * DocumentByWordSplitter，按照词分割文本
-  
+
 * DocumentByCharacterSplitter，按照固定数量的字符分割文本
-  
+
 * DocumentByRegexSplitter，按照正则表达式分割文本
-  
+
 * DocumentSplitters.recursive(…)(默认)，递归分割器,优先段落分割，再按照行分割，再按照句子分割，再按照词分割
-  
 
 先说第一种按照段落分割文本，举个例子，假设我们文本中的内容是一片散文，总共由6个段落组成。
 
 ![](https://i-blog.csdnimg.cn/direct/8b88e6f4d1644ff0ab8d77fb77c26324.gif#pic_center)  
+
 那么DocumentByParagraphSplitter就会把文档分割成6个部分，但是这里大家要注意的是这每一部分并不是将来进行向量化的文本片段，文本片段是根据这6部分的内容组合而成的。通常情况下LangChain4j是允许我们指定文本片段的字符容量的，假设我指定单个文本片段的字符容量为300，那么在组合文本片段的时候，第一部分的自然段和第二部分的自然段的字符总和不到300，可以放到同一个文本片段中，但是加上第三部分的自然段，字符总和超过了300，那么第三部分的自然段就不能再放到这个文本片段中了，而是放到下一个新的文本片段中。
 
 当然除了按照段落分割文本，LangChain4j还提供了按行分割、按句子分割、按单词分割、按固定数量的字符分割等等不同方式的文档分割器，都可以使用。这里我们关注一下最后一种文本分割器，它是通过一个静态方法recursive创建出来的，叫做递归分割器，它组合了段落分割器、行分割器、句子分割器以及词分割器，它会按照优先级进行分割文档，先按照段落分割，再按照行，再按照句子，最后按照词，有什么用呢？
 
-咱们刚才按段落分割，第三个自然段是不是放不下了？此时如果是递归分割器的话它会继续使用行分割器，把第三个自然段进一步分割，尝试把得到的内容放到当前文本片段中，如果还是不行，再按照句子分割，这就是它的作用。
+咱们刚才按段落分割，第三个自然段是不是放不下了？此时如果是**递归分割器**的话它会继续使用行分割器，把第三个自然段进一步分割，尝试把得到的内容放到当前文本片段中，如果还是不行，再按照句子分割，这就是它的作用。
 
 咱们默认使用的也是这种递归分割器，默认使用的单个文本最大字符个数就是300，当然了，我不想使用这个默认的切割器，我觉得300个字符太少了，我想多设置一点儿，行不行呢？也可以，接下来我们看应该如何操作。
 
@@ -1136,14 +987,11 @@ DocumentSplitter documentSplitter = DocumentSplitters.recursive(
 	每个片段最大容纳的字符, 
 	两个片段之间重叠字符的个数
 );
-
-
-
-
 ```
 
 构建的时候需要指定每个片段最大容纳的字符数量和两个片段之间重叠字符的个数，第一个好理解，给大家解释一下第二个是什么意思。  
-![](https://i-blog.csdnimg.cn/direct/fb176573db48403c8806fd58190b58fb.png)
+
+![](./images/fb176573db48403c8806fd58190b58fb.png)
 
 假如我有一篇以高考为题目的散文需要存储到向量数据库中,将来分割后得到的两个文本片段，第一个片段里写到高考…而第二个片段中完全没有出现高考相关的字眼，那到时候我去检索高考相关的内容时第二个片段将不会被检索出来，但实质上按照语义它是应该被检索出来的。我们解决的办法就是让两个片段存储的内容有重叠的部分，上一个片段的末尾与下一个片段的开头重复，这样就可以保持语义的连贯性了。比如我把高考不是重点, 而是起点…这句话存储到第二个片段的开头就能解决这个问题，咱们第二个参数就是用于指定重叠部分字符的数量。
 
@@ -1170,7 +1018,6 @@ public EmbeddingStore store(){
     ingestor.ingest(documents);
     return store;
 }
-
 ```
 
 ##### 3.7.3.4 向量模型
@@ -1195,7 +1042,8 @@ public interface EmbeddingModel {
 ```
 
 LangChain4j中提供了EmbeddingModel接口用于定义有关向量模型的方法，例如有embed、embedall等等方法用于把文本片段向量化。LangChain4j提供了一个内存版本的向量模型实现方案，而咱们快速入门中使用的就是这个向量模型，只是咱们当时并没有指定这个向量模型，因为它被封装到EmbeddingStoreIngestor中了，所以我们并没有看到。  
-![](https://i-blog.csdnimg.cn/direct/2345541337cd4d1d9d46f70f9c43fd41.png)
+
+![](./images/2345541337cd4d1d9d46f70f9c43fd41.png)
 
 但是这种内置的向量模型内有时候功能没有那么强大，说白了就是支持的向量维度太少，检索的时候没有那么精准，所以有些情况下我们需要替换它，使用一些功能更强大的向量模型。阿里云百炼平台也提供了专门用于向量化的向量模型text-embedding-v3，接下来我们看应该如何把我们程序中内存版本的向量模型替换成阿里云百炼提供的向量模型。
 
@@ -1212,7 +1060,6 @@ langchain4j:
       model-name: text-embedding-v3
       log-requests: true
       log-responses: true
-
 ```
 
 ###### 3.7.3.4.2 设置向量模型
@@ -1252,7 +1099,6 @@ public ContentRetriever contentRetriever(EmbeddingStore store){
             .embeddingModel(embeddingModel)
             .build();
 }
-
 ```
 
 测试的时候大家可以查看IDEA控制台的日志，确保替换完成。
@@ -1273,18 +1119,11 @@ public interface EmbeddingStore<Embedded> {
 
     EmbeddingSearchResult<Embedded> search(EmbeddingSearchRequest request);
 }
-
-
-
-
-
-
-
-
 ```
 
 同时LangChain4j还提供了一个实现方案InMemoryEmbeddingStore，也就是咱们之前一直使用的方案，但是这它操作的是内存向量数据库，有些情况下不能满足实际开发中的需求。大家可以想一下，如果我们使用内存向量数据库，一旦服务器重启数据就丢失了，又得重新加载文档、重新向量化，这样每次启动都会比较耗时，还有就是每次启动都会使用百炼平台提供的向量模型完成向量化，它是收费的，每次都这么干那是跟钱过不去，没必要对吧。  
-![](https://i-blog.csdnimg.cn/direct/3d3b94e078914d57bd95927d9ea15cbe.png)
+
+![](./images/3d3b94e078914d57bd95927d9ea15cbe.png)
 
 所以咱们得考虑把向量化后的数据存储到外部的向量数据库中。之前给大家介绍过常见的向量数据库有Milvus、Chroma、Pinecone、RediSearch以及pgvector, 用哪一种都行，LangChain4j对这些向量数据库都做了支持。咱们本次课程中采用redisearch存储向量数据。接下来我们看看具体的操作。
 
@@ -1296,10 +1135,6 @@ public interface EmbeddingStore<Embedded> {
 docker stop redis # 停止原有的redis镜像
 docker rm redis #删除原有的redis镜像
 docker run --name redis-vector -d -p 6379:6379 redislabs/redisearch #安装扩展redisearch功能的redis
-
-
-
-
 ```
 
 ###### 3.7.3.5.2 引入依赖
@@ -1310,10 +1145,10 @@ docker run --name redis-vector -d -p 6379:6379 redislabs/redisearch #安装扩�
     <artifactId>langchain4j-community-redis-spring-boot-starter</artifactId>
     <version>1.0.1-beta6</version>
 </dependency>
-
 ```
 
 3.7.3.5.3 配置向量数据库连接信息  
+
 大家要注意的是这里的配置和我们之前配置的redis不相干，这里配置的是langchain4j.community下的，而之前配置的是spring.data下的。
 
 ```yml
@@ -1322,8 +1157,6 @@ langchain4j:
     redis:
       host: localhost
       port: 6379
-
-
 ```
 
 当引入的起步依赖检测我们这一段配置信息后，会自动的往IOC容器中注入一个RedisEmbeddingStore对象，这个对象实现了EmbeddingStore接口，封装了操作redissearch的API，我们可以直接使用。
@@ -1367,14 +1200,6 @@ public ContentRetriever contentRetriever(/*EmbeddingStore store*/){
             .embeddingModel(embeddingModel)
             .build();
 }
-
-
-
-
-
-
-
-
 ```
 
 #### 3.7.4 收尾工作
@@ -1382,6 +1207,7 @@ public ContentRetriever contentRetriever(/*EmbeddingStore store*/){
 ##### 3.7.4.1 完整知识库
 
 将资料中提供的所有pdf文档，全部拷贝到reouserces/content目录下，重新启动测试，让向量数据库保存所有的数据。  
+
 ![](https://i-blog.csdnimg.cn/direct/a9bfac0ee0d342c28fffa486a1be9cc4.png)
 
 ##### 3.7.4.2 避免每次启动程序都做向量化的操作
@@ -1394,18 +1220,16 @@ public EmbeddingStore store(){
     //.......
     return redisEmbeddingStore;
 }
-
-
-
-
 ```
 
 #### 3.8 Tools工具
 
 在咱们的AI志愿填报顾问中，将来要做这么一个功能，每次回答完用户的问题后，都会在答案的最后附上这么一句话: 志愿填报需要考虑的因素有很多，如果要得到专业的志愿填报指导，建议您预约一个一对一的指导服务，是否需要预约?  
-![](https://i-blog.csdnimg.cn/direct/703979ce716f47d981b20d19389c722a.png)
+
+![](./images/703979ce716f47d981b20d19389c722a.png)
 
 当用户表达出需要预约的意愿并提交了姓名, 性别, 电话等信息后，我们的程序就需要数据库中添加一条信息，记录预约详情。  
+
 所以开发这个功能的前提是我们得先准备好mysql数据库环境，把crud的代码开发好，将来当用户提交了考生信息后才能调用这些代码往数据库中添加数据。
 
 #### 3.8.1 准备工作
@@ -1415,10 +1239,7 @@ public EmbeddingStore store(){
 这里依然采用docker部署，执行下面这条命令安装并运行mysql（注意，这里windows系统下映射了3307端口）
 
 ```bash
-`docker run --name mysql -d -p 3307:3306 -e MYSQL_ROOT_PASSWORD=1234 mysql`
-
-
-
+docker run --name mysql -d -p 3307:3306 -e MYSQL_ROOT_PASSWORD=1234 mysql
 ```
 
 同时需要把资料中提供的sql脚本执行以下，导入到安装的mysql中，sql如下：
@@ -1436,7 +1257,6 @@ create table if not exists reservation
     province           varchar(32) not null comment '考生所处的省份',
     estimated_score    int         not null comment '考生预估分数'
 )
-
 ```
 
 ##### 3.8.1.2 引入依赖
@@ -1457,15 +1277,6 @@ create table if not exists reservation
     <groupId>com.mysql</groupId>
     <artifactId>mysql-connector-j</artifactId>
 </dependency>
-
-
-
-
-
-
-
-
-
 ```
 
 ##### 3.8.1.3 配置数据库连接信息
@@ -1481,16 +1292,6 @@ spring:
 mybatis:
   configuration:
     map-underscore-to-camel-case: true
-
-
-
-
-
-
-
-
-
-
 ```
 
 ##### 3.8.1.4 准备实体类
@@ -1514,14 +1315,6 @@ public class Reservation {
     private String province;
     private Integer estimatedScore;
 }
-
-
-
-
-
-
-
-
 ```
 
 ##### 3.8.1.5 开发Mapper
@@ -1543,14 +1336,6 @@ public interface ReservationMapper {
     Reservation findByPhone(String phone);
 
 }
-
-
-
-
-
-
-
-
 ```
 
 ##### 3.8.1.6 开发Service
@@ -1576,14 +1361,6 @@ public class ReservationService {
         return reservationMapper.findByPhone(phone);
     }
 }
-
-
-
-
-
-
-
-
 ```
 
 ##### 3.8.1.7 测试
@@ -1615,20 +1392,13 @@ public class ReservationServiceTest {
         System.out.println(reservation);
     }
 }
-
-
-
-
-
-
-
-
 ```
 
 #### 3.8.2 Tools工具原理
 
 Tools工具，以前也叫做function calling，翻译过来叫做函数调用，如果在我们的程序中添加了function calling功能,，那整个工作流程会发生一些改变，我们简单的看一看。  
-![](https://i-blog.csdnimg.cn/direct/ef5b6fc020eb48368f31ec71eefe399d.png)
+
+![](./images/ef5b6fc020eb48368f31ec71eefe399d.png)
 
 当用户把问题发送给AI应用，在AI应用的内部需要组织提交给大模型的数据，而这些数据中需要描述清楚我们的AI应用中有哪些函数能够被大模型调用。每一个函数的描述都包含三个部分，方法名称、方法作用、方法入参。当AI应用把这些数据发送给大模型后，大模型会先根据用户的问题以及上下文拆解任务，从而判断是否需要调用函数，如果有函数需要调用，则把需要调用的函数的名称，以及调用时需要使用的参数准备好一并响应给AI应用。AI应用接收到响应后需要执行对应的函数，得到对应的结果，接下来把得到的结果和之前信息一块组织好再发送给大模型。
 
@@ -1674,14 +1444,6 @@ public class ReservationTool {
         return reservationService.findByPhone(phone);
     }
 }
-
-
-
-
-
-
-
-
 ```
 
 ##### 3.8.2.2 配置工具方法
@@ -1708,14 +1470,10 @@ public interface ConsultantService {
     //@UserMessage("你是东哥的助手小月月,人美心善又多金!{{msg}}")
     public Flux<String> chat(/*@V("msg")*/@MemoryId String memoryId, @UserMessage String message);
 }
-
-
-
-
-
-
-
-
 ```
 
 功能已经实现完毕了，测试的时候注意观察IDEA控制台的信息，langchain4j给大模型发送消息的时候会使用tools参数告诉大模型，有哪些函数可以调用。
+
+
+
+完结撒花！
