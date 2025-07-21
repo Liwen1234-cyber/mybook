@@ -30,7 +30,7 @@ LangChain4j的[官网](https://docs.langchain4j.dev/) 。里面提供了langchai
 
 构建OpenAiChatModel对象的时候，需要指定大模型的url地址，百炼平台的API-KEY，以及调用的模型名称。这里的API-KEY给大家说明一下，API-KEY可以直接写死到代码中，也可以配置到操作系统的环境变量中，然后通过代码获取再使用。这里推荐大家把API-KEY配置到系统的环境变量中再使用，因为如果直接写死在代码里面，会存在API-KEY泄露的风险。所以在写代码前，请先在系统的用户变量中创建一个名字叫API-KEY的环境变量，值就是你在百炼平台申请的api-key。最后一定记得重启IDEA！  
 
-![](https://i-blog.csdnimg.cn/direct/10420689dfb04a039a0feaf1db87e523.png)  
+![](./images/10420689dfb04a039a0feaf1db87e523.png)  
 
 下面是构建OpenAiChatModel对象的代码：
 
@@ -84,7 +84,7 @@ public class App {
 }
 ```
 
-![](https://i-blog.csdnimg.cn/direct/5b39f823edab49808975585b4910e8ce.png)
+![](./images/5b39f823edab49808975585b4910e8ce.png)
 
 ### 3.2 Spring整合LangChain4j
 
@@ -92,7 +92,7 @@ public class App {
 
 #### 3.2.1 创建SpringBoot项目
 
-![](https://i-blog.csdnimg.cn/direct/790336aded5648df9130e313de0d9f3f.png)
+![](./images/790336aded5648df9130e313de0d9f3f.png)
 
 #### 3.2.2 引入LangChain4j起步依赖
 
@@ -314,21 +314,19 @@ public class ChatController {
 
 我们将来成熟的项目肯定不能让用户通过地址栏输入，所以我们需要提供前端页面供用户更方便的使用，有关前端的知识不是本次课程的核心内容，所以这里就不带着大家一点一点儿写了，我已经提前给大家准备好了，大家只需要把资料中提供的前端页面直接拷贝到当前项目的static目录下，浏览器就能直接访问了。  
 
-资料位置：  
-
-![](https://i-blog.csdnimg.cn/direct/4b17e3ffc54f43e3b492141542e32c78.png)
-
 项目结构：  
-![](https://i-blog.csdnimg.cn/direct/58fb12e5bfbb48a28f0861c19a96d1ae.png)
+
+![](./images/58fb12e5bfbb48a28f0861c19a96d1ae.png)
 
 浏览器访问：  
-![](https://i-blog.csdnimg.cn/direct/1cbc6dde45b34adf968524adb56df4cb.png)
+
+![](./images/1cbc6dde45b34adf968524adb56df4cb.png)
 
 ### 3.5 消息注解
 
 接下来我们学习langchian4j中提供的消息注解，将来我们开发的项目叫做Ai志愿填报顾问，它只能回答志愿填报相关的问题，如果用户问其他的问题，则不予回答。比如你问它特朗普靠谱吗？它是不能回答你的。如果要实现这样的效果，我们就需要通过设定系统消息的方式来完成了。  
 
-![](https://i-blog.csdnimg.cn/direct/a2c1fa91db6949efb54c3d5ea5911884.png)
+![](./images/a2c1fa91db6949efb54c3d5ea5911884.png)
 
 在LangChain4j中,提供了两个有关设置消息的注解, 一个是SystemMessage, 另外一个是UserMessage。
 
@@ -353,7 +351,8 @@ public interface ConsultantService {
 咱们Ai志愿填报顾问项目中使用到的系统消息在资料中有提供，大家可以直接把资料中提供的system.txt复制到当前项目的resources目录下进行测试。
 
 项目结构：  
-![](https://i-blog.csdnimg.cn/direct/52e03f3ada0a402c9310c5b4a7f0385b.png)
+
+![](./images/52e03f3ada0a402c9310c5b4a7f0385b.png)
 
 #### 3.5.2 UserMessage
 
@@ -384,7 +383,9 @@ public Flux<String> chat(@V("msg") String message);
 #### 3.5.1 会话记忆原理
 
 我们通过下面这幅图给大家解释一下LangChain4j是如何实现会话记忆效果的。图中三个框, 分别代表浏览器、web后端和大模型。将来我们借助于langchian4j可以准备一个专门用于存储会话记录的存储对象。  
-![](https://i-blog.csdnimg.cn/direct/49cc0b3365d54cbd8d0ce0fb80d148a3.gif#pic_center)  
+
+![](./images/49cc0b3365d54cbd8d0ce0fb80d148a3.gif)  
+
 当用户问西北大学是211吗？它会把消息传递给后端，后端接收到消息后，会自动把消息存放到存储对象中，然后再获取存储对象中记录的所有会话消息，一块发送给大模型，当然现在存储对象中只记录了一条消息，所以只把一条消息发送给大模型。大模型根据接收到的消息，生成答案，比如说是的，再把答案响应给web后端，此时web后端会把得到的响应消息往存储对象中拷贝一份，然后再把响应消息发送给用户。
 
 用户接收到答案后，接着问,是985吗？这条消息发送给web后端后，web后端依然会自动的把消息存放到存储对象中，此时存储对象中就存放了三条消息了，紧接着获取到存储对象中所有的会话消息，一并发送给大模型，这一次大模型就能够根据用户发送的所有会话记录进行推断回答了，这就是会话记忆的原理！
@@ -439,8 +440,10 @@ public interface ConsultantService {
 #### 3.5.3 会话记忆隔离
 
 刚才我们借助于MessageWindowChatMemory实现了会话记忆的效果，看起来还不错, 但是还是有一些小问题的。当不同的用户访问我们的程序时，无法区分不同用户的会话记录，因为刚才实现的会话记忆，所有用户存储会话记录都是用的是同一个会话记忆对象，所以会话记忆并没有做到隔离，那应该怎么办呢？  
+
 还能不能记得当时我们介绍ChatMemory接口的时候，它提供了一个id方法，我们当时说它是用来唯一的标识某一个会话记忆对象的，在这里，我们需要借助它来完成会话记忆隔离。同样的，我们先通过一副动图来讲解一下LangChain4j是如何做到会话记忆隔离的。  
-![](https://i-blog.csdnimg.cn/direct/e04d6bd7baf54c00af018169224d0b68.gif#pic_center)
+
+![](./images/e04d6bd7baf54c00af018169224d0b68.gif)
 
 在LangChain4j中可以准备一个容器，专门用于存储当前程序中所有的会话记忆对象。假设有一个用户访问我们的程序，此时它除了要把用户问题message携带给后端，还需要携带一个memoryId，假设它携带的memoryId为1，此时LangChain4j会先从容器中找有没有一个ChatMemory对象的id为1，如果有就使用，但是很明显现在没有。所以它会新创建一个ChatMemory对象，并把当前的memoryId 1 设置给这个ChatMemory对象，并把会话记录存储到该对象中使用。
 
@@ -551,7 +554,7 @@ public interface ChatMemoryStore {
 ```
 
 LangChain4j为该接口提供了两个实现类，分别是InMemoryChatMemoryStore和SingleSlotMemoryStore。而我们MessageWindowChatMemory中默认使用的Store对象就是这个SingleChatMemoryStore。  
-![](https://i-blog.csdnimg.cn/direct/bd693c4bc0db42bb84c5389fc2984b80.png)
+![](./images/bd693c4bc0db42bb84c5389fc2984b80.png)
 
 接下来我们重点分析它里面又是如何存储会话记录的。
 
@@ -970,7 +973,7 @@ public EmbeddingStore store(){
 
 先说第一种按照段落分割文本，举个例子，假设我们文本中的内容是一片散文，总共由6个段落组成。
 
-![](https://i-blog.csdnimg.cn/direct/8b88e6f4d1644ff0ab8d77fb77c26324.gif#pic_center)  
+![](./images/8b88e6f4d1644ff0ab8d77fb77c26324.gif)  
 
 那么DocumentByParagraphSplitter就会把文档分割成6个部分，但是这里大家要注意的是这每一部分并不是将来进行向量化的文本片段，文本片段是根据这6部分的内容组合而成的。通常情况下LangChain4j是允许我们指定文本片段的字符容量的，假设我指定单个文本片段的字符容量为300，那么在组合文本片段的时候，第一部分的自然段和第二部分的自然段的字符总和不到300，可以放到同一个文本片段中，但是加上第三部分的自然段，字符总和超过了300，那么第三部分的自然段就不能再放到这个文本片段中了，而是放到下一个新的文本片段中。
 
@@ -1208,7 +1211,7 @@ public ContentRetriever contentRetriever(/*EmbeddingStore store*/){
 
 将资料中提供的所有pdf文档，全部拷贝到reouserces/content目录下，重新启动测试，让向量数据库保存所有的数据。  
 
-![](https://i-blog.csdnimg.cn/direct/a9bfac0ee0d342c28fffa486a1be9cc4.png)
+![](./images/a9bfac0ee0d342c28fffa486a1be9cc4.png)
 
 ##### 3.7.4.2 避免每次启动程序都做向量化的操作
 
