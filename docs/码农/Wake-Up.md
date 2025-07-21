@@ -16,7 +16,7 @@
 
 ## 🌠[Java Web开发](./Java_Web/index.md)
 
-## [LangChain4j](./LangChain/LangChain4j笔记.md)
+## 🌟[LangChain4j](./LangChain/LangChain4j笔记.md)
 
 ## 🐍[Redis笔记](./redis/index.md)
 

@@ -14,7 +14,7 @@ LangChain4j的[官网](https://docs.langchain4j.dev/) 。里面提供了langchai
 
 #### 1.1.1 创建一个普通的maven工程
 
-![在这里插入图片描述](./images/9f8b778ab15c4363b802920a71c5310f.png)
+![](./images/9f8b778ab15c4363b802920a71c5310f.png)
 
 #### 3.1.2 引入依赖
 
@@ -31,7 +31,7 @@ LangChain4j的[官网](https://docs.langchain4j.dev/) 。里面提供了langchai
 
 构建OpenAiChatModel对象的时候，需要指定大模型的url地址，百炼平台的API-KEY，以及调用的模型名称。这里的API-KEY给大家说明一下，API-KEY可以直接写死到代码中，也可以配置到操作系统的环境变量中，然后通过代码获取再使用。这里推荐大家把API-KEY配置到系统的环境变量中再使用，因为如果直接写死在代码里面，会存在API-KEY泄露的风险。所以在写代码前，请先在系统的用户变量中创建一个名字叫API-KEY的环境变量，值就是你在百炼平台申请的api-key。最后一定记得重启IDEA！  
 
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/10420689dfb04a039a0feaf1db87e523.png)  
+![](https://i-blog.csdnimg.cn/direct/10420689dfb04a039a0feaf1db87e523.png)  
 
 下面是构建OpenAiChatModel对象的代码：
 
@@ -41,7 +41,6 @@ OpenAiChatModel model = OpenAiChatModel.builder()
         .apiKey(System.getenv("API-KEY"))//获取环境变量API-KEY使用
         .modelName("qwen-plus")//设置模型名称
         .build();
-
 ```
 
 #### 3.1.4 调用方法与大模型交互
@@ -84,17 +83,9 @@ public class App {
         System.out.println(result);
     }
 }
-
-
-
-
-
-
-
-
 ```
 
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/5b39f823edab49808975585b4910e8ce.png)
+![](https://i-blog.csdnimg.cn/direct/5b39f823edab49808975585b4910e8ce.png)
 
 ### 3.2 Spring整合LangChain4j
 
@@ -102,7 +93,7 @@ public class App {
 
 #### 3.2.1 创建SpringBoot项目
 
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/790336aded5648df9130e313de0d9f3f.png)
+![](https://i-blog.csdnimg.cn/direct/790336aded5648df9130e313de0d9f3f.png)
 
 #### 3.2.2 引入LangChain4j起步依赖
 
@@ -180,7 +171,7 @@ logging:
 ### 3.3 AiServices工具类
 
 接下来我们学习LangChain4j提供的工具类AiServices，一个非常宝藏的工具。在之前的案例中，我们访问大模型是借助于OpenAiChatModel的chat方法完成的。其实这种方式在实际开发中并不是很常用，因为如果使用这种方式调用大模型，将来我们完成一些高阶的功能，比如会话记忆/RAG知识库/Tools工具的时候，在调用chat方法访问大模型前，我们需要自己做很多很多的工作，完成起来是比较复杂的。  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/5155aa723ab8458d93d379e5de0d230f.png)  
+![](https://i-blog.csdnimg.cn/direct/5155aa723ab8458d93d379e5de0d230f.png)  
 为了简化我们程序员的使用，LangChain4j提供了AiServices工具类，封装了有关model对象和其它一些功能的操作，用起来会非常简单。接下类我们先来聊一聊AiServices工具类的基本使用。
 
 #### 3.3.1 AiServices工具类基本使用
@@ -396,7 +387,7 @@ public class ChatController {
 ### 3.5 消息注解
 
 接下来我们学习langchian4j中提供的消息注解，将来我们开发的项目叫做Ai志愿填报顾问，它只能回答志愿填报相关的问题，如果用户问其他的问题，则不予回答。比如你问它特朗普靠谱吗？它是不能回答你的。如果要实现这样的效果，我们就需要通过设定系统消息的方式来完成了。  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/a2c1fa91db6949efb54c3d5ea5911884.png)
+![](https://i-blog.csdnimg.cn/direct/a2c1fa91db6949efb54c3d5ea5911884.png)
 
 在LangChain4j中,提供了两个有关设置消息的注解, 一个是SystemMessage, 另外一个是UserMessage。
 
@@ -429,7 +420,7 @@ public interface ConsultantService {
 咱们Ai志愿填报顾问项目中使用到的系统消息在资料中有提供，大家可以直接把资料中提供的system.txt复制到当前项目的resources目录下进行测试。
 
 项目结构：  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/52e03f3ada0a402c9310c5b4a7f0385b.png)
+![](https://i-blog.csdnimg.cn/direct/52e03f3ada0a402c9310c5b4a7f0385b.png)
 
 #### 3.5.2 UserMessage
 
@@ -468,7 +459,7 @@ public Flux<String> chat(@V("msg") String message);
 #### 3.5.1 会话记忆原理
 
 我们通过下面这幅图给大家解释一下LangChain4j是如何实现会话记忆效果的。图中三个框, 分别代表浏览器、web后端和大模型。将来我们借助于langchian4j可以准备一个专门用于存储会话记录的存储对象。  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/49cc0b3365d54cbd8d0ce0fb80d148a3.gif#pic_center)  
+![](https://i-blog.csdnimg.cn/direct/49cc0b3365d54cbd8d0ce0fb80d148a3.gif#pic_center)  
 当用户问西北大学是211吗？它会把消息传递给后端，后端接收到消息后，会自动把消息存放到存储对象中，然后再获取存储对象中记录的所有会话消息，一块发送给大模型，当然现在存储对象中只记录了一条消息，所以只把一条消息发送给大模型。大模型根据接收到的消息，生成答案，比如说是的，再把答案响应给web后端，此时web后端会把得到的响应消息往存储对象中拷贝一份，然后再把响应消息发送给用户。
 
 用户接收到答案后，接着问,是985吗？这条消息发送给web后端后，web后端依然会自动的把消息存放到存储对象中，此时存储对象中就存放了三条消息了，紧接着获取到存储对象中所有的会话消息，一并发送给大模型，这一次大模型就能够根据用户发送的所有会话记录进行推断回答了，这就是会话记忆的原理！
@@ -544,7 +535,7 @@ public interface ConsultantService {
 
 刚才我们借助于MessageWindowChatMemory实现了会话记忆的效果，看起来还不错, 但是还是有一些小问题的。当不同的用户访问我们的程序时，无法区分不同用户的会话记录，因为刚才实现的会话记忆，所有用户存储会话记录都是用的是同一个会话记忆对象，所以会话记忆并没有做到隔离，那应该怎么办呢？  
 还能不能记得当时我们介绍ChatMemory接口的时候，它提供了一个id方法，我们当时说它是用来唯一的标识某一个会话记忆对象的，在这里，我们需要借助它来完成会话记忆隔离。同样的，我们先通过一副动图来讲解一下LangChain4j是如何做到会话记忆隔离的。  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/e04d6bd7baf54c00af018169224d0b68.gif#pic_center)
+![](https://i-blog.csdnimg.cn/direct/e04d6bd7baf54c00af018169224d0b68.gif#pic_center)
 
 在LangChain4j中可以准备一个容器，专门用于存储当前程序中所有的会话记忆对象。假设有一个用户访问我们的程序，此时它除了要把用户问题message携带给后端，还需要携带一个memoryId，假设它携带的memoryId为1，此时LangChain4j会先从容器中找有没有一个ChatMemory对象的id为1，如果有就使用，但是很明显现在没有。所以它会新创建一个ChatMemory对象，并把当前的memoryId 1 设置给这个ChatMemory对象，并把会话记录存储到该对象中使用。
 
@@ -659,7 +650,7 @@ public interface ChatMemoryStore {
 ```
 
 LangChain4j为该接口提供了两个实现类，分别是InMemoryChatMemoryStore和SingleSlotMemoryStore。而我们MessageWindowChatMemory中默认使用的Store对象就是这个SingleChatMemoryStore。  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/bd693c4bc0db42bb84c5389fc2984b80.png)
+![](https://i-blog.csdnimg.cn/direct/bd693c4bc0db42bb84c5389fc2984b80.png)
 
 接下来我们重点分析它里面又是如何存储会话记录的。
 
@@ -677,14 +668,6 @@ class SingleSlotChatMemoryStore implements ChatMemoryStore {
         this.messages = new ArrayList();
     }
 }
-
-
-
-
-
-
-
-
 ```
 
 在SingleSlotChatMemoryStore中维护了一个集合对象messages，它就是使用这个集合存储会话消息的，所以很明显这是内存存储，一旦当服务器重启后这些消息必然会丢失！
@@ -785,61 +768,42 @@ public ChatMemoryProvider chatMemoryProvider(){
     };
     return chatMemoryProvider;
 }
-
-
-
-
-
-
-
-
 ```
 
 ### 3.7 RAG知识库
 
 咱们目前的AI志愿填报顾问还存在一个问题，无法查询各个高校2024年最新的录取分数，其原因在于咱们使用的qwen-plus大模型最后一次训练是在2023年10月，在这个时间之后产生的新的数据，大模型是无法感知的。  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/113edef978594e6eb3d9c1832b613790.png)
+
+![](./images/113edef978594e6eb3d9c1832b613790.png)
 
 如果要解决这个问题，就需要使用RAG相关的知识了。
 
 #### 3.7.1 RAG原理
 
 RAG全称为 Retrieval Augmented Generation，翻译过来是检索增强生成，简单理解就是通过检索外部知识库的方式增强大模型的生成能力。  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/0a93aec3af25423abb11c74aec2c533b.png)
+
+![](./images/0a93aec3af25423abb11c74aec2c533b.png)
 
 正常情况下当用户把问题发送给AI应用，AI应用内部组织调用大模型的数据并发送给大模型，接下来大模型会根据接收到的数据生成结果并响应给AI应用，然后AI应用再把接收到的消息响应给用户。这是咱们目前程序的一个基本工作流程。
 
-由于咱们一旦把大模型训练完毕后，随着时间的推移产生的新数据大模型是无法感知的，而且训练大模型的时候一般使用的都是通用的训练数据，有关专业领域的知识，大模型也是不知道的。所以，如果要想让大模型能根据最新的数据或者专业领域的数据回答问题，我们就需要给它外挂一个知识库，这就是rag要做的事情。
+由于咱们一旦把大模型训练完毕后，随着时间的推移产生的新数据大模型是无法感知的，而且训练大模型的时候一般使用的都是通用的训练数据，有关专业领域的知识，大模型也是不知道的。所以，如果要想让大模型能根据最新的数据或者专业领域的数据回答问题，我们就需要给它**外挂一个知识库**，这就是rag要做的事情。
 
 一旦当我们外挂了知识库后, 整个工作流程会发生一些变化。  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/da1572545b624a9ca17defb7ba03d2a5.png)
 
-当用户把问题发送给AI应用，AI应用会先根据用户的问题从知识库中检索对应的知识片段，得到知识片段后AI应用需要结合用户的问题以及知识库中检索到的知识片段组织要发送给大模型的消息，大模型接收到消息后会同时根据用户的问题、知识库检索到的知识片段以及自身的知识储备，生成对应的结果响应给AI应用，最终再返回给用户。这是我们外挂知识库后，AI应用的工作流程。看起来比之前要复杂一些，但好消息是，下面的这一部分工作LangChain4j都能帮我们自动完成，我们需要关注的核心有两个：一个是知识库应该怎么搭建，另外一个是如何从知识库中检索出用户问题相关的知识片段。
+![](./images/da1572545b624a9ca17defb7ba03d2a5.png)
+
+当用户把问题发送给AI应用，AI应用会先根据用户的问题从知识库中检索对应的知识片段，得到知识片段后AI应用需要结合用户的问题以及知识库中检索到的知识片段组织要发送给大模型的消息，大模型接收到消息后会同时根据用户的问题、知识库检索到的知识片段以及自身的知识储备，生成对应的结果响应给AI应用，最终再返回给用户。这是我们外挂知识库后，AI应用的工作流程。看起来比之前要复杂一些，但好消息是，下面的这一部分工作LangChain4j都能帮我们自动完成，我们需要关注的核心有两个：一个是**知识库应该怎么搭建**，另外一个是**如何从知识库中检索出用户问题相关的知识片段**。
 
 这个知识库一般采取的是一种特殊的数据库，叫向量数据库。目前市面上常见的向量数据库有很多，比如Milvus、Chroma、Pinecone这些专用的向量数据库，还有一些传统的数据库做了向量化扩展，比如redis提供了RedisSearch用于完成向量存储，PostgreSql提供了pgvetor用于完成向量存储，不管是哪一种向量数据库原理都是一样的，使用也都大差不差。  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/1fd485dcd39e43bb96a6349f11fbfa7e.png)
 
-接下来我们聊一聊向量数据库是如何存储数据以及如何检索与用户问题相关的数据片段，要搞清楚这些首先我们得搞清楚什么是向量。其实向量这个东西咱们高中数学都有学过，我在这里带着大家一块复习一下。  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/2f0ba2d9426849a29a2efa6535368f2b.png)
+![](./images/1fd485dcd39e43bb96a6349f11fbfa7e.png)
 
-向量是数学和物理中表示大小和方向的量，常见的表示方式有两种：一种是几何表示，另外一种是代数表示。在几何中，向量可以用一条带箭头的线段表示，线段的长度表示大小，箭头的方向表示方向。比如有两个点A点和B点，那么A点到B点之间的有向线段就可以记作向量AB。  
-在代数中向量可以表示为一组坐标，比如一个直角坐标系，横轴为X，纵轴为Y，在坐标系中有一个点V，我们记作向量V(1,2)，其中1是V点在X轴的取值，2是V点在Y轴的取值。其实在坐标系中表示的向量也可以转化为几何向量表示，V是终点，默认的起点是坐标原点，那么向量V表示的是原点到V点的有向线段。  
-了解完什么是向量我们着聊一聊与向量有关的一个知识，叫做余弦相似度。  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/56a3dcb81409421996d889039d998d73.png)
+接下来我们聊一聊向量数据库是如何存储数据以及如何检索与用户问题相关的数据片段
+![](./images/56a3dcb81409421996d889039d998d73.png)
 
-向量的余弦相似度用于标识坐标系中,两个点之间的距离远近。在直角坐标系中有两个想来那个v和u，向量v和向量u之间有一个夹角θ, 我们所说的向量的余弦相似度其实就是指的这个夹角θ的cosin值，根据高中学过的公式，向量夹角的cosin值等于向量的内积除以向量模长的乘积。两个向量的内积为对应坐标的乘积和，所以分母是1_2 + 2_1， 向量的模长为当前向量所有坐标的平方和再开方，所以分母为根号1²+2² 再乘以 根号2² + 1²。分母是4，分子是5，最终的出的结果是0.8。
+向量的余弦相似度用于标识坐标系中,两个点之间的距离远近。在直角坐标系中有两个想来那个v和u，向量v和向量u之间有一个夹角θ, 我们所说的向量的余弦相似度其实就是指的这个夹角θ的cosin值
 
-接下来我们脑补一下，假设U点和V点重合了，也就是说两个向量重合了，两个点之间的距离为0，我们计算一下重合的两个向量的余弦相似度为多少？依然是内积除以模的乘积，分子为1_1 +2_2 得到5，分母为根号1²+2² 乘以 2²+1²，得到也是5，所以余弦相似度为1，也就是说如果两个向量重合，对应的两个点之间的距离为0，此时余弦相似度为1，这是非常极端的一种情况。
-
-接下来我们考虑另外一种非常极端的情况。  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/affdff8209a84fdf98d1c4be93242c81.png)
-
-假设有两个向量A和B，其中A向量的x坐标为0，y坐标为2，B向量的x坐标为2，y向量为0。此时两个向量处于正交状态，也就是夹角θ为90度。接下来我们算一下它们的余弦相似度。依然是内积除以模的乘积，分子为0_2 + 2_0，得到0，分母是根号0²+2² 乘以 根号2²+0²，得到4，最终余弦相似度为0。
-
-此时大家有没有发现保持模长不变的情况下，当余弦相似度为0时，两点之间的距离最远，当余弦相似度为1时，两点之间的距离最近，而余弦相似度处于0~1之间时，两点之间的距离也是介于两种极端情况中间的。  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/207601b8e934427fa775556c66d2632f.png)
-
-因此我们得出一个结论，在第一象限中，向量之间的余弦相似度的取值范围为0~1，而且余弦相似度越大，说明向量的方向越接近，对应的两点之间的距离越小。
+在第一象限中，向量之间的余弦相似度的取值范围为0~1，而且余弦相似度越大，说明向量的方向越接近，对应的两点之间的距离越小。
 
 刚才我们举得例子都是二维向量，其实当你把二维向量搞明白了，多维向量也是一模一样的。比如三维向量的记法就是记录三个轴的坐标，四维向量的记法就是记录四个轴的坐标，N维向量的记法就是记录N个轴的坐标。而我们RAG知识库中使用的向量，一般是几百个维度到几千个维度不等，不管他们有多少个维度，咱们之前得出的公式和结论都是通用的。余弦相似度的算法都是内积除以模的乘积，而且两个向量的余弦相似度越大，向量方向越接近，两点之间的距离也就越小。
 
@@ -847,31 +811,36 @@ RAG全称为 Retrieval Augmented Generation，翻译过来是检索增强生成�
   
 * 三维向量：V=(v1,v2,v3)
   
-* 四维向量 V=(v1,v2,v3,v4)
+* 四维向量: V=(v1,v2,v3,v4)
   
 * N维向量：V=(v1,v2,v3…vn)
   
 
-聊完了向量相关的知识接下来我们聊一聊RAG中如何使用向量数据库存储数据。下面的流程图是LangChain4j官网给出的针对于RAG知识库存储流程的解释，我们简单的看一看。  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/c7ce48e3dd774c1b8683e0a14e044171.png)
+下来我们聊一聊RAG中如何使用向量数据库存储数据。下面的流程图是LangChain4j官网给出的针对于RAG知识库存储流程的解释，我们简单的看一看。  
 
-首先我们需要把最新的数据或者专业的数据存储到文档中，接下来借助于文本分割器把一个大的文档分割成一个一个小的文本片段，然后这些小的文本片段要使用一种专门的大模型：向量模型，之前我们介绍大模型的时候有讲过，不同的大模型擅长的领域不一样，有擅长文本处理的、有擅长图片处理的，其中就有一种大模型擅长文本向量化。借助于向量模型把一个一个的文本片段转换成向量，接下来把每一个向量和其对应的文本片段一块存储到向量数据库中。  
+![](./images/c7ce48e3dd774c1b8683e0a14e044171.png)
+
+首先我们需要把最新的数据或者专业的数据存储到文档中，接下来借助于**文本分割器**把一个大的文档分割成一个一个小的文本片段，然后这些小的文本片段要使用一种专门的大模型：**向量模型**，之前我们介绍大模型的时候有讲过，不同的大模型擅长的领域不一样，有擅长文本处理的、有擅长图片处理的，其中就有一种大模型擅长文本向量化。借助于向量模型把一个一个的文本片段转换成向量，接下来把每一个向量和其对应的文本片段一块存储到向量数据库中。  
+
 为了大家更好的理解, 我给大家举个例子。  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/e84b523d49a84ed5bfb63efee44defac.gif#pic_center)
 
-比如我有一个大的文档，里面存储了一些文本信息，接下来借助于文本分割器把大的文档切割成一个一个的文本片段，比如这里切割为我爱上班、上班真好、我爱工作、拒绝加班、我要躺平这五个小片段。紧接着使用向量模型把文本片段转化为向量，那我们之前聊过所谓的向量在坐标系中表示就是记录每一个轴的坐标，说白了就是一堆数字，最后再把每一个向量和其对应的文本片段组合成一条一条的数据存储到向量数据库中。
+![](./images/e84b523d49a84ed5bfb63efee44defac.gif)
 
-这样, 就给大家介绍完了在RAG中往向量数据库中存储数据的过程。接下来给大家介绍一下如何从向量数据库中检索出跟用户问题相关的文本片段，这里同样是一副LangChain4j提供的流程图，用于说明整个检索过程的，我们简单的看一看。  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/0bae98331ffc4c268a2fe1cd1b2d5f6e.png)
+下面介绍一下如何从向量数据库中检索出跟用户问题相关的文本片段，这里同样是一副LangChain4j提供的流程图，用于说明整个检索过程的，我们简单的看一看。  
+
+![](./images/0bae98331ffc4c268a2fe1cd1b2d5f6e.png)
 
 用户提交的消息需要使用向量模型转换为向量，接下来拿着该向量和向量数据库中已经存在的向量进行比对，计算他们之间的余弦相似度，把满足要求的向量筛选出来得到其对应的文本片段，最后结合用户提交的消息和从向量数据库中检索到的文本片段，组织数据发送给大模型。
 
 同样的，为了大家更好的理解我在这里也给大家举个例子。  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/00466b9e6dcf483b85d93fa8eb48a42d.gif#pic_center)
+
+![](./images/00466b9e6dcf483b85d93fa8eb48a42d.gif)
 
 假如用户提交了一条消息，你爱上班吗？接下来需要使用向量模型将这条消息转换成向量，其实得到的就是一组坐标数据。紧接着拿着该向量和向量数据库中的向量比对，计算余弦相似度，假设最终计算的结果分别为 0.8、0.6、0.7、0.3、0.2，之前我们讲过，两个向量的余弦相似度越大说明向量方向越接近，两点之间的距离越小。由于RAG中，向量都是由文本转换过来的，不同文本对应的向量余弦相似度越大说明对应文本之间的距离越近，那么对应文本的相似度就越高也就是说该向量对应的文本片段跟用户问的问题相关度越高。假设我设置一个标准：只有余弦相似度超过0.5的文本能被查出来。此时, 我爱上班、上班真好、我爱工作这三个片段就被检索出来了，最后再把用户的问题和检索出来的这三个文本片段一并发送给大模型，让大模型生成结果即可。
 
-截此为止，有关RAG知识库的原理就给大家解释完了，有了这个理解基础，接下来我们的操作你就会理解的更加透彻！
+
+
+
 
 #### 3.7.2 RAG快速入门
 
@@ -883,31 +852,28 @@ RAG全称为 Retrieval Augmented Generation，翻译过来是检索增强生成�
 
 这一块我们引入的依赖是langchain4j-easy-rag，看名字我们就知道这是一个简易版本的rag实现方案，这个依赖中提供了内存版的向量数据库和向量模型供我们使用。
 
-```java
+```xml
 <dependency>
-<groupId>dev.langchain4j</groupId>
-<artifactId>langchain4j-easy-rag</artifactId>
-<version>1.0.1-beta6</version>
+    <groupId>dev.langchain4j</groupId>
+    <artifactId>langchain4j-easy-rag</artifactId>
+    <version>1.0.1-beta6</version>
 </dependency>
-
-
-
-
 ```
 
 ###### 3.7.2.1.2 加载知识数据文档
 
 A. 将资料中准备的《西北大学.pdf》拷贝到当前工程的 resources/content目录下  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/4e74a26e2b4b4f349e5a0c6f3efe5aa5.png)
+
+![](https://i-blog.csdnimg.cn/direct/4e74a26e2b4b4f349e5a0c6f3efe5aa5.png)
 
 B. LangChain4j提供的ClassPathDocumentLoader可以让我们快速的将指定目录下的文档加载进内存中，并且每一个文档，都会对应的生成一个Document对象来记录文档的内容。这一部分工作需要在CommonConfig.java中完成。
 
 ```java
 @Bean
 public EmbeddingStore store(){
-//1.加载文档进内存
-List<Document> documents = ClassPathDocumentLoader.loadDocuments("content");
-return null;
+    //1.加载文档进内存
+    List<Document> documents = ClassPathDocumentLoader.loadDocuments("content");
+    return null;
 }
 
 
@@ -922,11 +888,11 @@ return null;
 ```java
 @Bean
 public EmbeddingStore store(){
-//1.加载文档进内存
-List<Document> documents = ClassPathDocumentLoader.loadDocuments("content");
-//2.构建向量数据库操作对象  操作的是内存版本的向量数据库
-InMemoryEmbeddingStore store = new InMemoryEmbeddingStore();
-return store;
+    //1.加载文档进内存
+    List<Document> documents = ClassPathDocumentLoader.loadDocuments("content");
+    //2.构建向量数据库操作对象  操作的是内存版本的向量数据库
+    InMemoryEmbeddingStore store = new InMemoryEmbeddingStore();
+    return store;
 }
 
 
@@ -1019,16 +985,16 @@ public Flux<String> chat(/*@V("msg")*/@MemoryId String memoryId, @UserMessage St
 ##### 3.7.2.3 测试
 
 查询AI志愿填报顾问：西北大学2024年录取分数？已经可以正确的根据知识库的内容回答了。  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/48b0028810244315b18417d7727f07e6.png)
+![](https://i-blog.csdnimg.cn/direct/48b0028810244315b18417d7727f07e6.png)
 
 可以在IDEA的控制台查看日志，会发现发送给大模型的用户消息中，格式是这样的：  
 用户问题\\n\\nAnswer using the following information:\\n检索出来的知识片段  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/675eb17244a043e2a916f747b950586c.png)
+![](https://i-blog.csdnimg.cn/direct/675eb17244a043e2a916f747b950586c.png)
 
 #### 3.7.3 核心API
 
 为了梳理RAG的核心API，我们再来回顾一下知识库的存储流程.  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/27ee29a4261e4bbc9ab5e51f14b10faa.gif#pic_center)
+![](https://i-blog.csdnimg.cn/direct/27ee29a4261e4bbc9ab5e51f14b10faa.gif#pic_center)
 
 首先我们需要在项目中准备存储数据的文档，这些文档需要使用文档加载器 Document Loader 加载进内存，由于加载的过程中需要解析文档的内容，所以还要使用到文档解析器来解析文档的内容，最后在内存中生成一个一个的Document对象用于记录文档的内容。由于每个Document对象中记录的是对应文档中的全部内容，如果我们直接把整个文档的内容一次性向量化存储到向量数据库中，不利于检索，所以这些文档对象，需要使用文档分割器 Document Splitter分割成一个一个的文本片段，而每一个文本片段只是记录整个文档中的一小部分内容，这样将来根据用户问题检索相关片段的时候就会更精准。这些文本片段需要使用向量模型转化为一个一个向量，之前讲过其实就是一串一串的数字记录的是不同维度的坐标，LangChain4j中提供了Embedding对象用于记录这些坐标，因此这里得到的是一个一个的Embedding对象。最后再使用EmbeddingStore这种向量数据库操作对象将向量和对应的文本片段存储到向量数据库中。
 
@@ -1154,7 +1120,7 @@ return store;
 
 先说第一种按照段落分割文本，举个例子，假设我们文本中的内容是一片散文，总共由6个段落组成。
 
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/8b88e6f4d1644ff0ab8d77fb77c26324.gif#pic_center)  
+![](https://i-blog.csdnimg.cn/direct/8b88e6f4d1644ff0ab8d77fb77c26324.gif#pic_center)  
 那么DocumentByParagraphSplitter就会把文档分割成6个部分，但是这里大家要注意的是这每一部分并不是将来进行向量化的文本片段，文本片段是根据这6部分的内容组合而成的。通常情况下LangChain4j是允许我们指定文本片段的字符容量的，假设我指定单个文本片段的字符容量为300，那么在组合文本片段的时候，第一部分的自然段和第二部分的自然段的字符总和不到300，可以放到同一个文本片段中，但是加上第三部分的自然段，字符总和超过了300，那么第三部分的自然段就不能再放到这个文本片段中了，而是放到下一个新的文本片段中。
 
 当然除了按照段落分割文本，LangChain4j还提供了按行分割、按句子分割、按单词分割、按固定数量的字符分割等等不同方式的文档分割器，都可以使用。这里我们关注一下最后一种文本分割器，它是通过一个静态方法recursive创建出来的，叫做递归分割器，它组合了段落分割器、行分割器、句子分割器以及词分割器，它会按照优先级进行分割文档，先按照段落分割，再按照行，再按照句子，最后按照词，有什么用呢？
@@ -1177,7 +1143,7 @@ DocumentSplitter documentSplitter = DocumentSplitters.recursive(
 ```
 
 构建的时候需要指定每个片段最大容纳的字符数量和两个片段之间重叠字符的个数，第一个好理解，给大家解释一下第二个是什么意思。  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/fb176573db48403c8806fd58190b58fb.png)
+![](https://i-blog.csdnimg.cn/direct/fb176573db48403c8806fd58190b58fb.png)
 
 假如我有一篇以高考为题目的散文需要存储到向量数据库中,将来分割后得到的两个文本片段，第一个片段里写到高考…而第二个片段中完全没有出现高考相关的字眼，那到时候我去检索高考相关的内容时第二个片段将不会被检索出来，但实质上按照语义它是应该被检索出来的。我们解决的办法就是让两个片段存储的内容有重叠的部分，上一个片段的末尾与下一个片段的开头重复，这样就可以保持语义的连贯性了。比如我把高考不是重点, 而是起点…这句话存储到第二个片段的开头就能解决这个问题，咱们第二个参数就是用于指定重叠部分字符的数量。
 
@@ -1229,7 +1195,7 @@ public interface EmbeddingModel {
 ```
 
 LangChain4j中提供了EmbeddingModel接口用于定义有关向量模型的方法，例如有embed、embedall等等方法用于把文本片段向量化。LangChain4j提供了一个内存版本的向量模型实现方案，而咱们快速入门中使用的就是这个向量模型，只是咱们当时并没有指定这个向量模型，因为它被封装到EmbeddingStoreIngestor中了，所以我们并没有看到。  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/2345541337cd4d1d9d46f70f9c43fd41.png)
+![](https://i-blog.csdnimg.cn/direct/2345541337cd4d1d9d46f70f9c43fd41.png)
 
 但是这种内置的向量模型内有时候功能没有那么强大，说白了就是支持的向量维度太少，检索的时候没有那么精准，所以有些情况下我们需要替换它，使用一些功能更强大的向量模型。阿里云百炼平台也提供了专门用于向量化的向量模型text-embedding-v3，接下来我们看应该如何把我们程序中内存版本的向量模型替换成阿里云百炼提供的向量模型。
 
@@ -1318,7 +1284,7 @@ public interface EmbeddingStore<Embedded> {
 ```
 
 同时LangChain4j还提供了一个实现方案InMemoryEmbeddingStore，也就是咱们之前一直使用的方案，但是这它操作的是内存向量数据库，有些情况下不能满足实际开发中的需求。大家可以想一下，如果我们使用内存向量数据库，一旦服务器重启数据就丢失了，又得重新加载文档、重新向量化，这样每次启动都会比较耗时，还有就是每次启动都会使用百炼平台提供的向量模型完成向量化，它是收费的，每次都这么干那是跟钱过不去，没必要对吧。  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/3d3b94e078914d57bd95927d9ea15cbe.png)
+![](https://i-blog.csdnimg.cn/direct/3d3b94e078914d57bd95927d9ea15cbe.png)
 
 所以咱们得考虑把向量化后的数据存储到外部的向量数据库中。之前给大家介绍过常见的向量数据库有Milvus、Chroma、Pinecone、RediSearch以及pgvector, 用哪一种都行，LangChain4j对这些向量数据库都做了支持。咱们本次课程中采用redisearch存储向量数据。接下来我们看看具体的操作。
 
@@ -1416,7 +1382,7 @@ public ContentRetriever contentRetriever(/*EmbeddingStore store*/){
 ##### 3.7.4.1 完整知识库
 
 将资料中提供的所有pdf文档，全部拷贝到reouserces/content目录下，重新启动测试，让向量数据库保存所有的数据。  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/a9bfac0ee0d342c28fffa486a1be9cc4.png)
+![](https://i-blog.csdnimg.cn/direct/a9bfac0ee0d342c28fffa486a1be9cc4.png)
 
 ##### 3.7.4.2 避免每次启动程序都做向量化的操作
 
@@ -1437,7 +1403,7 @@ public EmbeddingStore store(){
 #### 3.8 Tools工具
 
 在咱们的AI志愿填报顾问中，将来要做这么一个功能，每次回答完用户的问题后，都会在答案的最后附上这么一句话: 志愿填报需要考虑的因素有很多，如果要得到专业的志愿填报指导，建议您预约一个一对一的指导服务，是否需要预约?  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/703979ce716f47d981b20d19389c722a.png)
+![](https://i-blog.csdnimg.cn/direct/703979ce716f47d981b20d19389c722a.png)
 
 当用户表达出需要预约的意愿并提交了姓名, 性别, 电话等信息后，我们的程序就需要数据库中添加一条信息，记录预约详情。  
 所以开发这个功能的前提是我们得先准备好mysql数据库环境，把crud的代码开发好，将来当用户提交了考生信息后才能调用这些代码往数据库中添加数据。
@@ -1662,7 +1628,7 @@ public class ReservationServiceTest {
 #### 3.8.2 Tools工具原理
 
 Tools工具，以前也叫做function calling，翻译过来叫做函数调用，如果在我们的程序中添加了function calling功能,，那整个工作流程会发生一些改变，我们简单的看一看。  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/ef5b6fc020eb48368f31ec71eefe399d.png)
+![](https://i-blog.csdnimg.cn/direct/ef5b6fc020eb48368f31ec71eefe399d.png)
 
 当用户把问题发送给AI应用，在AI应用的内部需要组织提交给大模型的数据，而这些数据中需要描述清楚我们的AI应用中有哪些函数能够被大模型调用。每一个函数的描述都包含三个部分，方法名称、方法作用、方法入参。当AI应用把这些数据发送给大模型后，大模型会先根据用户的问题以及上下文拆解任务，从而判断是否需要调用函数，如果有函数需要调用，则把需要调用的函数的名称，以及调用时需要使用的参数准备好一并响应给AI应用。AI应用接收到响应后需要执行对应的函数，得到对应的结果，接下来把得到的结果和之前信息一块组织好再发送给大模型。
 
