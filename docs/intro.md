@@ -58,6 +58,12 @@ slug: /
   <tbody>
     
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/shorts/HZqmJCcQa1A"><img width="200px" src="http://img.youtube.com/vi/HZqmJCcQa1A/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/HZqmJCcQa1A">台灣女性如何「備戰」？－ BBC News 中文 #台灣</a></td>
+<td>Jul 21, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=9C-E_jvCaYc"><img width="200px" src="http://img.youtube.com/vi/9C-E_jvCaYc/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=9C-E_jvCaYc">昆明市市中心发生汽车无差别撞人事件，肇事车主疑被当场击毙；铅中毒事件官方调查报告公布，天水医院的确修改过血铅检测数据；西藏雅鲁藏布江水电工程开工，总装机量是三峡的三倍【雪花每日新闻】</a></td>
+<td>Jul 21, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=zm1TQoT3tHM"><img width="200px" src="http://img.youtube.com/vi/zm1TQoT3tHM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=zm1TQoT3tHM">官方通报杭州臭水来自藻类，媒体给出数据怀疑不能排除粪水；习近平罕见批评地方官员不懂装懂，做三拍干部；俄罗斯近日对年轻人提出新法案：要么约会，要么劳改【雪花每日新闻】</a></td>
 <td>Jul 20, 2025</td></tr>
@@ -81,13 +87,7 @@ slug: /
 <td>Jul 18, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/EXmvZFx3Pkw"><img width="200px" src="http://img.youtube.com/vi/EXmvZFx3Pkw/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/EXmvZFx3Pkw">台灣師範大學「抽血換學分」事件引廣泛爭議－ BBC News 中文 #台灣</a></td>
-<td>Jul 18, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/4Y-n6zafpB0"><img width="200px" src="http://img.youtube.com/vi/4Y-n6zafpB0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/4Y-n6zafpB0">BBC拍攝到無人機偷偷向英國監獄投擲包裹－ BBC News 中文</a></td>
-<td>Jul 18, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/e6_ZQArW_D0"><img width="200px" src="http://img.youtube.com/vi/e6_ZQArW_D0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/e6_ZQArW_D0">台灣城鎮韌性演習亮點有哪些？－ BBC News 中文 #台灣</a></td>
-<td>Jul 17, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Jul 18, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
