@@ -14,7 +14,7 @@ LangChain4j的[官网](https://docs.langchain4j.dev/) 。里面提供了langchai
 
 #### 1.1.1 创建一个普通的maven工程
 
-![在这里插入图片描述](F:\github_repository\mydocs\docs\码农\LangChain\images\9f8b778ab15c4363b802920a71c5310f.png)
+![在这里插入图片描述](./images/9f8b778ab15c4363b802920a71c5310f.png)
 
 #### 3.1.2 引入依赖
 
@@ -61,14 +61,6 @@ public class App {
         System.out.println(result);
     }
 }
-
-
-
-
-
-
-
-
 ```
 
 #### 3.1.5 查看日志信息
