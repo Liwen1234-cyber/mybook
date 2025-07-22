@@ -58,6 +58,12 @@ slug: /
   <tbody>
     
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=A59z3FqH_-g"><img width="200px" src="http://img.youtube.com/vi/A59z3FqH_-g/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=A59z3FqH_-g">特朗普關稅「最後通碟」迫近：從知名吉他弦工廠 看美企如何保中國市場－ BBC News 中文</a></td>
+<td>Jul 22, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/5qc1G3_JS5U"><img width="200px" src="http://img.youtube.com/vi/5qc1G3_JS5U/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/5qc1G3_JS5U">中國在西藏修建全球最大水電站  發電量可達三峽三倍－ BBC News 中文</a></td>
+<td>Jul 22, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/jhkNYcDvWPo"><img width="200px" src="http://img.youtube.com/vi/jhkNYcDvWPo/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/jhkNYcDvWPo">駱駝裝上義肢後重新學會行走－ BBC News 中文</a></td>
 <td>Jul 22, 2025</td></tr>
@@ -81,12 +87,6 @@ slug: /
 <td>Jul 21, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/evRhWHxQzAY"><img width="200px" src="http://img.youtube.com/vi/evRhWHxQzAY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/evRhWHxQzAY">阿波羅－聯盟測試計劃：為冷戰世界帶來希望的太空握手 － BBC News 中文</a></td>
-<td>Jul 21, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/d06TbZKtYvk"><img width="200px" src="http://img.youtube.com/vi/d06TbZKtYvk/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/d06TbZKtYvk">印度「鴨子部隊」遷徙清理土地－ BBC News 中文</a></td>
-<td>Jul 21, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/HZqmJCcQa1A"><img width="200px" src="http://img.youtube.com/vi/HZqmJCcQa1A/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/HZqmJCcQa1A">台灣女性如何「備戰」？－ BBC News 中文 #台灣</a></td>
 <td>Jul 21, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
