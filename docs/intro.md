@@ -58,6 +58,9 @@ slug: /
   <tbody>
     
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/shorts/jhkNYcDvWPo"><img width="200px" src="http://img.youtube.com/vi/jhkNYcDvWPo/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/jhkNYcDvWPo">駱駝裝上義肢後重新學會行走－ BBC News 中文</a></td>
+<td>Jul 22, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/HBNKpxRELuc"><img width="200px" src="http://img.youtube.com/vi/HBNKpxRELuc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/HBNKpxRELuc">阿富汗的士司機自製冷卻裝置抵御酷暑－ BBC News 中文</a></td>
 <td>Jul 22, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Jul 21, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/HZqmJCcQa1A"><img width="200px" src="http://img.youtube.com/vi/HZqmJCcQa1A/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/HZqmJCcQa1A">台灣女性如何「備戰」？－ BBC News 中文 #台灣</a></td>
-<td>Jul 21, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=9C-E_jvCaYc"><img width="200px" src="http://img.youtube.com/vi/9C-E_jvCaYc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=9C-E_jvCaYc">昆明市市中心发生汽车无差别撞人事件，肇事车主疑被当场击毙；铅中毒事件官方调查报告公布，天水医院的确修改过血铅检测数据；西藏雅鲁藏布江水电工程开工，总装机量是三峡的三倍【雪花每日新闻】</a></td>
 <td>Jul 21, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
