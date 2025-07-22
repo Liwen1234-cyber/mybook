@@ -17,11 +17,11 @@
 
 * 简化开发: Spring框架中提供了两个大的核心技术，分别是:
 
-  * ==IOC==
+  * **IOC**
 
-  * ==AOP==
+  * **AOP**
 
-    * ==事务处理==
+    * **事务处理**
 
       1. Spring的简化操作都是基于这**两块内容**
 
@@ -29,7 +29,7 @@
 
 * 框架整合: Spring在框架整合这块已经做到了极致，它可以整合市面上几乎所有主流框架，比如:
 
-  - ==MyBatis==
+  - **MyBatis**
   - MyBatis-plus
   - Struts
   - Struts2
@@ -62,7 +62,7 @@
 
   * Spring已形成了完整的生态圈，也就是说我们可以完全使用Spring技术完成整个项目的构建、设计与开发。
 
-  * Spring有若干个项目，可以根据需要自行选择，把这些个项目组合起来，起了一个名称叫==全家桶==，如下图所示
+  * Spring有若干个项目，可以根据需要自行选择，把这些个项目组合起来，起了一个名称叫**全家桶**，如下图所示
 
     ![image-20210729171850181](./images/image-20210729171850181.png)
 
@@ -78,30 +78,7 @@
     * SpringBoot:Spring是来简化开发，而SpringBoot是来帮助Spring在简化的基础上能更快速进行开发。
     * SpringCloud:这个是用来做分布式之微服务架构的相关开发。
 
-    除了上面的这三个技术外，还有很多其他的技术，也比较流行，如SpringData,SpringSecurity等，这些都可以被应用在我们的项目中。我们今天所学习的Spring其实指的是==Spring Framework==。
-
-#### 2.1.2 了解Spring发展史
-
- 接下来我们介绍下Spring Framework这个技术是如何来的呢?
-
-![image-20210729171926576](./images/image-20210729171926576.png)
-
-Spring发展史
-
-* IBM(IT公司-国际商业机器公司)在1997年提出了EJB思想,早期的JAVAEE开发大都基于该思想。
-* Rod Johnson(Java和J2EE开发领域的专家)在2002年出版的`Expert One-on-One J2EE Design and Development`,书中有阐述在开发中使用EJB该如何做。
-* Rod Johnson在2004年出版的`Expert One-on-One J2EE Development without EJB`,书中提出了比EJB思想更高效的实现方案，并且在同年将方案进行了具体的落地实现，这个实现就是Spring1.0。
-* 随着时间推移，版本不断更新维护，目前最新的是Spring5
-  * Spring1.0是纯配置文件开发
-  * Spring2.0为了简化开发引入了注解开发，此时是配置文件加注解的开发方式
-  * Spring3.0已经可以进行纯注解开发，使开发效率大幅提升，我们的课程会以注解开发为主
-  * Spring4.0根据JDK的版本升级对个别API进行了调整
-  * Spring5.0已经全面支持JDK8，现在Spring最新的是5系列所以建议大家把JDK安装成1.8版
-
-本节介绍了Spring家族与Spring的发展史，需要大家重点掌握的是:
-
-* 今天所学的Spring其实是Spring家族中的Spring Framework
-* Spring Framework是Spring家族中其他框架的底层基础，学好Spring可以为其他Spring框架的学习打好基础
+    除了上面的这三个技术外，还有很多其他的技术，也比较流行，如SpringData,SpringSecurity等，这些都可以被应用在我们的项目中。我们今天所学习的Spring其实指的是**Spring Framework**。
 
 ### 2.2 Spring系统架构
 
@@ -127,7 +104,7 @@ Spring发展史
 
   (2)AOP层
 
-  * AOP:面向切面编程，它依赖核心层容器，目的是==在不改变原有代码的前提下对其进行功能增强==
+  * AOP:面向切面编程，它依赖核心层容器，目的是**在不改变原有代码的前提下对其进行功能增强**
   * Aspects:AOP是思想,Aspects是对AOP思想的具体实现
 
   (3)数据层
@@ -148,14 +125,12 @@ Spring发展史
 
 介绍完Spring的体系结构后，从中我们可以得出对于Spring的学习主要包含四部分内容，分别是:
 
-* ==Spring的IOC/DI==
-* ==Spring的AOP==
-* ==AOP的具体应用,事务管理==
-* ==IOC/DI的具体应用,整合Mybatis==
+* **Spring的IOC/DI**
+* **Spring的AOP**
+* **AOP的具体应用,事务管理**
+* **IOC/DI的具体应用,整合Mybatis**
 
 ![1629722300996](./images/1629722300996.png)
-
-对于这节的内容，大家重点要记住的是Spring需要学习的四部分内容。接下来就从第一部分开始学起。
 
 ### 2.3 Spring核心概念
 
@@ -171,7 +146,7 @@ Spring发展史
 
 (2)如果数据层的实现类发生变化，那么业务层的代码也需要跟着改变，发生变更后，都需要进行编译打包和重部署
 
-(3)所以，现在代码在编写的过程中存在的问题是：==耦合度偏高==
+(3)所以，现在代码在编写的过程中存在的问题是：**耦合度偏高**
 
 针对这个问题，该如何解决呢?
 
@@ -185,33 +160,33 @@ Spring发展史
 
 针对这个问题，Spring就提出了一个解决方案:
 
-* 使用对象时，在程序中不要主动使用new产生对象，转换为由==外部==提供对象
+* 使用对象时，在程序中不要主动使用new产生对象，转换为由**外部**提供对象
 
 这种实现思就是Spring的一个核心概念
 
 #### 2.3.2 IOC、IOC容器、Bean、DI
 
-1. ==IOC（Inversion of Control）控制反转==
+1. **IOC（Inversion of Control）控制反转**
 
 (1)什么是控制反转呢？
 
-* 使用对象时，由主动new产生对象转换为由==外部==提供对象，此过程中对象创建控制权由程序转移到外部，此思想称为控制反转。
+* 使用对象时，由主动new产生对象转换为由**外部**提供对象，此过程中对象创建控制权由程序转移到外部，此思想称为控制反转。
   * 业务层要用数据层的类对象，以前是自己`new`的
   * 现在自己不new了，交给`别人[外部]`来创建对象
   * `别人[外部]`就反转控制了数据层对象的创建权
   * 这种思想就是控制反转
-  * 别人[外部]指定是什么呢?继续往下学
+  * 别人[外部]指定是什么呢?
 
 (2)Spring和IOC之间的关系是什么呢?
 
 * Spring技术对IOC思想进行了实现
-* Spring提供了一个容器，称为==IOC容器==，用来充当IOC思想中的"外部"
+* Spring提供了一个容器，称为**IOC容器**，用来充当IOC思想中的"外部"
 * IOC思想中的`别人[外部]`指的就是Spring的IOC容器
 
 (3)IOC容器的作用以及内部存放的是什么?
 
 * IOC容器负责对象的创建、初始化等一系列工作，其中包含了数据层和业务层的类对象
-* 被创建或被管理的对象在IOC容器中统称为==Bean==
+* 被创建或被管理的对象在IOC容器中统称为**Bean**
 * IOC容器中放的就是一个个的Bean对象
 
 (4)当IOC容器中创建好service和dao对象后，程序能正确执行么?
@@ -223,7 +198,7 @@ Spring发展史
 
 像这种在容器中建立对象与对象之间的绑定关系就要用到DI:
 
-2. ==DI（Dependency Injection）依赖注入==
+2. **DI（Dependency Injection）依赖注入**
 
 ![1629735078619](./images/1629735078619.png)
 
@@ -238,7 +213,7 @@ Spring发展史
 
 * 这个需要程序员根据业务需求提前建立好关系，如业务层需要依赖数据层，service就要和dao建立依赖关系
 
-介绍完Spring的IOC和DI的概念后，我们会发现这两个概念的最终目标就是:==充分解耦==，具体实现靠:
+介绍完Spring的IOC和DI的概念后，我们会发现这两个概念的最终目标就是:**充分解耦**，具体实现靠:
 
 * 使用IOC容器管理bean（IOC)
 * 在IOC容器内将有依赖关系的bean进行关系绑定（DI）
@@ -262,8 +237,6 @@ Spring创建了一个容器用来存放所创建的对象，这个容器就叫IO
 容器中所存放的一个个对象就叫Bean或Bean对象
 
 ## 3，入门案例
-
-介绍完Spring的核心概念后，接下来我们得思考一个问题就是，Spring到底是如何来实现IOC和DI的，那接下来就通过一些简单的入门案例，来演示下具体实现过程:
 
 ### 3.1 IOC入门案例
 
@@ -380,7 +353,7 @@ resources下添加spring配置文件applicationContext.xml，并完成bean的配
 </beans>
 ```
 
-**==注意事项：bean定义时id属性在同一个上下文中(配置文件)不能重复==**
+**注意事项：bean定义时id属性在同一个上下文中(配置文件)不能重复**
 
 ##### 步骤6:获取IOC容器
 
@@ -516,7 +489,7 @@ public class BookServiceImpl implements BookService {
 </beans>
 ```
 
-==注意:配置中的两个bookDao的含义是不一样的==
+**注意:配置中的两个bookDao的含义是不一样的**
 
 * name="bookDao"中`bookDao`的作用是让Spring的IOC容器在获取到名称后，将首字母大写，前面加set找对应的`setBookDao()`方法进行对象注入
 * ref="bookDao"中`bookDao`的作用是让Spring能在IOC容器中找到id为`bookDao`的Bean对象给`bookService`进行注入
@@ -536,7 +509,7 @@ public class BookServiceImpl implements BookService {
 
 ### 4.1 bean基础配置
 
-对于bean的配置中，主要会讲解`bean基础配置`,`bean的别名配置`,`bean的作用范围配置`==(重点)==,这三部分内容：
+对于bean的配置中，主要会讲解`bean基础配置`,`bean的别名配置`,`bean的作用范围配置`**(重点)**,这三部分内容：
 
 #### 4.1.1 bean基础配置(id与class)
 
@@ -550,7 +523,7 @@ public class BookServiceImpl implements BookService {
 
 ![image-20210729183500978](./images/image-20210729183500978.png)
 
-这其中需要大家重点掌握的是:==bean标签的id和class属性的使用==。
+这其中需要大家重点掌握的是:**bean标签的id和class属性的使用**。
 
 **思考：**
 
@@ -619,7 +592,7 @@ public class AppForName {
 
 ![image-20210729184337603](./images/image-20210729184337603.png)
 
-==注意事项:==
+**注意事项:**
 
 * bean依赖注入的ref属性指定bean，必须在容器中存在
 
@@ -633,11 +606,21 @@ public class AppForName {
 
   ![1629771972886](./images/1629771972886.png)
 
-  获取bean无论是通过id还是name获取，如果无法获取到，将抛出异常==NoSuchBeanDefinitionException==
+  获取bean无论是通过id还是name获取，如果无法获取到，将抛出异常**NoSuchBeanDefinitionException**
+
+
+
+
+
+
+
+
+
+---
 
 #### 4.1.3 bean作用范围scope配置
 
-关于bean的作用范围是bean属性配置的一个==重点==内容。
+关于bean的作用范围是bean属性配置的一个**重点**内容。
 
 看到这个作用范围，我们就得思考bean的作用范围是来控制bean哪块内容的?
 
@@ -919,7 +902,7 @@ public class OrderDaoImpl implements OrderDao {
 }
 ```
 
-(2)创建一个工厂类OrderDaoFactory并提供一个==静态方法==
+(2)创建一个工厂类OrderDaoFactory并提供一个**静态方法**
 
 ```java
 //静态工厂创建对象
@@ -1004,7 +987,7 @@ public class OrderDaoFactory {
 
 ![1629788036885](./images/1629788036885.png)
 
-介绍完静态工厂实例化后，这种方式一般是用来兼容早期的一些老系统，所以==了解为主==。
+介绍完静态工厂实例化后，这种方式一般是用来兼容早期的一些老系统，所以**了解为主**。
 
 #### 4.2.5 实例工厂与FactoryBean
 
@@ -1307,7 +1290,7 @@ public class AppForLifeCycle {
 
 ##### 步骤1:添加初始化和销毁方法
 
-针对这两个阶段，我们在BooDaoImpl类中分别添加两个方法，==方法名任意==
+针对这两个阶段，我们在BooDaoImpl类中分别添加两个方法，**方法名任意**
 
 ```java
 public class BookDaoImpl implements BookDao {
@@ -1465,11 +1448,11 @@ public class BookServiceImpl implements BookService, InitializingBean, Disposabl
   * 1.创建对象(内存分配)
   * 2.执行构造方法
   * 3.执行属性注入(set操作)
-  * ==4.执行bean初始化方法==
+  * **4.执行bean初始化方法**
 * 使用bean
   * 1.执行业务操作
 * 关闭/销毁容器
-  * ==1.执行bean销毁方法==
+  * **1.执行bean销毁方法**
 
 (3)关闭容器的两种方式:
 
@@ -1494,7 +1477,7 @@ Spring就是基于上面这些知识点，为我们提供了两种注入方式�
 
 * setter注入
   * 简单类型
-  * ==引用类型==
+  * **引用类型**
 * 构造器注入
   * 简单类型
   * 引用类型
@@ -1505,7 +1488,7 @@ Spring就是基于上面这些知识点，为我们提供了两种注入方式�
 
 1. 对于setter方式注入引用类型的方式之前已经学习过，快速回顾下:
 
-* 在bean中定义引用类型属性，并提供可访问的==set==方法
+* 在bean中定义引用类型属性，并提供可访问的**set**方法
 
 ```java
 public class BookServiceImpl implements BookService {
@@ -1516,7 +1499,7 @@ public class BookServiceImpl implements BookService {
 }
 ```
 
-* 配置中使用==property==标签==ref==属性注入引用类型对象
+* 配置中使用**property**标签**ref**属性注入引用类型对象
 
 ```xml
 <bean id="bookService" class="com.itheima.service.impl.BookServiceImpl">
@@ -2059,7 +2042,7 @@ public class BookDaoImpl implements BookDao {
 3. Spring框架倡导使用构造器，第三方框架内部大多数采用构造器注入的形式进行数据初始化，相对严谨
 4. 如果有必要可以两者同时使用，使用构造器注入完成强制依赖的注入，使用setter注入完成可选依赖的注入
 5. 实际开发过程中还要根据实际情况分析，如果受控对象没有提供setter方法就必须使用构造器注入
-6. **==自己开发的模块推荐使用setter注入==**
+6. **自己开发的模块推荐使用setter注入**
 
 这节中主要讲解的是Spring的依赖注入的实现方式:
 
@@ -2106,7 +2089,7 @@ public class BookDaoImpl implements BookDao {
 
 ### 5.3 自动配置
 
-前面花了大量的时间把Spring的注入去学习了下，总结起来就一个字==麻烦==。
+前面花了大量的时间把Spring的注入去学习了下，总结起来就一个字**麻烦**。
 
 问:麻烦在哪?
 
@@ -2124,7 +2107,7 @@ public class BookDaoImpl implements BookDao {
 
 #### 5.3.2 自动装配方式有哪些?
 
-* ==按类型（常用）==
+* **按类型（常用）**
 * 按名称
 * 按构造方法
 * 不启用自动装配
@@ -2225,7 +2208,7 @@ public class AppForAutoware {
 </beans>
 ```
 
-==注意事项:==
+**注意事项:**
 
 * 需要注入属性的类中对应属性的setter方法不能省略
 * 被注入的对象必须要被Spring的IOC容器管理
@@ -2246,7 +2229,7 @@ public class AppForAutoware {
 </beans>
 ```
 
-==注意事项:==
+**注意事项:**
 
 * 按照名称注入中的名称指的是什么?
 
@@ -2263,7 +2246,7 @@ public class AppForAutoware {
 
 * 当某一个类型在IOC容器中有多个对象，按照名称注入只找其指定名称对应的bean对象，不会报错 
 
-两种方式介绍完后，以后用的更多的是==按照类型==注入。
+两种方式介绍完后，以后用的更多的是**按照类型**注入。
 
 最后对于依赖注入，需要注意一些其他的配置特征:
 
@@ -2274,7 +2257,7 @@ public class AppForAutoware {
 
 ### 5.4 集合注入
 
-前面我们已经能完成引入数据类型和简单数据类型的注入，但是还有一种数据类型==集合==，集合中既可以装简单数据类型也可以装引用数据类型，对于集合，在Spring中该如何注入呢?
+前面我们已经能完成引入数据类型和简单数据类型的注入，但是还有一种数据类型**集合**，集合中既可以装简单数据类型也可以装引用数据类型，对于集合，在Spring中该如何注入呢?
 
 先来回顾下，常见的集合类型有哪些?
 
@@ -2647,7 +2630,7 @@ pom.xml中添加依赖
 </bean>
 ```
 
-**==注意:==**
+**注意:**
 
 * ComboPooledDataSource的属性是通过setter方式进行注入
 * 想注入属性就需要在ComboPooledDataSource类或其上层类中有提供属性对应的setter方法
@@ -2659,7 +2642,7 @@ pom.xml中添加依赖
 
 ![1629889170229](./images/1629889170229.png)
 
-报的错为==ClassNotFoundException==,翻译出来是`类没有发现的异常`，具体的类为`com.mysql.jdbc.Driver`。错误的原因是缺少mysql的驱动包。
+报的错为**ClassNotFoundException**,翻译出来是`类没有发现的异常`，具体的类为`com.mysql.jdbc.Driver`。错误的原因是缺少mysql的驱动包。
 
 分析出错误的原因，具体的解决方案就比较简单，只需要在pom.xml把驱动包引入即可。
 
@@ -2992,7 +2975,7 @@ public class App {
 
 ## 2，核心容器
 
-前面已经完成bean与依赖注入的相关知识学习，接下来我们主要学习的是IOC容器中的==核心容器==。
+前面已经完成bean与依赖注入的相关知识学习，接下来我们主要学习的是IOC容器中的**核心容器**。
 
 这里所说的核心容器，大家可以把它简单的理解为`ApplicationContext`，前面虽然已经用到过，但是并没有系统的学习，接下来咱们从以下几个问题入手来学习下容器的相关知识:
 
@@ -3070,7 +3053,7 @@ public class App {
 ApplicationContext ctx = new ClassPathXmlApplicationContext("applicationContext.xml");
 ```
 
-这种方式翻译为:==类路径下的XML配置文件==
+这种方式翻译为:**类路径下的XML配置文件**
 
 除了上面这种方式，Spring还提供了另外一种创建方式为:
 
@@ -3078,7 +3061,7 @@ ApplicationContext ctx = new ClassPathXmlApplicationContext("applicationContext.
 ApplicationContext ctx = new FileSystemXmlApplicationContext("applicationContext.xml");
 ```
 
-这种方式翻译为:==文件系统下的XML配置文件==
+这种方式翻译为:**文件系统下的XML配置文件**
 
 使用这种方式，运行，会出现如下错误:
 
@@ -3215,14 +3198,14 @@ public class BookDaoImpl implements BookDao {
 - ApplicationContext接口是Spring容器的核心接口，初始化时bean立即加载
 - ApplicationContext接口提供基础的bean操作相关方法，通过其他接口扩展其功能
 - ApplicationContext接口常用初始化类
-  - **==ClassPathXmlApplicationContext(常用)==**
+  - **ClassPathXmlApplicationContext(常用)**
   - FileSystemXmlApplicationContext
 
 #### 2.2.2 bean相关
 
 ![1629986510487](./images/1629986510487.png)
 
-其实整个配置中最常用的就两个属性==id==和==class==。
+其实整个配置中最常用的就两个属性**id**和**class**。
 
 把scope、init-method、destroy-method框起来的原因是，后面注解在讲解的时候还会用到，所以大家对这三个属性关注下。
 
@@ -3232,7 +3215,7 @@ public class BookDaoImpl implements BookDao {
 
 ## 3，IOC/DI注解开发
 
-Spring的IOC/DI对应的配置开发就已经讲解完成，但是使用起来相对来说还是比较复杂的，复杂的地方在==配置文件==。
+Spring的IOC/DI对应的配置开发就已经讲解完成，但是使用起来相对来说还是比较复杂的，复杂的地方在**配置文件**。
 
 前面咱们聊Spring的时候说过，Spring可以简化代码的开发，到现在并没有体会到。
 
@@ -3342,7 +3325,7 @@ public class BookDaoImpl implements BookDao {
 }
 ```
 
-==注意:@Component注解不可以添加在接口上，因为接口是无法创建对象的。==
+**注意:@Component注解不可以添加在接口上，因为接口是无法创建对象的。**
 
 XML与注解配置的对应关系:
 
@@ -3665,7 +3648,7 @@ public class BookDaoImpl implements BookDao {
 | 类型 | 类注解                                                       |
 | 位置 | 类定义上方                                                   |
 | 作用 | 设置该类创建对象的作用范围<br/>可用于设置创建出的bean是否为单例对象 |
-| 属性 | value（默认）：定义bean作用范围，<br/>==默认值singleton（单例），可选值prototype（非单例）== |
+| 属性 | value（默认）：定义bean作用范围，<br/>**默认值singleton（单例），可选值prototype（非单例）** |
 
 #### 3.3.3 Bean的生命周期
 
@@ -3728,7 +3711,7 @@ public class App {
 
 ![1630032385498](./images/1630032385498.png)
 
-==**注意:**@PostConstruct和@PreDestroy注解如果找不到，需要导入下面的jar包==
+****注意:**@PostConstruct和@PreDestroy注解如果找不到，需要导入下面的jar包**
 
 ```java
 <dependency>
@@ -3940,7 +3923,7 @@ public class BookServiceImpl implements BookService {
 
 @Qualifier注解后的值就是需要注入的bean的名称。
 
-==注意:@Qualifier不能独立使用，必须和@Autowired一起使用==
+**注意:@Qualifier不能独立使用，必须和@Autowired一起使用**
 
 #### 3.4.4 简单数据类型注入
 
@@ -4078,7 +4061,7 @@ public class BookDaoImpl implements BookDao {
 
 前面定义bean的时候都是在自己开发的类上面写个注解就完成了，但如果是第三方的类，这些类都是在jar包中，我们没有办法在类上面添加注解，这个时候该怎么办?
 
-遇到上述问题，我们就需要有一种更加灵活的方式来定义bean,这种方式不能在原始代码上面书写注解，一样能定义bean,这就用到了一个全新的注解==@Bean==。
+遇到上述问题，我们就需要有一种更加灵活的方式来定义bean,这种方式不能在原始代码上面书写注解，一样能定义bean,这就用到了一个全新的注解**@Bean**。
 
 这个注解该如何使用呢?
 
@@ -4309,7 +4292,7 @@ public class SpringConfig {
 
 * @Import参数需要的是一个数组，可以引入多个配置类。
 
-* @Import注解在配置类中只能写一次，下面的方式是==不允许的==
+* @Import注解在配置类中只能写一次，下面的方式是**不允许的**
 
   ```java
   @Configuration
@@ -4480,7 +4463,7 @@ public DataSource dataSource(BookDao bookDao){
 }
 ```
 
-==引用类型注入只需要为bean定义方法设置形参即可，容器会根据类型自动装配对象。==
+**引用类型注入只需要为bean定义方法设置形参即可，容器会根据类型自动装配对象。**
 
 ###### 步骤3:运行程序
 
@@ -4709,7 +4692,7 @@ Mybatis的基础环境我们已经准备好了，接下来就得分析下在上�
 
   ![1630137189480](./images/1630137189480.png)
 
-  从图中可以获取到，真正需要交给Spring管理的是==SqlSessionFactory==
+  从图中可以获取到，真正需要交给Spring管理的是**SqlSessionFactory**
 
 * 整合Mybatis，就是将Mybatis用到的内容交给Spring管理，分析下配置文件
 
@@ -4879,8 +4862,8 @@ public class App2 {
 
 支持Spring与Mybatis的整合就已经完成了，其中主要用到的两个类分别是:
 
-* ==SqlSessionFactoryBean==
-* ==MapperScannerConfigurer==
+* **SqlSessionFactoryBean**
+* **MapperScannerConfigurer**
 
 ### 6.3 Spring整合Junit
 
@@ -4980,9 +4963,9 @@ public class AccountServiceTest {
 
 前面我们在介绍Spring的时候说过，Spring有两个核心的概念，一个是`IOC/DI`，一个是`AOP`。
 
-前面已经对`IOC/DI`进行了系统的学习，接下来要学习它的另一个核心内容，就是==AOP==。
+前面已经对`IOC/DI`进行了系统的学习，接下来要学习它的另一个核心内容，就是**AOP**。
 
-对于AOP,我们前面提过一句话是:==AOP是在不改原有代码的前提下对其进行增强。==
+对于AOP,我们前面提过一句话是:**AOP是在不改原有代码的前提下对其进行增强。**
 
 对于下面的内容，我们主要就是围绕着这一句话进行展开学习，主要学习两方面内容`AOP核心概念`,`AOP作用`:
 
@@ -5051,15 +5034,15 @@ public class BookDaoImpl implements BookDao {
 
 ![1630144353462](./images/1630144353462.png)
 
-(1)前面一直在强调，Spring的AOP是对一个类的方法在不进行任何修改的前提下实现增强。对于上面的案例中BookServiceImpl中有`save`,`update`,`delete`和`select`方法,这些方法我们给起了一个名字叫==连接点==
+(1)前面一直在强调，Spring的AOP是对一个类的方法在不进行任何修改的前提下实现增强。对于上面的案例中BookServiceImpl中有`save`,`update`,`delete`和`select`方法,这些方法我们给起了一个名字叫**连接点**
 
-(2)在BookServiceImpl的四个方法中，`update`和`delete`只有打印没有计算万次执行消耗时间，但是在运行的时候已经有该功能，那也就是说`update`和`delete`方法都已经被增强，所以对于需要增强的方法我们给起了一个名字叫==切入点==
+(2)在BookServiceImpl的四个方法中，`update`和`delete`只有打印没有计算万次执行消耗时间，但是在运行的时候已经有该功能，那也就是说`update`和`delete`方法都已经被增强，所以对于需要增强的方法我们给起了一个名字叫**切入点**
 
-(3)执行BookServiceImpl的update和delete方法的时候都被添加了一个计算万次执行消耗时间的功能，将这个功能抽取到一个方法中，换句话说就是存放共性功能的方法，我们给起了个名字叫==通知==
+(3)执行BookServiceImpl的update和delete方法的时候都被添加了一个计算万次执行消耗时间的功能，将这个功能抽取到一个方法中，换句话说就是存放共性功能的方法，我们给起了个名字叫**通知**
 
-(4)通知是要增强的内容，会有多个，切入点是需要被增强的方法，也会有多个，那哪个切入点需要添加哪个通知，就需要提前将它们之间的关系描述清楚，那么对于通知和切入点之间的关系描述，我们给起了个名字叫==切面==
+(4)通知是要增强的内容，会有多个，切入点是需要被增强的方法，也会有多个，那哪个切入点需要添加哪个通知，就需要提前将它们之间的关系描述清楚，那么对于通知和切入点之间的关系描述，我们给起了个名字叫**切面**
 
-(5)通知是一个方法，方法不能独立存在需要被写在一个类中，这个类我们也给起了个名字叫==通知类==
+(5)通知是一个方法，方法不能独立存在需要被写在一个类中，这个类我们也给起了个名字叫**通知类**
 
 至此AOP中的核心概念就已经介绍完了，总结下:
 
@@ -5096,7 +5079,7 @@ public class BookDaoImpl implements BookDao {
 
 简化设定：在方法执行前输出当前系统时间。
 
-对于SpringAOP的开发有两种方式，XML 和 ==注解==，我们使用哪个呢?
+对于SpringAOP的开发有两种方式，XML 和 **注解**，我们使用哪个呢?
 
 因为现在注解使用的比较多，所以本次课程就采用注解完成AOP的开发。
 
@@ -5261,7 +5244,7 @@ public class MyAdvice {
 }
 ```
 
-绑定切入点与通知关系，并指定通知添加到原始连接点的具体执行==位置==
+绑定切入点与通知关系，并指定通知添加到原始连接点的具体执行**位置**
 
 ![1630148447689](./images/1630148447689.png)
 
@@ -5375,7 +5358,7 @@ AOP的入门案例已经完成，对于刚才案例的执行过程，我们就�
 
   * 匹配失败，创建原始对象,如`UserDao`
     * 匹配失败说明不需要增强，直接调用原始对象的方法即可。
-  * 匹配成功，创建原始对象（==目标对象==）的==代理==对象,如:`BookDao`
+  * 匹配成功，创建原始对象（**目标对象**）的**代理**对象,如:`BookDao`
     * 匹配成功说明需要对其进行增强
     * 对哪个类做增强，这个类对应的对象就叫做目标对象
     * 因为要对目标对象进行功能增强，而采用的技术是动态代理，所以会为其创建一个代理对象
@@ -5617,14 +5600,14 @@ execution(* com.itheima.*.*Service.save*(..))
 对于切入点表达式的编写其实是很灵活的，那么在编写的时候，有没有什么好的技巧让我们用用:
 
 - 所有代码按照标准规范开发，否则以下技巧全部失效
-- 描述切入点通**==常描述接口==**，而不描述实现类,如果描述到实现类，就出现紧耦合了
-- 访问控制修饰符针对接口开发均采用public描述（**==可省略访问控制修饰符描述==**）
+- 描述切入点通**常描述接口**，而不描述实现类,如果描述到实现类，就出现紧耦合了
+- 访问控制修饰符针对接口开发均采用public描述（**可省略访问控制修饰符描述**）
 - 返回值类型对于增删改类使用精准类型加速匹配，对于查询类使用\*通配快速描述
-- **==包名==**书写**==尽量不使用..匹配==**，效率过低，常用\*做单个包描述匹配，或精准匹配
-- **==接口名/类名==**书写名称与模块相关的**==采用\*匹配==**，例如UserService书写成\*Service，绑定业务层接口名
-- **==方法名==**书写以**==动词==**进行**==精准匹配==**，名词采用*匹配，例如getById书写成getBy*,selectAll书写成selectAll
+- **包名**书写**尽量不使用..匹配**，效率过低，常用\*做单个包描述匹配，或精准匹配
+- **接口名/类名**书写名称与模块相关的**采用\*匹配**，例如UserService书写成\*Service，绑定业务层接口名
+- **方法名**书写以**动词**进行**精准匹配**，名词采用*匹配，例如getById书写成getBy*,selectAll书写成selectAll
 - 参数规则较为复杂，根据业务方法灵活调整
-- 通常**==不使用异常==**作为**==匹配==**规则
+- 通常**不使用异常**作为**匹配**规则
 
 ### 4.2 AOP通知类型
 
@@ -5632,7 +5615,7 @@ execution(* com.itheima.*.*Service.save*(..))
 
 ![1630164718080](./images/1630164718080.png)
 
-它所代表的含义是将`通知`添加到`切入点`方法执行的==前面==。
+它所代表的含义是将`通知`添加到`切入点`方法执行的**前面**。
 
 除了这个注解外，还有没有其他的注解，换个问题就是除了可以在前面加，能不能在其他的地方加?
 
@@ -5648,7 +5631,7 @@ execution(* com.itheima.*.*Service.save*(..))
 
 - 前置通知
 - 后置通知
-- **==环绕通知(重点)==**
+- **环绕通知(重点)**
 - 返回后通知(了解)
 - 抛出异常后通知(了解)
 
@@ -5903,7 +5886,7 @@ public class App {
 
 运行后会报错，错误内容为:
 
-Exception in thread "main" org.springframework.aop.AopInvocationException: ==Null return value from advice does not match primitive return type for: public abstract int com.itheima.dao.BookDao.select()==
+Exception in thread "main" org.springframework.aop.AopInvocationException: **Null return value from advice does not match primitive return type for: public abstract int com.itheima.dao.BookDao.select()**
 	at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:226)
 	at com.sun.proxy.$Proxy19.select(Unknown Source)
 	at com.itheima.App.main(App.java:12)
@@ -6030,7 +6013,7 @@ public class MyAdvice {
 | 位置 | 通知方法定义上方                                             |
 | 作用 | 设置当前通知方法与切入点之间的绑定关系，当前通知方法在原始切入点方法前后运行 |
 
-==**环绕通知注意事项**==
+**环绕通知注意事项**
 
 1. 环绕通知必须依赖形参ProceedingJoinPoint才能实现对原始方法的调用，进而实现原始方法调用前后同时添加通知
 2. 通知中如果未使用ProceedingJoinPoint对原始方法进行调用将跳过原始方法的执行
@@ -6397,7 +6380,7 @@ public class ProjectAdvice {
 
 
 
-==补充说明==
+**补充说明**
 
 当前测试的接口执行效率仅仅是一个理论值，并不是一次完整的执行过程。
 
@@ -6695,7 +6678,7 @@ public class MyAdvice {
 }
 ```
 
-==注意:==
+**注意:**
 
 (1)参数名的问题
 
@@ -6780,7 +6763,7 @@ public class BookDaoImpl implements BookDao {
 }
 ```
 
-==注意:==
+**注意:**
 
 ![1630239939043](./images/1630239939043.png)
 
@@ -7016,7 +6999,7 @@ AOP的知识就已经讲解完了，接下来对于AOP的知识进行一个总�
 ### 5.1 AOP的核心概念
 
 * 概念：AOP(Aspect Oriented Programming)面向切面编程，一种编程范式
-* 作用：在不惊动原始设计的基础上为方法进行功能==增强==
+* 作用：在不惊动原始设计的基础上为方法进行功能**增强**
 * 核心概念
   * 代理（Proxy）：SpringAOP的核心本质是采用代理模式实现的
   * 连接点（JoinPoint）：在SpringAOP中，理解为任意方法的执行
@@ -7042,10 +7025,10 @@ AOP的知识就已经讲解完了，接下来对于AOP的知识进行一个总�
 
 * 切入点表达式书写技巧
 
-  1.按==标准规范==开发
+  1.按**标准规范**开发
   2.查询操作的返回值建议使用\*匹配
   3.减少使用..的形式描述包
-  4.==对接口进行描述==，使用\*表示模块名，例如UserService的匹配描述为*Service
+  4.**对接口进行描述**，使用\*表示模块名，例如UserService的匹配描述为*Service
   5.方法名书写保留动词，例如get，使用\*表示名词，例如getById匹配描述为getBy\*
   6.参数根据实际情况灵活调整
 
@@ -7080,7 +7063,7 @@ AOP的知识就已经讲解完了，接下来对于AOP的知识进行一个总�
 #### 6.1.1 相关概念介绍
 
 - 事务作用：在数据层保障一系列的数据库操作同成功同失败
-- Spring事务作用：在数据层或**==业务层==**保障一系列的数据库操作同成功同失败
+- Spring事务作用：在数据层或**业务层**保障一系列的数据库操作同成功同失败
 
 数据层有事务我们可以理解，为什么业务层也需要处理事务呢?
 
@@ -7402,7 +7385,7 @@ public class AccountServiceImpl implements AccountService {
 }
 ```
 
-==注意:==
+**注意:**
 
 @Transactional可以写在接口类上、接口方法上、实现类上和实现类方法上
 
@@ -7410,7 +7393,7 @@ public class AccountServiceImpl implements AccountService {
 * 写在接口方法上，该接口的所有实现类的该方法都会有事务
 * 写在实现类上，该类中的所有方法都会有事务
 * 写在实现类方法上，该方法上有事务
-* ==建议写在实现类或实现类的方法上==
+* **建议写在实现类或实现类的方法上**
 
 ##### 步骤2:在JdbcConfig类中配置事务管理器
 
@@ -7514,7 +7497,7 @@ public class SpringConfig {
 - 事务管理员：发起事务方，在Spring中通常指代业务层开启事务的方法
 - 事务协调员：加入事务方，在Spring中通常指代数据层方法，也可以是业务层方法
 
-==注意:==
+**注意:**
 
 目前的事务管理是基于`DataSourceTransactionManager`和`SqlSessionFactoryBean`使用的是同一个数据源。
 
@@ -7632,7 +7615,7 @@ public class SpringConfig {
 
 需要注意一点就是，我们这个案例的预期效果为:
 
-==无论转账操作是否成功，均进行转账操作的日志留痕==
+**无论转账操作是否成功，均进行转账操作的日志留痕**
 
 ##### 6.3.2.2 环境准备
 
