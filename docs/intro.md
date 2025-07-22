@@ -13,6 +13,7 @@ slug: /
 <details open>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/22/%e7%88%b1%e3%80%81%e6%ad%bb%e4%ba%a1%e3%80%81%e5%ae%bf%e5%91%bd%e8%ae%ba/">爱、死亡、宿命论</a>- by onojyun - Jul 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/21/%e7%bb%9d%e5%af%b9%e7%90%86%e6%80%a7%e4%ba%ba%e7%b1%bb/">绝对理性人类</a>- by onojyun - Jul 21, 2025</li>
 <li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/07/20/2e53ac6e1a64/">Nuphy AIR 60 机械键盘 F 功能键问题</a>- by lozhu - Jul 20, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/20/%e8%87%aa%e6%9d%a5%e6%b0%b4/">自来水</a>- by onojyun - Jul 20, 2025</li>
@@ -28,7 +29,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/07/weekly-issue-356.html">科技爱好者周刊（第 356 期）：公司强推 AI 编程，我该怎么办</a>- by ruanyifeng - Jul 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/10/%e5%bf%8c%e6%97%a5%e5%9b%9b%e5%91%a8%e5%b9%b4/">忌日四周年</a>- by onojyun - Jul 10, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/09/%e4%b8%8e%e5%85%b6%e6%a3%80%e8%ae%a8%e8%87%aa%e5%b7%b1%ef%bc%8c%e4%b8%8d%e5%a6%82%e8%b4%a3%e5%a4%87%e4%bb%96%e4%ba%ba/">与其检讨自己，不如责备他人</a>- by onojyun - Jul 9, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/08/%e5%a4%b1%e4%b8%9a%e7%8e%87/">失业率</a>- by onojyun - Jul 8, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/07/weekly-issue-355.html">科技爱好者周刊（第 355 期）：两本《芯片战争》</a>- by ruanyifeng - Jul 4, 2025</li>
 <li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/07/02/5e4bf064e5ad/">使用STMP协议发送邮件</a>- by lozhu - Jul 2, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/06/weekly-issue-354.html">科技爱好者周刊（第 354 期）：8000mAh 手机电池，说明了什么？</a>- by ruanyifeng - Jun 27, 2025</li>
