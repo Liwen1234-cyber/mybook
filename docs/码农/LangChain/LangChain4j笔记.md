@@ -136,7 +136,7 @@ public class ChatController {
 
 为了查看与大模型交互过程中具体发送的请求消息和大模型响应的数据，我们需要在application.yml配置文件中开启配置即可。
 
-```java
+```yml
 langchain4j:
   open-ai:
     chat-model:
@@ -1016,7 +1016,7 @@ public EmbeddingStore store(){
     //3.构建一个EmbeddingStoreIngestor对象,完成文本数据切割,向量化, 存储
     EmbeddingStoreIngestor ingestor = EmbeddingStoreIngestor.builder()
             .embeddingStore(store)
-            .documentSplitter(ds) 
+            .documentSplitter(ds)
             .build();
     ingestor.ingest(documents);
     return store;
@@ -1054,7 +1054,7 @@ LangChain4j中提供了EmbeddingModel接口用于定义有关向量模型的方�
 
 和咱们之前配置文本模型类似，只不过这里不再是chat-model或者streaming-chat-model，而是embedding-model，其它的配置一样，也需要配置url、apikey、modelname以及日志相关的配置。
 
-```yaml
+```yml
 langchain4j:
   open-ai:
     embedding-model:
@@ -1288,8 +1288,8 @@ create table if not exists reservation
 spring:
   datasource:
     username: root
-    password: 1234
-    url: jdbc:mysql://localhost:3307/volunteer?useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
+    password: 123456
+    url: jdbc:mysql://localhost:3306/volunteer?useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
     driver-class-name: com.mysql.cj.jdbc.Driver
 
 mybatis:
