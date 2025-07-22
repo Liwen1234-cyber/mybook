@@ -58,6 +58,15 @@ slug: /
   <tbody>
     
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/shorts/HBNKpxRELuc"><img width="200px" src="http://img.youtube.com/vi/HBNKpxRELuc/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/HBNKpxRELuc">阿富汗的士司機自製冷卻裝置抵御酷暑－ BBC News 中文</a></td>
+<td>Jul 22, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/z2V7wIMagxY"><img width="200px" src="http://img.youtube.com/vi/z2V7wIMagxY/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/z2V7wIMagxY">哪裡的可口可樂最健康？－ BBC News 中文 #特朗普 #可樂</a></td>
+<td>Jul 22, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/F-MytSL2yrA"><img width="200px" src="http://img.youtube.com/vi/F-MytSL2yrA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/F-MytSL2yrA">孟加拉空軍訓練機墜毀 至少19人死亡－ BBC News 中文 #孟加拉</a></td>
+<td>Jul 22, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/t7z040tBTjk"><img width="200px" src="http://img.youtube.com/vi/t7z040tBTjk/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/t7z040tBTjk">香港獨立書店為何舉行「另類書展」？－ BBC News 中文 #香港</a></td>
 <td>Jul 21, 2025</td></tr>
@@ -78,16 +87,7 @@ slug: /
 <td>Jul 21, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=9C-E_jvCaYc"><img width="200px" src="http://img.youtube.com/vi/9C-E_jvCaYc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=9C-E_jvCaYc">昆明市市中心发生汽车无差别撞人事件，肇事车主疑被当场击毙；铅中毒事件官方调查报告公布，天水医院的确修改过血铅检测数据；西藏雅鲁藏布江水电工程开工，总装机量是三峡的三倍【雪花每日新闻】</a></td>
-<td>Jul 21, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=zm1TQoT3tHM"><img width="200px" src="http://img.youtube.com/vi/zm1TQoT3tHM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=zm1TQoT3tHM">官方通报杭州臭水来自藻类，媒体给出数据怀疑不能排除粪水；习近平罕见批评地方官员不懂装懂，做三拍干部；俄罗斯近日对年轻人提出新法案：要么约会，要么劳改【雪花每日新闻】</a></td>
-<td>Jul 20, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/1ppKIlHlcr0"><img width="200px" src="http://img.youtube.com/vi/1ppKIlHlcr0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/1ppKIlHlcr0">朝鮮全新「度假村」能吸引外國遊客嗎？－ BBC News 中文 #朝鮮  #俄羅斯</a></td>
-<td>Jul 19, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=6YszlkvqSr0"><img width="200px" src="http://img.youtube.com/vi/6YszlkvqSr0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=6YszlkvqSr0">人工智慧如何消耗我們的飲用水？－ BBC News 中文</a></td>
-<td>Jul 19, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Jul 21, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
