@@ -18,13 +18,7 @@ MyBatis 官网地址：http://www.mybatis.org/mybatis-3/
 
 参考视频：https://space.bilibili.com/37974444/
 
-
-
 ***
-
-
-
-
 
 ## 基本操作
 
@@ -65,11 +59,7 @@ SqlSession 常用 API：
 | T getMapper(Class<T> cls)                             | 获取指定接口的代理实现类对象   |
 | void close()                                          | 释放资源                       |
 
-
-
 ***
-
-
 
 ### 映射配置
 
@@ -115,15 +105,9 @@ SqlSession 常用 API：
     <mapper/>
     ```
 
-
-
 强烈推荐官方文档：https://mybatis.org/mybatis-3/zh/sqlmap-xml.html
 
-
-
 ***
-
-
 
 ### 核心配置
 
@@ -163,7 +147,7 @@ SqlSession 常用 API：
     * <typeAlias>：为全类名起别名的子标签
       * type：指定全类名      
       * alias：指定别名
-      
+
     * <package>：为指定包下所有类起别名的子标签，别名就是类名，首字母小写
 
     ```xml-dtd
@@ -174,9 +158,9 @@ SqlSession 常用 API：
     		<!--二选一-->
     </typeAliase>
     ```
-  
+
   * 自带别名：
-  
+
     | 别名    | 数据类型          |
     | ------- | ----------------- |
     | string  | java.lang.String  |
@@ -185,8 +169,6 @@ SqlSession 常用 API：
     | double  | java.lang.Double  |
     | boolean | java.lang.Boolean |
     | ....    | ......            |
-
-
 
 * 配置环境，可以配置多个标签
   * <environments>：配置数据库环境标签，default 属性指定哪个 environment
@@ -206,15 +188,9 @@ SqlSession 常用 API：
     * class：指定映射配置类
   * <package>：批量注册
 
-
-
 参考官方文档：https://mybatis.org/mybatis-3/zh/configuration.html
 
-
-
 ***
-
-
 
 ### #{}和${}
 
@@ -229,11 +205,7 @@ SqlSession 常用 API：
 
 * sql 语句使用 #{}，properties 文件内容获取使用 ${} 
 
-
-
 ****
-
-
 
 ### 日志文件
 
@@ -257,7 +229,7 @@ SqlSession 常用 API：
   log4j.appender.stdout=org.apache.log4j.ConsoleAppender
   log4j.appender.stdout.layout=org.apache.log4j.PatternLayout
   log4j.appender.stdout.layout.ConversionPattern=%5p [%t] - %m%n
-  
+
   #输出到日志文件
     #log4j.appender.file=org.apache.log4j.FileAppender
     #log4j.appender.file.File=../logs/iask.log
@@ -280,12 +252,7 @@ SqlSession 常用 API：
   </dependency>
   ```
 
-  
-
-
 ***
-
-
 
 ### 代码实现
 
@@ -306,16 +273,16 @@ SqlSession 常用 API：
   public interface StudentMapper {
       //查询全部
       public abstract List<Student> selectAll();
-  
+
       //根据id查询
       public abstract Student selectById(Integer id);
-  
+
       //新增数据
       public abstract Integer insert(Student stu);
-  
+
       //修改数据
       public abstract Integer update(Student stu);
-  
+
       //删除数据
       public abstract Integer delete(Integer id);
   }
@@ -335,23 +302,23 @@ SqlSession 常用 API：
   ```xml
   <?xml version="1.0" encoding="UTF-8" ?>
   <!DOCTYPE configuration PUBLIC "-//mybatis.org//DTD Config 3.0//EN" "http://mybatis.org/dtd/mybatis-3-config.dtd">
-  
+
   <!--核心根标签-->
   <configuration>
       <!--引入数据库连接的配置文件-->
       <properties resource="jdbc.properties"/>
-      
+
       <!--配置LOG4J-->
       <settings>
           <setting name="logImpl" value="log4j"/>
       </settings>
-      
+
       <!--起别名-->
       <typeAliases>
           <typeAlias type="bean.Student" alias="student"/>
           <!--<package name="bean"/>-->
       </typeAliases>
-  
+
       <!--配置数据库环境，可以多个环境，default指定哪个-->
       <environments default="mysql">
           <!--id属性唯一标识-->
@@ -368,7 +335,7 @@ SqlSession 常用 API：
               </dataSource>
           </environment>
       </environments>
-  
+
       <!--引入映射配置文件-->
       <mappers>
           <!--mapper引入指定的映射配置 resource属性执行的映射配置文件的名称-->
@@ -384,28 +351,28 @@ SqlSession 常用 API：
   <!DOCTYPE mapper
           PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
           "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
-  
+
   <mapper namespace="StudentMapper">
       <select id="selectAll" resultType="student">
           SELECT * FROM student
       </select>
-  
+
       <select id="selectById" resultType="student" parameterType="int">
           SELECT * FROM student WHERE id = #{id}
       </select>
-  
+
       <insert id="insert" parameterType="student">
           INSERT INTO student VALUES (#{id},#{name},#{age})
       </insert>
-  
+
       <update id="update" parameterType="student">
           UPDATE student SET name = #{name}, age = #{age} WHERE id = #{id}
       </update>
-  
+
       <delete id="delete" parameterType="student">
           DELETE FROM student WHERE id = #{id}
       </delete>
-  
+
   </mapper>
   ```
 
@@ -416,19 +383,19 @@ SqlSession 常用 API：
   public void selectById() throws Exception{
       //1.加载核心配置文件
       InputStream is = Resources.getResourceAsStream("MyBatisConfig.xml");
-  
+
       //2.获取SqlSession工厂对象
       SqlSessionFactory ssf = new SqlSessionFactoryBuilder().build(is);
-  
+
       //3.通过工厂对象获取SqlSession对象
       SqlSession sqlSession = ssf.openSession();
-  
+
       //4.执行映射配置文件中的sql语句，并接收结果
       Student stu = sqlSession.selectOne("StudentMapper.selectById", 3);
-  
+
       //5.处理结果
       System.out.println(stu);
-  
+
       //6.释放资源
       sqlSession.close();
       is.close();
@@ -444,29 +411,24 @@ SqlSession 常用 API：
       //2.获取SqlSession工厂对象
       //3.通过工厂对象获取SqlSession对象
       SqlSession sqlSession = sqlSessionFactory.openSession(true);
-  
+
       //4.执行映射配置文件中的sql语句，并接收结果
       Student stu = new Student(5, "周七", 27);
       int result = sqlSession.insert("StudentMapper.insert", stu);
-  
+
       //5.提交事务
       //sqlSession.commit();
-  
+
       //6.处理结果
       System.out.println(result);
-  
+
       //7.释放资源
       sqlSession.close();
       is.close();
   }
   ```
 
-
-
-
 ****
-
-
 
 ### 批量操作
 
@@ -491,7 +453,7 @@ SqlSession 常用 API：
   ```java
   public void testBatch() throws IOException{
       SqlSessionFactory sqlSessionFactory = getSqlSessionFactory();
-  
+
       // 可以执行批量操作的sqlSession
       SqlSession openSession = sqlSessionFactory.openSession(ExecutorType.BATCH);
       long start = System.currentTimeMillis();
@@ -526,13 +488,7 @@ SqlSession 常用 API：
   private SqlSession sqlSession;
   ```
 
-  
-
-
-
 ***
-
-
 
 ## 代理开发
 
@@ -562,12 +518,8 @@ Mapper 接口开发需要遵循以下规范：
 * Mapper.xml 文件中的增删改查标签的 resultType 属性和 DAO 层 Mapper 接口方法的返回值相同
 
   ![](./images/接口代理方式实现DAO层.png)
-  
-  
 
 ***
-
-
 
 ### 实现原理
 
@@ -585,16 +537,16 @@ Mapper 接口开发需要遵循以下规范：
       try{
           //1.加载核心配置文件
           is = Resources.getResourceAsStream("MyBatisConfig.xml");
-  
+
           //2.获取SqlSession工厂对象
           SqlSessionFactory s = new SqlSessionFactoryBuilder().build(is);
-  
+
           //3.通过工厂对象获取SqlSession对象
           sqlSession = s.openSession(true);
-  
+
           //4.获取StudentMapper接口的实现类对象
           StudentMapper mapper = sqlSession.getMapper(StudentMapper.class); 
-  
+
           //5.通过实现类对象调用方法，接收结果
           stu = mapper.selectById(id);
       } catch (Exception e) {
@@ -617,15 +569,7 @@ Mapper 接口开发需要遵循以下规范：
   }
   ```
 
-  
-
-
-
 ***
-
-
-
-
 
 ## 结果映射
 
@@ -650,7 +594,7 @@ Mapper 接口开发需要遵循以下规范：
   *  property 属性：被包含对象的变量名，要进行映射的属性名
   *  javaType 属性：被包含对象的数据类型，要进行映射的属性的类型（Java 中的 Bean 类）
   *  select 属性：加载复杂类型属性的映射语句的 ID，会从 column 属性指定的列中检索数据，作为参数传递给目标 select 语句
-  
+
 * <collection>：配置被包含**集合对象**的映射关系标签，嵌套封装结果集（一对多、多对多）
   * property 属性：被包含集合对象的变量名
   * ofType 属性：集合中保存的对象数据类型 
@@ -659,11 +603,7 @@ Mapper 接口开发需要遵循以下规范：
 
 自定义封装规则可以将数据库中比较复杂的数据类型映射为 JavaBean 中的属性
 
-
-
 ***
-
-
 
 ### 嵌套查询
 
@@ -703,13 +643,7 @@ public class Blog {
 </resultMap
 ```
 
-
-
-
-
 ****
-
-
 
 ### 多表查询
 
@@ -726,7 +660,7 @@ public class Blog {
   	age INT
   );
   INSERT INTO person VALUES (NULL,'张三',23),(NULL,'李四',24),(NULL,'王五',25);
-  
+
   CREATE TABLE card(
   	id INT PRIMARY KEY AUTO_INCREMENT,
   	number VARCHAR(30),
@@ -745,7 +679,7 @@ public class Blog {
       private Person p;       //所属人的对象
       ......
   }
-  
+
   public class Person {
       private Integer id;     //主键id
       private String name;    //人的姓名
@@ -760,9 +694,9 @@ public class Blog {
   <!DOCTYPE mapper
           PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
           "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
-  
+
   <mapper namespace="OneToOneMapper">
-  
+
       <!--配置字段和实体对象属性的映射关系-->
       <resultMap id="oneToOne" type="card">
          	<!--column 表中字段名称，property 实体对象变量名称-->
@@ -779,13 +713,13 @@ public class Blog {
               <result column="age" property="age" />
           </association>
       </resultMap>
-  
+
       <select id="selectAll" resultMap="oneToOne"> <!--SQL-->
           SELECT c.id cid,number,pid,NAME,age FROM card c,person p WHERE c.pid=p.id
       </select>
   </mapper>
   ```
-  
+
 * 核心配置文件 MyBatisConfig.xml
 
   ```xml
@@ -805,24 +739,24 @@ public class Blog {
       public void selectAll() throws Exception{
           //1.加载核心配置文件
           InputStream is = Resources.getResourceAsStream("MyBatisConfig.xml");
-  
+
           //2.获取SqlSession工厂对象
           SqlSessionFactory ssf = new SqlSessionFactoryBuilder().build(is);
-  
+
           //3.通过工厂对象获取SqlSession对象
           SqlSession sqlSession = ssf.openSession(true);
-  
+
           //4.获取OneToOneMapper接口的实现类对象
           OneToOneMapper mapper = sqlSession.getMapper(OneToOneMapper.class);
-  
+
           //5.调用实现类的方法，接收结果
           List<Card> list = mapper.selectAll();
-  
+
           //6.处理结果
           for (Card c : list) {
               System.out.println(c);
           }
-  
+
           //7.释放资源
           sqlSession.close();
           is.close();
@@ -830,13 +764,7 @@ public class Blog {
   }
   ```
 
-  
-
-  
-
 ***
-
-
 
 #### 一对多
 
@@ -850,7 +778,7 @@ public class Blog {
   	name VARCHAR(20)
   );
   INSERT INTO classes VALUES (NULL,'程序一班'),(NULL,'程序二班')
-  
+
   CREATE TABLE student(
   	id INT PRIMARY KEY AUTO_INCREMENT,
   	name VARCHAR(30),
@@ -884,7 +812,7 @@ public class Blog {
       <resultMap id="oneToMany" type="bean.Classes">
           <id column="cid" property="id"/>
           <result column="cname" property="name"/>
-  
+
           <!--collection：配置被包含的集合对象映射关系-->
           <collection property="students" ofType="bean.Student">
               <id column="sid" property="id"/>
@@ -903,10 +831,10 @@ public class Blog {
   ```java
   //4.获取OneToManyMapper接口的实现类对象
   OneToManyMapper mapper = sqlSession.getMapper(OneToManyMapper.class);
-  
+
   //5.调用实现类的方法，接收结果
   List<Classes> classes = mapper.selectAll();
-  
+
   //6.处理结果
   for (Classes cls : classes) {
       System.out.println(cls.getId() + "," + cls.getName());
@@ -917,13 +845,7 @@ public class Blog {
   }
   ```
 
-
-
-
-
 ***
-
-
 
 #### 多对多
 
@@ -937,7 +859,7 @@ public class Blog {
   	name VARCHAR(20)
   );
   INSERT INTO course VALUES (NULL,'语文'),(NULL,'数学');
-  
+
   CREATE TABLE stu_cr(
   	id INT PRIMARY KEY AUTO_INCREMENT,
   	sid INT,
@@ -971,7 +893,7 @@ public class Blog {
           <id column="sid" property="id"/>
           <result column="sname" property="name"/>
           <result column="sage" property="age"/>
-  
+
           <collection property="courses" ofType="Bean.Course">
               <id column="cid" property="id"/>
               <result column="cname" property="name"/>
@@ -983,12 +905,7 @@ public class Blog {
   </mapper>
   ```
 
-
-
-
 ***
-
-
 
 ### 鉴别器
 
@@ -1017,13 +934,7 @@ public class Blog {
 </discriminator>
 ```
 
-
-
-
-
 ****
-
-
 
 ### 延迟加载
 
@@ -1051,11 +962,7 @@ public class Blog {
 </settings>
 ```
 
-
-
 ***
-
-
 
 #### assocation
 
@@ -1082,7 +989,7 @@ public class Blog {
               		<!--需要配置新的映射文件-->
           </association>
       </resultMap>
-  
+
       <select id="selectAll" resultMap="oneToOne"> 
           SELECT * FROM card <!--查询全部，负责根据条件直接全部加载-->
       </select>
@@ -1106,7 +1013,7 @@ public class Blog {
       User findPersonByid(int id);
   }
   ```
-  
+
 * 测试文件
 
   ```java
@@ -1119,41 +1026,35 @@ public class Blog {
           OneToOneMapper mapper = sqlSession.getMapper(OneToOneMapper.class);
           // 调用实现类的方法，接收结果
           List<Card> list = mapper.selectAll();
-          
+
         	// 不能遍历，遍历就是相当于使用了该数据，需要加载，不遍历就是没有使用。
-          
+
           // 释放资源
           sqlSession.close();
           is.close();
       }
   }
   ```
-  
-  
-
-
 
 ***
-
-
 
 #### collection
 
 同样在一对多关系配置的 <collection> 结点中配置延迟加载策略，<collection> 结点中也有 select 属性和 column 属性
 
 * 映射配置文件 OneToManyMapper.xml
-  
+
   一对多映射：
-  
+
   * column 是用于指定使用哪个字段的值作为条件查询
   * select 是用于指定查询账户的唯一标识（账户的 dao 全限定类名加上方法名称） 
-  
+
   ```xml
   <mapper namespace="OneToManyMapper">
       <resultMap id="oneToMany" type="bean.Classes">
           <id column="id" property="id"/>
           <result column="name" property="name"/>
-  
+
           <!--collection：配置被包含的集合对象映射关系-->
           <collection property="students" ofType="bean.Student"
                       column="id" 
@@ -1165,7 +1066,7 @@ public class Blog {
       </select>
   </mapper>
   ```
-  
+
 * StudentMapper.xml
 
   ```xml
@@ -1176,15 +1077,7 @@ public class Blog {
   </mapper>
   ```
 
-
-
-
-
 ****
-
-
-
-
 
 ## 注解开发
 
@@ -1225,19 +1118,19 @@ public class Blog {
       //查询全部
       @Select("SELECT * FROM student")
       public abstract List<Student> selectAll();
-  
+
       //新增数据
       @Insert("INSERT INTO student VALUES (#{id},#{name},#{age})")
       public abstract Integer insert(Student student);
-  
+
       //修改操作
       @Update("UPDATE student SET name=#{name},age=#{age} WHERE id=#{id}")
       public abstract Integer update(Student student);
-  
+
       //删除操作
       @Delete("DELETE FROM student WHERE id=#{id}")
       public abstract Integer delete(Integer id);
-  
+
   }
   ```
 
@@ -1266,35 +1159,31 @@ public class Blog {
   public void selectAll() throws Exception{
       //1.加载核心配置文件
       InputStream is = Resources.getResourceAsStream("MyBatisConfig.xml");
-  
+
       //2.获取SqlSession工厂对象
       SqlSessionFactory ssf = new SqlSessionFactoryBuilder().build(is);
-  
+
       //3.通过工厂对象获取SqlSession对象
       SqlSession sqlSession = ssf.openSession(true);
-  
+
       //4.获取StudentMapper接口的实现类对象
       StudentMapper mapper = sqlSession.getMapper(StudentMapper.class);
-  
+
       //5.调用实现类对象中的方法，接收结果
       List<Student> list = mapper.selectAll();
-  
+
       //6.处理结果
       for (Student student : list) {
           System.out.println(student);
       }
-      
+
       //7.释放资源
       sqlSession.close();
       is.close();
   }
   ```
 
-
-
 ***
-
-
 
 ### 多表操作
 
@@ -1309,11 +1198,7 @@ public class Blog {
 | @One(一对一)  | 代替 <association> 标签，多表查询的关键，用来指定子查询返回单一对象<br/>select：指定调用 Mapper 接口中的某个方法<br />使用格式：@Result(column="", property="", one=@One(select="")) |
 | @Many(多对一) | 代替 <collection> 标签，多表查询的关键，用来指定子查询返回对象集合<br />select：指定调用 Mapper 接口中的某个方法<br />使用格式：@Result(column="", property="", many=@Many(select="")) |
 
-
-
 ***
-
-
 
 #### 一对一
 
@@ -1359,18 +1244,14 @@ public class Blog {
   //1.加载核心配置文件
   //2.获取SqlSession工厂对象
   //3.通过工厂对象获取SqlSession对象
-  
+
   //4.获取StudentMapper接口的实现类对象
   CardMapper mapper = sqlSession.getMapper(CardMapper.class);
   //5.调用实现类对象中的方法，接收结果
   List<Card> list = mapper.selectAll();
   ```
 
-  
-
 ***
-
-
 
 #### 一对多
 
@@ -1415,11 +1296,7 @@ public class Blog {
   List<Classes> classes = mapper.selectAll();
   ```
 
-  
-
 ***
-
-
 
 #### 多对多
 
@@ -1431,7 +1308,7 @@ public class Blog {
   SELECT DISTINCT s.id,s.name,s.age FROM student s,stu_cr sc WHERE sc.sid=s.id
   SELECT c.id,c.name FROM stu_cr sc,course c WHERE sc.cid=c.id AND sc.sid=#{id}
   ```
-  
+
 * CourseMapper 接口
 
   ```java
@@ -1461,7 +1338,7 @@ public class Blog {
       })
       public abstract List<Student> selectAll();
   }
-  
+
   ```
 
 * 测试类
@@ -1473,15 +1350,7 @@ public class Blog {
   List<Student> students = mapper.selectAll();
   ```
 
-
-
-
-
 ***
-
-
-
-
 
 ## 缓存机制
 
@@ -1507,15 +1376,9 @@ public class Blog {
 
 ![](./images/MyBatis-缓存的实现原理.png)
 
-
-
 参考文章：https://www.cnblogs.com/ysocean/p/7342498.html
 
-
-
 ***
-
-
 
 ### 一级缓存
 
@@ -1548,28 +1411,22 @@ public void testFirstLevelCache(){
     //3. 调用UserDao接口的代理对象的findById方法获取信息
 	User user1 = userDao1.findById(1);
 	System.out.println(user1);
-    
+
     //sqlSession.clearCache() 清空缓存
-    
+
    	UserDao userDao2 = sqlSession.getMapper(UserDao.class);
     User user = userDao.findById(1);
     System.out.println(user2);
-    
+
     //4.测试两次结果是否一样
     System.out.println(user1 == user2);//true
-    
+
     //5. 提交事务关闭资源
     SqlSessionFactoryUtils.commitAndClose(sqlSession);
 }
 ```
 
-
-
-
-
 ****
-
-
 
 ### 二级缓存
 
@@ -1628,13 +1485,7 @@ public void testFirstLevelCache(){
    public class User implements Serializable{}
    ```
 
-
-
-
-
 ***
-
-
 
 #### 相关属性
 
@@ -1654,11 +1505,7 @@ public void testFirstLevelCache(){
 
 3. localCacheScope：本地缓存作用域，<settings> 中的配置项，默认值为 SESSION，当前会话的所有数据保存在会话缓存中，设置为 STATEMENT 禁用一级缓存
 
-
-
 ***
-
-
 
 #### 源码解析
 
@@ -1743,14 +1590,8 @@ public void testFirstLevelCache(){
       }
   }
   ```
-  
-
-
-
 
 ***
-
-
 
 ### 自定义
 
@@ -1801,15 +1642,7 @@ public interface InitializingObject {
 <cache-ref namespace="com.someone.application.data.SomeMapper"/>
 ```
 
-
-
-
-
 ***
-
-
-
-
 
 ## 构造语句
 
@@ -1832,15 +1665,9 @@ DynamicSQL 包含的标签：
 
 OGNL：Object Graphic Navigation Language（对象图导航语言），用于对数据进行访问
 
-
-
 参考文章：https://www.cnblogs.com/ysocean/p/7289529.html
 
-
-
 ***
-
-
 
 #### where
 
@@ -1852,11 +1679,7 @@ OGNL：Object Graphic Navigation Language（对象图导航语言），用于对
 
 ![](./images/MyBatis-动态sql用户表.png)
 
-
-
 ****
-
-
 
 #### if
 
@@ -1877,7 +1700,7 @@ OGNL：Object Graphic Navigation Language（对象图导航语言），用于对
   <!DOCTYPE mapper
           PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
           "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
-  
+
   <mapper namespace="mapper.UserMapper">
       <select id="selectCondition" resultType="user" parameterType="user">
           SELECT * FROM user
@@ -1893,7 +1716,7 @@ OGNL：Object Graphic Navigation Language（对象图导航语言），用于对
               </if>
           </where>
       </select>	
-  
+
   </mapper>
   ```
 
@@ -1923,29 +1746,29 @@ OGNL：Object Graphic Navigation Language（对象图导航语言），用于对
       public void selectCondition() throws Exception{
           //1.加载核心配置文件
           InputStream is = Resources.getResourceAsStream("MyBatisConfig.xml");
-  
+
           //2.获取SqlSession工厂对象
           SqlSessionFactory ssf = new SqlSessionFactoryBuilder().build(is);
-  
+
           //3.通过工厂对象获取SqlSession对象
           SqlSession sqlSession = ssf.openSession(true);
-  
+
           //4.获取StudentMapper接口的实现类对象
           UserMapper mapper = sqlSession.getMapper(UserMapper.class);
-  
+
           User user = new User();
           user.setId(2);
           user.setUsername("李四");
           //user.setSex(男); AND 后会自动剔除
-  
+
           //5.调用实现类的方法，接收结果
           List<Student> list = mapper.selectCondition(user);
-  
+
           //6.处理结果
           for (User user : list) {
               System.out.println(user);
           }
-          
+
           //7.释放资源
           sqlSession.close();
           is.close();
@@ -1953,11 +1776,7 @@ OGNL：Object Graphic Navigation Language（对象图导航语言），用于对
   }
   ```
 
-  
-
 ***
-
-
 
 #### set
 
@@ -1982,13 +1801,7 @@ OGNL：Object Graphic Navigation Language（对象图导航语言），用于对
 * 如果第一个条件 username 为空，那么 sql 语句为：update user u set u.sex=? where id=?
 * 如果第一个条件不为空，那么 sql 语句为：update user u set u.username = ? ,u.sex = ? where id=?
 
-
-
-
-
 ****
-
-
 
 #### choose
 
@@ -2023,11 +1836,7 @@ OGNL：Object Graphic Navigation Language（对象图导航语言），用于对
   * 如果不为空，那么语句为：select * from user where username=?
   * 如果 username 为空，那么查询语句为 select * from user where sex=?
 
-
-
 ***
-
-
 
 #### trim
 
@@ -2072,11 +1881,7 @@ trim 标记是一个格式化的标记，可以完成 set 或者是 where 标记
 </update>
 ```
 
-
-
 ****
-
-
 
 #### foreach
 
@@ -2117,22 +1922,18 @@ trim 标记是一个格式化的标记，可以完成 set 或者是 where 标记
   ```java
   //4.获取StudentMapper接口的实现类对象
   UserMapper mapper = sqlSession.getMapper(UserMapper.class);
-  
+
   List<Integer> ids = new ArrayList<>();
   Collections.addAll(list, 1, 2);
   //5.调用实现类的方法，接收结果
   List<User> list = mapper.selectByIds(ids);
-  
+
   for (User user : list) {
       System.out.println(user);
   }
   ```
 
-  
-
 ***
-
-
 
 #### SQL片段
 
@@ -2160,13 +1961,7 @@ trim 标记是一个格式化的标记，可以完成 set 或者是 where 标记
  </select>
 ```
 
-
-
-
-
 ****
-
-
 
 ### 逆向工程
 
@@ -2179,7 +1974,7 @@ generatorConfig.xml
 <!DOCTYPE generatorConfiguration
   PUBLIC "-//mybatis.org//DTD MyBatis Generator Configuration 1.0//EN"
   "http://mybatis.org/dtd/mybatis-generator-config_1_0.dtd">
- 
+
 <generatorConfiguration>
     <context id="testTables" targetRuntime="MyBatis3">
         <commentGenerator>
@@ -2191,12 +1986,12 @@ generatorConfig.xml
             connectionURL="jdbc:mysql://localhost:3306/mybatisrelation" userId="root"
             password="root">
         </jdbcConnection>
- 
+
         <!-- 默认false，把JDBC DECIMAL 和 NUMERIC 类型解析为 Integer，为 true时把JDBC DECIMAL和NUMERIC类型解析为java.math.BigDecimal -->
         <javaTypeResolver>
             <property name="forceBigDecimals" value="false" />
         </javaTypeResolver>
- 
+
         <!-- targetProject:生成PO类的位置！！ -->
         <javaModelGenerator targetPackage="com.ys.po"
             targetProject=".\src">
@@ -2244,17 +2039,9 @@ public void testGenerator() throws Exception{
 }
 ```
 
-
-
 参考文章：https://www.cnblogs.com/ysocean/p/7360409.html
 
-
-
 ***
-
-
-
-
 
 ### 构建 SQL
 
@@ -2281,11 +2068,7 @@ MyBatis 提供了 org.apache.ibatis.jdbc.SQL 功能类，专门用于构建 SQL 
   * type 属性：生成 SQL 语句功能类对象 
   * method 属性：指定调用方法
 
-
-
 ***
-
-
 
 #### 基本操作
 
@@ -2305,19 +2088,19 @@ MyBatis 提供了 org.apache.ibatis.jdbc.SQL 功能类，专门用于构建 SQL 
       //查询全部
       @SelectProvider(type = ReturnSql.class, method = "getSelectAll")
       public abstract List<Student> selectAll();
-  
+
       //新增数据
       @InsertProvider(type = ReturnSql.class, method = "getInsert")
       public abstract Integer insert(Student student);
-  
+
       //修改操作
       @UpdateProvider(type = ReturnSql.class, method = "getUpdate")
       public abstract Integer update(Student student);
-  
+
       //删除操作
       @DeleteProvider(type = ReturnSql.class, method = "getDelete")
       public abstract Integer delete(Integer id);
-  
+
   }
   ```
 
@@ -2334,7 +2117,7 @@ MyBatis 提供了 org.apache.ibatis.jdbc.SQL 功能类，专门用于构建 SQL 
               }
           }.toString();
       }
-  
+
       //定义方法，返回新增的sql语句
       public String getInsert(Student stu) {
           return new SQL() {
@@ -2344,7 +2127,7 @@ MyBatis 提供了 org.apache.ibatis.jdbc.SQL 功能类，专门用于构建 SQL 
               }
           }.toString();
       }
-  
+
       //定义方法，返回修改的sql语句
       public String getUpdate(Student stu) {
           return new SQL() {
@@ -2355,7 +2138,7 @@ MyBatis 提供了 org.apache.ibatis.jdbc.SQL 功能类，专门用于构建 SQL 
               }
           }.toString();
       }
-  
+
       //定义方法，返回删除的sql语句
       public String getDelete(Integer id) {
           return new SQL() {
@@ -2376,39 +2159,39 @@ MyBatis 提供了 org.apache.ibatis.jdbc.SQL 功能类，专门用于构建 SQL 
       public void selectAll() throws Exception{
           //1.加载核心配置文件
           InputStream is = Resources.getResourceAsStream("MyBatisConfig.xml");
-  
+
           //2.获取SqlSession工厂对象
           SqlSessionFactory sqlSessionFactory = new SqlSessionFactoryBuilder().build(is);
-  
+
           //3.通过工厂对象获取SqlSession对象
           SqlSession sqlSession = sqlSessionFactory.openSession(true);
-  
+
           //4.获取StudentMapper接口的实现类对象
           StudentMapper mapper = sqlSession.getMapper(StudentMapper.class);
-  
+
           //5.调用实现类对象中的方法，接收结果
           List<Student> list = mapper.selectAll();
-  
+
           //6.处理结果
           for (Student student : list) {
               System.out.println(student);
           }
-  
+
           //7.释放资源
           sqlSession.close();
           is.close();
       }
-      
+
       @Test  //新增
       public void insert() throws Exception{
           //1 2 3 4获取StudentMapper接口的实现类对象
           StudentMapper mapper = sqlSession.getMapper(StudentMapper.class);
-  
+
           //5.调用实现类对象中的方法，接收结果 ->6 7
           Student stu = new Student(4,"赵六",26);
           Integer result = mapper.insert(stu);
       }
-      
+
       @Test //修改
       public void update() throws Exception{
           //1 2 3 4 5调用实现类对象中的方法，接收结果 ->6 7 
@@ -2423,15 +2206,7 @@ MyBatis 提供了 org.apache.ibatis.jdbc.SQL 功能类，专门用于构建 SQL 
   }
   ```
 
-
-
-
-
 ***
-
-
-
-
 
 ## 运行原理
 
@@ -2462,15 +2237,9 @@ MyBatis 运行过程：
 - ResultHandler：处理结果集
 - Executor：执行器，真正进行 Java 与数据库交互的对象
 
-
-
 参考视频：https://www.bilibili.com/video/BV1mW411M737?p=71
 
-
-
 ****
-
-
 
 ### 获取工厂
 
@@ -2492,15 +2261,15 @@ XMLConfigBuilder.parse()：解析核心配置文件每个标签的信息（**XPa
   * `if...else...`：根据映射方法选择合适的读取方式
 
   * `XMLMapperBuilder.parse()`：解析 mapper 的标签的信息
-    
+
     * `configurationElement(parser.evalNode("/mapper"))`：解析 mapper 文件，顶层节点 <mapper>
-      
+
       * `buildStatementFromContext(context.evalNodes("select..."))`：解析**每个操作标签**
-      
+
         `XMLStatementBuilder.parseStatementNode()`：解析**操作标签**的所有的属性
-      
+
         `builderAssistant.addMappedStatement(...)`：**封装成 MappedStatement 对象加入 Configuration 对象**，代表一个增删改查的标签
-    
+
   * `Class<?> mapperInterface = Resources.classForName(mapperClass)`：加载 Mapper 接口
 
   * `Configuration.addMappers()`：将核心配置文件配置的映射器添加到 mapperRegistry 中，用来**获取代理对象**
@@ -2523,11 +2292,7 @@ return new DefaultSqlSessionFactory(config)：返回工厂对象，包含 Config
 
 总结：解析 XML 是对 Configuration 中的属性进行填充，那么可以在一个类中创建 Configuration 对象，自定义其中属性的值来达到配置的效果
 
-
-
 ***
-
-
 
 ### 获取会话
 
@@ -2545,11 +2310,7 @@ DefaultSqlSessionFactory.openSessionFromDataSource(...)：ExecutorType 为 Execu
 
 ![](./images/MyBatis-获取会话对象.png)
 
-
-
 ****
-
-
 
 ### 获取代理
 
@@ -2566,11 +2327,7 @@ MapperRegistry.getMapper(Class, SqlSession)：MapperRegistry 是 Configuration �
 
 ![](./images/MyBatis-获取代理对象.png)
 
-
-
 ****
-
-
 
 ### 执行SQL
 
@@ -2625,11 +2382,11 @@ Executor#query()：
   ```
 
   * `MappedStatement.getBoundSql(parameterObject)`：**把 parameterObject 封装成 BoundSql**
-    
+
     构造函数中有：`this.parameterObject = parameterObject`
-    
+
     ![](./images/MyBatis-boundSql对象.png)
-    
+
   * `CachingExecutor.createCacheKey()`：创建缓存对象
 
   * `ms.getCache()`：获取二级缓存
@@ -2649,9 +2406,9 @@ Executor#query()：
       * 判断 BoundSql 是否被创建，没有创建会重新封装参数信息到 BoundSql
       * **StatementHandler 的构造方法中，创建了 ParameterHandler 和 ResultSetHandler 对象**
       * `interceptorChain.pluginAll(statementHandler)`：拦截器链
-      
+
     * `prepareStatement()`：通过 StatementHandler 创建 JDBC 原生的 Statement 对象
-      
+
       * `getConnection()`：**获取 JDBC 的 Connection 对象**
       * `handler.prepare()`：初始化 Statement 对象
         * `instantiateStatement(Connection connection)`：Connection  中的方法实例化对象
@@ -2660,9 +2417,9 @@ Executor#query()：
       * `handler.parameterize()`：进行参数的设置
         * `ParameterHandler.setParameters()`：**通过 ParameterHandler 设置参数**
           * `typeHandler.setParameter()`：底层通过 TypeHandler 实现，回调 JDBC 的接口进行设置
-      
+
     * `StatementHandler.query()`：**调用 JDBC 原生的 PreparedStatement 执行 SQL**
-    
+
       ```java
       public <E> List<E> query(Statement statement, ResultHandler resultHandler) {
           // 获取 SQL 语句
@@ -2672,17 +2429,17 @@ Executor#query()：
           return resultSetHandler.handleResultSets(statement);
         }
       ```
-    
+
       `resultSetHandler.handleResultSets(statement)`：处理结果集
-    
+
       * `handleResultSet(rsw, resultMap, multipleResults, null)`：底层回调
-    
+
         * `handleRowValues()`：逐行处理数据，根据是否配置了 <resultMap> 属性选择是否使用简单结果集映射
-    
+
           * 首先判断数据是否被限制行数，然后进行结果集的映射
-    
+
           * 最后将数据存入 ResultHandler 对象，底层就是 List 集合
-    
+
             ```java
             public class DefaultResultHandler implements ResultHandler<Object> {
             	private final List<Object> list;
@@ -2691,7 +2448,7 @@ Executor#query()：
               	}
             }
             ```
-    
+
       * `return collapseSingleResultList(multipleResults)`：可能存在多个结果集的情况
   * `localCache.putObject(key, list)`：**放入一级（本地）缓存**
 
@@ -2699,15 +2456,7 @@ Executor#query()：
 
 ![](./images/MyBatis-执行SQL过程.png)
 
-
-
-
-
 ****
-
-
-
-
 
 ## 插件使用
 
@@ -2780,13 +2529,7 @@ public class MyFirstPlugin implements Interceptor{
 </plugins>
 ```
 
-
-
-
-
 ****
-
-
 
 ### 分页插件
 
@@ -2796,11 +2539,7 @@ public class MyFirstPlugin implements Interceptor{
 * MyBatis 是不带分页功能的，如果想实现分页功能，需要手动编写 LIMIT 语句，不同的数据库实现分页的 SQL 语句也是不同，手写分页 成本较高。
 * PageHelper：第三方分页助手，将复杂的分页操作进行封装，从而让分页功能变得非常简单
 
-
-
 ***
-
-
 
 ### 分页操作
 
@@ -2823,9 +2562,9 @@ public class MyFirstPlugin implements Interceptor{
    ```
 
 3. 与 MySQL 分页查询页数计算公式不同
-   
+
    `static <E> Page<E> startPage(int pageNum, int pageSize)`：pageNum第几页，pageSize页面大小
-   
+
    ```java
    @Test
    public void selectAll() {
@@ -2837,12 +2576,8 @@ public class MyFirstPlugin implements Interceptor{
        }
    }
    ```
-   
-   
 
 ****
-
-
 
 ### 参数获取
 
@@ -2863,16 +2598,7 @@ PageInfo相关API：
 9. isIsFirstPage()：获取是否是第一页 
 10. isIsLastPage()：获取是否是最后一页 
 
-
-
-
-
-
 *****
-
-
-
-
 
 # Spring
 
@@ -2897,13 +2623,7 @@ Spring 优点：
 
 参考视频：https://space.bilibili.com/37974444
 
-
-
-
-
 ***
-
-
 
 ## IoC
 
@@ -2915,19 +2635,11 @@ Spring 优点：
 
 ![](./images/Spring-IOC介绍.png)
 
-
-
 - 耦合（Coupling）：代码编写过程中所使用技术的结合紧密度，用于衡量软件中各个模块之间的互联程度
 - 内聚（Cohesion）：代码编写过程中单个模块内部各组成部分间的联系，用于衡量软件中各个功能模块内部的功能联系
 - 代码编写的目标：高内聚，低耦合。同一个模块内的各个元素之间要高度紧密，各个模块之间的相互依存度不紧密
 
-
-
-
-
 ***
-
-
 
 ### 入门项目
 
@@ -2997,11 +2709,7 @@ Spring 优点：
 
    ![](./images/Spring-IOC实现.png)
 
-
-
 ****
-
-
 
 ### XML开发
 
@@ -3035,11 +2743,7 @@ Spring 优点：
 ctx.getBean("beanId") == ctx.getBean("beanName1") == ctx.getBean("beanName2")
 ```
 
-
-
 ***
-
-
 
 ##### 作用范围
 
@@ -3065,13 +2769,7 @@ Spring 容器中 Bean 的**线程安全**问题：
 
   解决方法：开发人员来进行线程安全的保证，最简单的办法就是把 Bean 的作用域 singleton 改为 protopyte
 
-
-
-
-
 ***
-
-
 
 ##### 生命周期
 
@@ -3132,13 +2830,7 @@ public class UserServiceImpl implements UserService{
 UserService userService = (UserService)ctx.getBean("userService3");
 ```
 
-
-
-
-
 ***
-
-
 
 ##### 创建方式
 
@@ -3180,8 +2872,6 @@ UserService userService = (UserService)ctx.getBean("userService3");
   UserService userService = (UserService)ctx.getBean("userService4");
   ```
 
-
-
 * 实例工厂
 
   作用：定义 bean 对象创建方式，使用实例工厂的形式创建 bean，兼容早期遗留系统的升级工作
@@ -3205,7 +2895,7 @@ UserService userService = (UserService)ctx.getBean("userService3");
   <bean id="factoryBean" class="service.UserServiceFactory2"/>
   <bean id="userService5" factory-bean="factoryBean" factory-method="getService"/>
   ```
-  
+
   工厂类：
 
   ```java
@@ -3217,12 +2907,7 @@ UserService userService = (UserService)ctx.getBean("userService3");
   }
   ```
 
-
-
-
 ***
-
-
 
 ##### 获取Bean
 
@@ -3235,13 +2920,7 @@ ApplicationContext 子类相关API：
 | String[] getBeanNamesForType(Class<?> type)       | 获取 Spring 容器中指定类型的所有 JavaBean 的名称 |
 | Environment getEnvironment()                      | 获取与此组件关联的环境                           |
 
-
-
-
-
 ***
-
-
 
 #### DI
 
@@ -3255,11 +2934,7 @@ ApplicationContext 子类相关API：
 
 IoC 和 DI 的关系：IoC 与 DI 是同一件事站在不同角度看待问题
 
-
-
 ***
-
-
 
 ##### set 注入
 
@@ -3317,16 +2992,16 @@ IoC 和 DI 的关系：IoC 与 DI 是同一件事站在不同角度看待问题
   public class UserServiceImpl implements UserService {
   	private UserDao userDao;
       private int num;
-      
+
       //1.对需要进行注入的变量添加set方法
       public void setUserDao(UserDao userDao) {
           this.userDao = userDao;
       }
-      
+
   	public void setNum(int num) {
           this.num = num;
       }
-      
+
       public void save() {
           System.out.println("user service running..." + num);
           userDao.save();
@@ -3340,7 +3015,7 @@ IoC 和 DI 的关系：IoC 与 DI 是同一件事站在不同角度看待问题
   ```xml
   <!--2.将要注入的资源声明为bean-->
   <bean id="userDao" class="dao.impl.UserDaoImpl"/>
-  
+
   <bean id="userService" class="service.impl.UserServiceImpl">
   	<!--3.将要注入的引用类型的变量通过property属性进行注入，-->
       <property name="userDao" ref="userDao"/>
@@ -3360,11 +3035,7 @@ IoC 和 DI 的关系：IoC 与 DI 是同一件事站在不同角度看待问题
   }
   ```
 
-
-
 ***
-
-
 
 ##### 构造注入
 
@@ -3403,7 +3074,7 @@ IoC 和 DI 的关系：IoC 与 DI 是同一件事站在不同角度看待问题
       private String username;
       private String pwd;
       private String driver;
-  
+
       public UserDaoImpl(String driver,String username, String pwd) {
           this.driver = driver;
           this.username = username;
@@ -3427,7 +3098,7 @@ IoC 和 DI 的关系：IoC 与 DI 是同一件事站在不同角度看待问题
       <constructor-arg index="1" value="root"/>
       <constructor-arg index="0" value="com.mysql.jdbc.Driver"/>
   </bean>
-  
+
   <bean id="userService" class="service.impl.UserServiceImpl">
       <property name="userDao" ref="userDao"/>
       <property name="num" value="666"/>
@@ -3445,11 +3116,7 @@ IoC 和 DI 的关系：IoC 与 DI 是同一件事站在不同角度看待问题
 
 * 测试类：参考 set 注入
 
-
-
 ***
-
-
 
 ##### 集合注入
 
@@ -3482,27 +3149,27 @@ IoC 和 DI 的关系：IoC 与 DI 是同一件事站在不同角度看待问题
       private int[] arr;
       private HashSet hs;
       private HashMap hm ;
-  
+
       public void setAl(ArrayList al) {
           this.al = al;
       }
-  
+
       public void setProperties(Properties properties) {
           this.properties = properties;
       }
-  
+
       public void setArr(int[] arr) {
           this.arr = arr;
       }
-  
+
       public void setHs(HashSet hs) {
           this.hs = hs;
       }
-  
+
       public void setHm(HashMap hm) {
           this.hm = hm;
       }
-  
+
       public void save() {
           System.out.println("book dao running...");
           System.out.println("ArrayList:" + al);
@@ -3521,13 +3188,13 @@ IoC 和 DI 的关系：IoC 与 DI 是同一件事站在不同角度看待问题
   ```java
   public class UserServiceImpl implements UserService {
       private BookDao bookDao;
-      
+
       public UserServiceImpl() {}
-      
+
   	public void setBookDao(BookDao bookDao) {
           this.bookDao = bookDao;
       }
-  
+
       public void save() {
           System.out.println("user service running..." + num);
           bookDao.save();
@@ -3541,7 +3208,7 @@ IoC 和 DI 的关系：IoC 与 DI 是同一件事站在不同角度看待问题
   <bean id="userService" class="service.impl.UserServiceImpl">
       <property name="bookDao" ref="bookDao"/>
   </bean>
-  
+
   <bean id="bookDao" class="dao.impl.BookDaoImpl">
       <property name="al">
           <list>
@@ -3576,11 +3243,7 @@ IoC 和 DI 的关系：IoC 与 DI 是同一件事站在不同角度看待问题
   </bean>
   ```
 
-  
-
 ****
-
-
 
 #### P
 
@@ -3618,11 +3281,7 @@ IoC 和 DI 的关系：IoC 与 DI 是同一件事站在不同角度看待问题
 	/>
 ```
 
-
-
 ****
-
-
 
 #### SpEL
 
@@ -3666,11 +3325,7 @@ Spring 提供了对 EL 表达式的支持，统一属性注入格式
     </bean>
 ```
 
-
-
 ***
-
-
 
 #### prop
 
@@ -3732,14 +3387,14 @@ Spring 提供了读取外部 properties 文件的机制，使用读取到的数�
   public class UserDaoImpl implements UserDao{
       private String userName;
       private String password;
-  
+
       public void setUserName(String userName) {
           this.userName = userName;
       }
       public void setPassword(String password) {
           this.password = password;
       }
-  
+
       public void save(){
           System.out.println("user dao running..."+userName+" "+password);
       }
@@ -3765,12 +3420,12 @@ Spring 提供了读取外部 properties 文件的机制，使用读取到的数�
 
   ```xml
   <context:property-placeholder location="classpath:*.properties"/>
-  
+
   <bean id="userDao" class="dao.impl.UserDaoImpl">
       <property name="userName" value="${username}"/>
       <property name="password" value="${pwd}"/>
   </bean>
-  
+
   <bean id="userService" class="service.impl.UserServiceImpl">
       <property name="userDao" ref="userDao"/>
   </bean>
@@ -3788,11 +3443,7 @@ Spring 提供了读取外部 properties 文件的机制，使用读取到的数�
   }
   ```
 
-  
-
 ***
-
-
 
 #### import
 
@@ -3833,7 +3484,7 @@ Spring 容器加载多个配置文件：
       <property name="userName" value="${username}"/>
       <property name="password" value="${pwd}"/>
   </bean>
-  
+
   <bean id="userService" class="service.impl.UserServiceImpl">
       <property name="userDao" ref="userDao"/>
       <property name="bookDao" ref="bookDao"/>
@@ -3845,7 +3496,7 @@ Spring 容器加载多个配置文件：
   ```xml
   <import resource="applicationContext-user.xml"/>
   <import resource="applicationContext-book.xml"/>
-  
+
   <bean id="bookDao" class="com.seazean.dao.impl.BookDaoImpl">
       <property name="num" value="2"/>
   </bean>
@@ -3866,11 +3517,7 @@ Spring 容器中的 bean 定义冲突问题
 
 - 导入配置文件的顺序与位置不同可能会导致最终程序运行结果不同
 
-
-
 ***
-
-
 
 #### 三方资源
 
@@ -3899,7 +3546,7 @@ Spring 容器中的 bean 定义冲突问题
       <property name="password" value="123456"/>
   </bean>
   ```
-  
+
 * App.java
 
   ```java
@@ -3908,11 +3555,7 @@ Spring 容器中的 bean 定义冲突问题
   System.out.println(datasource);
   ```
 
-
-
 ****
-
-
 
 ##### Mybatis
 
@@ -3933,11 +3576,7 @@ DAO 接口不需要创建实现类，MyBatis-Spring 提供了一个动态代理�
 
 * MapperScannerConfigurer 实现了 BeanDefinitionRegistryPostProcessor 接口，重写 postProcessBeanDefinitionRegistry() 方法，可以扫描到 MyBatis 的 Mapper
 
-
-
 ***
-
-
 
 ### 注解开发
 
@@ -3966,11 +3605,7 @@ DAO 接口不需要创建实现类，MyBatis-Spring 提供了一个动态代理�
 
 ![](./images/注解驱动示例.png)
 
-
-
 ***
-
-
 
 ##### 纯注解
 
@@ -4014,20 +3649,16 @@ public class MainTest {
         //方式一：名称对应类名
         Person bean = applicationContext.getBean(Person.class);
         System.out.println(bean);
-		
+
         //方式二：名称对应方法名 
         Person bean1 = (Person) applicationContext.getBean("person1");	
-        
+
         //方法三：指定名称@Bean("person2")
     }
 }
 ```
 
-
-
 ***
-
-
 
 ##### 扫描器
 
@@ -4060,13 +3691,7 @@ public class MainTest {
 * excludeFilters：设置排除性过滤器
 * type：设置过滤器类型
 
-
-
-
-
 ***
-
-
 
 #### 基本注解
 
@@ -4091,11 +3716,7 @@ public class ClassName{}
 
 - value（默认）：定义 bean 的访问 id
 
-
-
 ***
-
-
 
 ##### 作用范围
 
@@ -4116,11 +3737,7 @@ public class ClassName{}
 
 - value（默认）：定义 bean 的作用域，默认为 singleton，非单例取值 prototype
 
-
-
 ***
-
-
 
 ##### 生命周期
 
@@ -4153,11 +3770,7 @@ public class UserServiceImpl implements UserService {
 
 一个对象的执行顺序：Constructor >> @Autowired（注入属性） >> @PostConstruct（初始化逻辑）
 
-
-
 ***
-
-
 
 ##### 加载资源
 
@@ -4188,11 +3801,7 @@ public DruidDataSource createDataSource() {    return ……;    }
 - initMethod：声明初始化方法
 - destroyMethod：声明销毁方法
 
-
-
 ***
-
-
 
 #### 属性注入
 
@@ -4226,11 +3835,7 @@ private String username;
 
 - value（默认）：定义对应的属性值或参数值
 
-
-
 ****
-
-
 
 ##### 自动装配
 
@@ -4262,11 +3867,7 @@ private UserDao userDao;
 
 解决方法：使用 required = false
 
-
-
 ***
-
-
 
 ###### 优先注入
 
@@ -4287,11 +3888,7 @@ public class ClassName{}
 
 - @Autowired 默认按类型装配，当出现相同类型的 bean，使用 @Primary 提高按类型自动装配的优先级，多个 @Primary 会导致优先级设置无效
 
-
-
 ***
-
-
 
 ###### 注解对比
 
@@ -4312,11 +3909,7 @@ public class ClassName{}
 
 *  @Resource 默认**按照名称装配**注入，只有当找不到与名称匹配的 bean 才会按照类型来装配注入
 
-
-
 ****
-
-
 
 ##### 静态注入
 
@@ -4346,12 +3939,12 @@ public class TestClass {
   @Component
   public class TestClass {
       private static Component component;
-  
+
       @Autowired
       public TestClass(Component component) {
           TestClass.component = component;
       }
-  
+
       public static void testMethod() {
           component.callTestMethod()；
       }
@@ -4374,15 +3967,9 @@ public class TestClass {
   }
   ```
 
-
-
 参考文章：http://jessehzx.top/2018/03/18/spring-autowired-static-field/
 
-
-
 ***
-
-
 
 #### 文件读取
 
@@ -4412,13 +3999,7 @@ public class ClassName {
 
 - ignoreResourceNotFound：如果资源未找到，是否忽略，默认为 false
 
-
-
-
-
 ***
-
-
 
 #### 加载控制
 
@@ -4484,11 +4065,7 @@ public class ClassName {
   }
   ```
 
-
-
 ****
-
-
 
 ##### 应用场景
 
@@ -4506,13 +4083,7 @@ public class ClassName {
 
 - 多个种类的配置出现后，优先加载系统级的，然后加载业务级的，避免细粒度的加载控制
 
-
-
-
-
 ****
-
-
 
 #### 整合资源
 
@@ -4539,11 +4110,7 @@ public class ClassName {
 - 在被导入的类中可以继续使用 @Import 导入其他资源
 - @Bean 所在的类可以使用导入的形式进入 Spring 容器，无需声明为 bean
 
-
-
 ***
-
-
 
 ##### Druid
 
@@ -4581,11 +4148,7 @@ public class ClassName {
   System.out.println(dataSource);
   ```
 
-  
-
 ***
-
-
 
 ##### Junit
 
@@ -4630,13 +4193,7 @@ pom.xml
 </dependency>
 ```
 
-
-
-
-
 ****
-
-
 
 ### IoC原理
 
@@ -4693,11 +4250,7 @@ BeanFactory bf = new XmlBeanFactory(res);
 UserService userService = (UserService)bf.getBean("userService");
 ```
 
-
-
 ****
-
-
 
 ##### FactoryBean
 
@@ -4719,12 +4272,12 @@ FactoryBean与 BeanFactory 区别：
       public Object getObject() throws Exception {
           return new EquipmentDaoImpl();
       }
-      
+
       @Override	//获取bean的类型
       public Class<?> getObjectType() {
           return null;
       }
-      
+
       @Override	//是否单例
       public boolean isSingleton() {
           return false;
@@ -4747,14 +4300,7 @@ FactoryBean与 BeanFactory 区别：
   }
   ```
 
-
-
-
-
-
 ***
-
-
 
 #### 过滤器
 
@@ -4774,7 +4320,7 @@ FactoryBean与 BeanFactory 区别：
       public void save() {
           System.out.println("user dao running...");
       }
-  
+
   }
   ```
 
@@ -4791,20 +4337,15 @@ FactoryBean与 BeanFactory 区别：
   public class UserServiceImpl implements UserService {
       @Autowired
       private UserDao userDao;//...........BookDao等
-  
+
       public void save() {
           System.out.println("user service running...");
           userDao.save();
       }
   }
   ```
-  
-
-
 
 ***
-
-
 
 ##### 过滤器
 
@@ -4833,8 +4374,7 @@ FactoryBean与 BeanFactory 区别：
   		ClassMetadata classMetadata = metadataReader.getClassMetadata();
   		//获取当前类资源（类的路径）
   		Resource resource = metadataReader.getResource();
-          
-          
+
           //通过类的元数据获取类的名称
           String className = classMetadata.getClassName();
           //如果加载的类名满足过滤器要求，返回匹配成功
@@ -4863,12 +4403,7 @@ FactoryBean与 BeanFactory 区别：
   }
   ```
 
-
-
-
 ***
-
-
 
 #### 导入器
 
@@ -4895,11 +4430,11 @@ bean 只有通过配置才可以进入 Spring 容器，被 Spring 加载并控�
       public String[] selectImports(AnnotationMetadata importingClassMetadata) {
   //      1.编程形式加载一个类
   //      return new String[]{"dao.impl.BookDaoImpl"};
-  
+
   //      2.加载import.properties文件中的单个类名
   //      ResourceBundle bundle = ResourceBundle.getBundle("import");
   //      String className = bundle.getString("className");
-  
+
   //      3.加载import.properties文件中的多个类名
           ResourceBundle bundle = ResourceBundle.getBundle("import");
           String className = bundle.getString("className");
@@ -4913,10 +4448,10 @@ bean 只有通过配置才可以进入 Spring 容器，被 Spring 加载并控�
   ```properties
   #2.加载import.properties文件中的单个类名
   #className=dao.impl.BookDaoImpl
-  
+
   #3.加载import.properties文件中的多个类名
   #className=dao.impl.BookDaoImpl,dao.impl.AccountDaoImpl
-  
+
   #4.导入包中的所有类
   path=dao.impl.*
   ```
@@ -4931,11 +4466,7 @@ bean 只有通过配置才可以进入 Spring 容器，被 Spring 加载并控�
   }
   ```
 
-
-
 ***
-
-
 
 #### 注册器
 
@@ -4984,13 +4515,7 @@ bean 只有通过配置才可以进入 Spring 容器，被 Spring 加载并控�
   }
   ```
 
-  
-
-
-
 ***
-
-
 
 #### 处理器
 
@@ -5019,11 +4544,7 @@ BeanDefinitionRegistryPostProcessor：
     * 依次触发所有的 postProcessBeanDefinitionRegistry() 方法
     * 再来触发 postProcessBeanFactory() 方法
 
-
-
 *****
-
-
 
 #### 监听器
 
@@ -5057,11 +4578,7 @@ public class MyApplicationListener implements ApplicationListener<ApplicationEve
 }
 ```
 
-
-
 ****
-
-
 
 ##### 实现原理
 
@@ -5091,11 +4608,7 @@ ContextRefreshedEvent 事件：
 
 容器关闭会发布 ContextClosedEvent
 
-
-
 ***
-
-
 
 ##### 注解实现
 
@@ -5122,13 +4635,7 @@ SmartInitializingSingleton 原理：afterSingletonsInstantiated()
         * 先创建所有的单实例 bean：getBean()
         * 获取所有创建好的单实例 bean，判断是否是 SmartInitializingSingleton 类型的，如果是就调用 afterSingletonsInstantiated()
 
-
-
-
-
 ***
-
-
 
 ## AOP
 
@@ -5151,11 +4658,7 @@ AOP 作用：
 
 * 业务功能扩展更便捷
 
-
-
 ***
-
-
 
 ### 核心概念
 
@@ -5183,11 +4686,7 @@ AOP 作用：
 
 ![](./images/AOP织入.png)
 
-
-
 ***
-
-
 
 #### 入门项目
 
@@ -5302,11 +4801,7 @@ AOP 作用：
    }
    ```
 
-
-
 ***
-
-
 
 ### XML开发
 
@@ -5316,11 +4811,7 @@ Aspect（切面）用于描述切入点与通知间的关系，是 AOP 编程中
 
 AspectJ 是基于 java 语言对 Aspect 的实现
 
-
-
 ***
-
-
 
 #### AOP
 
@@ -5340,11 +4831,7 @@ AspectJ 是基于 java 语言对 Aspect 的实现
 </beans>
 ```
 
-
-
 ***
-
-
 
 ##### pointcut
 
@@ -5373,11 +4860,7 @@ AspectJ 是基于 java 语言对 Aspect 的实现
 
 - expression ：切入点表达式
 
-
-
 ***
-
-
 
 ##### aspect
 
@@ -5399,11 +4882,7 @@ AspectJ 是基于 java 语言对 Aspect 的实现
 
 - ref ：通知所在的 bean 的 id
 
-
-
 ***
-
-
 
 #### Pointcut
 
@@ -5413,11 +4892,7 @@ AspectJ 是基于 java 语言对 Aspect 的实现
 
 切入点表达式是一个快速匹配方法描述的通配格式，类似于正则表达式
 
-
-
 ***
-
-
 
 ##### 表达式
 
@@ -5448,7 +4923,6 @@ execution(public User service.UserService.findById(int))
 - args ：匹配带有指定参数类型的方法
 
 - within、this、target、@within、@target、@args、@annotation、bean、reference pointcut等
-
 
 通配符：
 
@@ -5504,11 +4978,7 @@ execution(public User com.seazean.service.UserService.findById())
 execution(List com.seazean.service.*Service+.findAll(..))
 ```
 
-
-
 ***
-
-
 
 ##### 配置方式
 
@@ -5543,13 +5013,7 @@ XML 配置规则：
 </aop:config>
 ```
 
-
-
-
-
 ***
-
-
 
 #### Advice
 
@@ -5583,8 +5047,6 @@ AOP 的通知类型共5种：前置通知，后置通知、返回后通知、抛
 
 - pointcut-ref：设置当前通知对应的切入点id，与pointcut属性冲突
 
-
-
 ###### after
 
 标签：<aop:after>，aop:aspect的子标签
@@ -5612,8 +5074,6 @@ AOP 的通知类型共5种：前置通知，后置通知、返回后通知、抛
 
 - pointcut-ref：设置当前通知对应的切入点id，与pointcut属性冲突
 
-
-
 ###### after-r
 
 标签：<aop:after-returning>，aop:aspect的子标签
@@ -5640,8 +5100,6 @@ AOP 的通知类型共5种：前置通知，后置通知、返回后通知、抛
 - pointcut-ref：设置当前通知对应的切入点id，与pointcut属性冲突
 - returning：设置接受返回值的参数，与通知类中对应方法的参数一致
 
-
-
 ###### after-t
 
 标签：<aop:after-throwing>，aop:aspect的子标签
@@ -5666,8 +5124,6 @@ AOP 的通知类型共5种：前置通知，后置通知、返回后通知、抛
 - pointcut：设置当前通知对应的切入点表达式，与pointcut-ref属性冲突
 - pointcut-ref：设置当前通知对应的切入点id，与pointcut属性冲突
 - throwing：设置接受异常对象的参数，与通知类中对应方法的参数一致
-
-
 
 ###### around
 
@@ -5715,11 +5171,7 @@ AOP 的通知类型共5种：前置通知，后置通知、返回后通知、抛
 
   - 使用 proceed() 方法调用原始方法时，因无法预知原始方法运行过程中是否会出现异常，强制抛出 Throwable 对象，封装原始方法中可能出现的异常信息
 
-
-
 ****
-
-
 
 ##### 通知顺序
 
@@ -5766,11 +5218,7 @@ AOP 的通知类型共5种：前置通知，后置通知、返回后通知、抛
   </aop:config>
   ```
 
-  
-
 ***
-
-
 
 ##### 获取数据
 
@@ -5805,11 +5253,7 @@ AOP 的通知类型共5种：前置通知，后置通知、返回后通知、抛
 
 * 解释：输出结果 a = param2   b = param1
 
-
-
 ****
-
-
 
 ###### 返回值
 
@@ -5849,9 +5293,6 @@ AOP 的通知类型共5种：前置通知，后置通知、返回后通知、抛
       }
   }
   ```
-
-  
-
 
 第二种：适用于环绕通知（around）
 
@@ -5902,11 +5343,7 @@ AOP 的通知类型共5种：前置通知，后置通知、返回后通知、抛
   }
   ```
 
-  
-
 ***
-
-
 
 ###### 异常
 
@@ -5944,9 +5381,6 @@ AOP 的通知类型共5种：前置通知，后置通知、返回后通知、抛
       System.out.println(t.getMessage());
   }
   ```
-
-  
-
 
 第二种：适用于环绕通知（around）
 
@@ -5993,13 +5427,7 @@ AOP 的通知类型共5种：前置通知，后置通知、返回后通知、抛
   userService.delete();
   ```
 
-  
-
-
-
 ***
-
-
 
 ###### 获取全部
 
@@ -6008,9 +5436,9 @@ AOP 的通知类型共5种：前置通知，后置通知、返回后通知、抛
   ```java
   public interface UserService {
       public void save(int i, int m);
-  
+
       public int update();
-  
+
       public void delete();
   }
   ```
@@ -6021,13 +5449,13 @@ AOP 的通知类型共5种：前置通知，后置通知、返回后通知、抛
       public void save(int i, int m) {
           System.out.println("user service running..." + i + "," + m);
       }
-  
+
       @Override
       public int update() {
           System.out.println("user service update running...");
           return 100;
       }
-  
+
       @Override
       public void delete() {
           System.out.println("user service delete running...");
@@ -6045,20 +5473,20 @@ AOP 的通知类型共5种：前置通知，后置通知、返回后通知、抛
           Object[] args = jp.getArgs();
           System.out.println("before..."+args[0]);
       }
-  
+
       public void after(JoinPoint jp){
           Object[] args = jp.getArgs();
           System.out.println("after..."+args[0]);
       }
-  
+
       public void afterReturing(Object ret){
           System.out.println("afterReturing..."+ret);
       }
-  
+
       public void afterThrowing(Throwable t){
           System.out.println("afterThrowing..."+t.getMessage());
       }
-  
+
       public Object around(ProceedingJoinPoint pjp) {
           System.out.println("around before...");
           Object ret = null;
@@ -6092,7 +5520,7 @@ AOP 的通知类型共5种：前置通知，后置通知、返回后通知、抛
           ">
       <bean id="userService" class="service.impl.UserServiceImpl"/>
       <bean id="myAdvice" class="aop.AOPAdvice"/>
-  
+
       <aop:config>
           <aop:pointcut id="pt" expression="execution(* *..*(..))"/>
           <aop:aspect ref="myAdvice">
@@ -6121,13 +5549,7 @@ AOP 的通知类型共5种：前置通知，后置通知、返回后通知、抛
   }
   ```
 
-  
-
-
-
 ***
-
-
 
 ### 注解开发
 
@@ -6147,13 +5569,7 @@ AOP 注解简化 XML：
 
 4. 可以在通知类型注解后添加参数，实现 XML 配置中的属性，例如 after-returning 后的 returning 性
 
-
-
-
-
 ****
-
-
 
 #### 启动注解
 
@@ -6174,8 +5590,6 @@ AOP 注解简化 XML：
 4. 定义专用的切入点方法，并配置切入点 @Pointcut
 5. 为通知方法配置通知类型及对应切入点 @Before
 
-
-
 ##### 纯注解
 
 注解：@EnableAspectJAutoProxy
@@ -6194,11 +5608,7 @@ public class SpringConfig {
 }
 ```
 
-
-
 ***
-
-
 
 #### 基本注解
 
@@ -6218,8 +5628,6 @@ public class AopAdvice {
 }
 ```
 
-
-
 ##### Pointcut
 
 注解：@Pointcut
@@ -6237,10 +5645,6 @@ public void pt() {
 ```
 
 说明：被修饰的方法忽略其业务功能，格式设定为无参无返回值的方法，方法体内空实现（非抽象）
-
-
-
-
 
 ##### Before
 
@@ -6261,8 +5665,6 @@ public void before(JoinPoint joinPoint){
 
 注意：**多个参数时，JoinPoint参数一定要在第一位**
 
-
-
 ##### After
 
 注解：@After
@@ -6278,8 +5680,6 @@ public void before(JoinPoint joinPoint){
 public void after(){
 }
 ```
-
-
 
 ##### AfterR
 
@@ -6301,8 +5701,6 @@ public void afterReturning(Object result) {
 
 - returning ：设定使用通知方法参数**接收**返回值的变量名
 
-
-
 ##### AfterT
 
 注解：@AfterThrowing
@@ -6323,8 +5721,6 @@ public void afterThrowing(Throwable t){
 
 - throwing ：设定使用通知方法参数接收原始方法中抛出的异常对象名
 
-
-
 ##### Around
 
 注解：@Around
@@ -6343,11 +5739,7 @@ public Object around(ProceedingJoinPoint pjp) throws Throwable {
 }
 ```
 
-
-
 ***
-
-
 
 #### 执行顺序
 
@@ -6358,7 +5750,7 @@ AOP 使用 XML 配置情况下，通知的执行顺序由配置顺序决定，�
   ```java
   @Before("aop.AOPPointcut.pt()")
   public void aop001Log(){}
-  
+
   @Before("aop.AOPPointcut.pt()")
   public void aop002Exception(){}
   ```
@@ -6383,14 +5775,7 @@ AOP 使用 XML 配置情况下，通知的执行顺序由配置顺序决定，�
   }
   ```
 
-
-
-
-
-
 ***
-
-
 
 ### AOP 原理
 
@@ -6401,11 +5786,11 @@ AOP 使用 XML 配置情况下，通知的执行顺序由配置顺序决定，�
 ```java
 public class UserServiceDecorator implements UserService{
     private UserService userService;
-    
+
     public UserServiceDecorator(UserService userService) {
         this.userService = userService;
     }
-    
+
     public void save() {
         //原始调用
         userService.save();
@@ -6415,11 +5800,7 @@ public class UserServiceDecorator implements UserService{
 }
 ```
 
-
-
 ***
-
-
 
 #### Proxy
 
@@ -6453,11 +5834,7 @@ public class UserServiceJDKProxy {
 }
 ```
 
-
-
 ***
-
-
 
 #### CGLIB
 
@@ -6483,10 +5860,10 @@ CGLIB 特点：
       public static UserService createUserServiceCglibProxy(Class cls){
           //1.创建Enhancer对象（可以理解为内存中动态创建了一个类的字节码）
           Enhancer enhancer = new Enhancer();
-          
+
           //2.设置Enhancer对象的父类是指定类型UserServerImpl
           enhancer.setSuperclass(cls);
-          
+
           //3.设置回调方法
           enhancer.setCallback(new MethodInterceptor() {
               @Override
@@ -6518,13 +5895,7 @@ CGLIB 特点：
   }
   ```
 
-  
-
-
-
 ***
-
-
 
 #### 代理选择
 
@@ -6557,27 +5928,13 @@ Spirng 可以通过配置的形式控制使用的代理形式，Spring 会先判
   * CGLIB 动态代理即使被代理的类没有实现接口也可以使用，因为 CGLIB 动态代理是使用继承被代理类的方式进行扩展
   * CGLIB 动态代理是通过继承的方式，覆盖被代理类的方法来进行代理，所以如果方法是被 final 修饰的话，就不能进行代理
 
-
-
-
-
 ***
-
-
 
 #### 织入时机
 
 ![AOP织入时机](./images/AOP织入时机.png)
 
-
-
-
-
 ***
-
-
-
-
 
 ## 事务
 
@@ -6602,11 +5959,7 @@ Spring 在事务开始时，根据当前环境中设置的隔离级别，调整�
 * 在 MySQL 中，恢复机制是通过**回滚日志（undo log）** 实现，所有事务进行的修改都会先先记录到这个回滚日志中，然后再执行相关的操作。如果执行过程中遇到异常的话，直接利用回滚日志中的信息将数据回滚到修改之前的样子即可
 * 回滚日志会先于数据持久化到磁盘上，这样保证了即使遇到数据库突然宕机等情况，当用户再次启动数据库的时候，数据库还能够通过查询回滚日志来回滚将之前未完成的事务
 
-
-
 ***
-
-
 
 #### 隔离级别
 
@@ -6624,11 +5977,7 @@ MySQL InnoDB 存储引擎的默认支持的隔离级别是 **REPEATABLE-READ（�
 
 在使用分布式事务时，InnoDB 存储引擎的事务隔离级别必须设置为 SERIALIZABLE
 
-
-
 ****
-
-
 
 #### 传播行为
 
@@ -6683,21 +6032,13 @@ MySQL InnoDB 存储引擎的默认支持的隔离级别是 **REPEATABLE-READ（�
 
 requied：必须的、supports：支持的、mandatory：强制的、nested：嵌套的
 
-
-
 ****
-
-
 
 #### 超时属性
 
 事务超时，指一个事务所允许执行的最长时间，如果超过该时间限制事务还没有完成，则自动回滚事务。在 TransactionDefinition 中以 int 的值来表示超时时间，其单位是秒，默认值为 -1
 
-
-
 ***
-
-
 
 #### 只读属性
 
@@ -6708,11 +6049,7 @@ requied：必须的、supports：支持的、mandatory：强制的、nested：�
 * MySQL  默认对每一个新建立的连接都启用了 `autocommit` 模式，在该模式下，每一个发送到 MySQL 服务器的 SQL 语句都会在一个**单独**的事务中进行处理，执行结束后会自动提交事务，并开启一个新的事务
 * 执行多条查询语句，如果方法加上了 `@Transactional` 注解，这个方法执行的所有 SQL 会被放在一个事务中，如果声明了只读事务的话，数据库就会去优化它的执行，并不会带来其他的收益。如果不加 `@Transactional`，每条 SQL 会开启一个单独的事务，中间被其它事务修改了数据，比如在前条 SQL 查询之后，后条 SQL 查询之前，数据被其他用户改变，则这次整体的统计查询将会出**现读数据不一致的状态**
 
-
-
 ***
-
-
 
 ### 核心对象
 
@@ -6727,11 +6064,7 @@ Spring 为业务层提供了整套的事务解决方案：
 
 - TransactionStatus
 
-
-
 ***
-
-
 
 #### PTM
 
@@ -6773,11 +6106,7 @@ PlatformTransactionManager，平台事务管理器实现类：
 | void commit(TransactionStatus status)                        | 提交事务 |
 | void rollback(TransactionStatus status)                      | 回滚事务 |
 
-
-
 ****
-
-
 
 #### Definition
 
@@ -6791,11 +6120,7 @@ TransactionDefinition 此接口定义了事务的基本信息：
 | int getTimeout()             | 获取事务超时时间     |
 | int getPropagationBehavior() | 获取事务传播行为特征 |
 
-
-
 ***
-
-
 
 #### Status
 
@@ -6810,19 +6135,13 @@ TransactionStatus 此接口定义了事务在执行过程中某个时间点上�
 | boolean isRollbackOnly()   | 获取事务是否处于回滚状态       |
 | void setRollbackOnly()     | 设置事务处于回滚状态           |
 
-
-
 ****
-
-
 
 ### 编程式
 
 #### 控制方式
 
 编程式、声明式（XML）、声明式（注解）
-
-
 
 #### 环境准备
 
@@ -6845,7 +6164,7 @@ TransactionStatus 此接口定义了事务在执行过程中某个时间点上�
   public interface AccountDao {
       //入账操作	name:入账用户名	money:入账金额
       void inMoney(@Param("name") String name, @Param("money") Double money);
-  
+
       //出账操作	name:出账用户名	money:出账金额
       void outMoney(@Param("name") String name, @Param("money") Double money);
   }
@@ -6883,7 +6202,7 @@ TransactionStatus 此接口定义了事务在执行过程中某个时间点上�
       <update id="inMoney">
           UPDATE account SET money = money + #{money} WHERE name = #{name}
       </update>
-  
+
       <update id="outMoney">
           UPDATE account SET money = money - #{money} WHERE name = #{name}
       </update>
@@ -6903,18 +6222,18 @@ TransactionStatus 此接口定义了事务在执行过程中某个时间点上�
 
   ```xml
   <context:property-placeholder location="classpath:*.properties"/>
-  
+
   <bean id="dataSource" class="com.alibaba.druid.pool.DruidDataSource">
       <property name="driverClassName" value="${jdbc.driver}"/>
       <property name="url" value="${jdbc.url}"/>
       <property name="username" value="${jdbc.username}"/>
       <property name="password" value="${jdbc.password}"/>
   </bean>
-  
+
   <bean id="accountService" class="service.impl.AccountServiceImpl">
       <property name="accountDao" ref="accountDao"/>
   </bean>
-  
+
   <bean class="org.mybatis.spring.SqlSessionFactoryBean">
       <property name="dataSource" ref="dataSource"/>
       <property name="typeAliasesPackage" value="domain"/>
@@ -6933,11 +6252,7 @@ TransactionStatus 此接口定义了事务在执行过程中某个时间点上�
   accountService.transfer("Jock1", "Jock2", 100d);
   ```
 
-  
-
 ***
-
-
 
 #### 编程式
 
@@ -6973,11 +6288,7 @@ TransactionStatus 此接口定义了事务在执行过程中某个时间点上�
   </bean>
   ```
 
-  
-
 ****
-
-
 
 #### AOP改造
 
@@ -6989,7 +6300,7 @@ TransactionStatus 此接口定义了事务在执行过程中某个时间点上�
       public void setDataSource(DataSource dataSource) {
           this.dataSource = dataSource;
       }
-  
+
       public Object tx(ProceedingJoinPoint pjp) throws Throwable {
           //开启事务
           PlatformTransactionManager ptm = new DataSourceTransactionManager(dataSource);
@@ -6999,10 +6310,10 @@ TransactionStatus 此接口定义了事务在执行过程中某个时间点上�
           TransactionStatus ts =  ptm.getTransaction(td);
           //pjp.getArgs()标准写法，也可以不加，同样可以传递参数
           Object ret = pjp.proceed(pjp.getArgs());
-          
+
           //提交事务
           ptm.commit(ts);
-  
+
           return ret;
       }
   }
@@ -7015,12 +6326,12 @@ TransactionStatus 此接口定义了事务在执行过程中某个时间点上�
   <bean id="accountService" class="service.impl.AccountServiceImpl">
       <property name="accountDao" ref="accountDao"/>
   </bean>
-  
+
   <!--配置AOP通知类，并注入dataSource-->
   <bean id="txAdvice" class="aop.TxAdvice">
       <property name="dataSource" ref="dataSource"/>
   </bean>
-  
+
   <!--使用环绕通知将通知类织入到原始业务对象执行过程中-->
   <aop:config>
       <aop:pointcut id="pt" expression="execution(* *..transfer(..))"/>
@@ -7047,13 +6358,7 @@ TransactionStatus 此接口定义了事务在执行过程中某个时间点上�
   }
   ```
 
-  
-
-  
-
 ***
-
-
 
 ### 声明式
 
@@ -7104,13 +6409,7 @@ pom.xml 文件引入依赖：
 </dependency>
 ```
 
-
-
-
-
 ***
-
-
 
 ##### tx配置
 
@@ -7134,8 +6433,6 @@ pom.xml 文件引入依赖：
 - id：用于配置 aop 时指定通知器的 id
 - transaction-manager：指定事务管理器 bean
 
-
-
 ###### attributes
 
 类型：tx:attributes，tx:advice 的子标签
@@ -7150,8 +6447,6 @@ pom.xml 文件引入依赖：
     </tx:attributes>
 </tx:advice>
 ```
-
-
 
 ###### method
 
@@ -7183,11 +6478,7 @@ pom.xml 文件引入依赖：
 * rollback-for：设置事务中必回滚的异常，多个异常使用 `,` 分隔
 * propagation：设置事务的传播行为
 
-
-
 ***
-
-
 
 #### 注解
 
@@ -7207,11 +6498,7 @@ pom.xml 文件引入依赖：
 <tx:annotation-driven transaction-manager="txManager"/>
 ```
 
-
-
 ***
-
-
 
 ###### 纯注解
 
@@ -7242,13 +6529,7 @@ public class TransactionManagerConfig {
 }
 ```
 
-
-
-
-
 ***
-
-
 
 ##### 配置注解
 
@@ -7292,12 +6573,12 @@ public void addAccount{}
 * 情况 1：确认创建的 MySQL 数据库表引擎是 InnoDB，MyISAM 不支持事务
 
 * 情况 2：注解到 protected，private 方法上事务不生效，但不会报错
-  
+
   原因：理论上而言，不用 public 修饰，也可以用 aop 实现事务的功能，但是方法私有化让其他业务无法调用
-  
+
   AopUtils.canApply：`methodMatcher.matches(method, targetClass) --true--> return true`
   `TransactionAttributeSourcePointcut.matches()` ，AbstractFallbackTransactionAttributeSource 中 getTransactionAttribute 方法调用了其本身的 computeTransactionAttribute 方法，当加了事务注解的方法不是 public 时，该方法直接返回 null，所以造成增强不匹配
-  
+
   ```java
   private TransactionAttribute computeTransactionAttribute(Method method, Class<?> targetClass) {
       // Don't allow no-public methods as required.
@@ -7306,7 +6587,7 @@ public void addAccount{}
       }
   }
   ```
-  
+
 * 情况 3：注解所在的类没有被加载成 Bean
 
 * 情况 4：在业务层捕捉异常后未向上抛出，事务不生效
@@ -7332,11 +6613,7 @@ public void addAccount{}
 
 * 情况 7：注解在接口上，代理对象是 CGLIB
 
-
-
 ***
-
-
 
 ##### 使用注解
 
@@ -7346,7 +6623,7 @@ public void addAccount{}
   public interface AccountDao {
       @Update("update account set money = money + #{money} where name = #{name}")
       void inMoney(@Param("name") String name, @Param("money") Double money);
-  
+
       @Update("update account set money = money - #{money} where name = #{name}")
       void outMoney(@Param("name") String name, @Param("money") Double money);
   }
@@ -7368,7 +6645,7 @@ public void addAccount{}
       public void transfer(String outName, String inName, Double money);
   }
   ```
-  
+
   ```java
   public class AccountServiceImpl implements AccountService {
       @Autowired
@@ -7380,7 +6657,7 @@ public void addAccount{}
       }
   }
   ```
-  
+
 * 添加文件 Spring.config、Mybatis.config、JDBCConfig (参考ioc_Mybatis)、TransactionManagerConfig
 
   ```java
@@ -7393,11 +6670,7 @@ public void addAccount{}
   }
   ```
 
-
-
 ****
-
-
 
 ### 模板对象
 
@@ -7420,15 +6693,7 @@ Spring 模板对象：TransactionTemplate、JdbcTemplate、RedisTemplate、Rabbi
 
 ![](./images/Spring-RedisTemplate.png)
 
-
-
-
-
 ***
-
-
-
-
 
 ## 原理
 
@@ -7531,15 +6796,9 @@ public int loadBeanDefinitions(Resource resource) {
 
   * `getReaderContext().fireComponentRegistered()`：发送注册完成事件
 
-  
-
 **说明：源码部分的笔记不一定适合所有人阅读，作者采用流水线式去解析重要的代码，解析的结构类似于树状，如果视觉疲劳可以去网上参考一些博客和流程图学习源码。**
 
-
-
 ****
-
-
 
 ### IOC
 
@@ -7576,9 +6835,9 @@ AbstractApplicationContext.refresh()：
   * `earlyApplicationEvents= new LinkedHashSet<ApplicationEvent>()`：保存容器中早期的事件
 
 * obtainFreshBeanFactory()：获取一个**全新的 BeanFactory 接口实例**，如果容器中存在工厂实例直接销毁
-  
+
   `refreshBeanFactory()`：创建 BeanFactory，设置序列化 ID、读取 BeanDefinition 并加载到工厂
-  
+
   * `if (hasBeanFactory())`：applicationContext 内部拥有一个 beanFactory 实例，需要将该实例完全释放销毁
   * `destroyBeans()`：销毁原 beanFactory 实例，将 beanFactory 内部维护的单实例 bean 全部清掉，如果哪个 bean 实现了 Disposablejie接口，还会进行 bean distroy 方法的调用处理
     * `this.singletonsCurrentlyInDestruction = true`：设置当前 beanFactory 状态为销毁状态
@@ -7597,9 +6856,9 @@ AbstractApplicationContext.refresh()：
   * `customizeBeanFactory(beanFactory)`：设置是否允许覆盖和循环引用
   * `loadBeanDefinitions(beanFactory)`：**加载 BeanDefinition 信息，注册 BD注册到 BeanFactory 中**
   * `this.beanFactory = beanFactory`：把 beanFactory 填充至容器中
-  
+
   `getBeanFactory()`：返回创建的 DefaultListableBeanFactory 对象，该对象继承 BeanDefinitionRegistry
-  
+
 * prepareBeanFactory(beanFactory)：**BeanFactory 的预准备**工作，向容器中添加一些组件
 
   * `setBeanClassLoader(getClassLoader())`：给当前 bf 设置一个**类加载器**，加载 bd 的 class 信息
@@ -7635,15 +6894,15 @@ AbstractApplicationContext.refresh()：
 
     * 获取实现了 PriorityOrdered（主排序接口）接口的 bdrpp，进行 sort 排序，然后全部执行并放入已经处理过的集合
     * 再执行实现了 Ordered（次排序接口）接口的 bdrpp
-    
+
     * 最后执行没有实现任何优先级或者是顺序接口 bdrpp，`boolean reiterate = true` 控制 while 是否需要再次循环，循环内是查找并执行 bdrpp 后处理器的 registry 相关的接口方法，接口方法执行以后会向 bf 内注册 bd，注册的 bd 也有可能是 bdrpp 类型，所以需要该变量控制循环
     * `processedBeans.add(ppName)`：已经执行过的后置处理器存储到该集合中，防止重复执行
     * ` invokeBeanFactoryPostProcessors()`：bdrpp 继承了 BeanFactoryPostProcessor，有 postProcessBeanFactory 方法
-    
+
   * **执行普通 BeanFactoryPostProcessor 的相关 postProcessBeanFactory 方法，按照主次无次序执行**
-  
+
     * `if (processedBeans.contains(ppName))`：会过滤掉已经执行过的后置处理器
-  
+
   * `beanFactory.clearMetadataCache()`：清除缓存中合并的 Bean 定义，因为后置处理器可能更改了元数据
 
 **以上是 BeanFactory 的创建及预准备工作，接下来进入 Bean 的流程**
@@ -7765,11 +7024,7 @@ AbstractApplicationContext.refresh()：
 
       * `bean.stop()`：调用停止的方法
 
-
-
 ***
-
-
 
 #### 获取Bean
 
@@ -7922,12 +7177,7 @@ AbstractBeanFactory.doGetBean()：获取 Bean，context.getBean() 追踪到此
 
 * `return (T) bean`：返回创建完成的 bean
 
-
-
-
 ***
-
-
 
 #### 生命周期
 
@@ -7968,17 +7218,17 @@ AbstractAutowireCapableBeanFactory.**doCreateBean**(beanName, RootBeanDefinition
     private final Class<?> targetClass;							//当前 bean 
     private final Collection<InjectedElement> injectedElements;	//要注入的信息集合
     ```
-    
+
     * `metadata = buildAutowiringMetadata(clazz)`：查询当前 clazz 感兴趣的注解信息
-    
+
       * `ReflectionUtils.doWithLocalFields()`：提取**字段**的注解的信息
-    
+
         `findAutowiredAnnotation(field)`：代表感兴趣的注解就是那三种注解，获取这三种注解的元数据
-    
+
       * `ReflectionUtils.doWithLocalMethods()`：提取**方法**的注解的信息
-    
+
       * `do{} while (targetClass != null && targetClass != Object.class)`：循环从父类中解析，直到 Object 类
-    
+
     * `this.injectionMetadataCache.put(cacheKey, metadata)`：存入缓存
 
   `mbd.postProcessed = true`：设置为 true，下次访问该逻辑不会再进入
@@ -7992,9 +7242,6 @@ AbstractAutowireCapableBeanFactory.**doCreateBean**(beanName, RootBeanDefinition
       // lamda 表达式，用来获取提前引用，循环依赖部分详解该逻辑
   }
   ```
-
-
-
 
 * ` populateBean(beanName, mbd, instanceWrapper)`：**属性填充，依赖注入，整体逻辑是先处理标签再处理注解，填充至 pvs 中，最后通过 apply 方法最后完成属性依赖注入到 BeanWrapper **
 
@@ -8075,8 +7322,6 @@ AbstractAutowireCapableBeanFactory.**doCreateBean**(beanName, RootBeanDefinition
     * `if (pvs.isEmpty())`：注解 @Autowired 和 @Value 标注的信息在后置处理的逻辑注入完成，此处为空直接返回
     * 下面的逻辑进行 XML 配置的属性的注入，首先获取转换器进行数据转换，然后**获取 WriteMethod (set) 方法进行反射调用**，完成属性的注入
 
-
-
 * `initializeBean(String,Object,RootBeanDefinition)`：**初始化，分为配置文件和实现接口两种方式**
 
   * `invokeAwareMethods(beanName, bean)`：根据 bean 是否实现 Aware 接口执行初始化的方法
@@ -8103,7 +7348,7 @@ AbstractAutowireCapableBeanFactory.**doCreateBean**(beanName, RootBeanDefinition
       `((InitializingBean) bean).afterPropertiesSet()`：调用方法
 
       `invokeCustomInitMethod`：执行自定义的方法
-      
+
       * `initMethodName = mbd.getInitMethodName()`：获取方法名
       * `Method initMethod = ()`：根据方法名获取到 init-method 方法
       * ` methodToInvoke = ClassUtils.getInterfaceMethodIfPossible(initMethod)`：将方法转成从接口层面获取
@@ -8119,7 +7364,7 @@ AbstractAutowireCapableBeanFactory.**doCreateBean**(beanName, RootBeanDefinition
       ```java
       // 该集合用来避免重复将某个 bean 生成代理对象，
       private final Map<Object, Object> earlyProxyReferences = new ConcurrentHashMap<>(16);
-      
+
       public Object postProcessAfterInitialization(@Nullable Object bean,String bN){
           if (bean != null) {
               // cacheKey 是 beanName 或者加上 &
@@ -8133,9 +7378,6 @@ AbstractAutowireCapableBeanFactory.**doCreateBean**(beanName, RootBeanDefinition
           return bean;
       }
       ```
-
-
-
 
 * `if (earlySingletonExposure)`：是否允许提前引用
 
@@ -8155,7 +7397,7 @@ AbstractAutowireCapableBeanFactory.**doCreateBean**(beanName, RootBeanDefinition
 
       * `if (!this.alreadyCreated.contains(beanName))`：成立当前 bean 尚未创建完成，当前 bean 是依赖exposedObject 的 bean，返回 true
     * `return false`：创建完成返回 false
-  
+
       `actualDependentBeans.add(dependentBean)`：创建完成的 dependentBean 加入该集合
 
     * `if (!actualDependentBeans.isEmpty())`：条件成立说明有依赖于当前 bean 的 bean 实例创建完成，但是当前的 bean 还没创建完成返回，依赖当前 bean 的外部 bean 持有的是不完整的 bean，所以需要报错
@@ -8175,11 +7417,7 @@ AbstractAutowireCapableBeanFactory.**doCreateBean**(beanName, RootBeanDefinition
   * `registerDisposableBean()`：条件成立进入该方法，给当前单实例注册回调适配器，适配器内根据当前 bean 实例是继承接口（DisposableBean）还是自定义标签来判定具体调用哪个方法实现
 * `this.disposableBeans.put(beanName, bean)`：向销毁集合添加实例
 
-
-
 ****
-
-
 
 ##### 创建实例
 
@@ -8358,11 +7596,7 @@ AbstractAutowireCapableBeanFactory.createBeanInstance(beanName, RootBeanDefiniti
 
 * `return instantiateBean(beanName, mbd)`：默认走到这里
 
-
-
 ****
-
-
 
 #### 循环依赖
 
@@ -8422,13 +7656,7 @@ private final Map<String, ObjectFactory<?>> singletonFactories = new HashMap<>(1
     createBeanInstance -> addSingletonFactory -> populateBean
     ```
 
-    
-
-
-
 ***
-
-
 
 ##### 源码解析
 
@@ -8488,7 +7716,7 @@ private final Map<String, ObjectFactory<?>> singletonFactories = new HashMap<>(1
       return singletonObject;
   }
   ```
-  
+
 * 从三级缓存获取 A 的 Bean：`singletonFactory.getObject()`，调用了 lambda 表达式的 getEarlyBeanReference 方法：
 
   ```java
@@ -8503,11 +7731,7 @@ private final Map<String, ObjectFactory<?>> singletonFactories = new HashMap<>(1
 
 * B 填充了 A 的提前引用后会继续初始化直到完成，**返回原始 A 的逻辑继续执行**
 
-
-
 ***
-
-
 
 ### AOP
 
@@ -8521,7 +7745,7 @@ public @interface EnableAspectJAutoProxy {
     // 是否强制使用 CGLIB 创建代理对象 
     // 配置文件方式：<aop:aspectj-autoproxy proxy-target-class="true"/>
 	boolean proxyTargetClass() default false;
-	
+
     // 将当前代理对象暴露到上下文内，方便代理对象内部的真实对象拿到代理对象
     // 配置文件方式：<aop:aspectj-autoproxy expose-proxy="true"/>
 	boolean exposeProxy() default false;
@@ -8532,11 +7756,7 @@ AspectJAutoProxyRegistrar 在用来向容器中注册 **AnnotationAwareAspectJAu
 
 工作流程：创建 IOC 容器，调用 refresh() 刷新容器，`registerBeanPostProcessors(beanFactory)` 阶段，通过 getBean() 创建 AnnotationAwareAspectJAutoProxyCreator 对象，在生命周期的初始化方法中执行回调 initBeanFactory() 方法初始化注册三个工具类：BeanFactoryAdvisorRetrievalHelperAdapter、ReflectiveAspectJAdvisorFactory、BeanFactoryAspectJAdvisorsBuilderAdapter
 
-
-
 ***
-
-
 
 #### 后置处理
 
@@ -8600,11 +7820,7 @@ protected Object wrapIfNecessary(Object bean, String beanName, Object cacheKey) 
 }
 ```
 
-
-
 ***
-
-
 
 #### 获取通知
 
@@ -8689,17 +7905,13 @@ AbstractAdvisorAutoProxyCreator.findEligibleAdvisors()：
 * `extendAdvisors(eligibleAdvisors)`：在 eligibleAdvisors 列表的索引 0 的位置添加 DefaultPointcutAdvisor，**封装了 ExposeInvocationInterceptor 拦截器**
 
 * ` eligibleAdvisors = sortAdvisors(eligibleAdvisors)`：**对拦截器进行排序**，数值越小优先级越高，高的排在前面
-  
+
   * 实现 Ordered 或 PriorityOrdered 接口，PriorityOrdered 的级别要优先于 Ordered，使用 OrderComparator 比较器
   * 使用 @Order（Spring 规范）或 @Priority（JDK 规范）注解，使用 AnnotationAwareOrderComparator 比较器
   * ExposeInvocationInterceptor 实现了 PriorityOrdered ，所以总是排在第一位，MethodBeforeAdviceInterceptor 没实现任何接口，所以优先级最低，排在最后
 * `return eligibleAdvisors`：返回拦截器链
 
-
-
 ****
-
-
 
 #### 创建代理
 
@@ -8736,7 +7948,7 @@ AbstractAutoProxyCreator.createProxy()：根据增强方法创建代理对象
         addAdvice(interceptor);
     }
     ```
-    
+
     * `addAdvisor(pos, new DefaultPointcutAdvisor(advice))`：Spring 中 Advice 对应的接口就是 Advisor，Spring 使用 Advisor 包装 Advice 实例
 
 * `proxyFactory.copyFrom(this)`：填充一些信息到 proxyFactory
@@ -8794,9 +8006,9 @@ AbstractAutoProxyCreator.createProxy()：根据增强方法创建代理对象
       }
   }
   ```
-  
+
   JdkDynamicAopProxy.getProxy(java.lang.ClassLoader)：获取 JDK 的代理对象
-  
+
   ```java
     public JdkDynamicAopProxy(AdvisedSupport config) throws AopConfigException {
         // 配置类封装到 JdkDynamicAopProxy.advised 属性中
@@ -8805,22 +8017,22 @@ AbstractAutoProxyCreator.createProxy()：根据增强方法创建代理对象
     public Object getProxy(@Nullable ClassLoader classLoader) {
         // 获取需要代理的接口数组
         Class<?>[] proxiedInterfaces = AopProxyUtils.completeProxiedInterfaces(this.advised, true);
-        
+
         // 查找当前所有的需要代理的接口，看是否有 equals 方法和 hashcode 方法，如果有就做一个标记
         findDefinedEqualsAndHashCodeMethods(proxiedInterfaces);
-        
+
         // 该方法最终返回一个代理类对象
         return Proxy.newProxyInstance(classLoader, proxiedInterfaces, this);
         // classLoader：类加载器  proxiedInterfaces：生成的代理类，需要实现的接口集合
         // this JdkDynamicAopProxy 实现了 InvocationHandler
     }
   ```
-  
+
   AopProxyUtils.completeProxiedInterfaces(this.advised, true)：获取代理的接口数组，并添加 SpringProxy 接口
-  
+
   * `specifiedInterfaces = advised.getProxiedInterfaces()`：从 ProxyFactory 中拿到所有的 target 提取出来的接口
     * `if (specifiedInterfaces.length == 0)`：如果没有实现接口，检查当前 target 是不是接口或者已经是代理类，封装到 ProxyFactory 的 interfaces 集合中
-  
+
   * ` addSpringProxy = !advised.isInterfaceProxied(SpringProxy.class)`：判断目标对象所有接口中是否有 SpringProxy 接口，没有的话需要添加，这个接口**标识这个代理类型是 Spring 管理的**
     * `addAdvised = !advised.isOpaque() && !advised.isInterfaceProxied(Advised.class)`：判断目标对象的所有接口，是否已经有 Advised 接口
     * ` addDecoratingProxy = (decoratingProxy && !advised.isInterfaceProxied(DecoratingProxy.class))`：判断目标对象的所有接口，是否已经有 DecoratingProxy 接口
@@ -8829,22 +8041,18 @@ AbstractAutoProxyCreator.createProxy()：根据增强方法创建代理对象
     * `int index = specifiedInterfaces.length`：获取原目标对象提取出来的接口数量，当作 index
     * `if(addSpringProxy)`：根据上面三个布尔值把接口添加到新数组中
     * `return proxiedInterfaces`：返回追加后的接口集合
-  
+
   JdkDynamicAopProxy.findDefinedEqualsAndHashCodeMethods()：查找在任何定义在接口中的 equals 和 hashCode 方法
-  
+
   * `for (Class<?> proxiedInterface : proxiedInterfaces)`：遍历所有的接口
     * ` Method[] methods = proxiedInterface.getDeclaredMethods()`：获取接口中的所有方法
     * `for (Method method : methods)`：遍历所有的方法
       * `if (AopUtils.isEqualsMethod(method))`：当前方法是 equals 方法，把 equalsDefined 置为 true
       * `if (AopUtils.isHashCodeMethod(method))`：当前方法是 hashCode 方法，把 hashCodeDefined 置为 true
-  
+
     * `if (this.equalsDefined && this.hashCodeDefined)`：如果有一个接口中有这两种方法，直接返回
 
-
-
 ***
-
-
 
 #### 方法增强
 
@@ -8904,7 +8112,7 @@ public Object invoke(Object proxy, Method method, Object[] args) throws Throwabl
           	// 如果目标方法返回目标对象，这里做个普通替换返回代理对象
             retVal = proxy;
         }
-        
+
         // 返回执行的结果
         return retVal;
     }
@@ -9013,9 +8221,9 @@ retVal = invocation.proceed()：**拦截器链驱动方法**
        return mi.proceed();
    }
    ```
-   
+
    AfterReturningAdviceInterceptor 源码：没有任何异常处理机制，直接抛给上层
-   
+
    ```java
    public Object invoke(MethodInvocation mi) throws Throwable {
        // 先驱动责任链，再执行通知方法
@@ -9024,9 +8232,9 @@ retVal = invocation.proceed()：**拦截器链驱动方法**
        return retVal;
    }
    ```
-   
+
    AspectJAfterThrowingAdvice 执行异常处理：
-   
+
    ```java
    public Object invoke(MethodInvocation mi) throws Throwable {
        try {
@@ -9045,16 +8253,9 @@ retVal = invocation.proceed()：**拦截器链驱动方法**
 
 ![](./images/Spring-AOP动态代理执行方法.png)
 
-
-
 参考视频：https://www.bilibili.com/video/BV1gW411W7wy
 
-
-
-
 ***
-
-
 
 ### 事务
 
@@ -9117,13 +8318,7 @@ public BeanDefinition parse(Element element, ParserContext parserContext) {
 }
 ```
 
-
-
-
-
 ****
-
-
 
 ##### 注解解析
 
@@ -9193,15 +8388,7 @@ protected TransactionAttribute parseTransactionAnnotation(AnnotationAttributes a
 }
 ```
 
-
-
-
-
 ****
-
-
-
-
 
 #### 驱动方法
 
@@ -9227,7 +8414,7 @@ protected Object invokeWithinTransaction(Method method, @Nullable Class<?> targe
     final PlatformTransactionManager tm = determineTransactionManager(txAttr);
     // 权限定类名.方法名，该值用来当做事务名称使用
     final String joinpointIdentification = methodIdentification(method, targetClass, txAttr);
-    
+
 	// 条件成立说明是【声明式事务】
     if (txAttr == null || !(tm instanceof CallbackPreferringPlatformTransactionManager)) {
     	// 用来【开启事务】
@@ -9258,11 +8445,7 @@ protected Object invokeWithinTransaction(Method method, @Nullable Class<?> targe
 }
 ```
 
-
-
 ***
-
-
 
 #### 开启事务
 
@@ -9313,11 +8496,7 @@ TransactionAspectSupport#prepareTransactionInfo：为事务的属性和状态准
   * `this.oldTransactionInfo = transactionInfoHolder.get()`：获取其他事务的信息存入 oldTransactionInfo 
   * `transactionInfoHolder.set(this)`：将当前的事务信息设置到 ThreadLocalMap 中
 
-
-
 ***
-
-
 
 ##### 事务创建
 
@@ -9336,7 +8515,7 @@ public final TransactionStatus getTransaction(@Nullable TransactionDefinition de
         // a方法开启事务，a方法内调用b方法，b方法仍然加了 @Transactional 注解，需要检查传播行为
         return handleExistingTransaction(definition, transaction, debugEnabled);
     }
-    
+
 	// 逻辑到这说明当前线程没有连接资源，一个连接对应一个事务，没有连接就相当于没有开启事务
     // 检查事务的延迟属性
     if (definition.getTimeout() < TransactionDefinition.TIMEOUT_DEFAULT) {
@@ -9445,11 +8624,7 @@ DataSourceTransactionManager#doBegin：事务开启的逻辑
 
 * `TransactionSynchronizationManager.bindResource(obtainDataSource(), txObject.getConnectionHolder())`：将 ConnectionHolder 对象绑定到 ThreadLocal 内，数据源为 key，为了方便获取手动开启事务的连接对象去执行 SQL
 
-
-
 ***
-
-
 
 ##### 事务重入
 
@@ -9483,7 +8658,7 @@ private TransactionStatus handleExistingTransaction( TransactionDefinition defin
         if (!isNestedTransactionAllowed()) {
             throw new NestedTransactionNotSupportedException();
         }
-        
+
         if (useSavepointForNestedTransaction()) {
             //  为当前方法创建一个 TransactionStatus 对象，
             DefaultTransactionStatus status =
@@ -9504,11 +8679,7 @@ private TransactionStatus handleExistingTransaction( TransactionDefinition defin
 }
 ```
 
-
-
 ***
-
-
 
 ##### 挂起恢复
 
@@ -9567,13 +8738,7 @@ protected void doResume(@Nullable Object transaction, Object suspendedResources)
 }
 ```
 
-
-
-
-
 ***
-
-
 
 #### 提交回滚
 
@@ -9644,11 +8809,7 @@ AbstractPlatformTransactionManager#processRollback：事务回滚
 
 * `cleanupAfterCompletion(status)`：清理和恢复现场
 
-
-
 ***
-
-
 
 ##### 提交方式
 
@@ -9704,11 +8865,7 @@ AbstractPlatformTransactionManager#processCommit：事务提交
 
 * ` cleanupAfterCompletion(status)`：清理和恢复现场
 
-
-
 ***
-
-
 
 ##### 清理现场
 
@@ -9765,13 +8922,7 @@ DataSourceTransactionManager#doCleanupAfterCompletion：清理工作
 
 * `txObject.getConnectionHolder().clear()`：清理 ConnectionHolder 资源
 
-
-
-
-
 ***
-
-
 
 ### 注解
 
@@ -9795,7 +8946,7 @@ DataSourceTransactionManager#doCleanupAfterCompletion：清理工作
       return beanDefinitions;
   }
   ```
-  
+
 * ClassPathScanningCandidateComponentProvider.findCandidateComponents()
 
   ```java
@@ -9839,15 +8990,9 @@ DataSourceTransactionManager#doCleanupAfterCompletion：清理工作
 
       `candidates.add(sbd)`：添加到返回结果的 list
 
-
-
 参考文章：https://my.oschina.net/floor/blog/4325651
 
-
-
 ***
-
-
 
 #### Autowired
 
@@ -9862,17 +9007,7 @@ AutowiredAnnotationBeanPostProcessor 间接实现 InstantiationAwareBeanPostProc
 * Spring 在每个 Bean 实例化之后，调用 AutowiredAnnotationBeanPostProcessor 的 `postProcessMergedBeanDefinition()` 方法，查找该 Bean 是否有 @Autowired 注解，进行相关元数据的获取
 * Spring 在每个 Bean 调用 `populateBean()` 进行属性注入的时候，即调用 `postProcessProperties()` 方法，查找该 Bean 属性是否有 @Autowired 注解，进行相关数据的填充
 
-
-
-
-
-
-
 ****
-
-
-
-
 
 # MVC
 
@@ -9911,17 +9046,9 @@ MVC（Model View Controller），一种用于设计创建Web应用程序表现�
 
   ![](./images/SpringMVC-MVC功能图示.png)
 
-
-
 参考视频：https://space.bilibili.com/37974444/
 
-
-
 ***
-
-
-
-
 
 ## 基本配置
 
@@ -9945,18 +9072,18 @@ MVC（Model View Controller），一种用于设计创建Web应用程序表现�
 
   ```xml
   <modelVersion>4.0.0</modelVersion>
-  
+
   <groupId>demo</groupId>
   <artifactId>spring_base_config</artifactId>
   <version>1.0-SNAPSHOT</version>
   <packaging>war</packaging>
-  
+
   <properties>
       <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
       <maven.compiler.source>1.8</maven.compiler.source>
       <maven.compiler.target>1.8</maven.compiler.target>
   </properties>
-  
+
   <dependencies>
       <!-- servlet3.0规范的坐标 -->
       <dependency>
@@ -9985,7 +9112,7 @@ MVC（Model View Controller），一种用于设计创建Web应用程序表现�
           <version>5.1.9.RELEASE</version>
       </dependency>
   </dependencies>
-  
+
   <!--构建-->
   <build>
       <!--设置插件-->
@@ -10003,7 +9130,7 @@ MVC（Model View Controller），一种用于设计创建Web应用程序表现�
       </plugins>
   </build>
   ```
-  
+
 * 设定具体 Controller，控制层 java / controller / UserController
 
   ```java
@@ -10064,12 +9191,7 @@ MVC（Model View Controller），一种用于设计创建Web应用程序表现�
   </beans>
   ```
 
-
-
-
 ***
-
-
 
 ### 加载控制
 
@@ -10092,7 +9214,7 @@ Controller 加载控制：SpringMVC 的处理器对应的 bean 必须按照规�
   <mvc:resources mapping="/img/**" location="/img/"/> <!--webapp/img/资源-->
   <mvc:resources mapping="/js/**" location="/js/"/>
   <mvc:resources mapping="/css/**" location="/css/"/>
-  
+
   <!--SpringMVC 提供的通用资源放行方式，建议选择-->
   <mvc:default-servlet-handler/>
   ```
@@ -10115,11 +9237,7 @@ Controller 加载控制：SpringMVC 的处理器对应的 bean 必须按照规�
   </filter-mapping>
   ```
 
-
-
 ***
-
-
 
 ### 注解驱动
 
@@ -10157,7 +9275,7 @@ EnableWebMvc 注解作用：
       }
   }
   ```
-  
+
 * 基于 servlet3.0 规范，自定义 Servlet 容器初始化配置类，加载 SpringMVC 核心配置类  
 
   ```java
@@ -10171,18 +9289,18 @@ EnableWebMvc 注解作用：
           ctx.register(SpringMVCConfiguration.class);
           return ctx;
       }
-  
+
       //注解配置映射地址方式，服务于SpringMVC的核心控制器DispatcherServlet
       @Override
       protected String[] getServletMappings() {
           return new String[]{"/"};
       }
-  
+
       @Override
       protected WebApplicationContext createRootApplicationContext() {
           return null;
       }
-  
+
       //乱码处理作为过滤器，在servlet容器启动时进行配置
       @Override
       public void onStartup(ServletContext servletContext) throws ServletException {
@@ -10198,13 +9316,7 @@ EnableWebMvc 注解作用：
   }
   ```
 
-
-
-
-
 ***
-
-
 
 ### 请求映射
 
@@ -10231,13 +9343,13 @@ EnableWebMvc 注解作用：
   ```
 
 * 类注解
-  
+
   作用：为当前处理器中所有方法设定公共的访问路径前缀
-  
+
   带有类映射地址访问格式，将类映射地址作为前缀添加在实际映射地址前面：**/user/requestURL1**
-  
+
   最终返回的页面如果未设定绝对访问路径，将从类映射地址所在目录中查找 **webapp/user/page.jsp**
-  
+
   ```java
   @Controller
   @RequestMapping("/user")
@@ -10248,7 +9360,7 @@ EnableWebMvc 注解作用：
       }
   } 
   ```
-  
+
 * 常用属性
 
   ```java
@@ -10265,11 +9377,7 @@ EnableWebMvc 注解作用：
   }
   ```
 
-
-
 ***
-
-
 
 ## 基本操作
 
@@ -10322,11 +9430,7 @@ SpringMVC 将传递的参数封装到处理器方法的形参中，达到快速�
   }
   ```
 
-
-
 ***
-
-
 
 #### POJO类型
 
@@ -10352,11 +9456,7 @@ SpringMVC 将传递的参数封装到处理器方法的形参中，达到快速�
   }
   ```
 
-
-
 ****
-
-
 
 ##### 参数冲突
 
@@ -10372,11 +9472,7 @@ SpringMVC 将传递的参数封装到处理器方法的形参中，达到快速�
   }
   ```
 
-
-
 ***
-
-
 
 ##### 复杂类型
 
@@ -10408,12 +9504,7 @@ SpringMVC 将传递的参数封装到处理器方法的形参中，达到快速�
   }
   ```
 
-
-
-
 ***
-
-
 
 ##### 容器类型
 
@@ -10479,12 +9570,7 @@ POJO 中出现集合类型的处理方式
   }
   ```
 
-
-
-
 ***
-
-
 
 #### 数组集合
 
@@ -10502,11 +9588,7 @@ POJO 中出现集合类型的处理方式
   }
   ```
 
-
-
 ***
-
-
 
 ##### 集合类型
 
@@ -10525,11 +9607,7 @@ POJO 中出现集合类型的处理方式
 * 注意： SpringMVC 默认将 List 作为对象处理，赋值前先创建对象，然后将 nick **作为对象的属性**进行处理。List 是接口无法创建对象，报无法找到构造方法异常；修复类型为可创建对象的 ArrayList 类型后，对象可以创建但没有 nick 属性，因此数据为空
   解决方法：需要告知 SpringMVC 的处理器 nick 是一组数据，而不是一个单一属性。通过 @RequestParam 注解，将数量大于 1 个 names 参数打包成参数数组后， SpringMVC 才能识别该数据格式，并判定形参类型是否为数组或集合，并按数组或集合对象的形式操作数据
 
-
-
 ***
-
-
 
 #### 转换器
 
@@ -10551,15 +9629,11 @@ public String requestParam1(String name ,int age){
 SpringMVC 对接收的数据进行自动类型转换，该工作通过 Converter 接口实现：
 
 * 标量转换器
-  
+
 * 集合、数组相关转换器
 * 默认转换器
 
-
-
 ***
-
-
 
 ##### 日期
 
@@ -10611,11 +9685,7 @@ SpringMVC 对接收的数据进行自动类型转换，该工作通过 Converter
   <mvc:annotation-driven />  
   ```
 
-
-
 ***
-
-
 
 ##### 自定义
 
@@ -10687,7 +9757,7 @@ SpringMVC 对接收的数据进行自动类型转换，该工作通过 Converter
           </set>
       </property>
   </bean>
-  
+
   <!--开启注解驱动，加载自定义格式化转换器对应的类型转换服务-->
   <mvc:annotation-driven conversion-service="conversionService"/>
   ```
@@ -10702,13 +9772,7 @@ SpringMVC 对接收的数据进行自动类型转换，该工作通过 Converter
   }
   ```
 
-  
-
-
-
 ***
-
-
 
 ### 响应处理
 
@@ -10739,7 +9803,6 @@ SpringMVC 对接收的数据进行自动类型转换，该工作通过 Converter
   }
   ```
 
-
 页面访问快捷设定（InternalResourceViewResolver）：
 
 * 展示页面的保存位置通常固定且结构相似，可以设定通用的访问路径简化页面配置，配置 spring-mvc.xml：
@@ -10764,7 +9827,7 @@ SpringMVC 对接收的数据进行自动类型转换，该工作通过 Converter
       System.out.println("user mvc controller is running...");
       return "forward:page";
   }
-  
+
   @RequestMapping("/showPage5")
   public String showPage5() {
       System.out.println("user mvc controller is running...");
@@ -10782,11 +9845,7 @@ SpringMVC 对接收的数据进行自动类型转换，该工作通过 Converter
   }
   ```
 
-
-
 ***
-
-
 
 #### 数据跳转
 
@@ -10843,7 +9902,7 @@ ModelAndView 是 SpringMVC 提供的一个对象，该对象可以用作控制�
       Book book  = new Book();
       book.setName("SpringMVC入门案例");
       book.setPrice(66.66d);
-  
+
       //添加数据的方式，key对value
       modelAndView.addObject("book",book);
       modelAndView.addObject("name","Jockme");
@@ -10863,7 +9922,7 @@ ModelAndView 是 SpringMVC 提供的一个对象，该对象可以用作控制�
       modelAndView.setViewName("forward:/WEB-INF/page/page.jsp");
       return modelAndView;
   }
-  
+
   //ModelAndView对象支持重定向的手工设定，该设定不会启用前缀后缀的页面拼接格式
   @RequestMapping("/showPageAndData5")
   public ModelAndView showPageAndData6(ModelAndView modelAndView) {
@@ -10872,11 +9931,7 @@ ModelAndView 是 SpringMVC 提供的一个对象，该对象可以用作控制�
   }
   ```
 
-
-
 ***
-
-
 
 #### JSON
 
@@ -10919,13 +9974,13 @@ ModelAndView 是 SpringMVC 提供的一个对象，该对象可以用作控制�
       <artifactId>jackson-core</artifactId>
       <version>2.9.0</version>
   </dependency>
-  
+
   <dependency>
       <groupId>com.fasterxml.jackson.core</groupId>
       <artifactId>jackson-databind</artifactId>
       <version>2.9.0</version>
   </dependency>
-  
+
   <dependency>
       <groupId>com.fasterxml.jackson.core</groupId>
       <artifactId>jackson-annotations</artifactId>
@@ -10940,7 +9995,7 @@ ModelAndView 是 SpringMVC 提供的一个对象，该对象可以用作控制�
       Book book  = new Book();
       book.setName("SpringMVC入门案例");
       book.setPrice(66.66d);
-  
+
       ObjectMapper om = new ObjectMapper();
       return om.writeValueAsString(book);
   }
@@ -10990,11 +10045,11 @@ ModelAndView 是 SpringMVC 提供的一个对象，该对象可以用作控制�
       Book book1  = new Book();
       book1.setName("SpringMVC入门案例");
       book1.setPrice(66.66d);
-  
+
       Book book2  = new Book();
       book2.setName("SpringMVC入门案例");
       book2.setPrice(66.66d);
-  
+
       ArrayList al = new ArrayList();
       al.add(book1);
       al.add(book2);
@@ -11002,11 +10057,7 @@ ModelAndView 是 SpringMVC 提供的一个对象，该对象可以用作控制�
   }
   ```
 
-
-
 ****
-
-
 
 ### Restful
 
@@ -11018,11 +10069,7 @@ Rest（REpresentational State Transfer）：表现层状态转化，定义了**�
 * 表现形式：资源是一种信息实体，它可以有多种外在表现形式，把资源具体呈现出来的形式比如 json、xml、image、txt 等等叫做它的"表现层/表现形式"
 * 状态转移：描述的服务器端资源的状态，比如增删改查（通过 HTTP 动词实现）引起资源状态的改变，互联网通信协议 HTTP 协议，是一个**无状态协议**，所有的资源状态都保存在服务器端
 
-
-
 ***
-
-
 
 #### 访问方式
 
@@ -11048,7 +10095,6 @@ Restful 请求路径简化配置方式：`@RestController = @Controller + @Respo
   ```
 
 * `@PostMapping("/push")` = `@RequestMapping(value = "/push",method = RequestMethod.POST)`
-
 
 过滤器：HiddenHttpMethodFilter 是 SpringMVC 对 Restful 风格的访问支持的过滤器
 
@@ -11082,19 +10128,19 @@ Restful 请求路径简化配置方式：`@RestController = @Controller + @Respo
       public String getUser(){
           return "GET-张三";
       }
-  
+
       @PostMapping("/user")
       //@RequestMapping(value = "/user",method = RequestMethod.POST)
       public String saveUser(){
           return "POST-张三";
       }
-  
+
       @PutMapping("/user")
       //@RequestMapping(value = "/user",method = RequestMethod.PUT)
       public String putUser(){
           return "PUT-张三";
       }
-  
+
       @DeleteMapping("/user")
       //@RequestMapping(value = "/user",method = RequestMethod.DELETE)
       public String deleteUser(){
@@ -11117,11 +10163,7 @@ Restful 请求路径简化配置方式：`@RestController = @Controller + @Respo
   </filter-mapping>
   ```
 
-
-
 ***
-
-
 
 #### 参数注解
 
@@ -11183,13 +10225,7 @@ public class UserController {
 }
 ```
 
-
-
-
-
 ****
-
-
 
 #### 识别原理
 
@@ -11250,11 +10286,7 @@ public class WebConfig{
 }
 ```
 
-
-
 ***
-
-
 
 ### Servlet
 
@@ -11345,7 +10377,7 @@ SpringMVC 提供访问原始 Servlet 接口的功能
           model.addAttribute("gender","男");
           return "page";
       }
-      
+
       @RequestMapping("/sessionApi")
       public String sessionApi(@SessionAttribute("age") int age,
                                @SessionAttribute("gender") String gender){
@@ -11367,7 +10399,7 @@ SpringMVC 提供访问原始 Servlet 接口的功能
          xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
           http://www.springframework.org/schema/mvc http://www.springframework.org/schema/mvc/spring-mvc.xsd
           http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context.xsd">
-  
+
       <context:component-scan base-package="com.seazean"/>
       <bean class="org.springframework.web.servlet.view.InternalResourceViewResolver">
           <property name="prefix" value="/WEB-INF/page/"/>
@@ -11377,14 +10409,7 @@ SpringMVC 提供访问原始 Servlet 接口的功能
   </beans>
   ```
 
-  
-
-
-
-
 ***
-
-
 
 ## 运行原理
 
@@ -11414,13 +10439,7 @@ SpringMVC 提供访问原始 Servlet 接口的功能
 * 有很多参数解析器和视图解析器，支持的数据类型丰富
 * 将映射器、处理器、视图解析器进行解耦，分工明确
 
-
-
-
-
 ****
-
-
 
 #### 工作原理
 
@@ -11445,11 +10464,7 @@ SpringMVC 提供访问原始 Servlet 接口的功能
   * 请求转发时请求域中的数据不丢失，会把 ModelAndView 的数据设置到请求域中，获取 Servlet 原生的 RequestDispatcher，调用 `RequestDispatcher#forward` 实现转发
   * 重定向会造成请求域中的数据丢失，使用 Servlet 原生方式实现重定向 `HttpServletResponse#sendRedirect`
 
-
-
 ****
-
-
 
 ### 调度函数
 
@@ -11513,7 +10528,7 @@ protected void doDispatch(HttpServletRequest request, HttpServletResponse respon
         } catch (Exception ex) {
             dispatchException = ex;
         }
-        
+
         // 处理程序调用的结果，进行结果派发
         processDispatchResult(processedRequest, response, mappedHandler, mv, dispatchException);
     }
@@ -11521,15 +10536,9 @@ protected void doDispatch(HttpServletRequest request, HttpServletResponse respon
 }
 ```
 
-
-
 笔记参考视频：https://www.bilibili.com/video/BV19K4y1L7MT
 
-
-
 ***
-
-
 
 ### 请求映射
 
@@ -11597,7 +10606,7 @@ protected HandlerExecutionChain getHandler(HttpServletRequest request) throws Ex
         * `for (T mapping : mappings)`：遍历所有的映射规则
         * `match = getMatchingMapping(mapping, request)`：去匹配每一个映射规则，匹配失败返回 null
         * `matches.add(new Match())`：匹配成功后封装成匹配器添加到匹配集合中
-      
+
       * `matches.sort(comparator)`：匹配集合排序
 
       * `Match bestMatch = matches.get(0)`：匹配完成只剩一个，直接获取返回对应的处理方法
@@ -11605,19 +10614,15 @@ protected HandlerExecutionChain getHandler(HttpServletRequest request) throws Ex
       * `if (matches.size() > 1)`：当有多个映射规则符合请求时，报错
 
       * `return bestMatch.getHandlerMethod()`：返回匹配器中的处理方法
-    
+
   * `executionChain = getHandlerExecutionChain(handler, request)`：**为当前请求和映射器的构建一个拦截器链**
 
     * `for (HandlerInterceptor interceptor : this.adaptedInterceptors)`：遍历所有的拦截器
     * `chain.addInterceptor(interceptor)`：把所有的拦截器添加到 HandlerExecutionChain 中，形成拦截器链
-  
+
   * `return executionChain`：**返回拦截器链，HandlerMapping 是链的 handler 成员属性**
 
-
-
 ****
-
-
 
 #### 适配器
 
@@ -11640,11 +10645,7 @@ protected HandlerAdapter getHandlerAdapter(Object handler) throws ServletExcepti
 }
 ```
 
-
-
 ***
-
-
 
 #### 方法执行
 
@@ -11679,7 +10680,7 @@ protected ModelAndView invokeHandlerMethod(HttpServletRequest request,
         ModelFactory modelFactory = getModelFactory(handlerMethod, binderFactory);
 		// 方法执行器
         ServletInvocableHandlerMethod invocableMethod = createInvocableHandlerMethod(handlerMethod);
-        
+
         // 参数解析器，有很多
         if (this.argumentResolvers != null) {
             invocableMethod.setHandlerMethodArgumentResolvers(this.argumentResolvers);
@@ -11692,12 +10693,12 @@ protected ModelAndView invokeHandlerMethod(HttpServletRequest request,
         invocableMethod.setDataBinderFactory(binderFactory);
         // 设置参数检查器
 		invocableMethod.setParameterNameDiscoverer(this.parameterNameDiscoverer);
-   
+
         // 新建一个 ModelAndViewContainer 并进行初始化和一些属性的填充
         ModelAndViewContainer mavContainer = new ModelAndViewContainer();
-            
+
         // 设置一些属性
-        
+
         // 【执行目标方法】
         invocableMethod.invokeAndHandle(webRequest, mavContainer);
         // 异步请求
@@ -11762,13 +10763,11 @@ ServletInvocableHandlerMethod#invokeAndHandle：执行目标方法
 
 * **进行返回值的处理，响应部分详解**，处理完成进入下面的逻辑
 
-
-
 RequestMappingHandlerAdapter#getModelAndView：获取 ModelAndView 对象
 
 * `modelFactory.updateModel(webRequest, mavContainer)`：Model 数据升级到会话域（**请求域中的数据在重定向时丢失**）
   * `updateBindingResult(request, defaultModel)`：把绑定的数据添加到 BindingAwareModelMap 中
-  
+
 * `if (mavContainer.isRequestHandled())`：判断请求是否已经处理完成了
 
 * `ModelMap model = mavContainer.getModel()`：获取**包含 Controller 方法参数**的 BindingAwareModelMap（本节开头）
@@ -11781,11 +10780,7 @@ RequestMappingHandlerAdapter#getModelAndView：获取 ModelAndView 对象
 
 * `return mav`：**任何方法执行都会返回 ModelAndView 对象**
 
-
-
 ***
-
-
 
 #### 参数解析
 
@@ -11911,13 +10906,7 @@ RequestMappingHandlerAdapter#getModelAndView：获取 ModelAndView 对象
 
 * `return attribute`：返回填充后的 Person 对象
 
-
-
-
-
 ****
-
-
 
 ### 响应处理
 
@@ -11996,8 +10985,6 @@ HandlerMethodReturnValueHandlerComposite#selectHandler：获取合适的返回�
   * `ModelAndViewMethodReturnValueHandler#supportsReturnType`：处理返回值类型是 ModelAndView 的处理器
   * `ModelAndViewResolverMethodReturnValueHandler#supportsReturnType`：直接返回 true，处理所有数据
 
-
-
 RequestResponseBodyMethodProcessor#handleReturnValue：处理返回值，要进行**内容协商**
 
 * `mavContainer.setRequestHandled(true)`：设置请求处理完成
@@ -12030,21 +11017,20 @@ RequestResponseBodyMethodProcessor#handleReturnValue：处理返回值，要进�
         * `headerValueArray = request.getHeaderValues(HttpHeaders.ACCEPT)`：获取请求头中 Accept 字段
         * `List<MediaType> mediaTypes = MediaType.parseMediaTypes(headerValues)`：解析成 List 集合
         * `MediaType.sortBySpecificityAndQuality(mediaTypes)`：按照相对品质因数 q 降序排序
-    
-  
+
   ![](./images/SpringMVC-浏览器支持接收的数据类型.png)
-  
+
 * `producibleTypes = getProducibleMediaTypes(request, valueType, targetType)`：**服务器能生成的媒体类型**
-  
+
   * `request.getAttribute(HandlerMapping.PRODUCIBLE_MEDIA_TYPES_ATTRIBUTE)`：从请求域获取默认的媒体类型
     * ` for (HttpMessageConverter<?> converter : this.messageConverters)`：遍历所有的消息转换器
     * `converter.canWrite(valueClass, null)`：是否支持当前的类型
     * ` result.addAll(converter.getSupportedMediaTypes())`：把当前 MessageConverter 支持的所有类型放入 result
-  
+
 * `List<MediaType> mediaTypesToUse = new ArrayList<>()`：存储最佳匹配的集合
-  
+
 * **内容协商：**
-  
+
   ```java
     for (MediaType requestedType : acceptableTypes) {				// 遍历所有浏览器能接受的媒体类型
         for (MediaType producibleType : producibleTypes) {		// 遍历所有服务器能产出的
@@ -12055,21 +11041,21 @@ RequestResponseBodyMethodProcessor#handleReturnValue：处理返回值，要进�
         }
     }
   ```
-  
+
 * `MediaType.sortBySpecificityAndQuality(mediaTypesToUse)`：按照相对品质因数 q 排序，降序排序，越大的越好
-  
+
 * `for (MediaType mediaType : mediaTypesToUse)`：**遍历所有的最佳匹配**，选择一种赋值给选择的类型
-  
+
 * `selectedMediaType = selectedMediaType.removeQualityValue()`：媒体类型去除相对品质因数
-  
+
 * `for (HttpMessageConverter<?> converter : this.messageConverters)`：**遍历所有的 HTTP 数据转换器**
-  
+
 * `GenericHttpMessageConverter genericConverter`：**MappingJackson2HttpMessageConverter 可以将对象写为 JSON**
-  
+
 * `((GenericHttpMessageConverter) converter).canWrite()`：判断转换器是否可以写出给定的类型
-  
+
   `AbstractJackson2HttpMessageConverter#canWrit`
-  
+
   * `if (!canWrite(mediaType))`：是否可以写出指定类型
       * `MediaType.ALL.equalsTypeAndSubtype(mediaType)`：是不是 `*/*` 类型
     * `getSupportedMediaTypes()`：支持 `application/json` 和 `application/*+json` 两种类型
@@ -12078,32 +11064,26 @@ RequestResponseBodyMethodProcessor#handleReturnValue：处理返回值，要进�
     * `causeRef = new AtomicReference<>()`：获取并发安全的引用
     * `if (objectMapper.canSerialize(clazz, causeRef))`：objectMapper 可以序列化当前类
     * `return true`：返回 true
-  
+
   * ` body = getAdvice().beforeBodyWrite()`：**获取要响应的所有数据，就是 Person 对象**
-  
+
 * `addContentDispositionHeader(inputMessage, outputMessage)`：检查路径
-  
+
 * `genericConverter.write(body, targetType, selectedMediaType, outputMessage)`：调用消息转换器的 write 方法
-  
+
   `AbstractGenericHttpMessageConverter#write`：该类的方法
-  
+
   * `addDefaultHeaders(headers, t, contentType)`：**设置响应头中的数据类型**
-  
+
     ![](./images/SpringMVC-服务器设置数据类型.png)
-  
+
   * `writeInternal(t, type, outputMessage)`：**数据写出为 JSON 格式**
-  
+
     * `Object value = object`：value 引用 Person 对象
     * `ObjectWriter objectWriter = objectMapper.writer()`：获取 ObjectWriter 对象
     * `objectWriter.writeValue(generator, value)`：使用 ObjectWriter 写出数据为 JSON
 
-
-
-
-
 ***
-
-
 
 #### 协商策略
 
@@ -12153,7 +11133,7 @@ public class WebConfig implements WebMvcConfigurer {
                 // 添加到容器中，即可以解析请求头 又可以解析请求参数
                 configurer.strategies(Arrays.asList(parameterStrategy,headStrategy));
             }
-            
+
             @Override 	// 自定义消息转换器
             public void extendMessageConverters(List<HttpMessageConverter<?>> converters) {
                 converters.add(new GuiguMessageConverter());
@@ -12165,11 +11145,7 @@ public class WebConfig implements WebMvcConfigurer {
 
 也可以自定义 HttpMessageConverter，实现 HttpMessageConverter<T> 接口重写方法即可
 
-
-
 ***
-
-
 
 ### 视图解析
 
@@ -12234,13 +11210,7 @@ public void handleReturnValue(@Nullable Object returnValue, MethodParameter retu
   }
   ```
 
-  
-
-
-
 ***
-
-
 
 #### 结果派发
 
@@ -12336,15 +11306,7 @@ DispatcherServlet#render：
     * `sendRedirect(request, response, targetUrl, this.http10Compatible)`：重定向
       * `response.sendRedirect(encodedURL)`：**使用 Servlet 原生方法实现重定向**
 
-
-
-
-
 ****
-
-
-
-
 
 ## 异步调用
 
@@ -12399,7 +11361,7 @@ ajax.jsp
 <a href="javascript:void(0);" id="testAjax">访问springmvc后台controller</a><br/>
 <a href="javascript:void(0);" id="testAjaxPojo">传递Json格式POJO</a><br/>
 <a href="javascript:void(0);" id="testAjaxList">传递Json格式List</a><br/>
-    
+
 <script type="text/javascript" src="${pageContext.request.contextPath}/js/jquery-3.3.1.min.js"></script>
 <script type="text/javascript">
     $(function () {
@@ -12419,7 +11381,7 @@ ajax.jsp
                contentType:"application/text",
             });
         });
-        
+
          //为id="testAjaxPojo"的组件绑定点击事件
         $("#testAjaxPojo").click(function(){
             $.ajax({
@@ -12430,7 +11392,7 @@ ajax.jsp
                contentType:"application/json",
             });
         });
-        
+
         //为id="testAjaxList"的组件绑定点击事件
         $("#testAjaxList").click(function(){
             $.ajax({//.....
@@ -12453,11 +11415,7 @@ spring-mvc.xml：
 <mvc:annotation-driven/>
 ```
 
-
-
 ****
-
-
 
 ### 响应数据
 
@@ -12537,11 +11495,7 @@ $("#testAjaxReturnJsonList").click(function(){
 });
 ```
 
-
-
 ****
-
-
 
 ### 跨域访问
 
@@ -12601,15 +11555,7 @@ public User cross(HttpServletRequest request){
 </script>
 ```
 
-
-
-
-
 ***
-
-
-
-
 
 ## 拦截器
 
@@ -12634,11 +11580,7 @@ public User cross(HttpServletRequest request){
 
    ![](./images/SpringMVC-过滤器和拦截器的运行机制.png)
 
-
-
 ***
-
-
 
 ### 处理方法
 
@@ -12664,11 +11606,7 @@ public boolean preHandle(HttpServletRequest request,
 * 返回值：
   * 返回值为 false，被拦截的处理器将不执行  
 
-
-
 ***
-
-
 
 #### 后置处理
 
@@ -12687,11 +11625,7 @@ public void postHandle(HttpServletRequest request,
 
 * modelAndView：如果处理器执行完成具有返回结果，可以读取到对应数据与页面信息，并进行调整  
 
-
-
 ***
-
-
 
 #### 异常处理
 
@@ -12710,11 +11644,7 @@ public void afterCompletion(HttpServletRequest request,
 
 * ex：如果处理器执行过程中出现异常对象，可以针对异常情况进行单独处理  
 
-
-
 ***
-
-
 
 ### 拦截配置
 
@@ -12740,11 +11670,7 @@ public void afterCompletion(HttpServletRequest request,
 </mvc:interceptors>
 ```
 
-
-
 ***
-
-
 
 ### 拦截器链
 
@@ -12765,11 +11691,7 @@ public void afterCompletion(HttpServletRequest request,
 
 ![](./images/SpringMVC-多拦截器配置.png)
 
-
-
 ***
-
-
 
 ### 源码解析
 
@@ -12849,21 +11771,13 @@ void triggerAfterCompletion(HttpServletRequest request, HttpServletResponse resp
 }
 ```
 
-
-
 拦截器的执行流程：
 
 ![](./images/SpringMVC-拦截器工作流程.png)
 
-
-
 参考文章：https://www.yuque.com/atguigu/springboot/vgzmgh#wtPLU
 
-
-
 ***
-
-
 
 ### 自定义
 
@@ -12895,7 +11809,7 @@ void triggerAfterCompletion(HttpServletRequest request, HttpServletResponse resp
           //如果配置多拦截器，返回值为false将终止当前拦截器后面配置的拦截器的运行
           return true;
       }
-  
+
       //处理器运行之后执行
       @Override
       public void postHandle(HttpServletRequest request,
@@ -12904,7 +11818,7 @@ void triggerAfterCompletion(HttpServletRequest request, HttpServletResponse resp
                              ModelAndView modelAndView) throws Exception {
           System.out.println("后置运行----b1");
       }
-  
+
       //所有拦截器的后置执行全部结束后，执行该操作
       @Override
       public void afterCompletion(HttpServletRequest request,
@@ -12939,15 +11853,7 @@ void triggerAfterCompletion(HttpServletRequest request, HttpServletResponse resp
 
   注意：配置顺序为**先配置执行位置，后配置执行类**
 
-
-
-
-
 ***
-
-
-
-
 
 ## 异常处理
 
@@ -13017,11 +11923,7 @@ public class UserController {
     }
 ```
 
-
-
 ***
-
-
 
 ### 注解开发
 
@@ -13067,7 +11969,7 @@ public class UserController {
       public String doNullException(Exception ex){
           return "空指针异常";
       }
-  
+
       @ExceptionHandler(Exception.class)
       @ResponseBody
       public String doException(Exception ex){
@@ -13075,7 +11977,6 @@ public class UserController {
       }
   }
   ```
-
 
 @ResponseStatus 注解：
 
@@ -13089,13 +11990,7 @@ public class UserController {
 
   reason：出现错误返回的错误信息
 
-
-
-
-
 ***
-
-
 
 ### 解决方案
 
@@ -13109,9 +12004,9 @@ public class UserController {
 
   ```jsp
   <%@page pageEncoding="UTF-8" language="java" contentType="text/html;UTF-8" %>
-  
+
   <a href="javascript:void(0);" id="testException">点击</a><br/>
-  
+
   <script type="text/javascript" src="${pageContext.request.contextPath}/js/jquery-3.3.1.min.js"></script>
   <script type="text/javascript">
       $(function () {
@@ -13164,7 +12059,7 @@ public class UserController {
           if(user.getAge() > 100){
               throw new SystemException("服务器连接失败，请尽快检查处理！");
           }
-  
+
           User u1 = new User("Tom",3);
           User u2 = new User("Jerry",5);
           ArrayList<User> al = new ArrayList<User>();
@@ -13198,33 +12093,25 @@ public class UserController {
           m.addAttribute("msg",ex.getMessage());
           return "error.jsp";
       }
-  
+
       @ExceptionHandler(SystemException.class)
       public String doSystemException(Exception ex, Model m){
           //系统异常出现的消息不要发送给用户查看，发送统一的信息给用户看
           m.addAttribute("msg","服务器出现问题，请联系管理员！");
           return "error.jsp";
       }
-  
+
       @ExceptionHandler(Exception.class)
       public String doException(Exception ex, Model m){
           m.addAttribute("msg",ex.getMessage());
           //将ex对象保存起来
           return "error.jsp";
       }
-  
+
   }
   ```
 
-  
-
-
-
 ***
-
-
-
-
 
 ## 文件传输
 
@@ -13233,8 +12120,6 @@ public class UserController {
 上传文件过程：
 
 ![](./images/SpringMVC-上传文件过程分析.png)
-
-
 
 MultipartResolver接口：
 
@@ -13262,7 +12147,7 @@ MultipartResolver接口：
       <input type="submit" value="提交">
   </form>
   ```
-  
+
 * web.xml
 
   ```xml
@@ -13276,7 +12161,7 @@ MultipartResolver接口：
   public String upload(@RequestParam("email") String email,
                        @RequestParam("username") String username,
                        @RequestPart("headerImg") MultipartFile headerImg) throws IOException {
-  
+
       if(!headerImg.isEmpty()){
           //保存到文件服务器，OSS服务器
           String originalFilename = headerImg.getOriginalFilename();
@@ -13286,13 +12171,7 @@ MultipartResolver接口：
   }
   ```
 
-
-
-
-
 ***
-
-
 
 ### 名称问题
 
@@ -13362,11 +12241,7 @@ public class FileUploadController {
 }
 ```
 
-
-
 ****
-
-
 
 ### 源码解析
 
@@ -13411,13 +12286,7 @@ DispatcherServlet#checkMultipart：
 
 * `return doInvoke(args)`：解析完成执行自定义的方法，完成上传功能
 
-
-
-
-
 ***
-
-
 
 ## 实用技术
 
@@ -13468,11 +12337,7 @@ DispatcherServlet#checkMultipart：
 * tomcat7：搭配 hibernate-validator 版本 5.*.*.Final
 * tomcat8.5：搭配 hibernate-validator 版本 6.*.*.Final  
 
- 
-
 ***
-
-
 
 #### 基本使用
 
@@ -13495,8 +12360,6 @@ public String addEmployee(@Valid Employee employee) {
 }
 ```
 
-
-
 ##### 校验规则
 
 名称：@NotNull
@@ -13515,8 +12378,6 @@ public class Employee{
     private String name;//员工姓名
 }  
 ```
-
-
 
 ##### 错误信息
 
@@ -13548,11 +12409,7 @@ public String addEmployee(@Valid Employee employee, Errors errors, Model model){
 </form>
 ```
 
-
-
 ****
-
-
 
 #### 多规则校验
 
@@ -13562,7 +12419,7 @@ public String addEmployee(@Valid Employee employee, Errors errors, Model model){
   public class Employee{
       @NotBlank(message = "姓名不能为空")
       private String name;//员工姓名
-  
+
       @NotNull(message = "请输入年龄")
       @Max(value = 60,message = "年龄最大值60")
       @Min(value = 18,message = "年龄最小值18")
@@ -13573,11 +12430,7 @@ public String addEmployee(@Valid Employee employee, Errors errors, Model model){
 * 三种判定空校验器的区别 
   ![](./images/SpringMVC-三种判定空检验器的区别.png)
 
-
-
 ***
-
-
 
 #### 嵌套校验
 
@@ -13613,11 +12466,7 @@ public class Address implements Serializable {
 }
 ```
 
-
-
 ***
-
-
 
 #### 分组校验
 
@@ -13687,11 +12536,7 @@ jsp：
 /form>
 ```
 
-
-
 ****
-
-
 
 ### Lombok
 
@@ -13732,17 +12577,7 @@ public class HelloController {
 }
 ```
 
-
-
-
-
-
-
 ****
-
-
-
-
 
 # Boot
 
@@ -13760,16 +12595,9 @@ SpringBoot 功能：
 
 * 辅助功能，提供了一些大型项目中常见的非功能性特性，如内嵌 web 服务器、安全、指标，健康检测、外部配置等
 
-
-
 参考视频：https://www.bilibili.com/video/BV19K4y1L7MT
 
-
-
-
 ***
-
-
 
 ### 构建工程
 
@@ -13786,7 +12614,7 @@ SpringBoot 功能：
        <artifactId>spring-boot-starter-parent</artifactId>
        <version>2.1.8.RELEASE</version>
    </parent>
-   
+
    <dependencies>
        <!--web 开发的起步依赖-->
        <dependency>
@@ -13824,17 +12652,7 @@ SpringBoot 功能：
 
 ![](./images/SpringBoot-IDEA构建工程.png)
 
-
-
-
-
-
-
 ***
-
-
-
-
 
 ## 自动装配
 
@@ -13842,11 +12660,7 @@ SpringBoot 功能：
 
 在 spring-boot-starter-parent 中定义了各种技术的版本信息，组合了一套最优搭配的技术版本。在各种 starter 中，定义了完成该功能需要的坐标合集，其中大部分版本信息来自于父工程。工程继承 parent，引入 starter 后，通过依赖传递，就可以简单方便获得需要的 jar 包，并且不会存在版本冲突，自动版本仲裁机制
 
-
-
 ***
-
-
 
 ### 底层注解
 
@@ -13905,13 +12719,7 @@ public @interface EnableUser {
 }
 ```
 
-
-
-
-
 ***
-
-
 
 #### Configuration
 
@@ -13931,13 +12739,7 @@ public class MyConfig {
 }
 ```
 
-
-
-
-
 ***
-
-
 
 #### Condition
 
@@ -13970,7 +12772,7 @@ ConditionContext 类API：
        */
       @Override
       public boolean matches(ConditionContext context, AnnotatedTypeMetadata metadata) {
-        
+
           //1.需求： 导入Jedis坐标后创建Bean
           //思路：判断redis.clients.jedis.Jedis.class文件是否存在
           boolean flag = true;
@@ -14005,18 +12807,14 @@ ConditionContext 类API：
       public static void main(String[] args) {
           //启动SpringBoot应用，返回Spring的IOC容器
           ConfigurableApplicationContext context = SpringApplication.run(SpringbootConditionApplication.class, args);
-  
+
           Object user = context.getBean("user");
           System.out.println(user);
       }
   }
   ```
 
-
-
 ***
-
-
 
 ##### 自定义注解
 
@@ -14040,14 +12838,14 @@ ConditionContext 类API：
   public class ClassCondition implements Condition {
       @Override
       public boolean matches(ConditionContext conditionContext, AnnotatedTypeMetadata metadata) {
-  
+
           //需求：通过注解属性值value指定坐标后创建bean
           Map<String, Object> map = metadata.getAnnotationAttributes
               					(ConditionOnClass.class.getName());
           //map = {value={属性值}}
           //获取所有的
           String[] value = (String[]) map.get("value");
-  
+
           boolean flag = true;
           try {
               for (String className : value) {
@@ -14076,11 +12874,7 @@ ConditionContext 类API：
 
 * 测试 User 对象的创建
 
-
-
 ***
-
-
 
 ##### 常用注解
 
@@ -14109,11 +12903,7 @@ it=seazean
 
 @ConditionalOnMissingBean：判断环境中没有对应Bean才初始化 Bean
 
-
-
 *****
-
-
 
 #### ImportRes
 
@@ -14139,11 +12929,7 @@ public class MyConfig {
 </beans>
 ```
 
-
-
 ****
-
-
 
 #### Properties
 
@@ -14167,11 +12953,7 @@ public class Car {
 }
 ```
 
-
-
 ***
-
-
 
 ### 装配原理
 
@@ -14209,13 +12991,13 @@ SpringApplication#run(String... args)：创建 IOC 容器并实现了自动装�
 * `stopWatch.start()`：记录应用的启动时间
 
 * `bootstrapContext = createBootstrapContext()`：**创建引导上下文环境**
-  
+
   * `bootstrapContext = new DefaultBootstrapContext()`：创建默认的引导类环境
   * `this.bootstrapRegistryInitializers.forEach()`：遍历所有的引导器调用 initialize 方法完成初始化设置
 * `configureHeadlessProperty()`：让当前应用进入 headless 模式
 
 * `listeners = getRunListeners(args)`：**获取所有 RunListener（运行监听器）**
-  
+
   * 去 `META-INF/spring.factories` 文件中找 org.springframework.boot.SpringApplicationRunListener
 * `listeners.starting(bootstrapContext, this.mainApplicationClass)`：遍历所有的运行监听器调用 starting 方法
 
@@ -14240,9 +13022,9 @@ SpringApplication#run(String... args)：创建 IOC 容器并实现了自动装�
 
   * `ConfigurationPropertySources.attach(environment)`：重新将属性值绑定环境信息
   * `sources.remove(ATTACHED_PROPERTY_SOURCE_NAME)`：从环境信息中移除 configurationProperties 
-    
+
   * `sources.addFirst(ATTACHED_PROPERTY_SOURCE_NAME,..)`：把 configurationProperties 重新放入环境信息
-  
+
 * `configureIgnoreBeanInfo(environment)`：**配置忽略的 bean**
 
 * `printedBanner = printBanner(environment)`：打印 SpringBoot 标志
@@ -14292,11 +13074,7 @@ SpringApplication#run(String... args)：创建 IOC 容器并实现了自动装�
   * `listeners.failed(context, exception)`：运行监听器调用 failed() 方法
   * `reportFailure(getExceptionReporters(context), exception)`：通知异常
 
-
-
 ****
-
-
 
 #### 注解分析
 
@@ -14407,13 +13185,7 @@ SpringBoot 定义了一套接口规范，这套规范规定 SpringBoot 在启动
 
     ![](./images/SpringBoot-自动装配配置文件.png)
 
-
-
-
-
 ***
-
-
 
 #### 装配流程
 
@@ -14446,7 +13218,7 @@ public class DispatcherServletAutoConfiguration {
     // 绑定配置文件的属性，从配置文件中获取配置项
 	@EnableConfigurationProperties(WebMvcProperties.class)
 	protected static class DispatcherServletConfiguration {
-		
+
         // 给容器注册一个 DispatcherServlet，起名字为 dispatcherServlet
 		@Bean(name = DEFAULT_DISPATCHER_SERVLET_BEAN_NAME)
 		public DispatcherServlet dispatcherServlet(WebMvcProperties webMvcProperties) {
@@ -14480,13 +13252,7 @@ public class DispatcherServletAutoConfiguration {
 public class WebMvcProperties { }
 ```
 
-
-
-
-
 ***
-
-
 
 ### 事件监听
 
@@ -14547,37 +13313,37 @@ ApplicationContextInitializer、SpringApplicationRunListener、CommandLineRunner
   	//构造器
       public MySpringApplicationRunListener(SpringApplication sa, String[] args) {
       }
-  
+
       @Override
       public void starting() {
           System.out.println("starting...项目启动中");//输出SPRING之前
       }
-  
+
       @Override
       public void environmentPrepared(ConfigurableEnvironment environment) {
           System.out.println("environmentPrepared...环境对象开始准备");
       }
-  
+
       @Override
       public void contextPrepared(ConfigurableApplicationContext context) {
           System.out.println("contextPrepared...上下文对象开始准备");
       }
-  
+
       @Override
       public void contextLoaded(ConfigurableApplicationContext context) {
           System.out.println("contextLoaded...上下文对象开始加载");
       }
-  
+
       @Override
       public void started(ConfigurableApplicationContext context) {
           System.out.println("started...上下文对象加载完成");
       }
-  
+
       @Override
       public void running(ConfigurableApplicationContext context) {
           System.out.println("running...项目启动完成，开始运行");
       }
-  
+
       @Override
       public void failed(ConfigurableApplicationContext context, Throwable exception) {
           System.out.println("failed...项目启动失败");
@@ -14585,17 +13351,7 @@ ApplicationContextInitializer、SpringApplicationRunListener、CommandLineRunner
   }
   ```
 
-  
-
-
-
-
-
 ***
-
-
-
-
 
 ## 配置文件
 
@@ -14628,12 +13384,7 @@ SpringBoot 是基于约定的，很多配置都有默认值，如果想使用自
   server: port: 8080
   ```
 
-
-
-
 ***
-
-
 
 #### 加载顺序
 
@@ -14669,13 +13420,7 @@ SpringBoot 是基于约定的，很多配置都有默认值，如果想使用自
   java -jar myproject.jar
   ```
 
-  
-
-
-
 ***
-
-
 
 ### yaml语法
 
@@ -14746,11 +13491,7 @@ SpringBoot 是基于约定的，很多配置都有默认值，如果想使用自
     name: ${name} # 引用上边定义的name值
   ```
 
-
-
 ***
-
-
 
 ### 获取配置
 
@@ -14763,19 +13504,19 @@ SpringBoot 是基于约定的，很多配置都有默认值，如果想使用自
   public class HelloController {
       @Value("${name}")
       private String name;
-  
+
       @Value("${person.name}")
       private String name2;
-  
+
       @Value("${address[0]}")
       private String address1;
-  
+
       @Value("${msg1}")
       private String msg1;
-  
+
       @Value("${msg2}")
       private String msg2;
-      
+
       @RequestMapping("/hello")
       public String hello(){
           System.out.println("所有的数据");
@@ -14789,7 +13530,7 @@ SpringBoot 是基于约定的，很多配置都有默认值，如果想使用自
   ```java
   @Autowired
   private Environment env;
-  
+
   @RequestMapping("/hello")
   public String hello() {
       System.out.println(env.getProperty("person.name"));
@@ -14815,7 +13556,7 @@ SpringBoot 是基于约定的，很多配置都有默认值，如果想使用自
   ```java
   @Autowired
   private Person person;
-  
+
   @RequestMapping("/hello")
   public String hello() {
       System.out.println(person);
@@ -14824,11 +13565,7 @@ SpringBoot 是基于约定的，很多配置都有默认值，如果想使用自
   }
   ```
 
-  
-
 ***
-
-
 
 ### 配置提示
 
@@ -14860,13 +13597,7 @@ SpringBoot 是基于约定的，很多配置都有默认值，如果想使用自
 </build>
 ```
 
-
-
-
-
 ***
-
-
 
 ### Profile
 
@@ -14923,17 +13654,7 @@ Profile 的配置：
 
     在 Program arguments 里输入，也可以先 package
 
-
-
-
-
-
-
 ***
-
-
-
-
 
 ## Web开发
 
@@ -14953,11 +13674,7 @@ SpringBoot 自动配置了很多约定，大多场景都无需自定义配置
 * 声明 `WebMvcRegistrations` 的实现类改变默认底层组件
 * 使用 `@EnableWebMvc` + `@Configuration` + `DelegatingWebMvcConfiguration` 全面接管 SpringMVC
 
-
-
 ****
-
-
 
 ### 静态资源
 
@@ -15000,11 +13717,7 @@ SpringBoot 自动配置了很多约定，大多场景都无需自定义配置
 
   访问地址：`http://localhost:8080/webjars/jquery/3.5.1/jquery.js`，后面地址要按照依赖里面的包路径
 
-
-
 ****
-
-
 
 #### 欢迎页面
 
@@ -15012,11 +13725,7 @@ SpringBoot 自动配置了很多约定，大多场景都无需自定义配置
 
 网页标签上的小图标可以自定义规则，把资源重命名为 favicon.ico 放在静态资源目录下即可
 
-
-
 ***
-
-
 
 #### 源码分析
 
@@ -15133,11 +13842,7 @@ public class WebMvcAutoConfiguration {
 
   WelcomePageHandlerMapping，访问 / 能访问到 index.html
 
-
-
 ***
-
-
 
 ### Rest映射
 
@@ -15168,11 +13873,7 @@ public class WebMvcAutoConfiguration {
 
 Web 部分源码详解：SpringMVC → 运行原理
 
-
-
 ****
-
-
 
 ### 内嵌容器
 
@@ -15264,11 +13965,7 @@ Web 应用启动，SpringBoot 导入 Web 场景包 tomcat，创建一个 Web 版
 
   初始化方法 initialize 中有启动方法：`this.tomcat.start()`
 
-
-
 ***
-
-
 
 ### 自定义
 
@@ -15288,11 +13985,7 @@ public class MyWebMvcConfigurer implements WebMvcConfigurer {
 }
 ```
 
-
-
 ***
-
-
 
 #### 定制容器
 
@@ -15311,15 +14004,7 @@ public class WebMvcAutoConfiguration {}
 
 注意：一般不适用此注解
 
-
-
-
-
 ***
-
-
-
-
 
 ## 数据访问
 
@@ -15374,13 +14059,7 @@ class Boot05WebAdminApplicationTests {
 }
 ```
 
-
-
-
-
 ****
-
-
 
 #### 自动配置
 
@@ -15391,7 +14070,7 @@ DataSourceAutoConfiguration：数据源的自动配置
 @ConditionalOnClass({ DataSource.class, EmbeddedDatabaseType.class })
 @EnableConfigurationProperties(DataSourceProperties.class)
 public class DataSourceAutoConfiguration {
-    
+
 	@Conditional(PooledDataSourceCondition.class) 
 	@ConditionalOnMissingBean({ DataSource.class, XADataSource.class })
 	@Import({ DataSourceConfiguration.Hikari.class, DataSourceConfiguration.Tomcat.class,
@@ -15416,13 +14095,7 @@ public class DataSourceProperties implements BeanClassLoaderAware, InitializingB
 - JndiDataSourceAutoConfiguration： jndi 的自动配置
 - XADataSourceAutoConfiguration： 分布式事务相关
 
-
-
-
-
 ****
-
-
 
 ### Druid
 
@@ -15483,7 +14156,6 @@ spring:
         urlPattern: /*
         exclusions: '*.js,*.gif,*.jpg,*.png,*.css,*.ico,/druid/*'
 
-
       filter:
         stat:    # 对上面filters里面的stat的详细配置
           slow-sql-millis: 1000
@@ -15495,17 +14167,11 @@ spring:
             drop-table-allow: false
 ```
 
-
-
 配置示例：https://github.com/alibaba/druid/tree/master/druid-spring-boot-starter
 
 配置项列表：https://github.com/alibaba/druid/wiki/DruidDataSource%E9%85%8D%E7%BD%AE%E5%B1%9E%E6%80%A7%E5%88%97%E8%A1%A8
 
-
-
 ****
-
-
 
 ### MyBatis
 
@@ -15530,7 +14196,7 @@ spring:
     mapper-locations: classpath:mybatis/mapper/*.xml
     configuration:
       map-underscore-to-camel-case: true
-      
+
    #可以不写全局配置文件，所有全局配置文件的配置都放在 configuration 配置项中即可
   ```
 
@@ -15579,11 +14245,7 @@ spring:
   }
   ```
 
-
-
 ****
-
-
 
 #### 自动配置
 
@@ -15599,7 +14261,7 @@ public class MybatisAutoConfiguration {
     	SqlSessionFactoryBean factory = new SqlSessionFactoryBean();
         return factory.getObject();
     }
-    
+
     @org.springframework.context.annotation.Configuration
    	@Import(AutoConfiguredMapperScannerRegistrar.class)
    	@ConditionalOnMissingBean({ MapperFactoryBean.class, MapperScannerConfigurer.class })
@@ -15614,11 +14276,7 @@ public class MybatisProperties {}
 * 自动配置了 SqlSessionFactory
 * 导入 `AutoConfiguredMapperScannerRegistra` 实现 @Mapper 的扫描
 
-
-
 ****
-
-
 
 #### MyBatis-Plus
 
@@ -15634,11 +14292,7 @@ public class MybatisProperties {}
 
 只需要 Mapper 继承 **BaseMapper** 就可以拥有 CRUD 功能
 
-
-
 ***
-
-
 
 ### Redis
 
@@ -15668,7 +14322,7 @@ public class MybatisProperties {}
   public class SpringbootRedisApplicationTests {
       @Autowired
       private RedisTemplate redisTemplate;
-  
+
       @Test
       public void testSet() {
           //存入数据
@@ -15683,11 +14337,7 @@ public class MybatisProperties {}
   }
   ```
 
-
-
 ****
-
-
 
 #### 自动配置
 
@@ -15727,15 +14377,7 @@ public class RedisAutoConfiguration {
 
 - 使用 @Autowired 注入模板类就可以操作 redis
 
-
-
-
-
 ****
-
-
-
-
 
 ## 单元测试
 
@@ -15759,13 +14401,7 @@ class Boot05WebAdminApplicationTests {
 }
 ```
 
-
-
-
-
 ***
-
-
 
 ### 常用注解
 
@@ -15789,11 +14425,7 @@ JUnit5 的注解如下：
 - @Timeout：表示测试方法运行如果超过了指定时间将会返回错误
 - @ExtendWith：为测试类或测试方法提供扩展类引用
 
-
-
 ****
-
-
 
 ### 断言机制
 
@@ -15824,11 +14456,7 @@ public void simple() {
 }
 ```
 
-
-
 ****
-
-
 
 #### 数组断言
 
@@ -15842,11 +14470,7 @@ public void array() {
 }
 ```
 
-
-
 ***
-
-
 
 #### 组合断言
 
@@ -15863,11 +14487,7 @@ public void all() {
 }
 ```
 
-
-
 ***
-
-
 
 #### 异常断言
 
@@ -15884,11 +14504,7 @@ public void exceptionTest() {
 }
 ```
 
-
-
 ****
-
-
 
 #### 超时断言
 
@@ -15903,11 +14519,7 @@ public void timeoutTest() {
 }
 ```
 
-
-
 ****
-
-
 
 #### 快速失败
 
@@ -15921,13 +14533,7 @@ public void shouldFail() {
 }
 ```
 
-
-
-
-
 ***
-
-
 
 ### 前置条件
 
@@ -15943,11 +14549,7 @@ void testassumptions(){
 }
 ```
 
-
-
 ***
-
-
 
 ### 嵌套测试
 
@@ -15989,13 +14591,7 @@ class TestingAStackDemo {
 }
 ```
 
-
-
-
-
 ****
-
-
 
 ### 参数测试
 
@@ -16013,15 +14609,7 @@ class TestingAStackDemo {
 
 * @MethodSource：表示读取指定方法的返回值作为参数化测试入参（注意方法返回需要是一个流）
 
-
-
-
-
 ***
-
-
-
-
 
 ## 指标监控
 
@@ -16051,11 +14639,7 @@ management:
 
 可视化界面：https://github.com/codecentric/spring-boot-admin
 
-
-
 ****
-
-
 
 ### Endpoint
 
@@ -16113,15 +14697,7 @@ management:
 
 - Loggers：日志记录
 
-
-
-
-
 ***
-
-
-
-
 
 ## 项目部署
 
@@ -16140,7 +14716,7 @@ SpringBoot 项目开发完毕后，支持两种方式部署到服务器：
       public static void main(String[] args) {
           SpringApplication.run(SpringbootDeployApplication.class, args);
       }
-  
+
       @Override
       protected SpringApplicationBuilder configure(SpringApplicationBuilder b) {
           return b.sources(SpringbootDeployApplication.class);
@@ -16163,18 +14739,7 @@ SpringBoot 项目开发完毕后，支持两种方式部署到服务器：
   </build>
   ```
 
-
-
-
-
-
-
-
 ***
-
-
-
-
 
 # Cloud
 
@@ -16184,19 +14749,9 @@ SpringCloud 是分布式微服务的一站式解决方案，是多种微服务�
 
 ![Cloud-组件概览](./images/Cloud-组件概览.png)
 
-
-
 参考文档：https://www.yuque.com/mrlinxi/pxvr4g/wcwd39
 
-
-
-
-
 ***
-
-
-
-
 
 ## 服务注册
 
@@ -16212,13 +14767,7 @@ Spring Cloud 封装了 Netflix 公司开发的 Eureka 模块来实现服务治�
 
 * Eureka Client 通过注册中心进行访问：用于简化 Eureka Server的交互，客户端也具备一个内置的、使用轮询 (round-robin) 负载算法的负载均衡器。在应用启动后将会向 Eureka Server 发送心跳（默认周期为30秒），如果 Eureka Server 在多个心跳周期内没有接收到某个节点的心跳，将会从服务注册表中把这个服务节点移除（默认 90 秒）
 
-
-
-
-
 ****
-
-
 
 #### 服务端
 
@@ -16262,7 +14811,7 @@ Spring Cloud 封装了 Netflix 公司开发的 Eureka 模块来实现服务治�
   ```yaml
   server:
     port: 7001
-  
+
   eureka:
     instance:
       hostname: localhost # eureka服务端的实例名称
@@ -16278,11 +14827,7 @@ Spring Cloud 封装了 Netflix 公司开发的 Eureka 模块来实现服务治�
 
 * 游览器访问 http://localhost:7001
 
-
-
 ***
-
-
 
 #### 客户端
 
@@ -16316,7 +14861,7 @@ Spring Cloud 封装了 Netflix 公司开发的 Eureka 模块来实现服务治�
   ```yaml
   server:
     port: 8001
-   
+
   eureka:
     client:
       # 表示将自己注册进EurekaServer默认为true
@@ -16332,11 +14877,7 @@ Spring Cloud 封装了 Netflix 公司开发的 Eureka 模块来实现服务治�
 
 * 游览器访问 http://localhost:7001
 
-
-
 ***
-
-
 
 ##### 消费者
 
@@ -16360,7 +14901,7 @@ Spring Cloud 封装了 Netflix 公司开发的 Eureka 模块来实现服务治�
   ```yaml
   server:
     port: 80
-  
+
   # 微服务名称
   spring:
    application:
@@ -16377,11 +14918,7 @@ Spring Cloud 封装了 Netflix 公司开发的 Eureka 模块来实现服务治�
 
   ![Cloud-Eureka可视化界面](./images/Cloud-Eureka可视化界面.png)
 
-
-
 ***
-
-
 
 #### 集群构建
 
@@ -16398,7 +14935,7 @@ Server 端高可用集群原理：实现负载均衡和故障容错，互相注�
   ```yaml
   server:
     port: 7001
-  
+
   eureka:
     instance:
       hostname: eureka7001.com
@@ -16420,7 +14957,7 @@ Server 端高可用集群原理：实现负载均衡和故障容错，互相注�
   ```yaml
   server:
     port: 7002
-  
+
   eureka:
     instance:
       hostname: eureka7002.com
@@ -16455,10 +14992,10 @@ Server 端高可用集群原理：实现负载均衡和故障容错，互相注�
   @Slf4j
   public class OrderController {
       public static final String PAYMENT_URL = "http://localhost:8001";
-  
+
       @Autowired
       private RestTemplate restTemplate;
-  	
+
       // CommonResult 是一个公共的返回类型
       @GetMapping("/consumer/payment/get/{id}")
       public CommonResult<Payment> getPayment(@PathVariable("id") long id) {
@@ -16468,13 +15005,7 @@ Server 端高可用集群原理：实现负载均衡和故障容错，互相注�
   }
   ```
 
-  
-
-
-
 ***
-
-
 
 ##### 生产者
 
@@ -16498,11 +15029,11 @@ Server 端高可用集群原理：实现负载均衡和故障容错，互相注�
   ```yaml
   server:
     port: 8002
-  
+
   spring:
     application:
       name: cloud-payment-service
-      
+
   eureka:
     client:
       # 表示将自己注册进EurekaServer默认为true
@@ -16513,11 +15044,7 @@ Server 端高可用集群原理：实现负载均衡和故障容错，互相注�
         defaultZone: http://localhost:7001/eureka
   ```
 
-
-
 ***
-
-
 
 ##### 负载均衡
 
@@ -16549,11 +15076,7 @@ public static final String PAYMENT_URL = "http://localhost:8002";
   }
   ```
 
-
-
 ****
-
-
 
 #### 服务发现
 
@@ -16580,14 +15103,14 @@ public static final String PAYMENT_URL = "http://localhost:8002";
   public class PaymentController {
       @Autowired
       private DiscoveryClient discoveryClient;
-      
+
       @GetMapping(value = "/payment/discovery")
       public Object discovery() {
           List<String> services = discoveryClient.getServices();
           for (String service : services) {
               log.info("**** element:" + service);
           }
-  
+
           List<ServiceInstance> instances = discoveryClient.getInstances("PAYMENT-SERVICE");
           for (ServiceInstance instance : instances) {
               log.info(instance.getServiceId() + "\t" + instance.getHost() + "\t" + instance.getPort());
@@ -16597,11 +15120,7 @@ public static final String PAYMENT_URL = "http://localhost:8002";
   }
   ```
 
-
-
 ***
-
-
 
 #### 自我保护
 
@@ -16634,15 +15153,7 @@ public static final String PAYMENT_URL = "http://localhost:8002";
       lease-expiration-duration-in-seconds: 2
   ```
 
-
-
-
-
 ****
-
-
-
-
 
 ### Consul
 
@@ -16672,15 +15183,9 @@ consul agent -dev
 
 访问浏览器：http://localhost:8500/
 
-
-
 中文文档：https://www.springcloud.cc/spring-cloud-consul.html
 
-
-
 ***
-
-
 
 #### 基本使用
 
@@ -16703,7 +15208,7 @@ consul agent -dev
   ###consul 服务端口号
   server:
     port: 8006
-  
+
   spring:
     application:
       name: consul-provider-payment
@@ -16736,7 +15241,7 @@ consul agent -dev
   ###consul服务端口号
   server:
     port: 80
-  
+
   spring:
     application:
       name: cloud-consumer-order
@@ -16772,10 +15277,10 @@ consul agent -dev
   @Slf4j
   public class OrderConsulController {
       public static final String INVOKE_URL = "http://cloud-provider-pament";
-  
+
       @Resource
       private RestTemplate restTemplate;
-  
+
       @GetMapping("/consumer/payment/consul")
       public String paymentInfo() {
           return restTemplate.getForObject(INVOKE_URL, String.class);
@@ -16783,15 +15288,7 @@ consul agent -dev
   }
   ```
 
-
-
-
-
 ****
-
-
-
-
 
 ## 服务调用
 
@@ -16823,11 +15320,7 @@ Ribbon 本地负载均衡客户端与 Nginx 服务端负载均衡区别：
 * 集中式 LB：在服务的消费方和提供方之间使用独立的 LB 设施（如 Nginx），由该设施把访问请求通过某种策略转发至服务的提供方
 * 进程内 LB：将 LB 逻辑集成到消费方，消费方从服务注册中心获知有哪些服务可用，然后从中选择出一个服务器，Ribbon 属于该类
 
-
-
 ***
-
-
 
 #### 工作流程
 
@@ -16838,11 +15331,7 @@ Ribbon 是一个软负载均衡的客户端组件
 - 第一步先选择 EurekaServer，优先选择在同一个区域内负载较少的 Server
 - 第二步根据用户指定的策略，再从 Server 取到的服务注册列表中选择一个地址
 
-
-
 ***
-
-
 
 #### 核心组件
 
@@ -16888,15 +15377,7 @@ Ribbon 核心组件 IRule 接口，主要实现类：
   }
   ```
 
-  
-
-
-
 ****
-
-
-
-
 
 ### OpenFeign
 
@@ -16908,13 +15389,7 @@ OpenFeign 在 Feign 的基础上支持了 SpringMVC 注解，并且 @FeignClient
 
 优点：利用 RestTemplate 对 HTTP 请求的封装处理，形成了一套模版化的调用方法。但是对服务依赖的调用可能不止一处，往往一个接口会被多处调用，所以一个微服务接口上面标注一个 @Feign 注解，就可以完成包装依赖服务的调用
 
-
-
-
-
 ****
-
-
 
 #### 基本使用
 
@@ -16939,7 +15414,7 @@ OpenFeign 在 Feign 的基础上支持了 SpringMVC 注解，并且 @FeignClient
   ```yaml
   server:
     port: 80
-  
+
   eureka:
     client:
       # 表示不将其注入Eureka作为微服务，不作为Eureak客户端了，而是作为Feign客户端
@@ -16958,7 +15433,7 @@ OpenFeign 在 Feign 的基础上支持了 SpringMVC 注解，并且 @FeignClient
       public static void main(String[] args) {
           SpringApplication.run(OrderOpenFeignMain80.class, args);
       }
-  
+
   }
   ```
 
@@ -16970,7 +15445,7 @@ OpenFeign 在 Feign 的基础上支持了 SpringMVC 注解，并且 @FeignClient
   public interface PaymentFeignService {
       @GetMapping(value = "/payment/get/{id}")
       public CommonResult<Payment> getPaymentById(@PathVariable("id") long id);
-      
+
       @GetMapping("/payment/feign/timeout")
       public String paymentFeignTimeout();
   }
@@ -16984,27 +15459,23 @@ OpenFeign 在 Feign 的基础上支持了 SpringMVC 注解，并且 @FeignClient
   public class OrderFeignController {
       @Autowired
       private PaymentFeignService paymentFeignService;
-  
+
       @GetMapping("/consumer/payment/get/{id}")
       public CommonResult<Payment> getPayment(@PathVariable("id") long id) {
           // 返回对象为响应体中数据转化成的对象，基本上可以理解为JSON
           return paymentFeignService.getPaymentById(id);
       }
-      
+
       @GetMapping("/consumer/payment/feign/timeout")
       public String paymentFeignTimeout() {
           // openfeign-ribbon，客户端一般默认等待1s
           return paymentFeignService.paymentFeignTimeout();
       }
   }
-  
+
   ```
 
-
-
 ***
-
-
 
 #### 超时问题
 
@@ -17042,11 +15513,7 @@ ribbon:
 
   ![Cloud-OpenFeign超时错误](./images/Cloud-OpenFeign超时错误.png)!](C:\Users\Seazean\Desktop\123\Cloud-OpenFeign超时错误.png)
 
-
-
 ***
-
-
 
 #### 日志级别
 
@@ -17083,15 +15550,7 @@ Feign 提供了日志打印功能，可以通过配置来调整日志级别，�
 
 * Debug 后查看后台日志
 
-
-
-
-
 ****
-
-
-
-
 
 ## 服务熔断
 
@@ -17107,17 +15566,9 @@ Hystrix 是一个用于处理分布式系统的延迟和容错的开源库，在
 * 服务熔断 Break：达到最大服务访问后，直接拒绝访问
 * 服务限流 Flowlimit：高并发操作时严禁所有请求一次性过来拥挤，一秒钟 N 个，有序排队进行
 
-
-
 官方文档：https://github.com/Netflix/Hystrix/wiki/How-To-Use
 
-
-
-
-
 ****
-
-
 
 #### 服务降级
 
@@ -17157,7 +15608,7 @@ Hystrix 是一个用于处理分布式系统的延迟和容错的开源库，在
       private PaymentService paymentService;
       @Value("${server.port}")
       private String serverPort;
-  
+
       // 正常访问
       @GetMapping("/payment/hystrix/ok/{id}")
       private String paymentInfo_Ok(@PathVariable("id") Integer id) {
@@ -17180,7 +15631,7 @@ Hystrix 是一个用于处理分布式系统的延迟和容错的开源库，在
       public String paymentInfo_Ok(Integer id) {
           return "线程池: " + Thread.currentThread().getName() + "paymentInfo_OK, id:  " + id";
       }
-  
+
       public String paymentInfo_Timeout(Integer id) {
           int timeNumber = 3;
           try {
@@ -17205,7 +15656,7 @@ Hystrix 是一个用于处理分布式系统的延迟和容错的开源库，在
   public interface PaymentHystrixService {
       @GetMapping("/payment/hystrix/ok/{id}")
       public String paymentInfo_Ok(@PathVariable("id") Integer id);
-  
+
       @GetMapping("/payment/hystrix/timeout/{id}")
       public String paymentInfo_Timeout(@PathVariable("id") Integer id);
   }
@@ -17219,12 +15670,12 @@ Hystrix 是一个用于处理分布式系统的延迟和容错的开源库，在
   public class OrderHystirxController {
       @Resource
       PaymentHystrixService paymentHystrixService;
-  
+
       @GetMapping("/consumer/payment/hystrix/ok/{id}")
       public String paymentInfo_Ok(@PathVariable("id") Integer id) {
           return paymentHystrixService.paymentInfo_Ok(id);
       }
-  
+
       @GetMapping("/consumer/payment/hystrix/timeout/{id}")
       public String paymentInfo_Timeout(@PathVariable("id") Integer id) {
           return paymentHystrixService.paymentInfo_Timeout(id);
@@ -17239,11 +15690,7 @@ Hystrix 是一个用于处理分布式系统的延迟和容错的开源库，在
   * 超时导致服务器变慢（转圈）：超时不再等待
   * 出错（宕机或程序运行出错）：出错要有兜底
 
-
-
 ****
-
-
 
 ##### 降级操作
 
@@ -17317,10 +15764,10 @@ public class OrderHystrixController {
   @Component
   @FeignClient(value = "PROVIDER-HYSTRIX-PAYMENT", fallback = PaymentFallbackService.class)
   public interface PaymentHystrixService {
-  
+
       @GetMapping("/payment/hystrix/ok/{id}")
       public String paymentInfo_OK(@PathVariable("id") Integer id);
-  
+
       @GetMapping("/payment/hystrix/timeout/{id}")
       public String paymentInfo_Timeout(@PathVariable("id") Integer id);
   }
@@ -17335,7 +15782,7 @@ public class OrderHystrixController {
       public String paymentInfo_OK(Integer id) {
           return "------PaymentFallbackService-paymentInfo_Ok, fallback";
       }
-  
+
       @Override
       public String paymentInfo_Timeout(Integer id) {
           return "------PaymentFallbackService-paymentInfo_Timeout, fallback";
@@ -17343,11 +15790,7 @@ public class OrderHystrixController {
   }
   ```
 
-
-
 ***
-
-
 
 #### 服务熔断
 
@@ -17363,11 +15806,7 @@ Hystrix 会监控微服务间调用的状况，当失败的调用到一定阈值
 
 ![Cloud-Hystrix熔断机制](./images/Cloud-Hystrix熔断机制.png)
 
-
-
 ****
-
-
 
 ##### 熔断操作
 
@@ -17400,13 +15839,7 @@ public String paymentCircuitBreaker(@PathVariable("id") Integer id) {
 * 开启：满足一定的阈值（默认 10 秒内超过 20 个请求次数）、失败率达到阈值（默认 10 秒内超过 50% 的请求失败）
 * 关闭：一段时间之后（默认是 5 秒），断路器是半开状态，会让其中一个请求进行转发，如果成功断路器会关闭，反之继续开启
 
-
-
-
-
 ***
-
-
 
 #### 工作流程
 
@@ -17441,17 +15874,9 @@ public String paymentCircuitBreaker(@PathVariable("id") Integer id) {
 
 ![Cloud-Hystrix工作流程](./images/Cloud-Hystrix工作流程.png)
 
-
-
 官方文档：https://github.com/Netflix/Hystrix/wiki/How-it-Works
 
-
-
-
-
 ****
-
-
 
 #### 服务监控
 
@@ -17508,7 +15933,7 @@ Hystrix 提供了准实时的调用监控（Hystrix Dashboard），Hystrix 会�
       public static void main(String[] args) {
           SpringApplication.run(PaymentHystrixMain8001.class, args);
       }
-  
+
       /** ======================================需要添加的代码==================
        *此配置是为了服务监控而配置，与服务容错本身无关，springcloud升级后的坑
        *ServletRegistrationBean因为springboot的默认路径不是"/hystrix.stream"，
@@ -17530,15 +15955,7 @@ Hystrix 提供了准实时的调用监控（Hystrix Dashboard），Hystrix 会�
 
   ![Cloud-Hystrix界面图示说明](./images/Cloud-Hystrix界面图示说明.png)
 
-
-
-
-
 ****
-
-
-
-
 
 ## 服务网关
 
@@ -17548,15 +15965,7 @@ SpringCloud 中所集成的 Zuul 版本，采用的是 Tomcat 容器，基于 Se
 
 官网：   https://github.com/Netflix/zuul/wiki
 
-
-
-
-
 ****
-
-
-
-
 
 ### Gateway
 
@@ -17582,13 +15991,7 @@ Gateway 的三个核心组件：
 - 过滤器之间用虚线分开是因为过滤器可能会在发送代理请求之前（pre）或之后（post）执行业务逻辑
 - Filter 在 pre 类型的过滤器可以做参数校验、权限校验、流量监控、日志输出、协议转换等，在 post 类型的过滤器中可以做响应内容、响应头的修改、日志的输出、流量监控等
 
-
-
-
-
 ***
-
-
 
 #### 网关使用
 
@@ -17610,11 +16013,11 @@ Gateway 网关路由有两种配置方式，分别为通过 yml 配置和注入 
   ```yaml
   server:
     port: 9527
-  
+
   spring:
     application:
       name: cloud-gateway
-  
+
   eureka:
     instance:
       hostname: cloud-gateway-service
@@ -17642,7 +16045,7 @@ Gateway 网关路由有两种配置方式，分别为通过 yml 配置和注入 
   ```yaml
   server:
     port: 9527
-  
+
   spring:
     application:
       name: cloud-gateway
@@ -17654,7 +16057,7 @@ Gateway 网关路由有两种配置方式，分别为通过 yml 配置和注入 
             uri: http://localhost:8001		#匹配后提供服务的路由地址
             predicates:
               - Path=/payment/get/**			# 断言，路径相匹配的进行路由
-  
+
           - id: payment_routh2 # payment_route#路由的ID，没有固定规则但要求【唯一】，建议配合服务名
             uri: http://localhost:8001     	#匹配后提供服务的路由地址
             predicates:
@@ -17665,11 +16068,7 @@ Gateway 网关路由有两种配置方式，分别为通过 yml 配置和注入 
   * predicate 断言 `http://localhost:8001`下面有一个 /payment/get/** 的地址，如果找到了该地址就返回 true，可以用 9527 端口访问，进行端口的适配
   * `**` 表示通配符，因为这是一个不确定的参数
 
-
-
 ****
-
-
 
 ##### 注入Bean
 
@@ -17691,11 +16090,7 @@ public class GatewayConfig {
 }
 ```
 
-
-
 ***
-
-
 
 ##### 动态路由
 
@@ -17727,13 +16122,7 @@ spring:
 
 lb:// 开头代表从注册中心中获取服务，后面是需要转发到的服务名称
 
-
-
-
-
 *****
-
-
 
 #### 断言类型
 
@@ -17798,13 +16187,7 @@ After Route Predicate：匹配该断言时间之后的 URI 请求
   - Query=username, \d+ # 要有参数名 username 并且值还要是整数才能路由
   ```
 
-
-
-
-
 ****
-
-
 
 #### Filter使用
 
@@ -17836,7 +16219,7 @@ public class MyLogGateWayFilter implements GlobalFilter, Ordered {
         // 反之，调用下一个过滤器，也就是放行：在该环节判断通过的 exchange 放行，交给下一个 filter 判断
         return chain.filter(exchange);
     }
-	
+
     // 设置这个过滤器在Filter链中的加载顺序，数字越小，优先级越高
     @Override
     public int getOrder() {
@@ -17846,15 +16229,7 @@ public class MyLogGateWayFilter implements GlobalFilter, Ordered {
 
 ```
 
-
-
-
-
 ***
-
-
-
-
 
 ## 服务配置
 
@@ -17878,18 +16253,9 @@ SpringCloud Config 分为服务端和客户端两部分
 * 运行期间动态调整配置，服务向配置中心统一拉取配置的信息，**服务不需要重启即可感知到配置的变化并应用新的配置**
 * 将配置信息以 Rest 接口的形式暴露
 
-
-
 官网： https://cloud.spring.io/spring-cloud-static/spring-cloud-config/2.2.1.RELEASE/reference/html/
 
-
-
-
-
-
 ****
-
-
 
 #### 服务端
 
@@ -17910,7 +16276,7 @@ SpringCloud Config 分为服务端和客户端两部分
   ```yaml
   server:
     port: 3344
-  
+
   spring:
     application:
       name:  cloud-config-center #注册进Eureka服务器的微服务名
@@ -17926,7 +16292,7 @@ SpringCloud Config 分为服务端和客户端两部分
             # username: 
             # password:
         label: main   # 读取分支,以前是master
-  
+
   #服务注册到eureka地址
   eureka:
     client:
@@ -17965,13 +16331,7 @@ SpringCloud Config 分为服务端和客户端两部分
 
 比如：http://localhost:3344/master/config-dev.yaml
 
-
-
-
-
 ***
-
-
 
 #### 客户端
 
@@ -17996,7 +16356,7 @@ SpringCloud Config 分为服务端和客户端两部分
   ```yaml
   server:
     port: 3355	# 构建多个微服务，3366 3377 等
-  
+
   spring:
     application:
       name: config-client
@@ -18008,7 +16368,7 @@ SpringCloud Config 分为服务端和客户端两部分
         profile: dev 	#读取后缀名称   
         # main分支上config-dev.yml的配置文件被读取 http://config-3344.com:3344/master/config-dev.yml
         uri: http://localhost:3344 # 配置中心地址k
-  
+
   #服务注册到eureka地址
   eureka:
     client:
@@ -18035,7 +16395,7 @@ SpringCloud Config 分为服务端和客户端两部分
   public class ConfigClientController {
       @Value("${config.info}")
       private String configInfo;
-  
+
       @GetMapping("/configInfo")
       public String getConfigInfo() {
           return configInfo;
@@ -18043,11 +16403,7 @@ SpringCloud Config 分为服务端和客户端两部分
   }
   ```
 
-
-
 ***
-
-
 
 ##### 动态刷新
 
@@ -18104,15 +16460,7 @@ SpringCloud Config 分为服务端和客户端两部分
 
 解决方法：Bus 总线
 
-
-
-
-
 ***
-
-
-
-
 
 ## 服务消息
 
@@ -18126,11 +16474,7 @@ Spring Cloud Bus 能管理和传播分布式系统间的消息，就像分布式
 
 基本原理：ConfigClient 实例都监听 MQ 中同一个 Topic（默认 springCloudBus)，当一个服务刷新数据时，会把信息放入 Topic 中，这样其它监听同一 Topic 的服务就能得到通知，然后去更新自身的配置
 
-
-
 ****
-
-
 
 #### 全局广播
 
@@ -18155,7 +16499,7 @@ Spring Cloud Bus 能管理和传播分布式系统间的消息，就像分布式
   ```yaml
   server:
     port: 3344
-  
+
   spring:
     application:
       name:  config-client #注册进Eureka服务器的微服务名
@@ -18166,7 +16510,7 @@ Spring Cloud Bus 能管理和传播分布式系统间的消息，就像分布式
       port: 5672
       username: guest
       password: guest
-  
+
   # rabbitmq相关配置,暴露bus刷新配置的端点
   management:
     endpoints: # 暴露bus刷新配置的端点
@@ -18177,11 +16521,7 @@ Spring Cloud Bus 能管理和传播分布式系统间的消息，就像分布式
 
 * 只需要调用一次 `curl -X POST "http://localhost:3344/actuator/bus-refresh`，可以实现全局广播
 
-
-
 ***
-
-
 
 #### 定点通知
 
@@ -18193,15 +16533,7 @@ Spring Cloud Bus 能管理和传播分布式系统间的消息，就像分布式
 
 ![Cloud-Bus工作流程](./images/Cloud-Bus工作流程.png)
 
-
-
-
-
 ****
-
-
-
-
 
 ### Stream
 
@@ -18217,15 +16549,9 @@ Stream 中的消息通信方式遵循了发布订阅模式，Binder 可以生成
 - Channel：通道，是队列 Queue 的一种抽象，在消息通讯系统中实现存储和转发的媒介，通过 Channel 对队列进行配置
 - Source、Sink：生产者和消费者
 
-
-
 中文手册：https://m.wang1314.com/doc/webapp/topic/20971999.html
 
-
-
 ****
-
-
 
 #### 基本使用
 
@@ -18252,7 +16578,7 @@ Binder 是应用与消息中间件之间的封装，目前实现了 Kafka 和 Ra
   ```yaml
   server:
     port: 8801
-  
+
   spring:
     application:
       name: cloud-stream-provider
@@ -18273,7 +16599,7 @@ Binder 是应用与消息中间件之间的封装，目前实现了 Kafka 和 Ra
             destination: studyExchange 		# 表示要使用的Exchange名称定义
             content-type: application/json	# 设置消息类型，本次为json，文本则设置“text/plain”
             binder: defaultRabbit 			# 设置要绑定的消息服务的具体设置
-  
+
   eureka:
     client: # 客户端进行Eureka注册的配置
       service-url:
@@ -18307,11 +16633,11 @@ Binder 是应用与消息中间件之间的封装，目前实现了 Kafka 和 Ra
   public class MessageProviderImpl implements IMessageProvider {
       @Resource
       private MessageChannel output; // 消息的发送管道
-  
+
       @Override
       public String send() {
           String serial = UUID.randomUUID().toString();
-  
+
           //创建消息，通过output这个管道向消息中间件发消息
           this.output.send(MessageBuilder.withPayload(serial).build());
           System.out.println("***serial: " + serial);
@@ -18327,7 +16653,7 @@ Binder 是应用与消息中间件之间的封装，目前实现了 Kafka 和 Ra
   public class SendMessageController {
       @Resource
       private IMessageProvider messageProvider;
-  
+
       @GetMapping(value = "/sendMessage")
       public String sendMessage() {
           return messageProvider.send();
@@ -18342,7 +16668,7 @@ Binder 是应用与消息中间件之间的封装，目前实现了 Kafka 和 Ra
   ```yaml
   server:
     port: 8802
-  
+
   spring:
     application:
       name: cloud-stream-consumer
@@ -18353,7 +16679,7 @@ Binder 是应用与消息中间件之间的封装，目前实现了 Kafka 和 Ra
           input: # 这个名字是一个通道的名称
             # ...
             binder: { defaultRabbit } # 设置要绑定的消息服务的具体设置
-  
+
   eureka:
     # ...
     instance:
@@ -18369,7 +16695,7 @@ Binder 是应用与消息中间件之间的封装，目前实现了 Kafka 和 Ra
   public class ReceiveMessageListener {
       @Value("${server.port}")
       private String serverPort;
-  
+
       @StreamListener(Sink.INPUT) //输入源：作为一个消息监听者
       public void input(Message<String> message) {
           // 获取到消息
@@ -18379,11 +16705,7 @@ Binder 是应用与消息中间件之间的封装，目前实现了 Kafka 和 Ra
   }
   ```
 
-
-
 ****
-
-
 
 #### 高级特性
 
@@ -18406,15 +16728,7 @@ bindings:
 * 先启动 8802，无分组属性配置，后台没有打出来消息，消息丢失
 * 再启动 8803，有分组属性配置，后台打印出来了 MQ 上的消息
 
-
-
-
-
 *****
-
-
-
-
 
 ### Sleuth
 
@@ -18424,17 +16738,11 @@ Spring Cloud Sleuth 提供了一套完整的分布式请求链路跟踪的解决
 
 在微服务框架中，一个客户端发起的请求在后端系统中会经过多次不同的服务节点调用来协同产生最后的请求结果，形成一条复杂的分布式服务调用链路，链路中的任何一环出现高延时或错误都会引起整个请求最后的失败，所以需要链路追踪
 
-
-
 Sleuth 官网：https://github.com/spring-cloud/spring-cloud-sleuth
 
 zipkin 下载地址：https://repo1.maven.org/maven2/io/zipkin/java/zipkin-server/
 
-
-
 ***
-
-
 
 #### 链路监控
 
@@ -18469,7 +16777,7 @@ java -jar zipkin-server-2.12.9-exec.jar # 启动 zipkin
   ```yaml
   server:
     port: 8001
-  
+
   spring:
     application:
       name: cloud-payment-service
@@ -18497,7 +16805,7 @@ java -jar zipkin-server-2.12.9-exec.jar # 启动 zipkin
   ```yaml
   server:
     port: 80
-  
+
   # 微服务名称
   spring:
     application:
@@ -18519,16 +16827,7 @@ java -jar zipkin-server-2.12.9-exec.jar # 启动 zipkin
   }
   ```
 
-
-
-
-
-
 ****
-
-
-
-
 
 ## Alibaba
 
@@ -18545,10 +16844,6 @@ Spring Cloud Alibaba 致力于提供微服务开发的一站式解决方案，�
 官方文档：https://github.com/alibaba/spring-cloud-alibaba/blob/master/README-zh.md
 
 官方手册：https://spring-cloud-alibaba-group.github.io/github-pages/greenwich/spring-cloud-alibaba.html
-
-
-
-
 
 ### Nacos
 
@@ -18581,15 +16876,9 @@ shutdown.cmd
 
 切换模式：`curl -X PUT '$NACOS_SERVER:8848/nacos/v1/ns/operator/switches?entry=serverMode&value=CP`
 
-
-
 官网：https://nacos.io
 
-
-
 ****
-
-
 
 #### 注册中心
 
@@ -18611,7 +16900,7 @@ Nacos 作为服务注册中心
   ```yaml
   server:
     port: 9001
-  
+
   spring:
     application:
       name: nacos-payment-provider
@@ -18646,7 +16935,7 @@ Nacos 作为服务注册中心
   public class PaymentController {
       @Value("${server.port}")
       private String serverPort;
-  
+
       @GetMapping(value = "/payment/nacos/{id}")
       public String getPayment(@PathVariable("id") Integer id) {
           return "nacos registry, serverPort: " + serverPort + "\t id" + id;
@@ -18667,7 +16956,7 @@ Nacos 作为服务注册中心
   ```yaml
   server:
     port: 83
-  
+
   spring:
     application:
       name: nacos-order-consumer
@@ -18675,7 +16964,7 @@ Nacos 作为服务注册中心
       nacos:
         discovery:
           server-addr: localhost:8848
-  
+
   # 消费者将要去访问的微服务名称(注册成功进nacos的微服务提供者)
   service-url:
     nacos-user-service: http://nacos-payment-provider
@@ -18715,7 +17004,7 @@ Nacos 作为服务注册中心
   	// 从配置文件中读取 URL
       @Value("${service-url.nacos-user-service}")
       private String serverURL;
-  
+
       @GetMapping("/consumer/payment/nacos/{id}")
       public String paymentInfo(@PathVariable("id") Long id) {
           String result = restTemplate.getForObject(serverURL + "/payment/nacos/" + id, String.class);
@@ -18724,11 +17013,7 @@ Nacos 作为服务注册中心
   }
   ```
 
-  
-
 ***
-
-
 
 #### 配置中心
 
@@ -18761,7 +17046,7 @@ Nacos 作为服务注册中心
   # nacos配置
   server:
     port: 3377
-  
+
   spring:
     application:
       name: nacos-config-client
@@ -18772,7 +17057,7 @@ Nacos 作为服务注册中心
         config:
           server-addr: localhost:8848 #Nacos作为配置中心地址
           file-extension: yaml #指定yaml格式的配置
-  
+
   # ${spring.application.name}-${spring.profile.active}.${spring.cloud.nacos.config.file-extension}
   ```
 
@@ -18804,7 +17089,7 @@ Nacos 作为服务注册中心
   public class ConfigClientController {
       @Value("${config.info}")
       private String configInfo;
-  
+
       @GetMapping("/config/info")
       public String getConfigInfo() {
           return configInfo;
@@ -18816,11 +17101,7 @@ Nacos 作为服务注册中心
 
   ![Cloud-Nacos新增配置](./images/Cloud-Nacos新增配置.png)
 
-
-
 ***
-
-
 
 ##### 分类配置
 
@@ -18832,11 +17113,7 @@ Namespace 默认 public，主要用来实现隔离，图示三个开发环境
 
 Group 默认是 DEFAULT_GROUP，Group 可以把不同的微服务划分到同一个分组里面去
 
-
-
 ***
-
-
 
 ##### 加载配置
 
@@ -18866,11 +17143,7 @@ spring:
 
 ![Cloud-Nacos命名空间](./images/Cloud-Nacos命名空间.png)
 
-
-
 ****
-
-
 
 #### 集群架构
 
@@ -18892,7 +17165,7 @@ Windows 下 Nacos 切换 MySQL 存储：
 
   ```properties
   spring.datasource.platform=mysql
-   
+
   db.num=1
   db.url.0=jdbc:mysql://127.0.0.1:3306/nacos_config?characterEncoding=utf8&connectTimeout=1000&socketTimeout=3000&autoReconnect=true
   db.user=username
@@ -18903,15 +17176,7 @@ Windows 下 Nacos 切换 MySQL 存储：
 
 Linux 参考：https://www.yuque.com/mrlinxi/pxvr4g/rnahsn#dPvMy
 
-
-
-
-
 ****
-
-
-
-
 
 ### Sentinel
 
@@ -18926,19 +17191,11 @@ Sentinel 分为两个部分：
 
 下载到本地，运行命令：`java -jar sentinel-dashboard-1.8.2.jar` （要求 Java8，且 8080 端口不能被占用），访问 http://localhost:8080/，账号密码均为 sentinel
 
-
-
 官网：https://sentinelguard.io
 
 下载地址：https://github.com/alibaba/Sentinel/releases
 
-
-
-
-
 ****
-
-
 
 #### 基本使用
 
@@ -18958,7 +17215,7 @@ Sentinel 分为两个部分：
   ```yaml
   server:
     port: 8401
-  
+
   spring:
     application:
       name: cloudalibaba-sentinel-service
@@ -18972,7 +17229,7 @@ Sentinel 分为两个部分：
           dashboard: localhost:8080
           # 默认8719端口，假如被占用会自动从8719开始依次+1扫描,直至找到未被占用的端口
           port: 8719
-  
+
   management:
     endpoints:
       web:
@@ -19002,7 +17259,7 @@ Sentinel 分为两个部分：
       public String testA() {
           return "------testA";
       }
-  
+
       @GetMapping("/testB")
       public String testB() {
           return "------testB";
@@ -19012,11 +17269,7 @@ Sentinel 分为两个部分：
 
 * Sentinel 采用懒加载机制，需要先访问 http://localhost:8401/testA，控制台才能看到
 
-
-
 ***
-
-
 
 #### 流控规则
 
@@ -19049,15 +17302,9 @@ private void initSystemProtectionRule() {
 }
 ```
 
-
-
 详细内容参考文档：https://sentinelguard.io/zh-cn/docs/flow-control.html
 
-
-
 ****
-
-
 
 #### 降级熔断
 
@@ -19098,15 +17345,9 @@ try {
 }
 ```
 
-
-
 详细内容参考文档：https://sentinelguard.io/zh-cn/docs/circuit-breaking.html
 
-
-
 ****
-
-
 
 #### 热点限流
 
@@ -19149,15 +17390,9 @@ public String del_testHotKey(String p1, String p2, BlockException e) {
 
 说明：@SentinelResource 只管控制台配置规则问题，出现运行时异常依然会报错
 
-
-
 详细内容参考文档：https://sentinelguard.io/zh-cn/docs/parameter-flow-control.html
 
-
-
 ***
-
-
 
 #### 系统规则
 
@@ -19173,15 +17408,9 @@ Sentinel 系统自适应保护从整体维度对**应用入口流量**进行控�
 
 ![](./images/Cloud-Sentinel增加系统规则.png)
 
-
-
 详细内容参考文档：https://sentinelguard.io/zh-cn/docs/system-adaptive-protection.html
 
-
-
 ****
-
-
 
 #### 服务调用
 
@@ -19217,7 +17446,7 @@ Sentinel 系统自适应保护从整体维度对**应用入口流量**进行控�
       @GetMapping(value = "/paymentSQL/{id}")
       public CommonResult<Payment> paymentSQL(@PathVariable("id") Long id);
   }
-  
+
   ```
 
   ```java
@@ -19228,11 +17457,7 @@ Sentinel 系统自适应保护从整体维度对**应用入口流量**进行控�
           return new CommonResult<>(444,"服务降级返回,没有该流水信息-------PaymentFallbackSe
   ```
 
-
-
 ****
-
-
 
 #### 持久化
 
@@ -19253,7 +17478,7 @@ Sentinel 系统自适应保护从整体维度对**应用入口流量**进行控�
   ```yaml
   server:
     port: 8401
-  
+
   spring:
     application:
       name: cloudalibaba-sentinel-service
@@ -19269,7 +17494,7 @@ Sentinel 系统自适应保护从整体维度对**应用入口流量**进行控�
         web-context-unify: false
         # filter:
           # enabled: false  # 关闭自动收敛
-  
+
         #持久化配置
         datasource:
           ds1:
@@ -19281,15 +17506,7 @@ Sentinel 系统自适应保护从整体维度对**应用入口流量**进行控�
               rule-type: flow
   ```
 
-
-
-
-
 ****
-
-
-
-
 
 ### Seata
 
@@ -19315,11 +17532,7 @@ Sentinel 系统自适应保护从整体维度对**应用入口流量**进行控�
 
 ![](./images/Cloud-分布式事务流程.png)
 
-
-
 ***
-
-
 
 #### 基本配置
 
@@ -19343,19 +17556,13 @@ Seata 是一款开源的分布式事务解决方案，致力于提供高性能�
 
 ![](./images/Cloud-Seata配置成功.png)
 
-
-
 官网：https://seata.io
 
 下载地址：https://github.com/seata/seata/releases
 
 基本介绍：https://seata.io/zh-cn/docs/overview/what-is-seata.html
 
-
-
 ***
-
-
 
 #### 基本使用
 
@@ -19426,13 +17633,13 @@ Seata 是一款开源的分布式事务解决方案，致力于提供高性能�
       // 扣除存储数量
       void deduct(String commodityCode, int count);
   }
-  
+
   // 订单服务
   public interface OrderService {
   	// 创建订单
       Order create(String userId, String commodityCode, int orderCount);
   }
-  
+
   // 帐户服务
   public interface AccountService {
       // 从用户账户中借出
@@ -19448,19 +17655,19 @@ Seata 是一款开源的分布式事务解决方案，致力于提供高性能�
       private OrderDAO orderDAO;
   	@Resource
       private AccountService accountService;
-      
+
   	@Transactional(rollbackFor = Exception.class)
       public Order create(String userId, String commodityCode, int orderCount) {
           int orderMoney = calculate(commodityCode, orderCount);
   		// 账户扣钱
           accountService.debit(userId, orderMoney);
-  
+
           Order order = new Order();
           order.userId = userId;
           order.commodityCode = commodityCode;
           order.count = orderCount;
           order.money = orderMoney;
-  
+
           return orderDAO.insert(order);
       }
   }
@@ -19472,7 +17679,7 @@ Seata 是一款开源的分布式事务解决方案，致力于提供高性能�
       private StorageService storageService;
   	@Resource
       private OrderService orderService;
-  
+
       // 采购，涉及多服务的分布式事务问题
       @GlobalTransactional
       @Transactional(rollbackFor = Exception.class)
@@ -19483,23 +17690,5 @@ Seata 是一款开源的分布式事务解决方案，致力于提供高性能�
   }
   ```
 
-
-
-
-
 详细示例参考：https://github.com/seata/seata-samples/tree/master/springcloud-nacos-seata
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 

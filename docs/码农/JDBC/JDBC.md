@@ -156,8 +156,6 @@ public class JDBCDemo {
 }
 ```
 
-
-
 ## 3，JDBC API详解
 
 ### 3.1  DriverManager
@@ -335,8 +333,6 @@ Statement对象的作用就是用来执行SQL语句。而针对不同类型的SQ
 
   该方法涉及到了 `ResultSet` 对象，而这个对象我们还没有学习，一会再重点讲解。
 
-
-
 #### 3.3.2  代码实现
 
 * 执行DML语句
@@ -398,7 +394,7 @@ Statement对象的作用就是用来执行SQL语句。而针对不同类型的SQ
       int count = stmt.executeUpdate(sql);//执行完DDL语句，可能是0
       //6. 处理结果
       System.out.println(count);
-  
+
       //7. 释放资源
       stmt.close();
       conn.close();
@@ -529,47 +525,45 @@ public void testResultSet() throws  Exception {
       String username = "root";
       String password = "1234";
       Connection conn = DriverManager.getConnection(url, username, password);
-  
+
       //3. 定义sql
       String sql = "select * from account";
-  
+
       //4. 获取statement对象
       Statement stmt = conn.createStatement();
-  
+
       //5. 执行sql
       ResultSet rs = stmt.executeQuery(sql);
-  
+
       // 创建集合
       List<Account> list = new ArrayList<>();
-     
+
       // 6.1 光标向下移动一行，并且判断当前行是否有数据
       while (rs.next()){
           Account account = new Account();
-  
+
           //6.2 获取数据  getXxx()
           int id = rs.getInt("id");
           String name = rs.getString("name");
           double money = rs.getDouble("money");
-  
+
           //赋值
           account.setId(id);
           account.setName(name);
           account.setMoney(money);
-  
+
           // 存入集合
           list.add(account);
       }
-  
+
       System.out.println(list);
-  
+
       //7. 释放资源
       rs.close();
       stmt.close();
       conn.close();
   }
   ```
-
-
 
 ### 3.6  PreparedStatement
 
@@ -749,8 +743,6 @@ public void testPreparedStatement() throws  Exception {
 select * from tb_user where username = 'sjdljfld' and password = '\'or \'1\' = \'1'
 ```
 
-
-
 #### 3.6.5  PreparedStatement原理
 
 > PreparedStatement 好处：
@@ -808,24 +800,24 @@ Java代码操作数据库流程如图所示：
      */
   @Test
   public void testPreparedStatement2() throws  Exception {
-  
+
       //2. 获取连接：如果连接的是本机mysql并且端口是默认的 3306 可以简化书写
       // useServerPrepStmts=true 参数开启预编译功能
       String url = "jdbc:mysql:///db1?useSSL=false&useServerPrepStmts=true";
       String username = "root";
       String password = "1234";
       Connection conn = DriverManager.getConnection(url, username, password);
-  
+
       // 接收用户输入 用户名和密码
       String name = "zhangsan";
       String pwd = "' or '1' = '1";
-  
+
       // 定义sql
       String sql = "select * from tb_user where username = ? and password = ?";
-  
+
       // 获取pstmt对象
       PreparedStatement pstmt = conn.prepareStatement(sql);
-  
+
       Thread.sleep(10000);
       // 设置？的值
       pstmt.setString(1,name);
@@ -833,28 +825,26 @@ Java代码操作数据库流程如图所示：
       ResultSet rs = null;
       // 执行sql
       rs = pstmt.executeQuery();
-  
+
       // 设置？的值
       pstmt.setString(1,"aaa");
       pstmt.setString(2,"bbb");
       // 执行sql
       rs = pstmt.executeQuery();
-  
+
       // 判断登录是否成功
       if(rs.next()){
           System.out.println("登录成功~");
       }else{
           System.out.println("登录失败~");
       }
-  
+
       //7. 释放资源
       rs.close();
       pstmt.close();
       conn.close();
   }
   ```
-
-  
 
 * 执行SQL语句，查看 `D:\mysql.log` 日志如下:
 
@@ -1036,55 +1026,55 @@ public class DruidDemo {
       private String description;
       // 状态：0：禁用  1：启用
       private Integer status;
-  
+
       public Integer getId() {
           return id;
       }
-  
+
       public void setId(Integer id) {
           this.id = id;
       }
-  
+
       public String getBrandName() {
           return brandName;
       }
-  
+
       public void setBrandName(String brandName) {
           this.brandName = brandName;
       }
-  
+
       public String getCompanyName() {
           return companyName;
       }
-  
+
       public void setCompanyName(String companyName) {
           this.companyName = companyName;
       }
-  
+
       public Integer getOrdered() {
           return ordered;
       }
-  
+
       public void setOrdered(Integer ordered) {
           this.ordered = ordered;
       }
-  
+
       public String getDescription() {
           return description;
       }
-  
+
       public void setDescription(String description) {
           this.description = description;
       }
-  
+
       public Integer getStatus() {
           return status;
       }
-  
+
       public void setStatus(Integer status) {
           this.status = status;
       }
-  
+
       @Override
       public String toString() {
           return "Brand{" +

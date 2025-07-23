@@ -14,11 +14,14 @@
 
 - [Linux基础](./计算机基础/Linux.md)
 
-## 🌠[Java Web开发](./Java_Web/index.md)
+## 学习笔记
 
-## 🌟[LangChain4j](./LangChain/LangChain4j笔记.md)
-
-## 🐍[Redis笔记](./redis/index.md)
+- [Java Web开发](./Java_Web/index.md)
+- [rag](./rag/RAG笔记.md)
+- [JDBC](./JDBC/JDBC.md)
+- [Spring](./Spring/Spring笔记.md)
+- [LangChain4j](./LangChain/LangChain4j笔记.md)
+- [Redis笔记](./redis/index.md)
 
 ## 🌊[苍穹外卖开发](./苍穹外卖/index.md)
 
