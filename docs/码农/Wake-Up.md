@@ -23,8 +23,6 @@
 - [LangChain4j](./LangChain/LangChain4j笔记.md)
 - [Redis笔记](./redis/index.md)
 
-## 🌊[苍穹外卖开发](./苍穹外卖/index.md)
-
 ## 🌌[Java面试指北](./Java面试指北/index.md)
 
 ## 🌈[后端学习过程中的笔记](./JavaNote/index.md)
