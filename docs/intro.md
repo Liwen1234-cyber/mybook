@@ -58,6 +58,9 @@ slug: /
   <tbody>
     
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=hvIZ7jbx79k"><img width="200px" src="http://img.youtube.com/vi/hvIZ7jbx79k/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=hvIZ7jbx79k">圈養獅子成風  巴基斯坦打擊將「大貓」當寵物行為－ BBC News 中文</a></td>
+<td>Jul 23, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/zeuxlKlJ7QU"><img width="200px" src="http://img.youtube.com/vi/zeuxlKlJ7QU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/zeuxlKlJ7QU">「沒有牛奶、沒有食物」：加沙幼兒面臨嚴峻飢餓問題－ BBC News 中文 #以色列</a></td>
 <td>Jul 23, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Jul 22, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/F-MytSL2yrA"><img width="200px" src="http://img.youtube.com/vi/F-MytSL2yrA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/F-MytSL2yrA">孟加拉空軍訓練機墜毀 至少19人死亡－ BBC News 中文 #孟加拉</a></td>
-<td>Jul 22, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/t7z040tBTjk"><img width="200px" src="http://img.youtube.com/vi/t7z040tBTjk/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/t7z040tBTjk">香港獨立書店為何舉行「另類書展」？－ BBC News 中文 #香港</a></td>
-<td>Jul 21, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Jul 22, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
