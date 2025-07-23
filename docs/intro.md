@@ -58,6 +58,9 @@ slug: /
   <tbody>
     
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/shorts/lhWueyBzV8I"><img width="200px" src="http://img.youtube.com/vi/lhWueyBzV8I/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/lhWueyBzV8I">幼猴在心肺復甦術後復活－ BBC News 中文</a></td>
+<td>Jul 23, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=A59z3FqH_-g"><img width="200px" src="http://img.youtube.com/vi/A59z3FqH_-g/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=A59z3FqH_-g">特朗普關稅「最後通碟」迫近：從知名吉他弦工廠 看美企如何保中國市場－ BBC News 中文</a></td>
 <td>Jul 22, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Jul 21, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=dlsh_rU4KAk"><img width="200px" src="http://img.youtube.com/vi/dlsh_rU4KAk/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=dlsh_rU4KAk">越南下龍灣觀光船翻覆35人死亡 遇難者母親：「我情願死的是我」－ BBC News 中文</a></td>
-<td>Jul 21, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/evRhWHxQzAY"><img width="200px" src="http://img.youtube.com/vi/evRhWHxQzAY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/evRhWHxQzAY">阿波羅－聯盟測試計劃：為冷戰世界帶來希望的太空握手 － BBC News 中文</a></td>
 <td>Jul 21, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
