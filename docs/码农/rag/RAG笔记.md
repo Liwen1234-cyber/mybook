@@ -66,55 +66,53 @@ vectorization的意义在于创建vector索引来表示document语义信息，�
 
 如何对前面存储chunk的VectorStore进行索引，最简单的思路就是一个平铺索引，在query embedding和chunks embedding之间进行遍历计算距离，但这种方法效率低，在面对大量数据时就不行了。因此要更换搜索策略，需要对在大型VectorStore中进行检索优化，e.g. 链式索引、树索引、图索引等等，而在faiss，nmslib和annoy等中也使用一些近似最近邻方式实现，如聚类、树或HNSW算法来处理。在LlamaIndex框架中支持许多向量存储索引，也支持其他更简单的索引实现，如列表索引、树索引和关键字表索引，当然如何更好的在VectorStore中进行vector索引，这些更多的就是具体工程实现问题了。
 
-![](https://pica.zhimg.com/v2-612138123f6230d9c3c21c248c0b3d46_1440w.jpg)
-
-Basic index retrieval
+![](./images/v2-612138123f6230d9c3c21c248c0b3d46_1440w.jpg)
 
 对于提高搜索效率，有一些trick可以使用，一种方法是通过LLM为每个chunk反向生成一个query，并将这些query变换成embedding，在正常运行时执行query和chunk生成query的embedding运算，然后再routing回原始chunk上找到对应文本，这种方法的motivation是认为query之间的语义相似性是高于query于chunk之间的，通过这种逻辑思路提高了搜索质量。
 
-此外对大型数据库中许多document进行chunk，可以考虑采用分层索引的方法，创建两个索引，一个由summary documents组成，另一个由document chunks组成，然后分两个步进行搜索，首先通过summary粗滤掉相关document，然后再对相关document chunks进行细搜索。
+**Hierarchical index retrieval**:
 
-![](https://pica.zhimg.com/v2-c67e7075a08417710518d41eb72ba166_1440w.jpg)
+对大型数据库中许多document进行chunk，可以考虑采用分层索引的方法，创建两个索引，一个由summary documents组成，另一个由document chunks组成，然后分两个步进行搜索，首先通过summary粗滤掉相关document，然后再对相关document chunks进行细搜索。
 
-Hierarchical index retrieval
+![](./images/v2-c67e7075a08417710518d41eb72ba166_1440w.jpg)
+
+**Sentence window retrieval**:
 
 如何获得更高质量的chunk是一个尤为重要的问题，需要让LLM获得更完整的语义信息，那么就需要丰富context信息，通过添加chunk周围更多context文本灌给LLM，目前有两种思路，一个思路是sentence窗口检索，即在检索到的chunk周围按sentence展开context，document中的每个sentence都是单独embedding，文本上的距离也在一定程度上决定了每个sentence的的高度语义相关性，在获得chunk对应的sentence后，将对应的context窗口扩展成k个sentence，再将扩展的context传给LLM。
 
-![](https://pic4.zhimg.com/v2-38d98dc49c9ded96cb4194a9d2520355_1440w.jpg)
+![](./images/v2-38d98dc49c9ded96cb4194a9d2520355_1440w.jpg)
 
-Sentence window retrieval
+**Parent-child chunks retrieval**:
 
 另一个思路是父chunk检索，也叫自动合并检索，即递归地将document分割成若干较大的父chunk，其中包含较小的子chunk，能搜索更细粒度的信息，将document分割成层次chunk结构，最终索引的是叶子chunk的embedding，将top-k结果中超过n个叶子chunk的父chunk进行替换，以获得更完整的文本语义信息。
 
-![](https://pic2.zhimg.com/v2-f83ebd60e1c5308a78e0accb6476b3cb_1440w.jpg)
+![](./images/v2-f83ebd60e1c5308a78e0accb6476b3cb_1440w.jpg)
 
-Parent-child chunks retrieval
+**RAPTOR**
 
 另外Stanford最近提出一种新的树层次检索：RAPTOR，针对解决当前chunk方法限制了RAG对于整个document的理解，因此对文本chunks采用了recursively embedding、clustering、summarizing操作，自下而上构建具有不同summarization的分层次树结构，inference时，RAPTOR通过采用树遍历或折叠树，在不同抽象级别聚集冗长document中的信息，从而提升性能，使得检索性能更佳，报告结果显示该方法相对其它方法有着20%的性能提升。
 
-![](https://pic4.zhimg.com/v2-9c4cca12a31a37de611d2f7378920a99_1440w.jpg)
+![](./images/v2-9c4cca12a31a37de611d2f7378920a99_1440w.jpg)
 
-RAPTOR
+**Fusion retrieval**:
 
 除了上面这些基于DL的检索方案之外，实际像经典的统计学检索方法TF-IDF和BM25这些稀疏检索算法也仍然有使用，在语料稀缺的垂直领域下甚至更为简单和高效，这种混合搜索策略能从互补的角度去recall chunk，基于DL方法从语义上recall，基于稀疏检索方法从关键字和文本上recall，然后将多路recall结果进行融合，弥补各自的优势和不足，能够提高整体的检索准确性和效率。而在这种多路recall方法的最后一步常常使用Reciprocal Rank Fusion（RRF）算法对每个chunk在不同recall方法中的排名进行加权求和，来解决不同路不同相似度之间score的融合问题，计算得到融合后的总score。
 
-![](https://pic3.zhimg.com/v2-ae63bbb18fa39d360bc69d2b6a758a5a_1440w.jpg)
-
-Fusion retrieval
+![](./images/v2-ae63bbb18fa39d360bc69d2b6a758a5a_1440w.jpg)
 
 ### 3.4 Query transformation
 
+**query transformation**:
+
 在使用query进行数据库检索时，如果想得到更好的检索质量就不能仅仅很简单的把query直接扔给数据库，如何提高对未知query输入后的variability robust，那么就需要进行query transformation以提高query的检索质量。经常使用方法是引入LLM作为inference engine进行query transformation，e.g. 将复杂的query利用LLM分解成几个sub-query，以transformation成更有意义的细粒度query，更方便在语料库进行检索，同时还可以将分解得到的sub-query进行并行运算提高效率，再在最后把分别检索到的context进行组合成prompt输入给LLM。
 
-![](https://pic1.zhimg.com/v2-adf7569a0d77a0c30c0f5bc3dda0a0e6_1440w.jpg)
+![](./images/v2-adf7569a0d77a0c30c0f5bc3dda0a0e6_1440w.jpg)
 
-Query transformation
+**Step-back prompting**:
 
 此外还有一种Step-back prompting的方法，除了原始query的检索结果之外，还通过利用 LLM 生成一个更宽泛的query检索得到更高层次的context，然后将两个context融合得到包含不同层级信息的context提供给LLM。此外利用LLM进行query重写以改善query质量，以及将query对话context进行压缩也是不错的方法。
 
-![](https://pica.zhimg.com/v2-0455974e1add496cab831ffcb4326542_1440w.jpg)
-
-Step-back prompting
+![](./images/v2-0455974e1add496cab831ffcb4326542_1440w.jpg)
 
 此外在系统中还有一个概念是参考引用，即在对于RAG我们需要准确地回溯response的来源document id是哪个，那么就需要系统支持这项能力。目前下面几个思路可以做到这一点：
 
@@ -129,13 +127,21 @@ Step-back prompting
 
 优化对话逻辑是RAG系统在用户感知方面很重要的东西了，需要系统能感知到用户对话内容的context信息，那么驱动这种上下文对话引擎的方法有两种简单有效的方法，一个是ContextChatEngine将历史对话存放在系统缓存中，在每次对话时都读取历史对话从缓存与query检索到的context和query信息一起送给LLM，由LLM总结归纳得到response。另一个方法是CondensePlusContextMode，它在建立历史对话缓存上与第一个一致，但是不同的是将历史缓存信息和query送给LLM压缩得到新的query，再进行检索，检索得到的context和query传递给 LLM生成response。
 
-![](https://pic3.zhimg.com/v2-516a9a3321874459995daf23e507dbfa_1440w.jpg)
-
-Chat engine
+![](./images/v2-516a9a3321874459995daf23e507dbfa_1440w.jpg)
 
 ### 3.7 Query routing
 
 Query routing是由 LLM 驱动的决策步骤，在给定用户query的情况下，来决策下一步操作，通常是总结、数据索引、其它routing等等，也可以用于选择索引或者数据存储等，e.g. 将query分发到vector数据库还是relational数据库更或者是graph数据库进行检索。routing选择通常是通过调用LLM来执行的，它以预定义的格式返回结果，用于将query routing到给定的索引。如果采用了agent的方式，则将query路由到子链甚至其他agent。
+
+
+
+
+
+
+
+
+
+---
 
 ### 3.8 Agent
 
@@ -143,7 +149,7 @@ Agent是伴随着LLM诞生之初开始就一直存在的话题，如何构建一
 
 首先是针对每个document都会初始化个document agent，能够进行文本摘要和QA，以及在这些之外提供一个top agent，负责将query routing到document agent以及进行合成最终的response。每个document agent都具有vector索引和summary索引两个tools，并根据routing的query来决定使用哪个tool。该方案由于在内部使用 LLM 会进行多次来回迭代，因此速度会有点慢，所以LLM 调用通过 RAG pipeline中最长的搜索操作来优化速度，而对于大型multi-document存储，可以对该方案进行一些简化，使其系统scalable。
 
-![](https://pic2.zhimg.com/v2-c3c32a178ab79772e5478a6dd02c280f_1440w.jpg)
+![](./images/v2-c3c32a178ab79772e5478a6dd02c280f_1440w.jpg)
 
 Multi-document agents
 
