@@ -58,6 +58,12 @@ slug: /
   <tbody>
     
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/shorts/zeuxlKlJ7QU"><img width="200px" src="http://img.youtube.com/vi/zeuxlKlJ7QU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/zeuxlKlJ7QU">「沒有牛奶、沒有食物」：加沙幼兒面臨嚴峻飢餓問題－ BBC News 中文 #以色列</a></td>
+<td>Jul 23, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=54BIM54dIog"><img width="200px" src="http://img.youtube.com/vi/54BIM54dIog/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=54BIM54dIog">前線報導：敘利亞醫院遭大屠殺  目擊者稱病人在床上被射殺－ BBC News 中文</a></td>
+<td>Jul 23, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/lhWueyBzV8I"><img width="200px" src="http://img.youtube.com/vi/lhWueyBzV8I/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/lhWueyBzV8I">幼猴在心肺復甦術後復活－ BBC News 中文</a></td>
 <td>Jul 23, 2025</td></tr>
@@ -81,12 +87,6 @@ slug: /
 <td>Jul 22, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/t7z040tBTjk"><img width="200px" src="http://img.youtube.com/vi/t7z040tBTjk/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/t7z040tBTjk">香港獨立書店為何舉行「另類書展」？－ BBC News 中文 #香港</a></td>
-<td>Jul 21, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=DdKIemqTT3w"><img width="200px" src="http://img.youtube.com/vi/DdKIemqTT3w/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=DdKIemqTT3w">特朗普與支持者「翻臉」？愛潑斯坦案為何引發巨大爭議－ BBC News 中文</a></td>
-<td>Jul 21, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=dlsh_rU4KAk"><img width="200px" src="http://img.youtube.com/vi/dlsh_rU4KAk/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=dlsh_rU4KAk">越南下龍灣觀光船翻覆35人死亡 遇難者母親：「我情願死的是我」－ BBC News 中文</a></td>
 <td>Jul 21, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
