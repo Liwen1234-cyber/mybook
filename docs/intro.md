@@ -58,6 +58,18 @@ slug: /
   <tbody>
     
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=LZE9fVR4II8"><img width="200px" src="http://img.youtube.com/vi/LZE9fVR4II8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=LZE9fVR4II8">烏克蘭抗議反貪腐法案  民眾擔憂與歐盟漸行漸遠－ BBC News 中文</a></td>
+<td>Jul 24, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=O8tVzQPCnFg"><img width="200px" src="http://img.youtube.com/vi/O8tVzQPCnFg/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=O8tVzQPCnFg">泰國和柬埔寨激烈衝突：至少12人死亡  民眾逃離尋找庇護－ BBC News 中文</a></td>
+<td>Jul 24, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/niflTuN_qGw"><img width="200px" src="http://img.youtube.com/vi/niflTuN_qGw/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/niflTuN_qGw">中國廣東屈公病蔓延  佛山全城滅蚊－ BBC News 中文</a></td>
+<td>Jul 24, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/eZHIG7Dxpoo"><img width="200px" src="http://img.youtube.com/vi/eZHIG7Dxpoo/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/eZHIG7Dxpoo">加沙家庭獲得麵粉後喜悅畫面走紅－ BBC News 中文 #以色列  #加沙</a></td>
+<td>Jul 24, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=hvIZ7jbx79k"><img width="200px" src="http://img.youtube.com/vi/hvIZ7jbx79k/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=hvIZ7jbx79k">圈養獅子成風  巴基斯坦打擊將「大貓」當寵物行為－ BBC News 中文</a></td>
 <td>Jul 23, 2025</td></tr>
@@ -75,18 +87,6 @@ slug: /
 <td>Jul 22, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/5qc1G3_JS5U"><img width="200px" src="http://img.youtube.com/vi/5qc1G3_JS5U/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/5qc1G3_JS5U">中國在西藏修建全球最大水電站  發電量可達三峽三倍－ BBC News 中文</a></td>
-<td>Jul 22, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/jhkNYcDvWPo"><img width="200px" src="http://img.youtube.com/vi/jhkNYcDvWPo/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/jhkNYcDvWPo">駱駝裝上義肢後重新學會行走－ BBC News 中文</a></td>
-<td>Jul 22, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/HBNKpxRELuc"><img width="200px" src="http://img.youtube.com/vi/HBNKpxRELuc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/HBNKpxRELuc">阿富汗的士司機自製冷卻裝置抵御酷暑－ BBC News 中文</a></td>
-<td>Jul 22, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/z2V7wIMagxY"><img width="200px" src="http://img.youtube.com/vi/z2V7wIMagxY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/z2V7wIMagxY">哪裡的可口可樂最健康？－ BBC News 中文 #特朗普 #可樂</a></td>
-<td>Jul 22, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/F-MytSL2yrA"><img width="200px" src="http://img.youtube.com/vi/F-MytSL2yrA/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/F-MytSL2yrA">孟加拉空軍訓練機墜毀 至少19人死亡－ BBC News 中文 #孟加拉</a></td>
 <td>Jul 22, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
