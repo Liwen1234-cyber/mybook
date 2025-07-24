@@ -13,6 +13,9 @@ slug: /
 <details open>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/scientists-apply-optical-pooled-crispr-screening-identify-potential-new-ebola-drug-targets-0724">Scientists apply optical pooled CRISPR screening to identify potential new Ebola drug targets</a>- by MIT - Jul 24, 2025</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/07/coze-space-web-design.html">扣子空间网页设计，是在挑战 V0 吗？</a>- by ruanyifeng - Jul 24, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/theory-guided-strategy-expands-measurable-quantum-interactions-scope-0724">Theory-guided strategy expands the scope of measurable quantum interactions</a>- by MIT - Jul 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/keith-johnson-materials-scientist-independent-filmmaker-dies-0723">Professor Emeritus Keith Johnson, pioneering theorist in materials science and independent filmmaker, dies at 89</a>- by MIT - Jul 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/hitchhiking-sucker-fish-inspired-adhesive-sticks-soft-surfaces-underwater-0723">Adhesive inspired by hitchhiking sucker fish sticks to soft surfaces underwater</a>- by MIT - Jul 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/23/%e8%b4%a5%e6%a5%bc%e9%a2%93%e5%ae%87/">败楼颓宇</a>- by onojyun - Jul 23, 2025</li>
@@ -39,10 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-tool-gives-anyone-ability-to-train-robot-0717">New tool gives anyone the ability to train a robot</a>- by MIT - Jul 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/smart-coach-helps-llms-switch-between-text-and-code-0717">This “smart coach” helps LLMs switch between text and code</a>- by MIT - Jul 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/can-ai-really-code-study-maps-roadblocks-to-autonomous-software-engineering-0716">Can AI really code? Study maps the roadblocks to autonomous software engineering</a>- by MIT - Jul 16, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/what-do-we-owe-each-other-0716">What do we owe each other?</a>- by MIT - Jul 16, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/more-efficiently-studying-complex-treatment-interactions-0716">How to more efficiently study complex treatment interactions</a>- by MIT - Jul 16, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/16/%e6%96%87%e8%89%ba%e7%89%87%e5%85%b1%e7%8a%af/">文艺片共犯</a>- by onojyun - Jul 16, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/extensive-rewiring-builds-binocular-vision-in-brain-0715">Connect or reject: Extensive rewiring builds binocular vision in the brain</a>- by MIT - Jul 15, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/what-do-we-owe-each-other-0716">What do we owe each other?</a>- by MIT - Jul 16, 2025</li><!-- BLOG:END -->
 
 </details>
 
