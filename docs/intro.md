@@ -58,6 +58,9 @@ slug: /
   <tbody>
     
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=R5T2gR6L-n8"><img width="200px" src="http://img.youtube.com/vi/R5T2gR6L-n8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=R5T2gR6L-n8">台灣「大罷免」，到底在罷什麼？－ BBC News 中文</a></td>
+<td>Jul 24, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=LZE9fVR4II8"><img width="200px" src="http://img.youtube.com/vi/LZE9fVR4II8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=LZE9fVR4II8">烏克蘭抗議反貪腐法案  民眾擔憂與歐盟漸行漸遠－ BBC News 中文</a></td>
 <td>Jul 24, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Jul 23, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=A59z3FqH_-g"><img width="200px" src="http://img.youtube.com/vi/A59z3FqH_-g/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=A59z3FqH_-g">特朗普關稅「最後通碟」迫近：從知名吉他弦工廠 看美企如何保中國市場－ BBC News 中文</a></td>
-<td>Jul 22, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/5qc1G3_JS5U"><img width="200px" src="http://img.youtube.com/vi/5qc1G3_JS5U/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/5qc1G3_JS5U">中國在西藏修建全球最大水電站  發電量可達三峽三倍－ BBC News 中文</a></td>
 <td>Jul 22, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
