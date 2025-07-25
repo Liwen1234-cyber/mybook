@@ -13,10 +13,17 @@ slug: /
 <details open>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/07/weekly-issue-358.html">科技爱好者周刊（第 358 期）：如何拯救一家濒临倒闭的创业公司</a>- by ruanyifeng - Jul 25, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-applying-lessons-data-economics-policy-design-real-world-0724">3 Questions: Applying lessons in data, economics, and policy design to the real world</a>- by MIT - Jul 24, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/vision-based-system-teaches-machines-understand-their-bodies-0724">Robot, know thyself: New vision-based system teaches machines to understand their bodies</a>- by MIT - Jul 24, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/pedestrians-now-walk-faster-and-linger-less-researchers-find-0724">Pedestrians now walk faster and linger less, researchers find</a>- by MIT - Jul 24, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/chemxploreml-app-helps-predict-chemical-properties-0724">New machine-learning application to help researchers predict chemical properties</a>- by MIT - Jul 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/scientists-apply-optical-pooled-crispr-screening-identify-potential-new-ebola-drug-targets-0724">Scientists apply optical pooled CRISPR screening to identify potential new Ebola drug targets</a>- by MIT - Jul 24, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/07/coze-space-web-design.html">扣子空间网页设计，是在挑战 V0 吗？</a>- by ruanyifeng - Jul 24, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/astronomers-discover-star-shredding-black-holes-hiding-in-dusty-galaxies-0724">Astronomers discover star-shredding black holes hiding in dusty galaxies</a>- by MIT - Jul 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/theory-guided-strategy-expands-measurable-quantum-interactions-scope-0724">Theory-guided strategy expands the scope of measurable quantum interactions</a>- by MIT - Jul 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/keith-johnson-materials-scientist-independent-filmmaker-dies-0723">Professor Emeritus Keith Johnson, pioneering theorist in materials science and independent filmmaker, dies at 89</a>- by MIT - Jul 23, 2025</li>
+<li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/07/24/ea31e94b21c0/">Debian12中SSH免密登录不生效问题</a>- by lozhu - Jul 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/hitchhiking-sucker-fish-inspired-adhesive-sticks-soft-surfaces-underwater-0723">Adhesive inspired by hitchhiking sucker fish sticks to soft surfaces underwater</a>- by MIT - Jul 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/23/%e8%b4%a5%e6%a5%bc%e9%a2%93%e5%ae%87/">败楼颓宇</a>- by onojyun - Jul 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/victor-k-mcelheny-founding-director-mit-knight-science-journalism-program-dies-0722">Victor McElheny, founding director of MIT’s Knight Science Journalism Program, dies at 89</a>- by MIT - Jul 22, 2025</li>
@@ -35,14 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11158">矩阵平方根和逆平方根的高效计算</a>- by sci_spaces - Jul 19, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-launches-moonshot-menstruation-for-science-0718">MIT launches a “moonshot for menstruation science”</a>- by MIT - Jul 18, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/model-predicts-long-term-effects-nuclear-waste-underground-disposal-systems-0718">Model predicts long-term effects of nuclear waste on underground disposal systems</a>- by MIT - Jul 18, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/18/%e6%81%90%e6%83%a7%e7%9a%84%e5%b0%bd%e5%a4%b4%e6%98%af%e6%84%a4%e6%80%92/">恐惧的尽头是愤怒</a>- by onojyun - Jul 18, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/07/weekly-issue-357.html">科技爱好者周刊（第 357 期）：稳定币的博弈</a>- by ruanyifeng - Jul 17, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/helping-cities-evolve-vincent-rollet-0717">Helping cities evolve</a>- by MIT - Jul 17, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mits-mason-estrada-signs-with-los-angeles-dodgers-0717">MIT’s Mason Estrada to sign with the Los Angeles Dodgers</a>- by MIT - Jul 17, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-tool-gives-anyone-ability-to-train-robot-0717">New tool gives anyone the ability to train a robot</a>- by MIT - Jul 17, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/smart-coach-helps-llms-switch-between-text-and-code-0717">This “smart coach” helps LLMs switch between text and code</a>- by MIT - Jul 17, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/can-ai-really-code-study-maps-roadblocks-to-autonomous-software-engineering-0716">Can AI really code? Study maps the roadblocks to autonomous software engineering</a>- by MIT - Jul 16, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/what-do-we-owe-each-other-0716">What do we owe each other?</a>- by MIT - Jul 16, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/18/%e6%81%90%e6%83%a7%e7%9a%84%e5%b0%bd%e5%a4%b4%e6%98%af%e6%84%a4%e6%80%92/">恐惧的尽头是愤怒</a>- by onojyun - Jul 18, 2025</li><!-- BLOG:END -->
 
 </details>
 
