@@ -58,6 +58,9 @@ slug: /
   <tbody>
     
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/shorts/9gbnVtt0_4A"><img width="200px" src="http://img.youtube.com/vi/9gbnVtt0_4A/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/9gbnVtt0_4A">台灣「大罷免」為何而起？重點有哪些？－ BBC News 中文 #台灣</a></td>
+<td>Jul 25, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=s7Z2lOXB2yY"><img width="200px" src="http://img.youtube.com/vi/s7Z2lOXB2yY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=s7Z2lOXB2yY">加沙面臨嚴重饑荒：「我只能讓孩子喝鹽水入睡」－ BBC News 中文</a></td>
 <td>Jul 25, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Jul 24, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=hvIZ7jbx79k"><img width="200px" src="http://img.youtube.com/vi/hvIZ7jbx79k/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=hvIZ7jbx79k">圈養獅子成風  巴基斯坦打擊將「大貓」當寵物行為－ BBC News 中文</a></td>
-<td>Jul 23, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/zeuxlKlJ7QU"><img width="200px" src="http://img.youtube.com/vi/zeuxlKlJ7QU/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/zeuxlKlJ7QU">「沒有牛奶、沒有食物」：加沙幼兒面臨嚴峻飢餓問題－ BBC News 中文 #以色列</a></td>
 <td>Jul 23, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
