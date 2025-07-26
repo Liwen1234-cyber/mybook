@@ -58,6 +58,18 @@ slug: /
   <tbody>
     
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=JomNKOVjVTs"><img width="200px" src="http://img.youtube.com/vi/JomNKOVjVTs/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=JomNKOVjVTs">台灣「大罷免」首輪投票結束：選後民眾黨記者會 － BBC News 中文</a></td>
+<td>Jul 26, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=u_01kw1NiIs"><img width="200px" src="http://img.youtube.com/vi/u_01kw1NiIs/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=u_01kw1NiIs">英超、意甲球隊訪港：亞洲球迷對歐洲球隊的熱情從何而來？－ BBC News 中文</a></td>
+<td>Jul 26, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/ZNRb5yF-BCk"><img width="200px" src="http://img.youtube.com/vi/ZNRb5yF-BCk/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/ZNRb5yF-BCk">台灣726「大罷免」投票 台北選民怎麼看？－ BBC News 中文</a></td>
+<td>Jul 26, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/nBbwzo2Sq_0"><img width="200px" src="http://img.youtube.com/vi/nBbwzo2Sq_0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/nBbwzo2Sq_0">蔡英文參加台灣「大罷免」投票－ BBC News 中文 #台灣 #大罷免  #蔡英文</a></td>
+<td>Jul 26, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/9gbnVtt0_4A"><img width="200px" src="http://img.youtube.com/vi/9gbnVtt0_4A/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/9gbnVtt0_4A">台灣「大罷免」為何而起？重點有哪些？－ BBC News 中文 #台灣</a></td>
 <td>Jul 25, 2025</td></tr>
@@ -75,19 +87,7 @@ slug: /
 <td>Jul 24, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=LZE9fVR4II8"><img width="200px" src="http://img.youtube.com/vi/LZE9fVR4II8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=LZE9fVR4II8">烏克蘭人抗議反貪腐法案  民眾擔憂與歐盟漸行漸遠－ BBC News 中文</a></td>
-<td>Jul 24, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=O8tVzQPCnFg"><img width="200px" src="http://img.youtube.com/vi/O8tVzQPCnFg/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=O8tVzQPCnFg">泰國和柬埔寨激烈衝突：至少12人死亡  民眾逃離尋找庇護－ BBC News 中文</a></td>
-<td>Jul 24, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/niflTuN_qGw"><img width="200px" src="http://img.youtube.com/vi/niflTuN_qGw/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/niflTuN_qGw">中國廣東屈公病蔓延  佛山全城滅蚊－ BBC News 中文</a></td>
-<td>Jul 24, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/eZHIG7Dxpoo"><img width="200px" src="http://img.youtube.com/vi/eZHIG7Dxpoo/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/eZHIG7Dxpoo">加沙家庭獲得麵粉後喜悅畫面走紅－ BBC News 中文 #以色列  #加沙</a></td>
-<td>Jul 24, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=hvIZ7jbx79k"><img width="200px" src="http://img.youtube.com/vi/hvIZ7jbx79k/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=hvIZ7jbx79k">圈養獅子成風  巴基斯坦打擊將「大貓」當寵物行為－ BBC News 中文</a></td>
-<td>Jul 23, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Jul 24, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
