@@ -13,6 +13,7 @@ slug: /
 <details open>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/26/%e8%bd%a6%e7%a5%b8-iv-2/">车祸 V</a>- by onojyun - Jul 26, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/25/%e5%a4%96%e5%bd%92%e5%9b%a0%e7%bb%99%e7%a4%be%e4%bc%9a%e5%b0%b1%e6%8b%a5%e6%9c%89%e6%9d%80%e4%ba%ba%e6%9d%83%e5%8a%9b%e4%ba%86%e5%90%97%ef%bc%9f/">外归因给社会就拥有杀人权力了吗？</a>- by onojyun - Jul 25, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/inventeams-turns-students-into-inventors-0725">InvenTeams turns students into inventors</a>- by MIT - Jul 25, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/07/weekly-issue-358.html">科技爱好者周刊（第 358 期）：如何拯救一家濒临倒闭的创业公司</a>- by ruanyifeng - Jul 25, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/07/20/2e53ac6e1a64/">Nuphy AIR 60 机械键盘 F 功能键问题</a>- by lozhu - Jul 20, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/20/%e8%87%aa%e6%9d%a5%e6%b0%b4/">自来水</a>- by onojyun - Jul 20, 2025</li>
 <li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/07/19/b0a04d6723ef/">curl 学习笔记</a>- by lozhu - Jul 19, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11158">矩阵平方根和逆平方根的高效计算</a>- by sci_spaces - Jul 19, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-launches-moonshot-menstruation-for-science-0718">MIT launches a “moonshot for menstruation science”</a>- by MIT - Jul 18, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11158">矩阵平方根和逆平方根的高效计算</a>- by sci_spaces - Jul 19, 2025</li><!-- BLOG:END -->
 
 </details>
 
