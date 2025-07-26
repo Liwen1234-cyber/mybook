@@ -22,6 +22,7 @@
 - [Spring](./Spring/Spring笔记.md)
 - [LangChain4j](./LangChain/LangChain4j笔记.md)
 - [Redis笔记](./redis/index.md)
+- [bert微调](./bert/微调BERT进行中文文本分类.md)
 
 ## 李沐
 - [ResNet、Transformer、GAN、BERT](./李沐/ResNet、Transformer、GAN、BERT.md)
