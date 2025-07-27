@@ -58,8 +58,17 @@ slug: /
   <tbody>
     
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=PZf10BH9o34"><img width="200px" src="http://img.youtube.com/vi/PZf10BH9o34/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=PZf10BH9o34">台灣首輪「大罷免」投票未過關　24名國民黨立委與高虹安保住席位－ BBC News 中文</a></td>
+<td>Jul 26, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=2YTI0SgyGOQ"><img width="200px" src="http://img.youtube.com/vi/2YTI0SgyGOQ/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=2YTI0SgyGOQ">拆解台灣「大罷免」大敗原因：為何「反共護台」陣營未能撼動藍白基本盤－ BBC News 中文</a></td>
+<td>Jul 26, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/ZN-GV3pw1Zc"><img width="200px" src="http://img.youtube.com/vi/ZN-GV3pw1Zc/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/ZN-GV3pw1Zc">特朗普就美聯儲翻修費用與鮑威爾爭論－ BBC News 中文</a></td>
+<td>Jul 26, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=JomNKOVjVTs"><img width="200px" src="http://img.youtube.com/vi/JomNKOVjVTs/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=JomNKOVjVTs">台灣「大罷免」首輪投票結束：選後民眾黨記者會 － BBC News 中文</a></td>
+<td><a href="https://www.youtube.com/watch?v=JomNKOVjVTs">台灣「大罷免」首輪投票結束：選後民進黨、國民黨及民眾黨記者會 － BBC News 中文</a></td>
 <td>Jul 26, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=u_01kw1NiIs"><img width="200px" src="http://img.youtube.com/vi/u_01kw1NiIs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=u_01kw1NiIs">英超、意甲球隊訪港：亞洲球迷對歐洲球隊的熱情從何而來？－ BBC News 中文</a></td>
@@ -78,16 +87,7 @@ slug: /
 <td>Jul 25, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/p4ekB3m2nwk"><img width="200px" src="http://img.youtube.com/vi/p4ekB3m2nwk/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/p4ekB3m2nwk">台灣為何要「大罷免」？－ BBC News 中文 #台灣</a></td>
-<td>Jul 25, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/FH5gaBF-9ao"><img width="200px" src="http://img.youtube.com/vi/FH5gaBF-9ao/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/FH5gaBF-9ao">從太空邊緣跳下的鮑姆加特納去世－ BBC News 中文</a></td>
-<td>Jul 25, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=R5T2gR6L-n8"><img width="200px" src="http://img.youtube.com/vi/R5T2gR6L-n8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=R5T2gR6L-n8">台灣「大罷免」，到底在罷什麼？－ BBC News 中文</a></td>
-<td>Jul 24, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=LZE9fVR4II8"><img width="200px" src="http://img.youtube.com/vi/LZE9fVR4II8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=LZE9fVR4II8">烏克蘭人抗議反貪腐法案  民眾擔憂與歐盟漸行漸遠－ BBC News 中文</a></td>
-<td>Jul 24, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Jul 25, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
