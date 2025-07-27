@@ -58,6 +58,9 @@ slug: /
   <tbody>
     
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/shorts/qVntp-xABGs"><img width="200px" src="http://img.youtube.com/vi/qVntp-xABGs/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/qVntp-xABGs">亞洲球迷對歐洲球隊的熱情從何而來？－ BBC News 中文</a></td>
+<td>Jul 27, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=PZf10BH9o34"><img width="200px" src="http://img.youtube.com/vi/PZf10BH9o34/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=PZf10BH9o34">台灣首輪「大罷免」投票未過關　24名國民黨立委與高虹安保住席位－ BBC News 中文</a></td>
 <td>Jul 26, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Jul 25, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=s7Z2lOXB2yY"><img width="200px" src="http://img.youtube.com/vi/s7Z2lOXB2yY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=s7Z2lOXB2yY">加沙面臨嚴重饑荒：「我只能讓孩子喝鹽水入睡」－ BBC News 中文</a></td>
-<td>Jul 25, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/p4ekB3m2nwk"><img width="200px" src="http://img.youtube.com/vi/p4ekB3m2nwk/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/p4ekB3m2nwk">台灣為何要「大罷免」？－ BBC News 中文 #台灣</a></td>
 <td>Jul 25, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
