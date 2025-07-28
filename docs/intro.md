@@ -13,6 +13,8 @@ slug: /
 <details open>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/famous-double-slit-experiment-holds-when-stripped-to-quantum-essentials-0728">Famous double-slit experiment holds up when stripped to its quantum essentials</a>- by MIT - Jul 28, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/28/%e5%a5%bd%e6%80%81%e5%ba%a6%e5%86%b3%e5%ae%9a%e7%94%b7%e4%ba%ba%e7%9a%84%e4%b8%80%e7%94%9f/">好态度决定男人的一生</a>- by onojyun - Jul 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/the-economic-factors-behind-the-conservative-turn-in-the-mindset-of-chinese-youth/?utm_source=rss&utm_medium=rss&utm_campaign=the-economic-factors-behind-the-conservative-turn-in-the-mindset-of-chinese-youth">中国年轻人心态的保守化的经济因素</a>- by stephenleng - Jul 27, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/26/%e8%bd%a6%e7%a5%b8-iv-2/">车祸 V</a>- by onojyun - Jul 26, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/25/%e5%a4%96%e5%bd%92%e5%9b%a0%e7%bb%99%e7%a4%be%e4%bc%9a%e5%b0%b1%e6%8b%a5%e6%9c%89%e6%9d%80%e4%ba%ba%e6%9d%83%e5%8a%9b%e4%ba%86%e5%90%97%ef%bc%9f/">外归因给社会就拥有杀人权力了吗？</a>- by onojyun - Jul 25, 2025</li>
@@ -40,9 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/unique-mathematical-shortcuts-language-models-use-to-predict-dynamic-scenarios-0721">The unique, mathematical shortcuts language models use to predict dynamic scenarios</a>- by MIT - Jul 21, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/what-americans-actually-think-about-taxes-andrea-campbell-book-0721">What Americans actually think about taxes</a>- by MIT - Jul 21, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/21/%e7%bb%9d%e5%af%b9%e7%90%86%e6%80%a7%e4%ba%ba%e7%b1%bb/">绝对理性人类</a>- by onojyun - Jul 21, 2025</li>
-<li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/07/20/2e53ac6e1a64/">Nuphy AIR 60 机械键盘 F 功能键问题</a>- by lozhu - Jul 20, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/20/%e8%87%aa%e6%9d%a5%e6%b0%b4/">自来水</a>- by onojyun - Jul 20, 2025</li>
-<li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/07/19/b0a04d6723ef/">curl 学习笔记</a>- by lozhu - Jul 19, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/07/20/2e53ac6e1a64/">Nuphy AIR 60 机械键盘 F 功能键问题</a>- by lozhu - Jul 20, 2025</li><!-- BLOG:END -->
 
 </details>
 
