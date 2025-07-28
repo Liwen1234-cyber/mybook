@@ -608,16 +608,6 @@ public class AppForName {
 
   获取bean无论是通过id还是name获取，如果无法获取到，将抛出异常**NoSuchBeanDefinitionException**
 
-
-
-
-
-
-
-
-
----
-
 #### 4.1.3 bean作用范围scope配置
 
 关于bean的作用范围是bean属性配置的一个**重点**内容。
@@ -7012,7 +7002,7 @@ AOP的知识就已经讲解完了，接下来对于AOP的知识进行一个总�
 
 * 切入点表达式标准格式：动作关键字(访问修饰符  返回值  包名.类/接口名.方法名（参数）异常名)
 
-  ```
+  ```java
   execution(* com.itheima.service.*Service.*(..))
   ```
 
