@@ -58,6 +58,18 @@ slug: /
   <tbody>
     
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/shorts/a2RK023EH6M"><img width="200px" src="http://img.youtube.com/vi/a2RK023EH6M/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/a2RK023EH6M">「他之前重40公斤，現在僅10公斤」－ BBC News 中文</a></td>
+<td>Jul 28, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=5otmJS1tSx0"><img width="200px" src="http://img.youtube.com/vi/5otmJS1tSx0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=5otmJS1tSx0">美歐協議關稅降至15%  專家指歐盟談判處下風－ BBC News 中文</a></td>
+<td>Jul 28, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/llLPkxc0o2s"><img width="200px" src="http://img.youtube.com/vi/llLPkxc0o2s/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/llLPkxc0o2s">為什麼菲律賓人的婚禮總是遇到洪水？－ BBC News 中文</a></td>
+<td>Jul 28, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=xGfA5yNHNPw"><img width="200px" src="http://img.youtube.com/vi/xGfA5yNHNPw/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=xGfA5yNHNPw">少林寺方丈釋永信被查  曾接受BBC採訪回應錢色傳聞－ BBC News 中文</a></td>
+<td>Jul 28, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/qVntp-xABGs"><img width="200px" src="http://img.youtube.com/vi/qVntp-xABGs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/qVntp-xABGs">亞洲球迷對歐洲球隊的熱情從何而來？－ BBC News 中文</a></td>
 <td>Jul 27, 2025</td></tr>
@@ -75,19 +87,7 @@ slug: /
 <td>Jul 26, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=u_01kw1NiIs"><img width="200px" src="http://img.youtube.com/vi/u_01kw1NiIs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=u_01kw1NiIs">英超、意甲球隊訪港：亞洲球迷對歐洲球隊的熱情從何而來？－ BBC News 中文</a></td>
-<td>Jul 26, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/ZNRb5yF-BCk"><img width="200px" src="http://img.youtube.com/vi/ZNRb5yF-BCk/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/ZNRb5yF-BCk">台灣726「大罷免」投票 台北選民怎麼看？－ BBC News 中文</a></td>
-<td>Jul 26, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/nBbwzo2Sq_0"><img width="200px" src="http://img.youtube.com/vi/nBbwzo2Sq_0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/nBbwzo2Sq_0">蔡英文參加台灣「大罷免」投票－ BBC News 中文 #台灣 #大罷免  #蔡英文</a></td>
-<td>Jul 26, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/9gbnVtt0_4A"><img width="200px" src="http://img.youtube.com/vi/9gbnVtt0_4A/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/9gbnVtt0_4A">台灣「大罷免」為何而起？重點有哪些？－ BBC News 中文 #台灣</a></td>
-<td>Jul 25, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=s7Z2lOXB2yY"><img width="200px" src="http://img.youtube.com/vi/s7Z2lOXB2yY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=s7Z2lOXB2yY">加沙面臨嚴重饑荒：「我只能讓孩子喝鹽水入睡」－ BBC News 中文</a></td>
-<td>Jul 25, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Jul 26, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
