@@ -13,6 +13,9 @@ slug: /
 <details open>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/why-animals-are-critical-forest-carbon-absorption-0728">Why animals are a critical part of forest carbon absorption</a>- by MIT - Jul 28, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/staff-members-honored-excellence-awards-collier-medal-staff-award-distinction-service-0728">Staff members honored with 2025 Excellence Awards, Collier Medal, and Staff Award for Distinction in Service</a>- by MIT - Jul 28, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-system-dramatically-speeds-polymer-materials-search-0728">New system dramatically speeds the search for polymer materials</a>- by MIT - Jul 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/famous-double-slit-experiment-holds-when-stripped-to-quantum-essentials-0728">Famous double-slit experiment holds up when stripped to its quantum essentials</a>- by MIT - Jul 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/28/%e5%a5%bd%e6%80%81%e5%ba%a6%e5%86%b3%e5%ae%9a%e7%94%b7%e4%ba%ba%e7%9a%84%e4%b8%80%e7%94%9f/">好态度决定男人的一生</a>- by onojyun - Jul 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/the-economic-factors-behind-the-conservative-turn-in-the-mindset-of-chinese-youth/?utm_source=rss&utm_medium=rss&utm_campaign=the-economic-factors-behind-the-conservative-turn-in-the-mindset-of-chinese-youth">中国年轻人心态的保守化的经济因素</a>- by stephenleng - Jul 27, 2025</li>
@@ -39,10 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-way-edit-or-generate-images-0721">A new way to edit or generate images</a>- by MIT - Jul 21, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-learn-offers-whole-new-front-door-institute-0721">MIT Learn offers “a whole new front door to the Institute”</a>- by MIT - Jul 21, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11175">矩阵r次方根和逆r次方根的高效计算</a>- by sci_spaces - Jul 21, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/unique-mathematical-shortcuts-language-models-use-to-predict-dynamic-scenarios-0721">The unique, mathematical shortcuts language models use to predict dynamic scenarios</a>- by MIT - Jul 21, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/what-americans-actually-think-about-taxes-andrea-campbell-book-0721">What Americans actually think about taxes</a>- by MIT - Jul 21, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/21/%e7%bb%9d%e5%af%b9%e7%90%86%e6%80%a7%e4%ba%ba%e7%b1%bb/">绝对理性人类</a>- by onojyun - Jul 21, 2025</li>
-<li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/07/20/2e53ac6e1a64/">Nuphy AIR 60 机械键盘 F 功能键问题</a>- by lozhu - Jul 20, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/unique-mathematical-shortcuts-language-models-use-to-predict-dynamic-scenarios-0721">The unique, mathematical shortcuts language models use to predict dynamic scenarios</a>- by MIT - Jul 21, 2025</li><!-- BLOG:END -->
 
 </details>
 
