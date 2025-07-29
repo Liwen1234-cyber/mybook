@@ -13,6 +13,7 @@ slug: /
 <details open>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-transmitter-could-make-wireless-devices-more-energy-efficient-0729">New transmitter could make wireless devices more energy-efficient</a>- by MIT - Jul 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/why-animals-are-critical-forest-carbon-absorption-0728">Why animals are a critical part of forest carbon absorption</a>- by MIT - Jul 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/staff-members-honored-excellence-awards-collier-medal-staff-award-distinction-service-0728">Staff members honored with 2025 Excellence Awards, Collier Medal, and Staff Award for Distinction in Service</a>- by MIT - Jul 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-system-dramatically-speeds-polymer-materials-search-0728">New system dramatically speeds the search for polymer materials</a>- by MIT - Jul 28, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/22/%e7%88%b1%e3%80%81%e6%ad%bb%e4%ba%a1%e3%80%81%e5%ae%bf%e5%91%bd%e8%ae%ba/">爱、死亡、宿命论</a>- by onojyun - Jul 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-way-edit-or-generate-images-0721">A new way to edit or generate images</a>- by MIT - Jul 21, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-learn-offers-whole-new-front-door-institute-0721">MIT Learn offers “a whole new front door to the Institute”</a>- by MIT - Jul 21, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11175">矩阵r次方根和逆r次方根的高效计算</a>- by sci_spaces - Jul 21, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/unique-mathematical-shortcuts-language-models-use-to-predict-dynamic-scenarios-0721">The unique, mathematical shortcuts language models use to predict dynamic scenarios</a>- by MIT - Jul 21, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11175">矩阵r次方根和逆r次方根的高效计算</a>- by sci_spaces - Jul 21, 2025</li><!-- BLOG:END -->
 
 </details>
 
