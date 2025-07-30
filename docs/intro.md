@@ -13,6 +13,9 @@ slug: /
 <details open>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/30/%e4%b8%ad%e6%af%92/">中毒</a>- by onojyun - Jul 30, 2025</li>
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/how-rational-is-it-to-join-the-civil-service-during-an-economic-downturn/?utm_source=rss&utm_medium=rss&utm_campaign=how-rational-is-it-to-join-the-civil-service-during-an-economic-downturn">在经济下行期进入体制有多理性？</a>- by stephenleng - Jul 30, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-algorithms-enable-efficient-machine-learning-with-symmetric-data-0730">New algorithms enable efficient machine learning with symmetric data</a>- by MIT - Jul 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/future-phases-showcase-new-frontiers-music-technology-interactive-performance-0729">“FUTURE PHASES” showcases new frontiers in music technology and interactive performance</a>- by MIT - Jul 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-transmitter-could-make-wireless-devices-more-energy-efficient-0729">New transmitter could make wireless devices more energy-efficient</a>- by MIT - Jul 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/why-animals-are-critical-forest-carbon-absorption-0728">Why animals are a critical part of forest carbon absorption</a>- by MIT - Jul 28, 2025</li>
@@ -39,10 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/07/24/ea31e94b21c0/">Debian12中SSH免密登录不生效问题</a>- by lozhu - Jul 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/hitchhiking-sucker-fish-inspired-adhesive-sticks-soft-surfaces-underwater-0723">Adhesive inspired by hitchhiking sucker fish sticks to soft surfaces underwater</a>- by MIT - Jul 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/23/%e8%b4%a5%e6%a5%bc%e9%a2%93%e5%ae%87/">败楼颓宇</a>- by onojyun - Jul 23, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/victor-k-mcelheny-founding-director-mit-knight-science-journalism-program-dies-0722">Victor McElheny, founding director of MIT’s Knight Science Journalism Program, dies at 89</a>- by MIT - Jul 22, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/school-architecture-planning-recognizes-faculty-academic-promotions-0722">School of Architecture and Planning recognizes faculty with academic promotions in 2025</a>- by MIT - Jul 22, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/07/tangzong-diary.html">《唐纵日记》摘录</a>- by ruanyifeng - Jul 22, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/22/%e7%88%b1%e3%80%81%e6%ad%bb%e4%ba%a1%e3%80%81%e5%ae%bf%e5%91%bd%e8%ae%ba/">爱、死亡、宿命论</a>- by onojyun - Jul 22, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/victor-k-mcelheny-founding-director-mit-knight-science-journalism-program-dies-0722">Victor McElheny, founding director of MIT’s Knight Science Journalism Program, dies at 89</a>- by MIT - Jul 22, 2025</li><!-- BLOG:END -->
 
 </details>
 
