@@ -26,7 +26,7 @@
 
 ## 🌌[Java面试指北](./Java面试指北/index.md)
 
-## 🌈[后端学习过程中的笔记](./JavaNote/index.md)
+## 🌈[后端参考笔记](./JavaNote/index.md)
 
 ## ☁️工具与实践
 
