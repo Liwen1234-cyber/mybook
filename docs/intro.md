@@ -13,10 +13,13 @@ slug: /
 <details open>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/future-phases-showcase-new-frontiers-music-technology-interactive-performance-0729">“FUTURE PHASES” showcases new frontiers in music technology and interactive performance</a>- by MIT - Jul 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-transmitter-could-make-wireless-devices-more-energy-efficient-0729">New transmitter could make wireless devices more energy-efficient</a>- by MIT - Jul 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/why-animals-are-critical-forest-carbon-absorption-0728">Why animals are a critical part of forest carbon absorption</a>- by MIT - Jul 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/staff-members-honored-excellence-awards-collier-medal-staff-award-distinction-service-0728">Staff members honored with 2025 Excellence Awards, Collier Medal, and Staff Award for Distinction in Service</a>- by MIT - Jul 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-system-dramatically-speeds-polymer-materials-search-0728">New system dramatically speeds the search for polymer materials</a>- by MIT - Jul 28, 2025</li>
+<li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/07/28/174112c250b1/">Debian12主机无法被ping通的问题</a>- by lozhu - Jul 28, 2025</li>
+<li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/07/28/3bf22fba5636/">Debian12配置Clash代理拉取docker镜像</a>- by lozhu - Jul 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/famous-double-slit-experiment-holds-when-stripped-to-quantum-essentials-0728">Famous double-slit experiment holds up when stripped to its quantum essentials</a>- by MIT - Jul 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/28/%e5%a5%bd%e6%80%81%e5%ba%a6%e5%86%b3%e5%ae%9a%e7%94%b7%e4%ba%ba%e7%9a%84%e4%b8%80%e7%94%9f/">好态度决定男人的一生</a>- by onojyun - Jul 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/the-economic-factors-behind-the-conservative-turn-in-the-mindset-of-chinese-youth/?utm_source=rss&utm_medium=rss&utm_campaign=the-economic-factors-behind-the-conservative-turn-in-the-mindset-of-chinese-youth">中国年轻人心态的保守化的经济因素</a>- by stephenleng - Jul 27, 2025</li>
@@ -39,10 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/victor-k-mcelheny-founding-director-mit-knight-science-journalism-program-dies-0722">Victor McElheny, founding director of MIT’s Knight Science Journalism Program, dies at 89</a>- by MIT - Jul 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/school-architecture-planning-recognizes-faculty-academic-promotions-0722">School of Architecture and Planning recognizes faculty with academic promotions in 2025</a>- by MIT - Jul 22, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/07/tangzong-diary.html">《唐纵日记》摘录</a>- by ruanyifeng - Jul 22, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/22/%e7%88%b1%e3%80%81%e6%ad%bb%e4%ba%a1%e3%80%81%e5%ae%bf%e5%91%bd%e8%ae%ba/">爱、死亡、宿命论</a>- by onojyun - Jul 22, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-way-edit-or-generate-images-0721">A new way to edit or generate images</a>- by MIT - Jul 21, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-learn-offers-whole-new-front-door-institute-0721">MIT Learn offers “a whole new front door to the Institute”</a>- by MIT - Jul 21, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11175">矩阵r次方根和逆r次方根的高效计算</a>- by sci_spaces - Jul 21, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/22/%e7%88%b1%e3%80%81%e6%ad%bb%e4%ba%a1%e3%80%81%e5%ae%bf%e5%91%bd%e8%ae%ba/">爱、死亡、宿命论</a>- by onojyun - Jul 22, 2025</li><!-- BLOG:END -->
 
 </details>
 
