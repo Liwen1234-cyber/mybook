@@ -13,6 +13,7 @@ slug: /
 <details open>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/31/%e6%89%be%e4%b8%80%e4%b8%aa%e4%ba%ba%e6%8e%a5%e5%8f%97%e4%b8%8d%e5%ae%8c%e7%be%8e%e7%9a%84%e8%87%aa%e5%b7%b1/">找一个人接受不完美的自己</a>- by onojyun - Jul 31, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-tool-reveals-detailed-history-of-tumor-growth-0730">Mapping cells in time and space: New tool reveals a detailed history of tumor growth</a>- by MIT - Jul 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/scientists-observe-salt-creep-single-crystal-scale-0730">Creeping crystals: Scientists observe “salt creep” at the single-crystal scale</a>- by MIT - Jul 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/30/%e4%b8%ad%e6%af%92/">中毒</a>- by onojyun - Jul 30, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/astronomers-discover-star-shredding-black-holes-hiding-in-dusty-galaxies-0724">Astronomers discover star-shredding black holes hiding in dusty galaxies</a>- by MIT - Jul 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/theory-guided-strategy-expands-measurable-quantum-interactions-scope-0724">Theory-guided strategy expands the scope of measurable quantum interactions</a>- by MIT - Jul 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/keith-johnson-materials-scientist-independent-filmmaker-dies-0723">Professor Emeritus Keith Johnson, pioneering theorist in materials science and independent filmmaker, dies at 89</a>- by MIT - Jul 23, 2025</li>
-<li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/07/24/ea31e94b21c0/">Debian12中SSH免密登录不生效问题</a>- by lozhu - Jul 23, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/hitchhiking-sucker-fish-inspired-adhesive-sticks-soft-surfaces-underwater-0723">Adhesive inspired by hitchhiking sucker fish sticks to soft surfaces underwater</a>- by MIT - Jul 23, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/07/24/ea31e94b21c0/">Debian12中SSH免密登录不生效问题</a>- by lozhu - Jul 23, 2025</li><!-- BLOG:END -->
 
 </details>
 
