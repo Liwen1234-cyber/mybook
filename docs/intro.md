@@ -13,6 +13,8 @@ slug: /
 <details open>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-tool-reveals-detailed-history-of-tumor-growth-0730">Mapping cells in time and space: New tool reveals a detailed history of tumor growth</a>- by MIT - Jul 30, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/scientists-observe-salt-creep-single-crystal-scale-0730">Creeping crystals: Scientists observe “salt creep” at the single-crystal scale</a>- by MIT - Jul 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/30/%e4%b8%ad%e6%af%92/">中毒</a>- by onojyun - Jul 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/how-rational-is-it-to-join-the-civil-service-during-an-economic-downturn/?utm_source=rss&utm_medium=rss&utm_campaign=how-rational-is-it-to-join-the-civil-service-during-an-economic-downturn">在经济下行期进入体制有多理性？</a>- by stephenleng - Jul 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-algorithms-enable-efficient-machine-learning-with-symmetric-data-0730">New algorithms enable efficient machine learning with symmetric data</a>- by MIT - Jul 30, 2025</li>
@@ -40,9 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/theory-guided-strategy-expands-measurable-quantum-interactions-scope-0724">Theory-guided strategy expands the scope of measurable quantum interactions</a>- by MIT - Jul 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/keith-johnson-materials-scientist-independent-filmmaker-dies-0723">Professor Emeritus Keith Johnson, pioneering theorist in materials science and independent filmmaker, dies at 89</a>- by MIT - Jul 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/07/24/ea31e94b21c0/">Debian12中SSH免密登录不生效问题</a>- by lozhu - Jul 23, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/hitchhiking-sucker-fish-inspired-adhesive-sticks-soft-surfaces-underwater-0723">Adhesive inspired by hitchhiking sucker fish sticks to soft surfaces underwater</a>- by MIT - Jul 23, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/23/%e8%b4%a5%e6%a5%bc%e9%a2%93%e5%ae%87/">败楼颓宇</a>- by onojyun - Jul 23, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/victor-k-mcelheny-founding-director-mit-knight-science-journalism-program-dies-0722">Victor McElheny, founding director of MIT’s Knight Science Journalism Program, dies at 89</a>- by MIT - Jul 22, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/hitchhiking-sucker-fish-inspired-adhesive-sticks-soft-surfaces-underwater-0723">Adhesive inspired by hitchhiking sucker fish sticks to soft surfaces underwater</a>- by MIT - Jul 23, 2025</li><!-- BLOG:END -->
 
 </details>
 
