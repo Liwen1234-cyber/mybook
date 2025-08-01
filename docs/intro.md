@@ -13,6 +13,10 @@ slug: /
 <details open>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/08/weekly-issue-359.html">科技爱好者周刊（第 359 期）：Palantir 值得关注</a>- by ruanyifeng - Aug 1, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-government-accountability-responsiveness-affect-tax-payment-0731">How government accountability and responsiveness affect tax payment</a>- by MIT - Jul 31, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-shass-welcomes-new-faculty-0731">School of Humanities, Arts, and Social Sciences welcomes 14 new faculty for 2025</a>- by MIT - Jul 31, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-brain-distinguishes-oozing-fluids-from-solid-objects-0731">How the brain distinguishes oozing fluids from solid objects</a>- by MIT - Jul 31, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/31/%e6%89%be%e4%b8%80%e4%b8%aa%e4%ba%ba%e6%8e%a5%e5%8f%97%e4%b8%8d%e5%ae%8c%e7%be%8e%e7%9a%84%e8%87%aa%e5%b7%b1/">找一个人接受不完美的自己</a>- by onojyun - Jul 31, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-tool-reveals-detailed-history-of-tumor-growth-0730">Mapping cells in time and space: New tool reveals a detailed history of tumor growth</a>- by MIT - Jul 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/scientists-observe-salt-creep-single-crystal-scale-0730">Creeping crystals: Scientists observe “salt creep” at the single-crystal scale</a>- by MIT - Jul 30, 2025</li>
@@ -38,11 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/pedestrians-now-walk-faster-and-linger-less-researchers-find-0724">Pedestrians now walk faster and linger less, researchers find</a>- by MIT - Jul 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/chemxploreml-app-helps-predict-chemical-properties-0724">New machine-learning application to help researchers predict chemical properties</a>- by MIT - Jul 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/scientists-apply-optical-pooled-crispr-screening-identify-potential-new-ebola-drug-targets-0724">Scientists apply optical pooled CRISPR screening to identify potential new Ebola drug targets</a>- by MIT - Jul 24, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/07/coze-space-web-design.html">扣子空间网页设计，是在挑战 V0 吗？</a>- by ruanyifeng - Jul 24, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/astronomers-discover-star-shredding-black-holes-hiding-in-dusty-galaxies-0724">Astronomers discover star-shredding black holes hiding in dusty galaxies</a>- by MIT - Jul 24, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/theory-guided-strategy-expands-measurable-quantum-interactions-scope-0724">Theory-guided strategy expands the scope of measurable quantum interactions</a>- by MIT - Jul 24, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/keith-johnson-materials-scientist-independent-filmmaker-dies-0723">Professor Emeritus Keith Johnson, pioneering theorist in materials science and independent filmmaker, dies at 89</a>- by MIT - Jul 23, 2025</li>
-<li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/07/24/ea31e94b21c0/">Debian12中SSH免密登录不生效问题</a>- by lozhu - Jul 23, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/07/coze-space-web-design.html">扣子空间网页设计，是在挑战 V0 吗？</a>- by ruanyifeng - Jul 24, 2025</li><!-- BLOG:END -->
 
 </details>
 
