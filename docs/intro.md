@@ -13,6 +13,8 @@ slug: /
 <details open>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ushering-new-era-suture-free-tissue-reconstruction-better-healing-0801">Ushering in a new era of suture-free tissue reconstruction for better healing</a>- by MIT - Aug 1, 2025</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11196">流形上的最速下降：1.  SGD + 超球面</a>- by sci_spaces - Aug 1, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/08/weekly-issue-359.html">科技爱好者周刊（第 359 期）：Palantir 值得关注</a>- by ruanyifeng - Aug 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-government-accountability-responsiveness-affect-tax-payment-0731">How government accountability and responsiveness affect tax payment</a>- by MIT - Jul 31, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-shass-welcomes-new-faculty-0731">School of Humanities, Arts, and Social Sciences welcomes 14 new faculty for 2025</a>- by MIT - Jul 31, 2025</li>
@@ -40,9 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-applying-lessons-data-economics-policy-design-real-world-0724">3 Questions: Applying lessons in data, economics, and policy design to the real world</a>- by MIT - Jul 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/vision-based-system-teaches-machines-understand-their-bodies-0724">Robot, know thyself: New vision-based system teaches machines to understand their bodies</a>- by MIT - Jul 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/pedestrians-now-walk-faster-and-linger-less-researchers-find-0724">Pedestrians now walk faster and linger less, researchers find</a>- by MIT - Jul 24, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/chemxploreml-app-helps-predict-chemical-properties-0724">New machine-learning application to help researchers predict chemical properties</a>- by MIT - Jul 24, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/scientists-apply-optical-pooled-crispr-screening-identify-potential-new-ebola-drug-targets-0724">Scientists apply optical pooled CRISPR screening to identify potential new Ebola drug targets</a>- by MIT - Jul 24, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/07/coze-space-web-design.html">扣子空间网页设计，是在挑战 V0 吗？</a>- by ruanyifeng - Jul 24, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/chemxploreml-app-helps-predict-chemical-properties-0724">New machine-learning application to help researchers predict chemical properties</a>- by MIT - Jul 24, 2025</li><!-- BLOG:END -->
 
 </details>
 
