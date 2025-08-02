@@ -13,6 +13,8 @@ slug: /
 <details open>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/youssef-marzouk-appointed-associate-dean-mit-schwarzman-college-computing-0801">Youssef Marzouk appointed associate dean of MIT Schwarzman College of Computing</a>- by MIT - Aug 1, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ultrasmall-optical-devices-rewrite-rules-light-manipulation-0801">Ultrasmall optical devices rewrite the rules of light manipulation</a>- by MIT - Aug 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ushering-new-era-suture-free-tissue-reconstruction-better-healing-0801">Ushering in a new era of suture-free tissue reconstruction for better healing</a>- by MIT - Aug 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11196">流形上的最速下降：1.  SGD + 超球面</a>- by sci_spaces - Aug 1, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/08/weekly-issue-359.html">科技爱好者周刊（第 359 期）：Palantir 值得关注</a>- by ruanyifeng - Aug 1, 2025</li>
@@ -40,9 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/inventeams-turns-students-into-inventors-0725">InvenTeams turns students into inventors</a>- by MIT - Jul 25, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/07/weekly-issue-358.html">科技爱好者周刊（第 358 期）：如何拯救一家濒临倒闭的创业公司</a>- by ruanyifeng - Jul 25, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-applying-lessons-data-economics-policy-design-real-world-0724">3 Questions: Applying lessons in data, economics, and policy design to the real world</a>- by MIT - Jul 24, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/vision-based-system-teaches-machines-understand-their-bodies-0724">Robot, know thyself: New vision-based system teaches machines to understand their bodies</a>- by MIT - Jul 24, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/pedestrians-now-walk-faster-and-linger-less-researchers-find-0724">Pedestrians now walk faster and linger less, researchers find</a>- by MIT - Jul 24, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/chemxploreml-app-helps-predict-chemical-properties-0724">New machine-learning application to help researchers predict chemical properties</a>- by MIT - Jul 24, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/vision-based-system-teaches-machines-understand-their-bodies-0724">Robot, know thyself: New vision-based system teaches machines to understand their bodies</a>- by MIT - Jul 24, 2025</li><!-- BLOG:END -->
 
 </details>
 
