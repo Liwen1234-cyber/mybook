@@ -13,7 +13,7 @@
 | `db.dropDatabase()` | Delete Database                                |
 |     `usersInfo`     | Returns information about the specified users. |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Collection Commands
 
@@ -22,7 +22,7 @@
 | `db.createCollection('collection_name')` | Create a collection named 'collection_name' |
 |       `db.collection_name.drop()`        | Drop a collection named 'collection_name'   |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Row(Document) Commands
 
@@ -43,7 +43,7 @@
 |                                                                         `db.collection_name.deleteOne({name: 'Harry'})`                                                                         | Delete one Row                             |
 |                                                                      `db.collection_name.deleteMany({lang: 'JavaScript'})`                                                                      | Delete many Row                            |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## MongoDB Query Operators
 
@@ -63,7 +63,7 @@
 | `$lte`  | Value is less than or equal to another value    |
 |  `$in`  | Value is matched within an array                |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Logical Operators
 
@@ -76,7 +76,7 @@
 | `$nor`  | Returns documents where both queries fail to match |
 | `$not`  | Returns documents where the query does not match   |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Evaluation Operators
 
@@ -88,7 +88,7 @@
 | `$text`  | Performs a text search                                             |
 | `$where` | Uses a JavaScript expression to match documents                    |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## MongoDB Update Operators
 
@@ -106,7 +106,7 @@
 |     `$set`     | Sets the value of a field                |
 |    `$unset`    | Removes the field from the document      |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Array
 
@@ -119,7 +119,7 @@
 |   `$pull`   | Removes all elements from an array that match the query |
 |   `$push`   | Adds an element to an array                             |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## MongoDB - Aggregation
 
@@ -134,4 +134,4 @@
 |  `$first`   | Gets the first document from the source documents according to the grouping. Typically this makes only sense together with some previously applied “$sort”-stage. |
 |   `$last`   | Gets the last document from the source documents according to the grouping. Typically this makes only sense together with some previously applied “$sort”-stage.  |
 
-**[🔼Back to Top](#table-of-contents)**
+

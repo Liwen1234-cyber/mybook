@@ -17,7 +17,7 @@
 | `\'` | Print the next character as a double quote, not a string closer |
 | `\"` | Print the next character as a double quote, not a string closer |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Operators
 
@@ -32,7 +32,7 @@
 |`%`|	Modulus|	$x % $y|	
 |` ** `|	Exponentiation |	$x ** $y	|	
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Comparison Operators
 
@@ -49,7 +49,7 @@
 |`<=`|	Less than or equal to|	$x <= $y|	
 |`<=>`|	Spaceship|	$x <=> $y	|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Logical	Operators
 
@@ -62,7 +62,7 @@
 | `\|` | Or | $x \| $y |
 |`!`	|Not	|!$x |	
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### String Operators
 
@@ -71,7 +71,7 @@
 |`.`|	Concatenation|	$txt1 . $txt2	|
 |`.=`|	Concatenation assignment|	$txt1 .= $txt2|	
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Array Operators
 
@@ -84,7 +84,7 @@
 |`<>`|	Inequality|	$x <> $y	|
 |`!==`|	Non-identity|	$x !== $y	|	
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Conditional Assignment Operators
 
@@ -93,7 +93,7 @@
 |`?:	`|Ternary|	$x = expr1 ? expr2 : expr3|
 |`??`|	Null coalescing|	$x = expr1 ?? expr2|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Increment/Decrement Operators
 
@@ -104,7 +104,7 @@
 |`--$x`|	Pre-decrement	|Decrements $x by one, then returns $x|
 |`$x--`	|Post-decrement	|Returns $x, then decrements $x by one	|	
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Super global variable
 
@@ -120,7 +120,7 @@
 |`$_COOKIE`|etrieve the value of the cookie|
 |`$_SESSION`|A session is a way to store information (in variables) to be used across multiple pages.|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Important keywords $_SERVER
 
@@ -151,7 +151,7 @@
 |`$_SERVER['SCRIPT_NAME']`	|Returns the path of the current script|
 |`$_SERVER['SCRIPT_URI']`	|Returns the URI of the current page|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Functions
 
@@ -172,7 +172,7 @@
 |`implode(glue, pieces)`| Joins array elements (pieces) with a string (glue)|
 |`array_rand(arr)`| Randomly selects a random entry from the array and returns the key(or keys) of the random entries|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### PHP standard functions
 
@@ -187,7 +187,7 @@
 |`die(message)`| Ends execution and sends back optional message|
 |`include "path"` |Includes and evaluates the specified file path such as "hidden/config.php"|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### String function
 
@@ -201,7 +201,7 @@
 |`strtoupper(s)` |Returns an uppercase version of s|
 |`explode(delimiter,s)`| Returns an array of substrings of s split by delimiter|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### File function
 
@@ -215,7 +215,7 @@
 |`glob(pattern) `|Returns an array of path names matching pattern|
 |`basename(path)`|Given a filename path, this function will strip any leading directory from a file path and return just the filename|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Read File
 
@@ -230,7 +230,7 @@
 |`a+`|	Open a file for read/write.| The existing data in file is preserved. File pointer starts at the end of the file. Creates a new file if the file doesn't exist|
 |`x+`|	Creates a new file for read/write.| Returns FALSE and an error if file already exists|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Cookies and Session
 
@@ -242,7 +242,7 @@
 |`$_SESSION`|Session variables are set with the PHP global variable|
 |`session_unset() and session_destroy()`|To remove all global session variables and destroy the session|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Most Important Function  
 
@@ -269,7 +269,7 @@
 |`juliantojd()`|	Converts a Julian date to a Julian Day Count|
 |`unixtojd()`|	Converts Unix timestamp to Julian Day Count|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Date/time Function
 
@@ -325,7 +325,7 @@
 |`timezone_transitions_get()`|	Returns all transitions for the timezone|
 |`timezone_version_get()`|	Returns the version of the timezonedb|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Filter Function
 
@@ -339,7 +339,7 @@
 |`filter_var()`|	Filters a variable with a specified filter|
 |`filter_var_array()`|	Gets multiple variables and filter them|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### MySQLi  Function
 
@@ -404,7 +404,7 @@
 |`use_result()`|	Initiates the retrieval of a result-set from the last query executed|
 |`warning_count()`|	Returns the number of warnings from the last query in the connection |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### PHP Regular Expression Functions
 
@@ -421,4 +421,4 @@
 |`preg_split()`|	Breaks a string into an array using matches of a regular expression as separators|
 |`preg_quote()`|	Escapes characters that have a special meaning in regular expressions by putting a backslash in front of them|
 
-**[🔼Back to Top](#table-of-contents)**
+

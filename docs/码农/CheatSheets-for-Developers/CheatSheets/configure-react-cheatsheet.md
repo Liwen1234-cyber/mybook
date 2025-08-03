@@ -13,7 +13,7 @@
 | `npx configure-react ic <package-name>` | Install package in Cluster App |
 | `npx configure-react help` | Display help for command |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## React Commands to Configure React App Faster 
 
@@ -35,4 +35,4 @@ ___(Specially for Beginners)___
 | `npx configure-react refresh . ` | Refresh the files and update the files if any changes in the package |
 | `npx configure-react help` | Display help for command |
 
-**[🔼Back to Top](#table-of-contents)**
+

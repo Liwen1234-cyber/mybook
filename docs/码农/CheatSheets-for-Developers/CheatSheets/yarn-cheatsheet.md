@@ -29,4 +29,4 @@
 | `yarn upgrade`                  | Updated                             |
 | `yarn upgrade [package]`        | Update package                      |
 
-**[🔼Back to Top](#table-of-contents)**
+

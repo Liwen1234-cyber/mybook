@@ -31,4 +31,4 @@
 | `npm publish`                                                  | Publish a package                                    |
 | `npm rebuild`                                                  | - Rebuild a package <br /> - This command runs the `npm build` command on the matched folders |
 
-**[🔼Back to Top](#table-of-contents)**
+

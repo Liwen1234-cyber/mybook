@@ -12,7 +12,7 @@ x_trn, x_other, y_trn, y_other = train_test_split(x, y, train_size=0.7, random_s
 x_val, x_tst, y_val, y_tst = train_test_split(x_other, y_other, test_size=0.33, random_state=1)
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Preprocessing
 
@@ -36,7 +36,7 @@ xx_val = rescale.transform(x_val)
 xx_tst = rescale.transform(x_tst)
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Modeling
 
@@ -49,7 +49,7 @@ xx_tst = rescale.transform(x_tst)
 
 In the subsections that follow, we cover the first 3 steps. Model evaluation is covered in the next section.
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Supervised Learning
 
@@ -64,7 +64,7 @@ model.fit(xx_trn, y_tr)
 y_pred = model.predict(xx_val)
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### `Logistic Regression`
 
@@ -77,7 +77,7 @@ model.fit(xx_trn, y_tr)
 y_pred = model.predict(xx_val)
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### `Support Vector Machines`
 
@@ -90,7 +90,7 @@ model.fit(xx_trn, y_tr)
 y_pred = model.predict(xx_val)
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### `Naive Bayes`
 
@@ -101,7 +101,7 @@ model.fit(xx_trn, y_tr)
 y_pred = model.predict(xx_val)
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### `KNN`
 
@@ -112,7 +112,7 @@ model.fit(xx_trn, y_tr)
 y_pred = model.predict(xx_val)
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### `Decision Tree`
 
@@ -123,7 +123,7 @@ model.fit(x_trn, y_tr)  # Vars do not have to be normalized/standardized for DTs
 y_pred = model.predict(x_val)
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### `Gradient Boosting`
 
@@ -135,7 +135,7 @@ model.fit(x_trn, y_tr)  # Vars do not have to be normalized/standardized for DTs
 y_pred = model.predict(x_val)
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### `Random Forest` (Bagged Decision Trees)
 
@@ -147,7 +147,7 @@ model.fit(x_trn, y_tr)  # Vars do not have to be normalized/standardized for DTs
 y_pred = model.predict(x_val)
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Unsupervised Learning
 
@@ -160,7 +160,7 @@ model.fit(xx_trn, y_tr)
 #y_pred = model.predict(xx_val)
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### `k-Means Clustering`
 
@@ -171,7 +171,7 @@ model.fit(xx_trn, y_tr)
 #y_pred = model.predict(xx_val)
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ---------------------------------------------
 
@@ -191,7 +191,7 @@ for i in range(N_estimators):
 y_pred = y_res
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Cross Validation and Grid Search
 
@@ -210,4 +210,4 @@ model = GridSearchCV(model_type, param_grid=params, verbose=2)
 model.fit(x_trn, y_trn)
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+

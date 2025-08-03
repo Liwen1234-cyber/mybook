@@ -6,7 +6,7 @@
 
 > A library consisting of **multidimensional array objects** and a collection of routines for processing those arrays. 
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Key and Imports
 
@@ -26,7 +26,7 @@
 |`np.ones((3,4))` | 3x4 array with all values 1|
 |`np.eye(4)` | 4x4 array of 0 with 1 on diagonal|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Data Types In NumPy
 
@@ -48,7 +48,7 @@
 |`U `| unicode string|
 |`V`|  fixed chunk of memory for other type ( void )|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Save And Load Data
 
@@ -61,7 +61,7 @@
 |`np.savetxt('New_file.txt',arr,delimiter=' ') `| Writes to a text file|
 |`np.savetxt('New_file.csv',arr,delimiter=',') `| Writes to a CSV file|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Properties:
 
@@ -71,7 +71,7 @@
 |`array.shape` | Returns dimensions of array(rows,columns)|
 |`array.dtype` | Returns type of elements in array|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Operations
 
@@ -98,7 +98,7 @@
 |`a[:2]`| Returns the elements at indices 0,1|Slicing|
 |`a[:,1]` | Returns the elements at index 1 on all rows|Slicing|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Array Mathematics
 
@@ -113,7 +113,7 @@
 | Element-wise| a==b|Comparison|
 | Array-wise| np.array_equal(a,b)|Comparison|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Functions
 
@@ -125,4 +125,4 @@
 | Mean| a.mean()|
 | Median| a.median()|
 
-**[🔼Back to Top](#table-of-contents)**
+

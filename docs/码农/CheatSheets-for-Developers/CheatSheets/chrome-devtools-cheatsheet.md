@@ -10,7 +10,7 @@
 | `Ctrl + Shift + C` | `Cmd(⌘) + Shift + C` or<br />`Cmd(⌘) + Option(⌥) + C` | Open the ___Elements___ panel |
 | `F12` or<br /> `Ctrl + Shift + I` | `Cmd(⌘) + Option(⌥) + I` |  Open whatever panel you used last |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Global keyboard shortcuts
 
@@ -27,7 +27,7 @@
 | `Ctrl +Shift + P` | `Cmd(⌘) + Shift + P` | Open the Command Menu |
 | `Ctrl + F` | `Cmd(⌘) + F` |Search for text within the current panel. Supported only in the ___Elements___, ___Console___, ___Sources___, ___Performance___, ___Memory___, ___JavaScript Profiler___, and ___Quick Source___ panels. |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Elements panel keyboard shortcuts
 
@@ -41,7 +41,7 @@
 | `H` | `H` | Hide the currently-selected element |
 | `Function + F2` | `F2` | Toggle **Edit as HTML** mode on the currently-selected element | 
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Styles pane keyboard shortcuts
 
@@ -54,7 +54,7 @@
 | Click a value then press the `Shift + Up Arrow(↑)` or `Shift + Down Arrow(↓)` | Click a value then press the `Shift + Up Arrow(↑)` or `Shift+ Down Arrow(↓)` | Increment / decrement a property value by 10 | 
 | Click a value then press the `Ctrl + Up Arrow(↑)` or `Ctrl + Down Arrow(↓)` | Click a value then press the `Cmd(⌘) + Up Arrow(↑)` or `Cmd(⌘) + Down Arrow(↓)` | Increment / decrement a property value by 100 |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Sources panel keyboard shortcuts
 
@@ -71,7 +71,7 @@
 | `Ctrl + Shift + Y` | `Cmd(⌘) + Shift + Y` | Toggle the **Navigation** sidebar on the left |
 | `Ctrl + Shift + H` |  `Cmd(⌘)+ Shift + H`  |Toggle the **Debugger** sidebar on the right |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Code Editor keyboard shortcuts
 
@@ -83,7 +83,7 @@
 | `Ctrl + D` or <br /> `Ctrl + U` | `Cmd + D` or <br /> `Cmd + U` | Select / de-select the next occurrence of whatever word the cursor is on. Each occurrence is highlighted simultaneously |
 | `Ctrl + /` | `Cmd(⌘) + /` | Toggle single-line comment. <br /> If multiple lines are selected, DevTools adds a comment to the start of each line |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Network panel keyboard shortcuts
 
@@ -94,7 +94,7 @@
 | `R` | `R` | Replay a selected XHR request |
 | `Escape(esc)` | `Escape(esc)` | Hide the details of a selected request |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Performance panel keyboard shortcuts
 
@@ -104,7 +104,7 @@
 | `Ctrl + S` | `Cmd(⌘) + S` | Save recording |
 | `Ctrl + O` | `Cmd(⌘) + O` | Load recording | 
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Memory panel keyboard shortcuts
 
@@ -112,7 +112,7 @@
 | :-------------: | :-: | :---------: |
 | `Ctrl + E` | `Cmd(⌘)+ E` | Start/stop recording |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Console panel keyboard shortcuts
 
@@ -125,7 +125,7 @@
 | `Ctrl + `\` | `Ctrl + `\` | Focus the **Console** |
 | `Ctrl + L` | `Cmd(⌘) + K` or<br />`Option(⌥) + L` | Clear the **Console** |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Search tab keyboard shortcuts
 
@@ -133,4 +133,3 @@
 | :-------------: | :-: | :---------: |
 | `Ctrl + Shift + {` or<br />`Ctrl + Shift + }` | `Cmd(⌘) + Option(⌥) + {` or<br />`Cmd(⌘) + Option(⌥) + }` | Expand/collapse all search results |
 
-**[🔼Back to Top](#table-of-contents)**

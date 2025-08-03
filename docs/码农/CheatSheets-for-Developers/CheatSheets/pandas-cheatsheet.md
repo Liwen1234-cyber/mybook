@@ -9,7 +9,7 @@
 
 This cheat sheet will guide through the basics of the Pandas library from the data structure to I/O, selection, sorting and ranking, etc.
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Key and Imports
 
@@ -23,7 +23,7 @@ This cheat sheet will guide through the basics of the Pandas library from the da
 
 > You can use the following imports to get started:
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Importing Data
 
@@ -38,7 +38,7 @@ This cheat sheet will guide through the basics of the Pandas library from the da
 |`pd.read_clipboard()` | It takes the contents of clipboard and passes it to the read_table() function.|
 |`pd.DataFrame(dict)` | From the dict, keys for the columns names, values for the data as lists.|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Exporting data
 
@@ -49,7 +49,7 @@ This cheat sheet will guide through the basics of the Pandas library from the da
 |`df.to_sql(table_name, connection_object)`| It writes to a SQL table.|
 |`df.to_json(filename)` | It write to a file in JSON format.|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Create Test objects
 
@@ -61,7 +61,7 @@ This cheat sheet will guide through the basics of the Pandas library from the da
 |`pd.Series(my_list)`| It creates a Series from an iterable my_list.|
 |`df.index= pd.date_range('1940/1/20', periods=df.shape[0])`|It adds the date index.|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Viewing/Inspecting Data
 
@@ -74,7 +74,7 @@ This cheat sheet will guide through the basics of the Pandas library from the da
 |`s.value_counts(dropna=False)`| It views unique values and counts.|
 |`df.apply(pd.Series.value_counts)`| It refers to the unique values and counts for all the columns.|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Selection
 
@@ -87,7 +87,7 @@ This cheat sheet will guide through the basics of the Pandas library from the da
 |`df.iloc[0,:]`| It returns first row.|
 |`df.iloc[0,0]` | It returns the first element of first column.|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Data cleaning
 
@@ -109,7 +109,7 @@ This cheat sheet will guide through the basics of the Pandas library from the da
 |`df.set_index('column_one')`| Used for changing the index.|
 |`df.rename(index=lambda x: x+1)`| It rename mass of the index.|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Filter, Sort, and Groupby
 
@@ -128,7 +128,7 @@ This cheat sheet will guide through the basics of the Pandas library from the da
 |`df.apply(np.mean)` | Its task is to apply the function np.mean() across each column.|
 |`nf.apply(np.max,axis=1)`|Its task is to apply the function np.max() across each row.|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Join/Combine
 
@@ -138,7 +138,7 @@ This cheat sheet will guide through the basics of the Pandas library from the da
 |`pd.concat([df1, df2], axis=1)`| Its task is to add the columns in df1 to the end of df2(rows should be identical).|
 |`df1.join(df2,on=col1,how='inner')`| SQL-style join the columns in df1 with the columns on df2 where the rows for col have identical values, 'how' can be of 'left', 'right', 'outer', 'inner'.|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Statistics
 
@@ -155,7 +155,7 @@ This cheat sheet will guide through the basics of the Pandas library from the da
 |`df.median()`| It returns the median from each of the columns.|
 |`df.std()`| It returns the standard deviation from each of the columns.|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Data Visualization with dataframe
 
@@ -198,7 +198,7 @@ This cheat sheet will guide through the basics of the Pandas library from the da
 |`kwds`|  keywords .Options to pass to matplotlib plotting method|
 |`axes`|  matplotlib.axes.Axes or numpy.ndarray of them|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Type of plots
 
@@ -218,4 +218,4 @@ This cheat sheet will guide through the basics of the Pandas library from the da
 |`‘scatter’ `| scatter plot|
 |`‘hexbin’ `| hexbin plot|
 
-**[🔼Back to Top](#table-of-contents)**
+

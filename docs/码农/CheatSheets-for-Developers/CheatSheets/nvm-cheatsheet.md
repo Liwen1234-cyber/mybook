@@ -27,4 +27,4 @@
 | `nvm ls`                        | Show versions available locally                                                                                        |
 | `nvm uninstall --lts`           | Uninstall the latest long term support version |
 
-**[🔼Back to Top](#table-of-contents)**
+

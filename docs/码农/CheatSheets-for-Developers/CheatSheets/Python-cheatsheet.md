@@ -4,14 +4,14 @@
 
 ## Content Outlines
 
-**&nbsp;&nbsp;&nbsp;** **1. Collections:** **&nbsp;** **[`List`](#list)**__,__ **[`Dictionary`](#dictionary)**__,__ **[`Set`](#set)**__,__ **[`Tuple`](#tuple)**__,__ **[`Range`](#range)**__,__ **[`Enumerate`](#enumerate)**__,__ **[`Iterator`](#iterator)**__,__ **[`Generator`](#generator)**__.__  
-**&nbsp;&nbsp;&nbsp;** **2. Types:** **&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**  **[`Type`](#type)**__,__ **[`String`](#string)**__,__ **[`Regular_Exp`](#regex)**__,__ **[`Format`](#format)**__,__ **[`Numbers`](#numbers-1)**__,__ **[`Combinatorics`](#combinatorics)**__,__ **[`Datetime`](#datetime)**__.__  
-**&nbsp;&nbsp;&nbsp;** **3. Syntax:** **&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**  **[`Args`](#arguments)**__,__ **[`Inline`](#inline)**__,__ **[`Import`](#imports)**__,__ **[`Decorator`](#decorator)**__,__ **[`Class`](#class)**__,__ **[`Duck_Types`](#duck-types)**__,__ **[`Enum`](#enum)**__,__ **[`Exception`](#exceptions)**__.__  
-**&nbsp;&nbsp;&nbsp;** **4. System:** **&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**  **[`Exit`](#exit)**__,__ **[`Print`](#print)**__,__ **[`Input`](#input)**__,__ **[`Command_Line_Arguments`](#command-line-arguments)**__,__ **[`Open`](#open)**__,__ **[`Path`](#paths)**__,__ **[`OS_Commands`](#os-commands)**__.__  
-**&nbsp;&nbsp;&nbsp;** **5. Data:** **&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**  **[`JSON`](#json)**__,__ **[`Pickle`](#pickle)**__,__ **[`CSV`](#csv)**__,__ **[`SQLite`](#sqlite)**__,__ **[`Bytes`](#bytes)**__,__ **[`Struct`](#struct)**__,__ **[`Array`](#array)**__,__ **[`Memory_View`](#memory-view)**__,__ **[`Deque`](#deque)**__.__  
-**&nbsp;&nbsp;&nbsp;** **6. Advanced:** **&nbsp;&nbsp;&nbsp;**  **[`Threading`](#threading)**__,__ **[`Operator`](#operator)**__,__ **[`Introspection`](#introspection)**__,__ **[`Metaprograming`](#metaprogramming)**__,__ **[`Eval`](#eval)**__,__ **[`Coroutines`](#coroutines)**__.__  
-**&nbsp;&nbsp;&nbsp;** **7. Libraries:** **&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**  **[`Progress_Bar`](#progress-bar)**__,__ **[`Plot`](#plot)**__,__ **[`Table`](#table)**__,__ **[`Curses`](#curses)**__,__ **[`Logging`](#logging)**__,__ **[`Scraping`](#scraping)**__,__ **[`Web`](#web)**__,__ **[`Profile`](#profiling)**__,__  
-**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;** **[`NumPy`](#numpy)**__,__ **[`Image`](#image)**__,__ **[`Audio`](#audio)**__,__ **[`PyGames`](#pygame)**__,__ **[`Pandas`](#pandas)**__,__ **[`OpenCV`](#opencv)**__,__ **[`DataFrame`](#dataframe)**__.__
+**&nbsp;&nbsp;&nbsp;** **1. Collections:** **&nbsp;** __,__ __,__ __,__ __,__ __,__ __,__ __,__ __.__  
+**&nbsp;&nbsp;&nbsp;** **2. Types:** **&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**  __,__ __,__ __,__ __,__ __,__ __,__ __.__  
+**&nbsp;&nbsp;&nbsp;** **3. Syntax:** **&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**  __,__ __,__ __,__ __,__ __,__ __,__ __,__ __.__  
+**&nbsp;&nbsp;&nbsp;** **4. System:** **&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**  __,__ __,__ __,__ __,__ __,__ __,__ __.__  
+**&nbsp;&nbsp;&nbsp;** **5. Data:** **&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**  __,__ __,__ __,__ __,__ __,__ __,__ __,__ __,__ __.__  
+**&nbsp;&nbsp;&nbsp;** **6. Advanced:** **&nbsp;&nbsp;&nbsp;**  __,__ __,__ __,__ __,__ __,__ __.__  
+**&nbsp;&nbsp;&nbsp;** **7. Libraries:** **&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**  __,__ __,__ __,__ __,__ __,__ __,__ __,__ __,__  
+**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;** __,__ __,__ __,__ __,__ __,__ __,__ __.__
 
 Main
 ----
@@ -20,7 +20,7 @@ if __name__ == '__main__':     # Runs main() if file wasn't imported.
     main()
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Shortcut to comment/uncomment the selected code
 ----
@@ -33,7 +33,7 @@ Shortcut to comment/uncomment the selected code
 | Notepad++    |  `CTRL + K`	          |     `CTRL + SHIFT + K`   | 
 | IDLE	       |  `ALT + 3`	              |     `ALT + 4`            | 
 
-**[🔼Back to Top](#content-outlines)**
+
 
 List
 ----
@@ -74,7 +74,7 @@ list_of_chars    = list(<str>)
 <list>.clear()                 # Removes all items. Also works on dictionary and set.
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Dictionary
 ----------
@@ -114,7 +114,7 @@ Counter({'blue': 3, 'red': 2, 'yellow': 1})
 ('blue', 3)
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Set
 ---
@@ -149,7 +149,7 @@ Set
 <frozenset> = frozenset(<collection>)
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Tuple
 -----
@@ -176,7 +176,7 @@ Point(x=1, y=2)
 2
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Range
 -----
@@ -192,7 +192,7 @@ Range
 [0, 1, 2]
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Enumerate
 ---------
@@ -201,7 +201,7 @@ for i, el in enumerate(<collection> [, i_start]):
     ...
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Iterator
 --------
@@ -233,7 +233,7 @@ import itertools as it
 <iter> = it.islice(<coll>, from_inc, …)     # `to_exclusive, +step_size`. Indices can be None.
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Generator
 ---------
@@ -253,7 +253,7 @@ def count(start, step):
 (10, 12, 14)
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Type
 ----
@@ -313,7 +313,7 @@ True
 +--------------------+----------+----------+----------+----------+----------+
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 String
 ------
@@ -363,7 +363,7 @@ String
 ```
 * **Also: `'isspace()'` checks for `'[ \t\n\r\f\v\x1c-\x1f\x85\u2000…]'`.**
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Regex
 -----
@@ -405,7 +405,7 @@ import re
 * **As shown above, it restricts all special sequence matches to the first 128 characters and prevents `'\s'` from accepting `'[\x1c-\x1f]'` (the so-called separator characters).**
 * **Use a capital letter for negation (all non-ASCII characters will be matched when used in combination with ASCII flag).**
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Format
 ------
@@ -501,7 +501,7 @@ Format
 {90:X}                                   # '5A'
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Numbers
 -------
@@ -561,7 +561,7 @@ from random import random, randint, choice        # Also shuffle, gauss, triangu
 <int> = ~<int>                                    # Not. Also -<int> - 1.
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Combinatorics
 -------------
@@ -605,7 +605,7 @@ import itertools as it
  ('c', 'a'), ('c', 'b')]                          # c x  x  .
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Datetime
 --------
@@ -684,7 +684,7 @@ from dateutil.tz import UTC, tzlocal, gettz, datetime_exists, resolve_imaginary
 <float>  = <TD>    / <TD>                   # How many weeks/years there are in TD. Also //.
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Arguments
 ---------
@@ -767,7 +767,7 @@ def f(x, y, *, z): ...          # f(x=1, y=2, z=3) | f(1, y=2, z=3) | f(1, 2, z=
 head, *body, tail = <coll.>     # Head or tail can be omitted.
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Inline
 ------
@@ -833,7 +833,7 @@ Player = make_dataclass('Player', ['loc', 'dir'])   # Creates a class.
 player = Player(point, direction)                   # Returns its instance.
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Imports
 -------
@@ -902,7 +902,7 @@ def get_counter():
 (1, 2, 3)
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Decorator
 ---------
@@ -969,7 +969,7 @@ def add(x, y):
 ```
 * **Using only `'@debug'` to decorate the add() function would not work here, because debug would then receive the add() function as a 'print_result' argument. Decorators can however manually check if the argument they received is a function and act accordingly.**
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Class
 -----
@@ -1109,7 +1109,7 @@ from copy import copy, deepcopy
 <object> = deepcopy(<object>)
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Duck Types
 ----------
@@ -1339,7 +1339,7 @@ class MyAbcSequence(abc.Sequence):
 * **Other ABCs that generate missing methods are: MutableSequence, Set, MutableSet, Mapping and MutableMapping.**
 * **Names of their required methods are stored in `'<abc>.__abstractmethods__'`.**
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Enum
 ----
@@ -1393,7 +1393,7 @@ LogicOp = Enum('LogicOp', {'AND': partial(lambda l, r: l and r),
 ```
 * **Member names are in all caps because trying to access a member that is named after a reserved keyword raises SyntaxError.**
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Exceptions
 ----------
@@ -1508,7 +1508,7 @@ class MyError(Exception): pass
 class MyInputError(MyError): pass
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Exit
 ----
@@ -1520,7 +1520,7 @@ sys.exit(<el>)                    # Prints to stderr and exits with 1.
 sys.exit(<int>)                   # Exits with passed exit code.
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Print
 -----
@@ -1537,7 +1537,7 @@ pprint(<collection>, width=80, depth=None, compact=False, sort_dicts=True)
 ```
 * **Levels deeper than 'depth' get replaced by '...'.**
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Input
 -----
@@ -1550,7 +1550,7 @@ Input
 * **Prompt string is printed to the standard output before reading input.**
 * **Raises EOFError when user hits EOF (ctrl-d/ctrl-z⏎) or input stream gets exhausted.**
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Command Line Arguments
 ----------------------
@@ -1577,7 +1577,7 @@ value = args.<name>
 * **Use `'default=<el>'` to set the default value.**
 * **Use `'type=FileType(<mode>)'` for files. Accepts 'encoding', but 'newline' is None.**
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Open
 ----
@@ -1643,7 +1643,7 @@ def write_to_file(filename, text):
         file.write(text)
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Paths
 -----
@@ -1725,7 +1725,7 @@ from pathlib import Path
 <file> = open(<Path>)               # Also <Path>.read/write_text/bytes().
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 OS Commands
 -----------
@@ -1780,7 +1780,7 @@ CompletedProcess(args=['bc', '-s'], returncode=0)
 '2\n'
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 JSON
 ----
@@ -1806,7 +1806,7 @@ def write_to_json_file(filename, an_object):
         json.dump(an_object, file, ensure_ascii=False, indent=2)
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Pickle
 ------
@@ -1832,7 +1832,7 @@ def write_to_pickle_file(filename, an_object):
         pickle.dump(an_object, file)
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 CSV
 ---
@@ -1900,7 +1900,7 @@ def write_to_csv_file(filename, rows, dialect='excel'):
         writer.writerows(rows)
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 SQLite
 ------
@@ -1973,7 +1973,7 @@ with <conn>.begin(): ...                        # Exits the block with commit or
 +------------+--------------+-----------+-----------------------------------+
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Bytes
 -----
@@ -2016,7 +2016,7 @@ def write_bytes(filename, bytes_obj):
         file.write(bytes_obj)
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Struct
 ------
@@ -2057,7 +2057,7 @@ b'\x00\x01\x00\x02\x00\x00\x00\x03'
 * **`'f'` - float (4/4)**
 * **`'d'` - double (8/8)**
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Array
 -----
@@ -2072,7 +2072,7 @@ from array import array
 <file>.write(<array>)                          # Writes array to the binary file.
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Memory View
 -----------
@@ -2105,7 +2105,7 @@ Memory View
 '<hex>' = <mview>.hex()                        # Treats mview as a bytes object.
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Deque
 -----
@@ -2123,7 +2123,7 @@ from collections import deque
 <deque>.rotate(n=1)                            # Rotates elements to the right.
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Threading
 ---------
@@ -2194,7 +2194,7 @@ from queue import Queue
 <el> = <Queue>.get_nowait()                    # Raises queue.Empty exception if empty.
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Operator
 --------
@@ -2218,7 +2218,7 @@ first_element    = op.methodcaller('pop', 0)(<list>)
 * **Binary operators require objects to have and(), or(), xor() and invert() special methods, unlike logical operators that work on all types of objects.**
 * **Also: `'<bool> = <bool> &|^ <bool>'` and `'<int> = <bool> &|^ <int>'`.**
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Introspection
 -------------
@@ -2250,7 +2250,7 @@ delattr(<object>, '<attr_name>')           # Same. Also `del <object>.<attr_name
 <type> = <Param>.annotation                # Type or <Param>.empty.
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Metaprogramming
 ---------------
@@ -2338,7 +2338,7 @@ MyMetaClass.__base__ == type         # MyMetaClass is a subclass of type.
 +-------------+-------------+
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Eval
 ----
@@ -2350,7 +2350,7 @@ Eval
 ValueError: malformed node or string
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Coroutines
 ----------
@@ -2418,7 +2418,7 @@ if __name__ == '__main__':
 ```
 <br>
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Libraries
 =========
@@ -2434,7 +2434,7 @@ Progress Bar
 Processing: 100%|████████████████████| 3/3 [00:03<00:00,  1.00s/it]
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Plot
 ----
@@ -2448,7 +2448,7 @@ plt.show()                                     # Displays the figure.
 plt.clf()                                      # Clears the figure.
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Table
 -----
@@ -2463,7 +2463,7 @@ with open('test.csv', encoding='utf-8', newline='') as file:
 print(table)
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Curses
 ------
@@ -2493,7 +2493,7 @@ if __name__ == '__main__':
     curses.wrapper(main)
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Logging
 -------
@@ -2538,7 +2538,7 @@ retention=<int>|<datetime.timedelta>|<str>
 * **`'<timedelta>'` - Max age of a file.**
 * **`'<str>'` - Max age as a string: `'1 week, 3 days'`, `'2 months'`, ...**
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Scraping
 --------
@@ -2564,7 +2564,7 @@ except requests.exceptions.ConnectionError:
     print("You've got problems with connection.", file=sys.stderr)
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Web
 ---
@@ -2616,7 +2616,7 @@ def send_json(sport):
 {'team': 'arsenal f.c.', 'odds': [2.09, 3.74, 3.68]}
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Profiling
 ---------
@@ -2678,7 +2678,7 @@ with cg.PyCallGraph(drawer):
     <code_to_be_profiled>
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 NumPy
 -----
@@ -2786,7 +2786,7 @@ right = [[0.1,  0.6,  0.8],                             # Shape: (3, 3) <- !
 [1, 2, 1]
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Image
 -----
@@ -2883,7 +2883,7 @@ frames += reversed(frames[1:-1])
 imageio.mimsave('test.gif', frames, duration=0.03)
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Audio
 -----
@@ -3010,7 +3010,7 @@ samples_b   = b''.join(struct.pack('<h', int(f * 30000)) for f in samples_f)
 simpleaudio.play_buffer(samples_b, 1, 2, F)
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Pygame
 ------
@@ -3165,7 +3165,7 @@ if __name__ == '__main__':
     main()
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 Pandas
 ------
@@ -3253,7 +3253,7 @@ y    2
 ```
 * **Last result has a hierarchical index. Use `'<Sr>[key_1, key_2]'` to get its values.**
 
-**[🔼Back to Top](#content-outlines)**
+
 
 ## OpenCV
 
@@ -3327,7 +3327,7 @@ cv2.waitKey(0)
 cv2.destroyAllWindows()
 ```
 
-**[🔼Back to Top](#content-outlines)**
+
 
 ## DataFrame
 **Table with labeled rows and columns.**
@@ -3689,4 +3689,4 @@ Index
 * **Ctrl+F / ⌘F is usually sufficient.**
 * **Searching `'#<title>'` on the [webpage](https://gto76.github.io/python-cheatsheet/) will limit the search to the titles.**
 
-**[🔼Back to Top](#content-outlines)**
+

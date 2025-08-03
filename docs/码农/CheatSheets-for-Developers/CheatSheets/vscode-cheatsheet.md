@@ -9,7 +9,7 @@
 | `Ctrl + Shift + P` | Show Command Palette |
 | `Ctrl + Shift + X` | Show Extensions |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Basic Editing
 
@@ -27,7 +27,7 @@
 | `Alt + Down` | Move Line Down |
 | `Alt + Up` | Move Line Up|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Rich Languages Editing
 
@@ -39,7 +39,7 @@
 | `Ctrl + Space` | Trigger Suggest |
 | `Ctrl + .` | Quick Fix |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Multi-cursor and Selection
 
@@ -54,7 +54,7 @@
 | `Ctrl + Shift + K` | Delete line |
 | `Ctrl + Shift + L` | Select all occurrences of current selection |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Display
 
@@ -62,7 +62,7 @@
 | ------- | ----------- |
 | `Ctrl + Shift + F` | Show Search |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Search and Replace
 
@@ -74,7 +74,7 @@
 | `Ctrl + Shift + H` | Replace in Files |
 | `Ctrl + Shift + Enter` | Replace All |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Navigation
 
@@ -92,7 +92,7 @@
 | `` Ctrl + ↑/↓ ``| Scroll up/down |
 | `` Ctrl+ Home/End ``| Scroll top/bottom |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Editor Management
 
@@ -103,7 +103,7 @@
 | `Ctrl + Shift + PgUp` | Move Editor Left |
 | `Ctrl + Shift + PgDn` | Move Editor Right |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## File Management
 
@@ -116,7 +116,7 @@
 | `Ctrl + W` | Close |
 | `Ctrl + Shift + T` | Open Recently Closed Editor |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Debug
 
@@ -127,7 +127,7 @@
 | `Ctrl + F5` | Start (without debugging) |
 | `F11` | Step Into |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Integrated Terminal
 
@@ -136,4 +136,4 @@
 | `` Ctrl + ` `` | Show integrated terminal |
 | `` Ctrl + Shift + ` `` | Create new integrated terminal |
 
-**[🔼Back to Top](#table-of-contents)**
+

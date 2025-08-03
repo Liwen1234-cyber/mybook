@@ -6,7 +6,7 @@
 
 > Vim is a widely used, open-source Unix text editor. Learning to use Vim commands is a matter of practice and experience. That is why it is handy to have a helpful reference sheet while mastering them.
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## How to open a file in vim
 
@@ -14,7 +14,7 @@
 | -------------------| --------------------------| ---------------------------------------------------------------- |
 | `$ vim <file path>`| Open a file in Vim Editor | - `$ vim './myRepo/README.md'` <br/> or <br/> - `vim README.md` |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Moving by Characters, Words and Tokens
 
@@ -38,7 +38,7 @@
 |`e`              | move to the end of a word           |
 |`E`              | move to the end of a token          |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Moving by Lines
 
@@ -49,7 +49,7 @@
 |`^`                  | jump to the first (non-blank) character of the line             |
 |`#G` / `#gg` / `:#`  | move to a specified line number (replace # with the line number)|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Moving by Screens
 
@@ -72,7 +72,7 @@
 |`M`              | move to the middle of the screen (M=middle)            |
 |`L`              | move to the bottom of the screen (L=low)               |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Inserting Text
 
@@ -91,7 +91,7 @@
 
 > On the other hand, the insert mode enables you to type and add text into the file. To move to insert mode, press i.
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Editing Text
 
@@ -108,7 +108,7 @@
 |`Ctrl + r`       |redo                                                                  |
 |`.`              |repeat last command                                                   |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Cutting, Copying And Pasting
 
@@ -123,7 +123,7 @@
 
 > Replace # by number
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Marking Text (Visual Mode)
 
@@ -150,7 +150,7 @@
 | `iB`            | select inner block with {}                             |
 | `it`            | select inner block with <>                             |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Visual Commands
 
@@ -164,7 +164,7 @@
 |`u`              | change the market text to lowercase                    |
 |`U`              | change the market text to uppercase                    |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Search in File
 
@@ -177,7 +177,7 @@
 |`n`              | repeat the search in the same direction                |
 |`N`              | repeat the search in the opposite direction            |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Saving and Exiting File
 
@@ -191,7 +191,7 @@
 |`:sav`               | save the file under a new name and continue editing the new copy  |   
 |`:w !sudo tee %`     | write out the file using sudo and tee command                     |   
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Enabling Vim Color Schemes
 
@@ -200,5 +200,5 @@
 | `:colorscheme [colorscheme_name]` | change to specified scheme      |
 | `:colorscheme [space]+Ctrl+d`     | list available Vim color scheme |
 
-**[🔼Back to Top](#table-of-contents)**
+
 

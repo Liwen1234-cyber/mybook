@@ -62,7 +62,7 @@
     }
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Set
 
@@ -89,7 +89,7 @@
     }
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Unordered-Set
 
@@ -115,7 +115,7 @@
     }
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Map
 
@@ -139,7 +139,7 @@
     }  
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Stack 
 
@@ -166,7 +166,7 @@
     } 
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Queue
 
@@ -193,7 +193,7 @@
     }
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Deque
 
@@ -221,7 +221,7 @@
     d.pop_back(); 
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Vector-Pair
 
@@ -262,7 +262,7 @@
     cout << "\n";
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## List
 
@@ -303,7 +303,7 @@
     LI.pop_front();
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Priority Queue
 
@@ -329,4 +329,4 @@
 	pq.pop();
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+

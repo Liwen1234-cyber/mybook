@@ -16,7 +16,7 @@
 | `docker run -v HOSTDIR:TARGETDIR IMAGE`        | Map a local Directory into the Container |
 | `docker run -it --entrypoint EXECUTABLE IMAGE` | Change the Entrypoint                    |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Manage Containers
 
@@ -35,7 +35,7 @@
 | `docker rename OLD_NAME NEW_NAME`      | Rename a container                       |
 | `docker commit CONTAINER`              | Create an image out of a container       |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Manage Images
 
@@ -53,7 +53,7 @@
 | `docker save IMAGE > FILE`        | Save an image to a .tar file             |
 | `docker load -i TARFILE`          | Load an image from a .tar file           |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Manage System
 
@@ -61,7 +61,7 @@
 | --------------------------------- | ---------------------------------------- |
 | `docker system prune --all --force` | Removes everything that is not in use  |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Info and Stats
 
@@ -75,5 +75,5 @@
 | `docker diff CONTAINER` | Show all modified files in a container |
 | `docker port CONTAINER` | Show mapped ports of a container       |
 
-**[🔼Back to Top](#table-of-contents)**
+
 

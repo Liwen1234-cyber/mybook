@@ -20,7 +20,7 @@ $ echo 'HeLLo' | tr '[:lower:]' '[:upper:]'
 HELLO
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## One Liners
 
@@ -65,7 +65,7 @@ $ cat /var/log/maillog | grep 'lost connection after AUTH from unknown' | cut -d
 $ for ip in $(cat /var/log/maillog | grep 'lost connection after AUTH from unknown' | cut -d'[' -f3 | cut -d ']' -f1 | sort | uniq); do iptables -I INPUT -s ${ip} -p tcp --dport 25 -j DROP; done
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## If Statements
 
@@ -78,7 +78,7 @@ if [[ $# -eq 0 ]] ; then
 fi
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### `Check if required variables exist`
 
@@ -106,7 +106,7 @@ if [ -z ${NAME} ]
 fi
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### `Check if environment variables exists`
 
@@ -120,7 +120,7 @@ else
 fi
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## While Loops
 
@@ -143,7 +143,7 @@ kill $!
 sleep 2
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### `Run until state changes within ttl`
 
@@ -178,7 +178,7 @@ while [ ${UPDATE_COMPLETE} == false ]
 echo "complete"
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## for Loops
 
@@ -190,7 +190,7 @@ for i in $(ls | grep .tar): do
 done
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Functions
 
@@ -209,7 +209,7 @@ message(){
 }
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Redirecting Outputs
 
@@ -239,7 +239,7 @@ grep -irl faker . >out 2>&1
 grep -irl faker . &> file.log
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Manipulating Text
 
@@ -251,7 +251,7 @@ $ echo ${STRING:3}
 defghij
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### `Only show last 3 characters`
 
@@ -263,4 +263,4 @@ $ echo ${STRING} | tail -c 4
 hij
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+

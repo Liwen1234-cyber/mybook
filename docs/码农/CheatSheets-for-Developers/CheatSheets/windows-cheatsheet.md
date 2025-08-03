@@ -28,7 +28,7 @@
 |` Ctrl + Down arrow `| Move the cursor to the beginning of the next paragraph|
 |` Ctrl + up arrow`| Move the cursor to the beginning of the previous paragraph|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Windows Keys Shortcuts
 
@@ -57,7 +57,7 @@
 | `Win + number key` | to open application from taskbar with numbered key position
 | `Win + Alt + R` | Allows you to instantly start or stop recording your screen |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Dialog Box Shortcuts
 
@@ -65,7 +65,7 @@
 | :-----: | ----------- |
 | `Ctrl + Tab` | Move forward through tabs |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## File Explorer Shortcuts
 
@@ -78,7 +78,7 @@
 | `Alt + ←`| Navigate to previous folder |
 | `Ctrl + L` | Navigate to the address bar |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Taskbar Shortcuts
 
@@ -86,7 +86,7 @@
 | :-----: | ----------- |
 | `Shift + Taskbar` | Open an app or quickly open another instance of an app |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Ease of Access Shortcuts
 
@@ -94,7 +94,7 @@
 | :-----: | ----------- |
 | `Win + U` | Open the Ease of Access Center |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Magnifier Shortcuts
 
@@ -103,7 +103,7 @@
 | `Win` + `+` | Zoom in |
 | `Win` + `-` | Zoom out |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Narrator Shortcuts
 
@@ -111,7 +111,7 @@
 | :-----: | ----------- |
 | `Caps Lock + F1` | Review the full set of Narrator commands |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Remote Desktop Connection Shortcuts
 
@@ -121,7 +121,7 @@
 | `Alt + F4` | to close the current program window |
 | `Alt + Tab` | lets you switch between open windows by holding Alt and using tab to change |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Help Viewer Shortcuts
 
@@ -129,7 +129,7 @@
 | :-----: | ----------- |
 | `Home` | Move to the beginning of a topic |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## App Rearrangement Shortcuts (Metro)
 
@@ -137,7 +137,7 @@
 | :-----: | ----------- |
 | `Win + .` | Use emoji in any App |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Open Task Manager
 
@@ -145,7 +145,7 @@
 | :-----: | ----------- |
 | `Ctrl + Shift + Esc` | Open Task Manager|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Settings Shortcuts
 
@@ -154,7 +154,7 @@
 | `Win + I` | Open settings |
 | `Backspace` | Go back to the settings home page |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## TouchPad Shortcuts
 
@@ -170,7 +170,7 @@
 | `Drag Three fingers left/right` | Switch apps |
 | `Drag Three fingers left/right` | Switch Desktops |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Take Screenshot Shortcut
 
@@ -178,7 +178,7 @@
 | :-----: | ----------- |
 | `Win + Shift + S` | Open Windows Snipping Tool |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Command Prompt Shortcuts
 
@@ -192,4 +192,4 @@
 | `Ctrl + Home (History navigation)` | If the command line is empty, move the viewport to the top of the buffer. Otherwise, delete all the characters to the left of the cursor in the command line. |
 | `Ctrl + End (History navigation)` | If the command line is empty, move the viewport to the command line. Otherwise, delete all the characters to the right of the cursor in the command line. |
 
-**[🔼Back to Top](#table-of-contents)**
+

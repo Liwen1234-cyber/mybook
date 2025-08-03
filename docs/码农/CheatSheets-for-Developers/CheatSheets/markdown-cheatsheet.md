@@ -15,7 +15,7 @@
 | `---`                                   | Horizontal line                                      |
 | `![alt text](image.jpg)`                | Import Image                                         |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Extended Syntax
 
@@ -32,4 +32,4 @@
 | `\| col1 \| col2 \|` <br /> `\|------\|------\| ` <br /> `\|data1 \|data2 \|` <br /> `\|data3 \|data4 \|` | Table             |
 | `Here's a sentence with a footnote. [^1] ` <br /> `[^1]: This is the footnote.`                           | Footnote          |
 
-**[🔼Back to Top](#table-of-contents)**
+

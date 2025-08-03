@@ -12,5 +12,5 @@
 | `npx create-react-app {name} --template {template}` | Templates can be added according to developer's need, like redux template, <br /> `npx create-react-app my-app --template redux` |
 |`npx sirdeploy reactapp .`| Deploy React App on Github|
 
-**[🔼Back to Top](#table-of-contents)**
+
 

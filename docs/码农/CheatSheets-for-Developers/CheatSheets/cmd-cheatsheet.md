@@ -32,7 +32,7 @@
 |       `type`        | Displays the contents of text files.                                                          |
 |       `xcopy`       | The xcopy command can copy one or more files or directory trees from one location to another. |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Applications and Processes:
 
@@ -45,7 +45,7 @@
 |   `reg`    | Starts registry editor                                                                                                                       |
 |  `runas`   | Launches the task as another user                                                                                                            |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Disk Management: 
 
@@ -61,7 +61,7 @@
 | `wmic logicaldisk get name` | Get all the drive name                                                                             |
 |       `diskmgmt.msc`        | Open disk-management system from command prompt                                                    |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## System Information:  
 
@@ -80,7 +80,7 @@
 |    `mode`    | Used to configure system devices.                                                    |
 |   `print`    | Print a specified text file to a specified printing device.                          |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Network: 
 
@@ -94,7 +94,7 @@
 |   `netsh`    | - Allows you to display or modify the network configuration of a computer that is currently running <br /> - Commands used for various properties related to network <br /> - `netsh` _(step-1)_ <br /> - `netsh> /?`                                           |
 | `netsh wlan` | - Command extension to the netsh <br /> - `netsh` _(step-1)_ <br /> - `netsh> wlan /?`                                                                                                                                                                          |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Command Line Setup: 
 
@@ -110,5 +110,5 @@
 |    `exit`     | Exit from the cmd window.                                                      |
 |    `reset`    | The reset command executed as reset session.                                   |
 
-**[🔼Back to Top](#table-of-contents)**
+
 

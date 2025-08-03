@@ -6,7 +6,7 @@
 
 > Initially created for the JVM (Java Virtual Machine) and Android, Kotlin is a general-purpose, free, open-source, statically typed "pragmatic" programming language that blends object-oriented and functional programming capabilities. Interoperability, safety, clarity, and tool support are its main concerns.
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Basics
 
@@ -16,7 +16,7 @@
 4. [Declaring variables](#declaring-variables)
 5. [Variables with nullable types](#variables-with-nullable-types)
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### `Print Syntax`
 
@@ -26,7 +26,7 @@ fun main(args: Array<String>) {
 }
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### `Declaring function`
 
@@ -36,7 +36,7 @@ fun sum(a: Int, b: Int): Int {
 }
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### `Single-expression function`
 
@@ -44,7 +44,7 @@ fun sum(a: Int, b: Int): Int {
 fun sum(a: Int, b: Int) = a + b
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### `Declaring variables`
 
@@ -54,7 +54,7 @@ var age = 5 ## Can be changed
 age++
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### `Variables with nullable types`
 
@@ -69,7 +69,7 @@ length = name?.length ?: throw Error()
 ## length, or throw error when name is null
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Control Structures
 
@@ -109,7 +109,7 @@ fun signAsString(x: Int)= when {
 }
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Classes
 
@@ -118,7 +118,7 @@ fun signAsString(x: Int)= when {
 3. [Properties with assessors](#properties-with-assessors)
 4. [Data classes](#data-classes)
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### `Primary constructor`
 
@@ -128,7 +128,7 @@ class Person(val name: String, var age: Int)
 ## name is read-only, age is mutable
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### `Inheritance`
 
@@ -139,7 +139,7 @@ open class Person(val name: String) {
 }
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### `Properties with assessors`
 
@@ -155,7 +155,7 @@ class Person(var name: String, var surname: String) {
 }
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### `Data classes`
 
@@ -189,7 +189,7 @@ properties changed
 val jake = mike.copy(name = "Jake")
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Collection Literals
 
@@ -217,7 +217,7 @@ List(4) { it * 2 } ## List<Int>
 generateSequence(4) { it + 2 } ## Sequence<Int>
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Collection Processing
 
@@ -245,7 +245,7 @@ generateSequence(4) { it + 2 } ## Sequence<Int>
 
 - **.average()** <br>*// Count average*
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### `Most important functions for collection processing`
 
@@ -296,7 +296,7 @@ print(odd) // [1, 3]<br>
 - **distinct/distinctBy - returns only unique elements**<br>
 ``listOf(1,1,2,2).distinct()``  // [1, 2]
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### `Mutable vs immutable collection processing functions`
 
@@ -310,7 +310,7 @@ println(sortResult) ## kotlin.Unit
 println(list) ## [1, 2, 3, 4]
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Extension Functions -> Object
 
@@ -326,7 +326,7 @@ val dialog = Dialog().apply {
 }
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Functions
 
@@ -334,7 +334,7 @@ val dialog = Dialog().apply {
 2. [Function literals](#function-literals)
 3. [Extension functions](#extension-functions)
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### `Function types`
 
@@ -348,7 +348,7 @@ and returns Int.
 and returns function.
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### `Function literals`
 
@@ -369,7 +369,7 @@ val i = printAndDouble(10) ## 10
 print(i) ## 20
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### `Extension functions`
 
@@ -380,7 +380,7 @@ fun List<Int>.average() = 1.0 * sum() / size
 print(listOf(1, 2, 3, 4).average()) ## 2
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Delegates
 
@@ -412,7 +412,7 @@ val a by map
 print(a) ## Prints: 10
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Visibility Modifiers
 
@@ -423,7 +423,7 @@ print(a) ## Prints: 10
 | Protected |Visible only in the same class and subclasses  | Not allowed |
 | Internal |  Visible in the same module if class is accessible  | Visible in the same module |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Variance Modifiers
 
@@ -437,4 +437,4 @@ print(a) ## Prints: 10
  [Int]        [Box<Int>]          [Box<Int>]            [Box<Int>]
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+

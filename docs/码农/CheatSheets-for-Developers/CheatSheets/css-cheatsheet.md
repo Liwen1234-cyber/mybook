@@ -262,7 +262,7 @@
 | `writing-mode` | Specifies whether lines of text are laid out horizontally or vertically and the direction which lines of text and blocks progress | `horizontal-tb / vertical-rl / vertical-lr / sideways-rl / sideways-lr` |
 | `z-index` | Specifies the stack order of an element | `auto / number` |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## CSS Selectors
 
@@ -281,7 +281,7 @@
 | `div#id-name`    | div with certain 'id'               |
 | `#id-name`       | all elements iside that #id-name    |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## CSS Pseudo Classes
 
@@ -325,7 +325,7 @@
 | `::selection`             | portion selected by user     |
 | `:target`                 | highlight active anchor      |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## CSS Attribute Selectors
 
@@ -340,4 +340,4 @@
 | `[class$="chair"]`     | class ends with chair            |
 | `input[type="button"]` | specified input type             |
 
-**[🔼Back to Top](#table-of-contents)**
+

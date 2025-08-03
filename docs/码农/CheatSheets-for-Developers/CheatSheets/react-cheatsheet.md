@@ -16,7 +16,7 @@ cd my-app
 npm start
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## React Components
 
@@ -28,7 +28,7 @@ function App() {
 export default App;
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## React Props
 
@@ -42,7 +42,7 @@ function User(props) {
 }
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## React Children Props
 
@@ -60,7 +60,7 @@ function User({ children }) {
 }
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## React Conditionals
 
@@ -78,7 +78,7 @@ function App() {
 }
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## React Context
 
@@ -102,7 +102,7 @@ function Greeting({ name }) {
 }
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## React useEffect Hooks
 
@@ -116,5 +116,5 @@ function MyComponent() {
 }
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 

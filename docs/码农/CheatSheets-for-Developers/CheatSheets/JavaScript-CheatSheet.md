@@ -12,7 +12,7 @@
 </script>
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Comments
 
@@ -22,7 +22,7 @@
 /* Multi-line comments */ 
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Variables
 
@@ -32,7 +32,7 @@
 | `const`   | Cannot be reassigned and not accessible before they appear within the code. |
 | `let`     | Similar to const, however, let variable can be reassigned but not re-declared. |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Arrays
 
@@ -41,7 +41,7 @@
 var names= ["Raj", "Ram", "Sham"];
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Array Methods
 
@@ -78,7 +78,7 @@ var names= ["Raj", "Ram", "Sham"];
 | `entries()`     | Returns a Array Iterator object with key/value pairs                    |
 | `at()`          | Returns the element at the specified index in an array                  |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.Push()
 
@@ -92,7 +92,7 @@ names.push("Ramesh");
 ["Raj", "Ram", "Sham", "Ramesh"]
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.Pop()
 
@@ -106,7 +106,7 @@ names.pop();
 ["Raj", "Ram"]
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.Shift()
 
@@ -120,7 +120,7 @@ names.shift();
 ["Ram", "Sham"]
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.Unshift()
 
@@ -134,7 +134,7 @@ names.unshift("Ramesh");
 ["Ramesh", "Raj", "Ram", "Sham"]
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.Slice()
 
@@ -150,7 +150,7 @@ names.slice(1, 2);
 ["Ram"]
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.Splice()
 
@@ -167,7 +167,7 @@ names.splice(1, 2);
 ["Ram", "Sham"]
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.Concat()
 
@@ -182,7 +182,7 @@ names.concat(names2);
 ["Raj", "Ram", "Sham", "Ramesh", "Rajesh", "Rakesh"]
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.IndexOf()
 
@@ -196,7 +196,7 @@ names.indexOf("Ram");
 1
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.LastIndexOf()
 
@@ -210,7 +210,7 @@ names.lastIndexOf("Ram");
 3
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.Join()
 
@@ -224,7 +224,7 @@ names.join(" ");
 Raj Ram Sham
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.Reverse()
 
@@ -238,7 +238,7 @@ names.reverse();
 ["Sham", "Ram", "Raj"]
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.Sort()
 
@@ -253,7 +253,7 @@ names.sort();
 ["Ram", "Raj", "Sham"]
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.ForEach()
 
@@ -271,7 +271,7 @@ Ram
 Sham
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.Map()
 
@@ -287,7 +287,7 @@ names.map(function(name) {
 ["Raj Singh", "Ram Singh", "Sham Singh"]
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.Filter()
 
@@ -303,7 +303,7 @@ names.filter(function(name) {
 ["Raj", "Sham"]
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.Reduce()
 
@@ -327,7 +327,7 @@ numbers.reduce(function(total, number) {
 6
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.ReduceRight()
 
@@ -343,7 +343,7 @@ names.reduceRight(function(total, name) {
 ShamRamRaj
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.Every()
 
@@ -359,7 +359,7 @@ names.every(function(name) {
 false
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.Some()
 
@@ -375,7 +375,7 @@ names.some(function(name) {
 true
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.Find()
 
@@ -391,7 +391,7 @@ names.find(function(name) {
 Raj
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.FindIndex()
 
@@ -407,7 +407,7 @@ names.findIndex(function(name) {
 0
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.Fill()
 
@@ -427,7 +427,7 @@ names.fill("Ramesh", 1, 2);
 ["Raj", "Ramesh", "Sham"]
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.CopyWithin()
 
@@ -447,7 +447,7 @@ names.copyWithin(1, 0, 2);
 ["Raj", "Raj", "Sham"]
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.Includes()
 
@@ -467,7 +467,7 @@ names.includes("Ram", 1);
 false
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.Flat()
 
@@ -487,7 +487,7 @@ names.flat(1);
 ["Raj", "Ram", ["Sham"]]
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.FlatMap()
 
@@ -503,7 +503,7 @@ names.flatMap(function(name) {
 ["Raj Singh", "Ram Singh", "Sham Singh"]
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.Keys()
 
@@ -518,7 +518,7 @@ iterator.next();
 {value: 0, done: false}
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.Values()
 
@@ -533,7 +533,7 @@ iterator.next();
 {value: "Raj", done: false}
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.Entries()
 
@@ -548,7 +548,7 @@ iterator.next();
 {value: Array(2), done: false}
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Array.Prototype.at()
 
@@ -562,7 +562,7 @@ names.at(1);
 Ram
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Functions 
 
@@ -572,7 +572,7 @@ function name(parameter1, parameter2, parameter3) {
 }
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Loops
 
@@ -582,31 +582,31 @@ for (Initialization; Condition; Increment/Decrement) {
 }
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### For
 
 > The most common way to create a loop in Javascript
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### While
 
 > Sets up conditions under which a loop executes
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Do While
 
 > Similar to the while loop, however, it executes at least once and performs a check at the end to see if the condition is met to execute again
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Break
 
 > Used to stop and exit the cycle at certain conditions continue Skip parts of the cycle if certain conditions are met
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Strings
 
@@ -614,7 +614,7 @@ for (Initialization; Condition; Increment/Decrement) {
 var event = "Hacktoberfest 2022";
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### String Methods
 
@@ -637,7 +637,7 @@ var event = "Hacktoberfest 2022";
 | `toUpperCase()`  | Convert strings to uppercase                                                             |
 | `valueOf()`      | Returns the primitive value (that has no properties or methods) of a string object       |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Numbers and Math
 
@@ -651,13 +651,13 @@ var event = "Hacktoberfest 2022";
 | `NEGATIVE_INFINITY` | The negative Infinity value                                 |
 | `POSITIVE_INFINITY` | Positive Infinity value                                     |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Dealing with Dates
 
 > `Contents need to be added in this section.`  
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Setting Dates
 
@@ -667,7 +667,7 @@ var event = "Hacktoberfest 2022";
 | `Date(2022, 5, 21, 3, 23, 10, 0)` | Create a custom date object. The numbers represent year, month, day, hour, minutes, seconds, milliseconds. You can omit anything you want except for year and month. |
 | `Date("2017-06-23")`              | Date declaration as a string                                                                                                                                         |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Pulling Date and Time Values
 
@@ -684,7 +684,7 @@ var event = "Hacktoberfest 2022";
 | `getTime()`         | Get the milliseconds since January 1, 1970                                                                                                   |
 | `getUTCDate()`      | The day (date) of the month in the specified date according to universal time (also available for day, month, fullyear, hours, minutes etc.) |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Setting Part of a Date
 
@@ -700,7 +700,7 @@ var event = "Hacktoberfest 2022";
 | `setTime()`         | Set the time (milliseconds since January 1, 1970)                                                                                         |
 | `setUTCDate()`      | Sets the day of the month for a specified date according to universal time (also available for day, month, fullyear, hours, minutes etc.) |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 #### Format Date Object
 
@@ -708,7 +708,7 @@ var event = "Hacktoberfest 2022";
 | :--------------------: | :------------------------------------------------------------------------------------------------------------------------------- |
 | `toLocaleDateString()` | Returns a string with a language-sensitive representation of the date portion of the specified date in the user agent's timezone |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## DOM (Document Object Modulation)
 
@@ -732,7 +732,7 @@ var event = "Hacktoberfest 2022";
 | `setAttributeNode()`       | Sets or changes the specified attribute node                                                                        |
 | `setAttributeNodeNS()`     | Adds a new name spaced attribute node to an element                                                                 |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Events
 
@@ -751,7 +751,7 @@ var event = "Hacktoberfest 2022";
 | `onmouseout`    | User moves the mouse pointer out of an element or one of its children |
 | `onmouseup`     | The user releases a mouse button while over an element                |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Keyboard
 
@@ -761,7 +761,7 @@ var event = "Hacktoberfest 2022";
 | `onkeypress` | The moment the user starts pressing a key |
 | `onkeyup`    | The user releases a key                   |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Frame
 
@@ -777,7 +777,7 @@ var event = "Hacktoberfest 2022";
 | `onscroll`       | An element’s scrollbar is being scrolled                                             |
 | `onunload`       | Event occurs when a page has unloaded                                                |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Form
 
@@ -793,7 +793,7 @@ var event = "Hacktoberfest 2022";
 | `onreset`    | A form is reset                             |
 | `onsearch`   | The user writes something in a search field |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Errors
 
@@ -804,4 +804,4 @@ var event = "Hacktoberfest 2022";
 | `throw`          | Create custom error messages instead of the standard JavaScript errors |
 | `finally`        | Lets you execute code, after try and catch, regardless of the result   |
 
-**[🔼Back to Top](#table-of-contents)**
+

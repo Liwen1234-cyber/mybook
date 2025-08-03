@@ -13,7 +13,7 @@
 |float|4 byte|
 |double|8 byte |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Data Conversion
 
@@ -24,7 +24,7 @@
 	double d = Double.pa­rse­Double(_str_);
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Any Type to String
 
@@ -33,7 +33,7 @@
 
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Numeric Conversions
 
@@ -42,7 +42,7 @@
 
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Operators
 
@@ -57,7 +57,7 @@
 |Bitwise operators|^, &, \||
 |Special operators|. (dot operator to access methods of class)|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Statements
 
@@ -73,7 +73,7 @@ if ( _expression_ ) {
 }  
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### While Loop 
 
@@ -83,7 +83,7 @@ while ( _expression_ ) {
 }  
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Do-While Loop 
 
@@ -93,7 +93,7 @@ do {
 } while ( _expression_ ); 
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### For Loop
 
@@ -103,7 +103,7 @@ for ( int i = 0; i < _max_; ++i) {
 }  
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### For Each Loop
 
@@ -113,7 +113,7 @@ for ( _var_ : _collection_ ) {
 } 
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Switch Statement
 
@@ -130,7 +130,7 @@ switch ( _expression_ ) {
 } 
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Exception Handling
 
@@ -146,7 +146,7 @@ try {
 }
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## String Methods
 
@@ -169,7 +169,7 @@ try {
 |replace(_s2_) | Searches the specified string s2 , and returns a new string where the specified values are replaced |
 |toCharArray() | Converts the string to a new character array |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Math Library Methods
 
@@ -184,7 +184,7 @@ try {
 |tan(theta)|tangent of theta|
 |round(_x_)| Returns the value of x rounded to its nearest integer|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Types of Variables
 
@@ -194,7 +194,7 @@ try {
 |Class variable|Throughout the class|Until the end of the program|
 |Local variable|Within the block in which it is<br />declared|Until the control leaves the block<br />in which it is declared| 
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Java Regex 
 
@@ -209,7 +209,7 @@ try {
 |start()|returns the starting index of the matched subsequence|
 |end()|returns the ending index of the matched subsequence|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Inheritance in Java
 
@@ -222,7 +222,7 @@ ___Java supports 4 types of inheritance:___
 3.	Hierarchical Inheritance
 4.	Hybrid Inheritance 
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Single Inheritance: 
 
@@ -239,7 +239,7 @@ Class B extends A {
 } 
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Multi-Level Inheritance:
 
@@ -259,7 +259,7 @@ Class C extends B {
 } 
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Hierarchical Inheritance
 
@@ -279,19 +279,19 @@ Class C extends A {
 }
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Hybrid Inheritance:
 
 > Hybrid Inheritance is the combination of more than one type of inheritance in a single program. 
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## NOTE
 
 > Multiple inheritance is not supported in Java as it leads to the diamond problem. <br /> We can achieve Multiple inheritance in Java by using the concept of Abstraction.
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Encapsulation in Java
 
@@ -299,7 +299,7 @@ Class C extends A {
 
 Encapsulation in Java can be achieved through packages
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Java Packages
 
@@ -317,7 +317,7 @@ public class Demo{
 **To Run:** java mypack.Demo
 **Accessing package from another package:** import package.* or import package.className.*
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Abstraction in Java
 
@@ -328,7 +328,7 @@ ___Abstraction can be achieved in 2 ways in Java___
 1.	Abstract class
 2. Interface
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Abstract class
 
@@ -345,7 +345,7 @@ ___Abstraction can be achieved in 2 ways in Java___
 		}
 	}
 ```
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Interface 
 
@@ -361,13 +361,13 @@ class Demo implements Printable{
 	}
 }
 ```
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Polymorphism in Java
 
 > Polymorphism is a concept by which we can perform single action in different ways. It is of two types: compile-time polymorphism (method overloading) and run-time polymorphism (method overriding).
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Method overloading
 
@@ -380,7 +380,7 @@ class Demo{
 }
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Method overriding
 
@@ -395,7 +395,7 @@ class Car{
 }
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Collections
 
@@ -408,4 +408,4 @@ class Car{
 |Deque| Deque(Double Ended Queue) is used to add or remove elements from both the ends of the Queue(both head and tail)|
 |Map| Map contains key-values pairs which don't have any duplicates. Map is implemented in HashMap, TreeMap etc.|
 
-**[🔼Back to Top](#table-of-contents)**
+

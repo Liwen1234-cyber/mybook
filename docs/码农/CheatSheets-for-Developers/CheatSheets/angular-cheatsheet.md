@@ -6,7 +6,7 @@
 
 > Angular is an application-design framework and development platform for creating efficient and sophisticated single-page apps.
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Angular Binding:
 
@@ -25,7 +25,7 @@
 | `Event Binding` | `<button (click­)="test()">­Test</­but­ton>` |
 | `$event` | `<input [value]="student.name" (input)="student.name=$event.target.value">` |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Angular Lifecycle Hooks:
 
@@ -40,7 +40,7 @@
 | `ngAfterViewChecked()` | It get invoked after angular checks the binding of component view. |
 | `ngOnDestroy()` | It get invoked before angular destroy component or directives. |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Angular CLI commands:
 
@@ -63,4 +63,4 @@
 | `--defaults=true` &#124; `false:` | - ***AND [options]*** <br /> - When true, it disables interactive input prompts for options with a default. |
 | `--dryRun=true` &#124; `false:` | - ***AND [options]*** <br /> - When true, it runs through and reports activity without writing out results.|
 
-**[🔼Back to Top](#table-of-contents)**
+

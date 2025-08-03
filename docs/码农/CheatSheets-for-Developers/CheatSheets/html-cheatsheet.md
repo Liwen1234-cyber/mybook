@@ -17,7 +17,7 @@
 | `<style>...</style>`   | The style tag can be used as an alternative to an external style sheet, or complement it.Includes the webpage’s appearance information.   |
 | `<script>...</script>` | Used to add code snippets, typically in JavaScript,to make webpage dynamic. It can also be used to just link to an external script.       |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Tags to Structure Document
 
@@ -39,7 +39,7 @@
 | `<code> … </code>`             | This is used to display code snippets within a paragraph.                                                                      |
 | `<bdo dir="rtl/ltr"> … </bdo>` | Overrides the current directionality of text, so that the text within is rendered in a different direction.                    |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Semantic Elements
 
@@ -61,7 +61,7 @@
 | `<time> ... </time>`             | Defines a date/time                                                                         |
 | `<pre> ... </pre>`               | Preserve both spaces and linebreaks                                                         |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Formatting
 
@@ -80,7 +80,7 @@
 | `<del> ... </del>`       | Defines deleted text                                 |
 | `<mark> ... </mark>`     | Defines marked/highlighted text                      |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Links
 
@@ -94,7 +94,7 @@
 | `<a name=”name”> … </a>`        | This tag can be used to quickly navigate to a different part of the webpage.                                                   |
 | `<a href=”#name”> … </a>`       | A variation of the above tag, this is only meant to navigate to a div section of the webpage.                                  |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Images
 
@@ -115,7 +115,7 @@
 | `shape=””`               | Shape of the area.                                                                                                             |
 | `coords=””`              | The coords attribute specifies the coordinates of an area in an image map.                                                     |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Lists
 
@@ -130,7 +130,7 @@
 | `<dt> … </dt>` | The definition of a single term inline with body content.   |
 | `<dd> … </dd>` | The description for the defined term.                       |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Forms
 
@@ -166,7 +166,7 @@
 </form>
 ```
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Input Types
 
@@ -182,7 +182,7 @@
 | hidden field | `<input type="hidden">`   | nothing there!
 | submit button | `<input type="submit">`  | activates the form's submission <br/>(a `POST` request or <br/>Javascript action) |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ### Important Attributes
 
@@ -205,7 +205,7 @@
 | `name` | the group to which this element is connected. For radio buttons, only one element per group (or name) can be checked.|
 | `value` | the data or value that is returned for a specific group (a multi-element control), if this element is checked.|
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Inputs
 
@@ -221,7 +221,7 @@
 | `<input type="search" name=" ">`              | Sets a single-line text box for searching .                                      |
 | `<input type="color" name=" ">`               | Sets a single-line text box for picking a color.                                 |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Tables
 
@@ -240,7 +240,7 @@
 | `<colgroup> … </colgroup>` | Used for grouping columns together.                                |
 | `<col>`                    | Denotes a column inside a table.                                   |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Graphics
 
@@ -249,7 +249,7 @@
 | `<canvas> … </canvas>`     | Used to draw graphics on a web page using javascript. |
 | `<svg> … </svg>`           | Used to defines vector-based graphics in XML format.  |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Media
 
@@ -260,5 +260,5 @@
 | `<object>`       | It defines an embedded object within an HTML document. |
 | `<iframe>`       | It helps to play video directly from youtube.                       |
 
-**[🔼Back to Top](#table-of-contents)**
+
 

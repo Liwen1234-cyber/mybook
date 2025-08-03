@@ -15,7 +15,7 @@
 | `git config user.name` | List username | 
 | `git config user.email` | List email | 
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Getting & Creating Projects
 
@@ -23,7 +23,7 @@
 | ------- | ----------- |
 | `git init` | Initialize a local Git repository |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Basic Commands
 
@@ -46,7 +46,7 @@
 | `git show` | Shows information about any git object |
 | `gitk` | Shows graphical interface for a local repository |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Branching & Merging
 
@@ -67,7 +67,7 @@
 | `git merge --allow-unrelated-histories`| Merge unrelated histories |
 | `git cherry-pick [commit-ID]` | Bring in changes from one (or more) particular commit to the current branch. |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Discard Changes
 
@@ -80,7 +80,7 @@
 | `git revert [commit-ID]` | Create new commit, reverting the changes from a specified commit in remote branch |
 | `git help -a` | Shows the list of all available Git commands |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Set Upstream Branch
 
@@ -89,7 +89,7 @@
 | `git push --set-upstream origin current-branch-name` <br /> or <br /> `git push -u origin current-branch-name` | - To push the current branch and set the remote as upstream <br /> - `git push --set-upstream origin development` <br /> - `git push -u origin development` |
 | `git pull origin main` <br /> or <br /> `git pull origin development` | - Update the ___current branch___ from `main` branch <br /> - Update the ___current branch___ from `development` branch <br /> - Before updating, ___push___ you all modification to ___remote brach___ <br /> - Otherwise every ___modification will be removed___ |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Sharing & Updating Projects
 
@@ -100,7 +100,7 @@
 | `git remote origin [branch name]` | Connect repository to local server |
 | `git push <remote> --force` | Forces the push even if it results in a non-fast-forward merge. Be sure that nobody has pulled the commits before using the `--force` option. |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Inspection & Comparison
 
@@ -125,7 +125,7 @@
 | `git grep "hello"` | A text search on all files in the directory |
 | `git bugreport` | Created new report at `git-bugreport-2022-10-25-1228.txt` |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Tracking Path Changes
 
@@ -135,7 +135,7 @@
 | `git mv [existing-path] [new-path]` | Change an existing file path and stage the move |
 | `git log --stat -M` | Show all commit logs with indication of any paths that moved |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Setting up Alias
 
@@ -143,7 +143,7 @@
 | ------- | ----------- |
 | `git config --global alias.[short name for command]  [actual command]` | Alias make the commands short and handy | (## ex:- git config --global alias.st status) |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Rewrite History
 
@@ -156,7 +156,7 @@
 | `git reset --mixed "commit-hash"` | Return/Kill the commit too but it returns the files to before staged i.e. modified but it will still return |
 | `git reset --hard "commit-hash"` | It will simply ignore the existence of this commit and undo everything that was done in this commit. <br /> It is a very rough reset and is normally used before pushing your commit to the remote repository. |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Deletion
 
@@ -165,7 +165,7 @@
 | `git gc` | Cleans unnecessary files and optimizes the local repository |
 | `git prune` | Deletes objects that don’t have any incoming pointers |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Temporary Commits
 
@@ -176,4 +176,4 @@
 | `git stash pop` | write working from top of stash stack|
 | `git stash drop` | discard the changes from top of stash stack|
 
-**[🔼Back to Top](#table-of-contents)**
+

@@ -31,7 +31,7 @@
 | `Simple React Snippets` | Dead simple React snippets you will actually use |
 | `Tailwind CSS IntelliSense` | Intelligent Tailwind CSS tooling for VS Code |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Chrome Extensions
 
@@ -60,7 +60,7 @@
 | `Taskade - Team Tasks, Notes, Video Chat` | Team task lists, notes, and video chat. Get work done faster and smarter with Taskade. | [here](https://chrome.google.com/webstore/detail/taskade-team-tasks-notes/hcobdfnjjaceclfdjpmmpiknimccjpmf) |
 | `Todoist for Chrome` | Organize work and life with Todoist for Chrome | [here](https://chrome.google.com/webstore/detail/todoist-for-chrome/jldhpllghnbhlbpcmnajkpdmadaolakh) |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## Codeforces Extensions
 
@@ -69,7 +69,7 @@
 | `CF Analytics` | Analyse Codeforces profiles | [here](https://chrome.google.com/webstore/detail/cf-analytics/hhljbjodjdbjbggddjaidojnlmaobcpo) |
 | `CF World Standings` | This extension filters the standings for a given contest on Codeforces to show only active competitors of a specific country. | [here](https://chrome.google.com/webstore/detail/cf-world-standings/caginmipmmelcmijagfppgdljepiioak) |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## LeetCode Extensions
 
@@ -81,7 +81,7 @@
 | `LeetCode Video Solutions` | Watching free helpful LeetCode video solutions on the problem page itself and not being distracted by watching cat videos on YouTube when you should be solving a LeetCode problem. | [here](https://lnkd.in/dSgBBF_H) |
 | `CodingBuddy` | Never miss a Coding contest again! Displays live and upcoming Programming Contests happening on a variety of popular platforms. | [here](https://lnkd.in/dnUtTD_C) |
 
-**[🔼Back to Top](#table-of-contents)**
+
 
 ## GitHub Extensions
 
@@ -89,4 +89,4 @@
 | :--------: | ----------- | :-------: |
 | `GitHub Contribution Color Graph` | Change colors of contribution graph in GitHub. | [here](https://chrome.google.com/webstore/detail/github-contribution-color/cfilkjdlgdiclmdfdggjommndffiibbe) |
 
-**[🔼Back to Top](#table-of-contents)**
+
