@@ -1,5 +1,4 @@
-<!-- Heading section doesn't work -->
-<!--  -->
+
 
 # Linux CheatSheet for Developers
 
@@ -149,7 +148,7 @@
 | `host domain` | Display DNS IP address for domain|
 | `hostname -i` | Display the network address of the host name|
 | `hostname -I` | Display all local IP addresses of the host|
-| `wget http://domain.com/file` |Download http[]()://domain.com/file |
+| `wget http://domain.com/file` |`Download http[]()://domain.com/file` |
 | `netstat -nutlp` |Display listening tcp and udp ports and corresponding programs|
 
 
