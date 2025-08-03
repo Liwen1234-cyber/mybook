@@ -1,7 +1,5 @@
 # Socket
 
-
-
 ## 一、I/O 模型
 
 一个输入操作通常包括两个阶段：
@@ -153,7 +151,6 @@ struct pollfd {
            };
 ```
 
-
 ```c
 // The structure for two events
 struct pollfd fds[2];
@@ -269,7 +266,6 @@ else
     }
 }
 ```
-
 
 ### 工作模式
 

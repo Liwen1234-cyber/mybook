@@ -1,16 +1,4 @@
----
-title: Angular CheatSheet
-description: Angular CheatSheet contains basics of angular binding & angular CLI.
-created: 2022-10-24
----
 
-## Table of Contents
-
-- [Angular CheatSheet for Developers](#angular-cheatsheet-for-developers)
-	- [What is Angular?](#what-is-angular)
-	- [Angular Binding:](#angular-binding)
-	- [Angular Lifecycle Hooks:](#angular-lifecycle-hooks)
-	- [Angular CLI commands:](#angular-cli-commands)
 
 # Angular CheatSheet for Developers
 
@@ -68,7 +56,6 @@ created: 2022-10-24
 | `ng serve` | ***Run application*** in local server |
 | `ng build [--e=<name>]` | Create a build and change environment |
 | `ng test` &#124; `e2e` | ***Testing*** your application |
-
 
 | Command | Description |
 | ------- | ----------- |

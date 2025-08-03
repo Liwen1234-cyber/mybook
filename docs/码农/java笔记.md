@@ -62,8 +62,6 @@ for (Map.Entry<String, Integer> entry : map.entrySet()) {
 }//同时遍历key和value
 ```
 
-
-
 ## Set
 
 ```java
@@ -218,8 +216,6 @@ public class Main {
 }
 ```
 
-
-
 ## PriorityQueue
 
 ```java
@@ -270,7 +266,7 @@ public class Test {
 public class Major {
     private String majorName; // 专业名称
     private long majorId;     // 专业代号
-    
+
     // ... 其他省略 ...
 }
 
@@ -279,7 +275,7 @@ public class Student {
     private String name;  // 姓名
     private int age;      // 年龄
     private Major major;  // 所学专业
-    
+
     // ... 其他省略 ...
 }
 ```
@@ -312,7 +308,7 @@ public class Student implements Cloneable {
     public Object clone() throws CloneNotSupportedException {
  return super.clone();
     }
-    
+
     // ... 其他省略 ...
 
 }
@@ -331,7 +327,7 @@ public class Major implements Cloneable {
     protected Object clone() throws CloneNotSupportedException {
  return super.clone();
     }
-    
+
     // ... 其他省略 ...
 }
 ```
@@ -347,7 +343,7 @@ public class Student implements Cloneable {
  student.major = (Major) major.clone(); // 重要！！！
  return student;
     }
-    
+
     // ... 其他省略 ...
 }
 ```
@@ -522,14 +518,14 @@ public class CustomFunctionalInterface {
         // Using custom TriFunction
         TriFunction<String, String, String, String> concat = 
             (a, b, c) -> a + b + c;
-        
+
         String result = concat.apply("Hello", " ", "World");
         System.out.println(result); // Output: Hello World
 
         // More practical example
         TriFunction<Double, Double, Double, Double> calculateVolume = 
             (length, width, height) -> length * width * height;
-        
+
         Double volume = calculateVolume.apply(2.0, 3.0, 4.0);
         System.out.println("Volume: " + volume); // Output: Volume: 24.0
     }
@@ -695,7 +691,6 @@ private int hash; // Default to 0
 private static final long serialVersionUID = -6849794470754667710L;
 ```
 
-
 在 Java 里数组也是对象，因而数组也有对象头，故一个数组所占的空间为对象头所占的空间加上数组长度加上数组的引用，即 8 + 4 + 4= 16 字节 。
 
 那么一个空 String 所占空间为：
@@ -717,7 +712,7 @@ public void testHeap2() {
         System.out.println(i);
     }
     while(true){
- 
+
     }
 }
 ```

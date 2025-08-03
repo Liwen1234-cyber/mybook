@@ -1,23 +1,4 @@
----
-title: Chrome DevTools CheatSheet
-description: The most commonly used keyboard shortcuts are given here.
-created: 2022-10-20
----
 
-## Table of Contents
-
-- [Chrome DevTools Keyboard Shortcuts for Developers](#chrome-devtools-keyboard-shortcuts-for-developers)
-  - [Keyboard shortcuts for opening DevTools](#keyboard-shortcuts-for-opening-devtools)
-  - [Global keyboard shortcuts](#global-keyboard-shortcuts)
-  - [Elements panel keyboard shortcuts](#elements-panel-keyboard-shortcuts)
-  - [Styles pane keyboard shortcuts](#styles-pane-keyboard-shortcuts)
-  - [Sources panel keyboard shortcuts](#sources-panel-keyboard-shortcuts)
-  - [Code Editor keyboard shortcuts](#code-editor-keyboard-shortcuts)
-  - [Network panel keyboard shortcuts](#network-panel-keyboard-shortcuts)
-  - [Performance panel keyboard shortcuts](#performance-panel-keyboard-shortcuts)
-  - [Memory panel keyboard shortcuts](#memory-panel-keyboard-shortcuts)
-  - [Console panel keyboard shortcuts](#console-panel-keyboard-shortcuts)
-  - [Search tab keyboard shortcuts](#search-tab-keyboard-shortcuts)
 
 # Chrome DevTools Keyboard Shortcuts for Developers
 

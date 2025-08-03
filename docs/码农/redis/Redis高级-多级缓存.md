@@ -14,8 +14,6 @@
 
 •Redis缓存失效时，会对数据库产生冲击
 
-
-
 多级缓存就是充分利用请求处理的每个环节，分别添加缓存，减轻Tomcat压力，提升服务性能：
 
 - 浏览器访问静态资源时，优先读取浏览器本地缓存
@@ -28,23 +26,15 @@
 
 ![image-20210821075558137](./images/image-20210821075558137.png)
 
-
-
 在多级缓存架构中，Nginx内部需要编写本地缓存查询、Redis查询、Tomcat查询的业务逻辑，因此这样的nginx服务不再是一个**反向代理服务器**，而是一个编写**业务的Web服务器了**。
-
-
 
 因此这样的业务Nginx服务也需要搭建集群来提高并发，再有专门的nginx服务来做反向代理，如图：
 
 ![image-20210821080511581](./images/image-20210821080511581.png)
 
-
-
 另外，我们的Tomcat服务将来也会部署为集群模式：
 
 ![image-20210821080954947](./images/image-20210821080954947.png)
-
-
 
 可见，多级缓存的关键有两个：
 
@@ -54,15 +44,9 @@
 
 其中Nginx编程则会用到OpenResty框架结合Lua这样的语言。
 
-
-
 这也是今天课程的难点和重点。
 
-
-
 # 2.JVM进程缓存
-
-
 
 为了演示多级缓存的案例，我们先准备一个商品查询的业务。
 
@@ -71,8 +55,6 @@
 参考课前资料的：《案例导入说明.md》
 
 ![image-20210821081418456](./images/image-20210821081418456.png) 
-
-
 
 ## 2.2.初识Caffeine
 
@@ -88,8 +70,6 @@
   - 场景：性能要求较高，缓存**数据量较小**
 
 我们今天会利用Caffeine框架来实现JVM进程缓存。
-
-
 
 **Caffeine**是一个基于Java8开发的，提供了近乎最佳命中率的高性能的本地缓存库。目前Spring内部的缓存使用的就是Caffeine。GitHub地址：https://github.com/ben-manes/caffeine
 
@@ -141,8 +121,6 @@ void testBasicOps() {
 - cache.getIfPresent(key);     如果存在缓存就获取，否则返回null
 - cache.get(key, function);     如果存在缓存就返回缓存，否则执行function操作（一般是查询数据库操作）**并存入缓存**
 
-
-
 其它API：
 
 - cache.put(key, object)	将object放入缓存
@@ -172,10 +150,8 @@ Caffeine提供了三种**缓存驱逐策略**：
       .expireAfterWrite(Duration.ofSeconds(10)) 
       .build();
   ```
-  
+
 - **基于引用**：设置缓存为软引用或弱引用，利用GC来回收缓存数据。性能较差，不建议使用。
-
-
 
 > **注意**：在默认情况下，当一个缓存元素过期的时候，Caffeine**不会自动立即**将其清理和驱逐。而是在一次读或写操作后，或者在空闲时间完成对失效数据的驱逐。
 >
@@ -227,10 +203,6 @@ Caffeine提供了三种**缓存驱逐策略**：
 >
 > 和大小驱逐同理，要sleep一会
 
-
-
-
-
 ## 2.3.实现JVM进程缓存
 
 ### 2.3.1.需求
@@ -241,8 +213,6 @@ Caffeine提供了三种**缓存驱逐策略**：
 - 给根据id查询商品库存的业务添加缓存，缓存未命中时查询数据库
 - 缓存初始大小为100
 - 缓存上限为10000
-
-
 
 ### 2.3.2.实现
 
@@ -281,8 +251,6 @@ public class CaffeineConfig {
 }
 ```
 
-
-
 然后，修改item-service中的`com.heima.item.web`包下的ItemController类，添加缓存逻辑：
 
 ```java
@@ -299,9 +267,9 @@ public class ItemController {
     private Cache<Long, Item> itemCache;
     @Autowired
     private Cache<Long, ItemStock> stockCache;
-    
+
     // ...其它略
-    
+
     @GetMapping("/{id}")
     public Item findById(@PathVariable("id") Long id) {
         return itemCache.get(id, key -> itemService.query()
@@ -317,10 +285,6 @@ public class ItemController {
 }
 ```
 
-
-
-
-
 # 3.Lua语法入门
 
 Nginx编程需要用到Lua语言，因此我们必须先入门Lua的基本语法。
@@ -331,13 +295,9 @@ Lua 是一种轻量小巧的脚本语言，用标准C语言编写并以源代码
 
 ![image-20210821091437975](./images/image-20210821091437975.png)
 
-
-
 Lua经常嵌入到C语言开发的程序中，例如游戏开发、游戏插件等。
 
 Nginx本身也是C语言开发，因此也允许基于Lua做拓展。
-
-
 
 ## 3.1.HelloWorld
 
@@ -353,13 +313,9 @@ CentOS7默认已经安装了Lua语言环境，所以可以直接运行Lua代码�
 print("Hello World!")  
 ```
 
-
-
 3）运行
 
 ![image-20210821091638140](./images/image-20210821091638140.png)
-
-
 
 ## 3.2.变量和循环
 
@@ -390,8 +346,6 @@ local num = 21
 local flag = true
 ```
 
-
-
 Lua中的table类型既可以作为数组，又可以作为Java中的map来使用。数组就是特殊的table，key是数组角标而已：
 
 ```lua
@@ -415,8 +369,6 @@ Lua中的table可以用key来访问：
 print(map['name'])
 print(map.name)
 ```
-
-
 
 ### 3.2.3.循环
 
@@ -444,12 +396,6 @@ for key,value in pairs(map) do
 end
 ```
 
-
-
-
-
-
-
 ## 3.3.条件控制、函数
 
 Lua中的条件控制和函数声明与Java类似。
@@ -465,8 +411,6 @@ function 函数名( argument1, argument2..., argumentn)
 end
 ```
 
-
-
 例如，定义一个函数，用来打印数组：
 
 ```lua
@@ -476,8 +420,6 @@ function printArr(arr)
     end
 end
 ```
-
-
 
 ### 3.3.2.条件控制
 
@@ -493,21 +435,13 @@ end
 
 ```
 
-
-
 与java不同，布尔表达式中的逻辑运算是基于英文单词：
 
 ![image-20210821092657918](./images/image-20210821092657918.png)
 
-
-
-
-
 ### 3.3.3.案例
 
 需求：自定义一个函数，可以打印table，当参数为nil时，打印错误信息
-
-
 
 ```lua
 function printArr(arr)
@@ -519,10 +453,6 @@ function printArr(arr)
     end
 end
 ```
-
-
-
-
 
 # 4.实现多级缓存
 
@@ -540,15 +470,9 @@ OpenResty® 是一个基于 Nginx的高性能 Web 平台，用于方便地搭建
 
 ![image-20210821092902946](./images/image-20210821092902946.png)
 
-
-
 安装Lua可以参考课前资料提供的《安装OpenResty.md》：
 
 ![image-20210821092941139](./images/image-20210821092941139.png) 
-
-
-
-
 
 ## 4.2.OpenResty快速入门
 
@@ -561,8 +485,6 @@ OpenResty® 是一个基于 Nginx的高性能 Web 平台，用于方便地搭建
 - windows上的nginx用来做反向代理服务，将前端的查询商品的ajax请求代理到OpenResty集群
 
 - OpenResty集群用来编写多级缓存业务
-
-
 
 ### 4.2.1.反向代理流程
 
@@ -580,8 +502,6 @@ OpenResty® 是一个基于 Nginx的高性能 Web 平台，用于方便地搭建
 
 但是这次，我们先在OpenResty接收请求，返回假的商品数据。
 
-
-
 ### 4.2.2.OpenResty监听请求
 
 OpenResty的很多功能都依赖于其目录下的Lua库，需要在nginx.conf中指定依赖库的目录，并导入依赖：
@@ -597,8 +517,6 @@ lua_package_path "/usr/local/openresty/lualib/?.lua;;";
 lua_package_cpath "/usr/local/openresty/lualib/?.so;;";  
 ```
 
-
-
 2）监听/api/item路径
 
 修改`/usr/local/openresty/nginx/conf/nginx.conf`文件，在nginx.conf的server下面，添加对/api/item这个路径的监听：
@@ -612,13 +530,9 @@ location  /api/item {
 }
 ```
 
-
-
 这个监听，就类似于SpringMVC中的`@GetMapping("/api/item")`做路径映射。
 
 而`content_by_lua_file lua/item.lua`则相当于调用item.lua这个文件，执行其中的业务，把结果返回给用户。相当于java中调用service。
-
-
 
 ### 4.2.3.编写item.lua
 
@@ -630,8 +544,6 @@ location  /api/item {
 
 ![image-20210821100801756](./images/image-20210821100801756.png)
 
-
-
 3）编写item.lua，返回假数据
 
 item.lua中，利用ngx.say()函数返回数据到Response中
@@ -640,29 +552,19 @@ item.lua中，利用ngx.say()函数返回数据到Response中
 ngx.say('{"id":10001,"name":"SALSA AIR","title":"RIMOWA 21寸托运箱拉杆箱 SALSA AIR系列果绿色 820.70.36.4","price":17900,"image":"https://m.360buyimg.com/mobilecms/s720x720_jfs/t6934/364/1195375010/84676/e9f2c55f/597ece38N0ddcbc77.jpg!q70.jpg.webp","category":"拉杆箱","brand":"RIMOWA","spec":"","status":1,"createTime":"2019-04-30T16:00:00.000+00:00","updateTime":"2019-04-30T16:00:00.000+00:00","stock":2999,"sold":31290}')
 ```
 
-
-
 4）重新加载配置
 
 ```sh
 nginx -s reload
 ```
 
-
-
 刷新商品页面：http://localhost/item.html?id=1001，即可看到效果：
 
 ![image-20210821101217089](./images/image-20210821101217089.png)
 
-
-
-
-
 ## 4.3.请求参数处理
 
 上一节中，我们在OpenResty接收前端请求，但是返回的是假数据。
-
-
 
 要返回真实数据，必须根据前端传递来的商品id，查询商品信息才可以。
 
@@ -674,8 +576,6 @@ OpenResty中提供了一些API用来获取不同类型的前端请求参数：
 
 ![image-20210821101433528](./images/image-20210821101433528.png)
 
-
-
 ### 4.3.2.获取参数并返回
 
 在前端发起的ajax请求如图：
@@ -683,8 +583,6 @@ OpenResty中提供了一些API用来获取不同类型的前端请求参数：
 ![image-20210821101721649](./images/image-20210821101721649.png)
 
 可以看到商品id是以路径占位符方式传递的，因此可以利用正则表达式匹配的方式来获取ID
-
-
 
 1）获取商品id
 
@@ -699,8 +597,6 @@ location ~ /api/item/(\d+) {
 }
 ```
 
-
-
 2）拼接ID并返回
 
 修改`/usr/loca/openresty/nginx/lua/item.lua`文件，获取id并拼接到结果中返回：
@@ -712,8 +608,6 @@ local id = ngx.var[1]
 ngx.say('{"id":' .. id .. ',"name":"SALSA AIR","title":"RIMOWA 21寸托运箱拉杆箱 SALSA AIR系列果绿色 820.70.36.4","price":17900,"image":"https://m.360buyimg.com/mobilecms/s720x720_jfs/t6934/364/1195375010/84676/e9f2c55f/597ece38N0ddcbc77.jpg!q70.jpg.webp","category":"拉杆箱","brand":"RIMOWA","spec":"","status":1,"createTime":"2019-04-30T16:00:00.000+00:00","updateTime":"2019-04-30T16:00:00.000+00:00","stock":2999,"sold":31290}')
 ```
 
-
-
 3）重新加载并测试
 
 运行命令以重新加载OpenResty配置：
@@ -722,13 +616,9 @@ ngx.say('{"id":' .. id .. ',"name":"SALSA AIR","title":"RIMOWA 21寸托运箱拉
 nginx -s reload
 ```
 
-
-
 刷新页面可以看到结果中已经带上了ID：
 
 ![image-20210821102235467](./images/image-20210821102235467.png) 
-
-
 
 ## 4.4.查询Tomcat
 
@@ -736,13 +626,9 @@ nginx -s reload
 
 ![image-20210821102610167](./images/image-20210821102610167.png)
 
-
-
 需要注意的是，我们的OpenResty是在虚拟机，Tomcat是在Windows电脑上。两者IP一定不要搞错了。
 
 ![image-20210821102959829](./images/image-20210821102959829.png)
-
-
 
 ### 4.4.1.发送http请求的API
 
@@ -772,21 +658,13 @@ local resp = ngx.location.capture("/path",{
  }
 ```
 
-
-
 原理如图：
 
 ![image-20210821104149061](./images/image-20210821104149061.png)
 
-
-
-
-
 ### 4.4.2.封装http工具
 
 下面，我们封装一个发送Http请求的工具，基于ngx.location.capture来实现查询tomcat。
-
-
 
 1）添加反向代理，到windows的Java服务
 
@@ -800,11 +678,7 @@ location /item {
 }
 ```
 
-
-
 以后，只要我们调用`ngx.location.capture("/item")`，就一定能发送请求到windows的tomcat服务。
-
-
 
 2）封装工具类
 
@@ -813,8 +687,6 @@ location /item {
 ![image-20210821104857413](./images/image-20210821104857413.png)
 
 所以，自定义的http工具也需要放到这个目录下。
-
-
 
 在`/usr/local/openresty/lualib`目录下，新建一个common.lua文件：
 
@@ -845,13 +717,9 @@ local _M = {
 return _M
 ```
 
-
-
 这个工具将read_http函数封装到_M这个table类型的变量中，并且返回，这类似于导出。
 
 使用的时候，可以利用`require('common')`来导入该函数库，这里的common是函数库的文件名。
-
-
 
 3）实现商品查询
 
@@ -871,17 +739,11 @@ local itemStockJSON = read_http("/item/stock/".. id, nil)
 ngx.say(itemJSON)
 ```
 
-
-
 这里查询到的结果是json字符串，并且包含商品、库存两个json字符串，页面最终需要的是把两个json拼接为一个json：
 
 ![image-20210821110441222](./images/image-20210821110441222.png)
 
-
-
 这就需要我们先把JSON变为lua的table，完成数据整合后，再转为JSON。
-
-
 
 ### 4.4.3.CJSON工具类
 
@@ -897,8 +759,6 @@ OpenResty提供了一个cjson的模块用来处理JSON的序列化和反序列�
 local cjson = require "cjson"
 ```
 
-
-
 2）序列化：
 
 ```lua
@@ -910,8 +770,6 @@ local obj = {
 local json = cjson.encode(obj)
 ```
 
-
-
 3）反序列化：
 
 ```lua
@@ -920,10 +778,6 @@ local json = '{"name": "jack", "age": 21}'
 local obj = cjson.decode(json);
 print(obj.name)
 ```
-
-
-
-
 
 ### 4.4.4.实现Tomcat查询
 
@@ -955,8 +809,6 @@ item.sold = stock.sold
 ngx.say(cjson.encode(item))
 ```
 
-
-
 ### 4.4.5.基于ID负载均衡
 
 刚才的代码中，我们的tomcat是单机部署。而实际开发中，tomcat一定是集群模式：
@@ -973,23 +825,17 @@ ngx.say(cjson.encode(item))
 
 你看，因为轮询的原因，第一次查询8081形成的JVM缓存并未生效，直到下一次再次访问到8081时才可以生效，缓存命中率太低了。
 
-
-
 怎么办？
 
 如果能让同一个商品，每次查询时都访问同一个tomcat服务，那么JVM缓存就一定能生效了。
 
 也就是说，我们需要根据商品id做负载均衡，而不是轮询。
 
-
-
 #### 1）原理
 
 nginx提供了基于请求路径做负载均衡的算法：
 
 nginx根据请求路径做hash运算，把得到的数值对tomcat服务的数量取余，余数是几，就访问第几个服务，实现负载均衡。
-
-
 
 例如：
 
@@ -999,8 +845,6 @@ nginx根据请求路径做hash运算，把得到的数值对tomcat服务的数�
 - 则访问第一个tomcat服务，也就是8081
 
 只要id不变，每次hash运算结果也不会变，那就可以保证同一个商品，一直访问同一个tomcat服务，确保JVM缓存生效。
-
-
 
 #### 2）实现
 
@@ -1030,10 +874,6 @@ location /item {
 nginx -s reload
 ```
 
-
-
-
-
 #### 3）测试
 
 启动两台tomcat服务：
@@ -1050,12 +890,6 @@ nginx -s reload
 
 ![image-20210821112637430](./images/image-20210821112637430.png)
 
-
-
-
-
-
-
 ## 4.5.Redis缓存预热
 
 Redis缓存会面临冷启动问题：
@@ -1064,19 +898,13 @@ Redis缓存会面临冷启动问题：
 
 **缓存预热**：在实际开发中，我们可以利用大数据统计用户访问的热点数据，在项目启动时将这些热点数据提前查询并保存到Redis中。
 
-
-
 我们数据量较少，并且没有数据统计相关功能，目前可以在启动时将所有数据都放入缓存中。
-
-
 
 1）利用Docker安装Redis
 
 ```sh
 docker run --name redis -p 6379:6379 -d redis redis-server --appendonly yes
 ```
-
-
 
 2）在item-service服务中引入Redis依赖
 
@@ -1087,8 +915,6 @@ docker run --name redis -p 6379:6379 -d redis redis-server --appendonly yes
 </dependency>
 ```
 
-
-
 3）配置Redis地址
 
 ```yaml
@@ -1096,8 +922,6 @@ spring:
   redis:
     host: 192.168.111.100
 ```
-
-
 
 4）编写初始化类
 
@@ -1160,10 +984,6 @@ public class RedisHandler implements InitializingBean {
 }
 ```
 
-
-
-
-
 ## 4.6.查询Redis缓存
 
 现在，Redis缓存已经准备就绪，我们可以再OpenResty中实现查询Redis的逻辑了。如下图红框所示：
@@ -1174,8 +994,6 @@ public class RedisHandler implements InitializingBean {
 
 - 优先查询Redis缓存
 - 如果Redis缓存未命中，再查询Tomcat
-
-
 
 ### 4.6.1.封装Redis工具
 
@@ -1193,8 +1011,6 @@ local red = redis:new()
 red:set_timeouts(1000, 1000, 1000)
 ```
 
-
-
 2）封装函数，用来释放Redis连接，其实是放入连接池
 
 ```lua
@@ -1208,8 +1024,6 @@ local function close_redis(red)
     end
 end
 ```
-
-
 
 3）封装函数，根据key查询Redis数据
 
@@ -1238,8 +1052,6 @@ local function read_redis(ip, port, key)
 end
 ```
 
-
-
 4）导出
 
 ```lua
@@ -1250,8 +1062,6 @@ local _M = {
 }  
 return _M
 ```
-
-
 
 #### 附录：完整的common.lua
 
@@ -1316,10 +1126,6 @@ local _M = {
 return _M
 ```
 
-
-
-
-
 ### 4.6.2.实现Redis查询
 
 接下来，我们就可以去修改item.lua文件，实现对Redis的查询了。
@@ -1352,13 +1158,9 @@ function read_data(key, path, params)
 end
 ```
 
-
-
 2）而后修改商品查询、库存查询的业务：
 
 ![image-20210821114528954](./images/image-20210821114528954.png)
-
-
 
 #### 附录：完整的item.lua代码
 
@@ -1405,17 +1207,11 @@ item.sold = stock.sold
 ngx.say(cjson.encode(item))
 ```
 
-
-
-
-
 ## 4.7.Nginx本地缓存
 
 现在，整个多级缓存中只差最后一环，也就是nginx的本地缓存了。如图：
 
 ![image-20210821114742950](./images/image-20210821114742950.png)
-
-
 
 ### 4.7.1.本地缓存API
 
@@ -1428,8 +1224,6 @@ OpenResty为Nginx提供了**shard dict**的功能，可以在nginx的多个worke
  lua_shared_dict item_cache 150m; 
 ```
 
-
-
 2）操作共享字典：
 
 ```lua
@@ -1440,8 +1234,6 @@ item_cache:set('key', 'value', 1000)
 -- 读取
 local val = item_cache:get('key')
 ```
-
-
 
 ### 4.7.2.实现本地缓存查询
 
@@ -1473,10 +1265,6 @@ function read_data(key, expire, path, params)
 end
 ```
 
-
-
-
-
 2）修改item.lua中查询商品和库存的业务，实现最新的read_data函数：
 
 ![image-20210821115108528](./images/image-20210821115108528.png)
@@ -1488,8 +1276,6 @@ end
 因为库存更新频率较高，如果缓存时间过长，可能与数据库差异较大。
 
 如果是秒杀商品，就不要加库存的缓存了
-
-
 
 #### 附录：完整的item.lua文件
 
@@ -1543,17 +1329,11 @@ item.sold = stock.sold
 ngx.say(cjson.encode(item))
 ```
 
-
-
-
-
 # 5.缓存同步
 
 大多数情况下，浏览器查询到的都是缓存数据，如果缓存数据与数据库数据存在较大差异，可能会产生比较严重的后果。
 
 所以我们必须保证数据库数据、缓存数据的一致性，这就是缓存与数据库的同步。
-
-
 
 ## 5.1.数据同步策略
 
@@ -1577,8 +1357,6 @@ ngx.say(cjson.encode(item))
 - 缺点：时效性一般，可能存在中间不一致状态
 - 场景：时效性要求一般，有多个服务需要同步
 
-
-
 而异步实现又可以基于MQ或者Canal来实现：
 
 1）基于MQ的异步通知：
@@ -1592,8 +1370,6 @@ ngx.say(cjson.encode(item))
 
 依然有少量的代码侵入。
 
-
-
 2）基于Canal的通知
 
 ![image-20210821115719363](./images/image-20210821115719363.png)
@@ -1605,10 +1381,6 @@ ngx.say(cjson.encode(item))
 - 缓存服务接收到canal通知，更新缓存
 
 代码零侵入
-
-
-
-
 
 ## 5.2.安装Canal
 
@@ -1624,21 +1396,15 @@ Canal是基于mysql的主从同步来实现的，MySQL主从同步的原理如�
 - 2）MySQL slave 将 master 的 binary log events拷贝到它的中继日志(relay log)
 - 3）MySQL slave 重放 relay log 中事件，将数据变更反映它自己的数据
 
-
-
 而Canal就是把自己伪装成MySQL的一个slave节点，从而监听master的binary log变化。再把得到的变化信息通知给Canal的客户端，进而完成对其它数据库的同步。
 
 ![image-20210821115948395](./images/image-20210821115948395.png)
-
-
 
 ### 5.2.2.安装Canal
 
 安装和配置Canal参考课前资料文档：
 
 ![image-20210821120017324](./images/image-20210821120017324.png) 
-
-
 
 ## 5.3.监听Canal
 
@@ -1648,19 +1414,11 @@ Canal提供了各种语言的客户端，当Canal监听到binlog变化时，会�
 
 我们可以利用Canal提供的Java客户端，监听Canal通知消息。当收到变化的消息时，完成对缓存的更新。
 
-
-
-
-
 不过这里我们会使用GitHub上的第三方开源的canal-starter客户端。地址：https://github.com/NormanGyllenhaal/canal-client
 
 与SpringBoot完美整合，自动装配，比官方客户端要简单好用很多。
 
-
-
 > 注意：canal只能监听MySQL，然后同步JVM本地缓存和Redis缓存，无法同步Nginx缓存，Nginx缓存目前只教了过期时间，所以Nginx缓存尽量只缓存静态数据等信息，或者把过期时间设置短一些
-
-
 
 ### 5.3.1.引入依赖：
 
@@ -1672,8 +1430,6 @@ Canal提供了各种语言的客户端，当Canal监听到binlog变化时，会�
 </dependency>
 ```
 
-
-
 ### 5.3.2.编写配置：
 
 ```yaml
@@ -1681,8 +1437,6 @@ canal:
   destination: heima # canal的集群名字，要与安装canal时设置的名称一致
   server: 192.168.111.100:11111 # canal服务地址
 ```
-
-
 
 ### 5.3.3.修改Item实体类
 
@@ -1730,16 +1484,12 @@ public class Item {
 }
 ```
 
-
-
 ### 5.3.4.编写监听器
 
 通过实现`EntryHandler<T>`接口编写监听器，监听Canal消息。注意两点：
 
 - 实现类通过`@CanalTable("tb_item")`指定监听的表信息
 - EntryHandler的泛型是与表对应的实体类
-
-
 
 ```java
 package com.heima.item.canal;
@@ -1786,8 +1536,6 @@ public class ItemHandler implements EntryHandler<Item> {
     }
 }
 ```
-
-
 
 在这里对Redis的操作都封装到了RedisHandler这个对象中，是我们之前做缓存预热时编写的一个类，内容如下：
 
@@ -1859,10 +1607,6 @@ public class RedisHandler implements InitializingBean {
 }
 ```
 
-
-
-
-
 ## 5.4.多级缓存总结
 
 ![image-20231018172156983](./images/image-20231018172156983.png)
@@ -1878,10 +1622,4 @@ public class RedisHandler implements InitializingBean {
 >    - 多级缓存的缓存同步策略可以是设置有效期、同步双写(即Redis缓存的策略)、异步通知三种方法，而异步通知又可以使用MQ或者Canal监听MySQL的变化，这里采用的方法是使用canal来监听MySQL，然后更改JVM缓存和Redis缓存；
 >      注意：canal只能监听MySQL，然后同步JVM本地缓存和Redis缓存，无法同步Nginx缓存，Nginx缓存目前只教了过期时间，所以Nginx缓存尽量只缓存静态数据等信息，或者把过期时间设置短一些
 >      至于缓存穿透、缓存雪崩、缓存击穿等问题没有讲是否需要实现，我认为是需要的
-
-
-
-
-
-
 

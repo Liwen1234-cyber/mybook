@@ -1,6 +1,5 @@
 
 
-
 # 一、基础
 
 模式定义了数据如何存储、存储什么样的数据以及数据如何分解等信息，数据库和表都有模式。
@@ -277,7 +276,6 @@ WHERE SOUNDEX(col1) = SOUNDEX('apple')
 ```
 
 ## 日期和时间处理
-
 
 - 日期格式：YYYY-MM-DD
 - 时间格式：HH:\<zero-width space\>MM:SS

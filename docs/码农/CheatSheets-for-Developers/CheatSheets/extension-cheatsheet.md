@@ -1,17 +1,4 @@
----
-title: Extension CheatSheet
-description: The most commonly used extension are given here.
-created: 2022-10-28
----
 
-## Table of Contents
-
-- [Extension CheatSheet for Developers](#extension-cheatsheet-for-developers)
-  - [VSCode Extensions](#vscode-extensions)
-  - [Chrome Extensions](#chrome-extensions)
-  - [Codeforces Extensions](#codeforces-extensions)
-  - [LeetCode Extensions](#leetcode-extensions)
-  - [GitHub Extensions](#github-extensions)
 
 # Extension CheatSheet for Developers
 

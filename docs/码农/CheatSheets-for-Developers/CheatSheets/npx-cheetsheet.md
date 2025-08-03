@@ -1,13 +1,4 @@
----
-title: NPX CheatSheet
-description: The most commonly used npx commands are given here.
-created: 2022-10-24
----
 
-## Table of Contents
-
-- [NPX (Node Package Executor) CheatSheet for Developers](#npx-node-package-executor-cheatsheet-for-developers)
-  - [Basic Commands](#basic-commands)
 
 # NPX (Node Package Executor) CheatSheet for Developers
 

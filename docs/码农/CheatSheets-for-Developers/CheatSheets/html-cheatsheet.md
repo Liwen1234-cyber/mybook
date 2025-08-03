@@ -1,25 +1,4 @@
----
-title: HTML CheatSheet
-description: The most commonly used html tags nds are given here.
-created: 2022-10-20
----
 
-## Table of Contents
-
-- [HTML CheatSheet for Developers](#html-cheatsheet-for-developers)
-  - [Basic Tags of HTML](#basic-tags-of-html)
-  - [Tags to Structure Document](#tags-to-structure-document)
-  - [Semantic Elements](#semantic-elements)
-  - [Formatting](#formatting)
-  - [Links](#links)
-  - [Images](#images)
-  - [Lists](#lists)
-  - [Forms](#forms)
-  - [Important Attributes](#important-attributes)
-  - [Input Types](#input-Types)
-  - [Tables](#tables)
-  - [Graphics](#graphics)
-  - [Media](#media)
 
 # HTML CheatSheet for Developers
 
@@ -168,7 +147,6 @@ created: 2022-10-20
 | `name`        | It specifies the name of the form.   |
 | `novalidate`        | It specifies that the form should not be validated when submitted   |
 | `target`        | It specifies where to display the response that is received after submitting the form  |
-
 
 | Form Elements           | Description                                                                      |
 | ------------------ | -------------------------------------------------------------------------------- |

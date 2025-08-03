@@ -1,14 +1,4 @@
----
-title: Markdown CheatSheet
-description: The most commonly used markdown syntaxes are given here.
-created: 2022-10-18
----
 
-## Table of Contents
-
-- [Markdown CheatSheet for Developers](#markdown-cheatsheet-for-developers)
-  - [Basic Syntax](#basic-syntax)
-  - [Extended Syntax](#extended-syntax)
 
 # Markdown CheatSheet for Developers
 

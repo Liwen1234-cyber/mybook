@@ -1,14 +1,4 @@
----
-title: Configure-React CheatSheet
-description: Package that Help Configure React App with industry standard Faster.
-created: 2022-10-30
----
 
-## Table of Contents
-
-- [Configure-React CheatSheet for Developers](#configure-react-cheatsheet-for-developers)
-  - [Create React Cluster App](#create-react-cluster-app)
-  - [React Commands to Configure React App Faster](#react-commands-to-configure-react-app-faster)
 
 # Configure-React CheatSheet for Developers
 

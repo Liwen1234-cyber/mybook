@@ -265,21 +265,21 @@ def evaluate(model, dataset, device, batch_size=128):
     total_acc_test = 0
     total_loss_test = 0
     criterion = torch.nn.CrossEntropyLoss().to(device)
-    
+
     try:
         with torch.no_grad():
             for test_input, test_label in test_loader:
                 input_id = test_input['input_ids'].squeeze(1).to(device)  # Shape: [batch_size, seq_length]
                 mask = test_input['attention_mask'].squeeze(1).to(device)  # Shape: [batch_size, seq_length]
                 test_label = test_label.to(device)
-                
+
                 output = model(input_id, mask)
                 batch_loss = criterion(output, test_label)
                 acc = (output.argmax(dim=1) == test_label).sum().item()
-                
+
                 total_acc_test += acc
                 total_loss_test += batch_loss.item()
-                
+
         test_accuracy = total_acc_test / len(dataset)
         test_loss = total_loss_test / len(dataset)
         print(f'Test Accuracy: {test_accuracy:.3f} | Test Loss: {test_loss:.3f}')
@@ -314,22 +314,22 @@ def predict_news_title(model, tokenizer, real_labels, device):
             if text.lower() == 'exit':
                 print("退出预测")
                 break
-                
+
             bert_input = tokenizer(text, 
                                 padding='max_length', 
                                 max_length=35, 
                                 truncation=True, 
                                 return_tensors="pt")
-            
+
             input_ids = bert_input['input_ids'].to(device)  # Shape: [1, seq_length]
             masks = bert_input['attention_mask'].to(device)  # Shape: [1, seq_length]
-            
+
             with torch.no_grad():
                 output = model(input_ids, masks)
                 pred = output.argmax(dim=1).item()
-            
+
             print(f'预测分类: {real_labels[pred]}')
-            
+
         except Exception as e:
             print(f"预测错误: {str(e)}")
             continue

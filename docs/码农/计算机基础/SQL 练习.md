@@ -1,7 +1,5 @@
 # SQL 练习
 
-
-
 ## 595. Big Countries
 
 https://leetcode.com/problems/big-countries/description/
@@ -126,7 +124,6 @@ VALUES
 https://leetcode.com/problems/not-boring-movies/description/
 
 ### Description
-
 
 ```html
 +---------+-----------+--------------+-----------+
@@ -304,7 +301,6 @@ VALUES
     ( 2, 'c@d.com' ),
     ( 3, 'a@b.com' );
 ```
-
 
 ## 196. Delete Duplicate Emails
 
@@ -682,7 +678,6 @@ VALUES
     ( 2, 'Sales' );
 ```
 
-
 ## 176. Second Highest Salary
 
 https://leetcode.com/problems/second-highest-salary/description/
@@ -764,7 +759,6 @@ END
 ### SQL Schema
 
 同 176。
-
 
 ## 178. Rank Scores
 

@@ -1,13 +1,4 @@
----
-title: NPM CheatSheet
-description: The most commonly used npm commands are given here.
-created: 2022-10-18
----
 
-## Table of Contents
-
-- [NPM CheatSheet for Developers](#npm-cheatsheet-for-developers)
-  - [Basic Syntax of Node Package Manager](#basic-syntax-of-node-package-manager)
 
 # NPM CheatSheet for Developers
 

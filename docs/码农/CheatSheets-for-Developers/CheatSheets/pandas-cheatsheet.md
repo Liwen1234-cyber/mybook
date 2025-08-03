@@ -1,26 +1,3 @@
----
-title: Pandas CheatSheet
-description: The most commonly used pandas commands are given here.
-created: 2022-10-24
----
-
-## Table of Contents
-
-- [Pandas CheatSheet for Developers](#pandas-cheatsheet-for-developers)
-  - [Introduction-What-is-Pandas?](#introduction-what-is-pandas)
-  - [Key and Imports](#key-and-imports)
-  - [Importing Data](#importing-data)
-  - [Exporting data](#exporting-data)
-  - [Create Test objects](#create-test-objects)
-  - [Viewing/Inspecting Data](#viewinginspecting-data)
-  - [Selection](#selection)
-  - [Data cleaning](#data-cleaning)
-  - [Filter, Sort, and Groupby](#filter-sort-and-groupby)
-  - [Join/Combine](#joincombine)
-  - [Statistics](#statistics)
-  - [Data Visualization with dataframe](#data-visualization-with-dataframe)
-    - [Terminology And Definitions](#terminology-and-definitions)
-    - [Type of plots](#type-of-plots)
 
 
 # Pandas CheatSheet for Developers
@@ -226,7 +203,6 @@ This cheat sheet will guide through the basics of the Pandas library from the da
 ### Type of plots
 
 `Note it is a part of data Visualization`
-
 
 |king|type|
 |-----|-----|

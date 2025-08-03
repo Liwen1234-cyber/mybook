@@ -342,7 +342,7 @@ resources下添加spring配置文件applicationContext.xml，并完成bean的配
 <beans xmlns="http://www.springframework.org/schema/beans"
        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
        xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
- 
+
     <!--bean标签标示配置bean
     	id属性标示给bean起名字
     	class属性表示给bean定义类型
@@ -633,7 +633,7 @@ public class AppForName {
       public static void main(String[] args) {
           ApplicationContext ctx = new 
               ClassPathXmlApplicationContext("applicationContext.xml");
-  
+
           BookDao bookDao1 = (BookDao) ctx.getBean("bookDao");
           BookDao bookDao2 = (BookDao) ctx.getBean("bookDao");
           System.out.println(bookDao1);
@@ -1416,7 +1416,7 @@ public class BookServiceImpl implements BookService, InitializingBean, Disposabl
             System.out.println("set .....");
             this.bookDao = bookDao;
         }
-    
+
     ```
 
   * 重新运行AppForLifeCycle，打印结果如下:
@@ -1597,7 +1597,7 @@ public class AppForDISet {
 public class BookServiceImpl implements BookService{
     private BookDao bookDao;
     private UserDao userDao;
-    
+
     public void setUserDao(UserDao userDao) {
         this.userDao = userDao;
     }
@@ -1747,10 +1747,10 @@ public interface BookDao {
 }
 
 public class BookDaoImpl implements BookDao {
-    
+
     private String databaseName;
     private int connectionNum;
-    
+
     public void save() {
         System.out.println("book dao save ...");
     }
@@ -2120,10 +2120,10 @@ public interface BookDao {
 }
 
 public class BookDaoImpl implements BookDao {
-    
+
     private String databaseName;
     private int connectionNum;
-    
+
     public void save() {
         System.out.println("book dao save ...");
     }
@@ -2277,7 +2277,7 @@ public interface BookDao {
 }
 
 public class BookDaoImpl implements BookDao {
-    
+
 public class BookDaoImpl implements BookDao {
 
     private int[] array;
@@ -2342,7 +2342,7 @@ public class AppForDICollection {
        xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
 
     <bean id="bookDao" class="com.itheima.dao.impl.BookDaoImpl">
-        
+
     </bean>
 </beans>
 ```
@@ -2419,7 +2419,6 @@ public class AppForDICollection {
 * List的底层也是通过数组实现的，所以`<list>`和`<array>`标签是可以混用
 * 集合中要添加引用类型，只需要把`<value>`标签改成`<ref>`标签，这种方式用的比较少
 
-
 ## Spring_day02
 
 **今日目标**
@@ -2468,7 +2467,7 @@ public class AppForDICollection {
          xsi:schemaLocation="
               http://www.springframework.org/schema/beans
               http://www.springframework.org/schema/beans/spring-beans.xsd">
-  
+
   </beans>
   ```
 
@@ -2732,7 +2731,7 @@ jdbc.password=root
             http://www.springframework.org/schema/beans/spring-beans.xsd
             http://www.springframework.org/schema/context
             http://www.springframework.org/schema/context/spring-context.xsd">
-    
+
     <context:property-placeholder location="jdbc.properties"/>
     <bean id="dataSource" class="com.alibaba.druid.pool.DruidDataSource">
         <property name="driverClassName" value="${jdbc.driver}"/>
@@ -2799,9 +2798,9 @@ public class BookDaoImpl implements BookDao {
             http://www.springframework.org/schema/beans/spring-beans.xsd
             http://www.springframework.org/schema/context
             http://www.springframework.org/schema/context/spring-context.xsd">
-    
+
     <context:property-placeholder location="jdbc.properties"/>
-    
+
     <bean id="bookDao" class="com.itheima.dao.impl.BookDaoImpl">
         <property name="name" value="${jdbc.driver}"/>
     </bean>
@@ -2849,9 +2848,9 @@ public class App {
               http://www.springframework.org/schema/beans/spring-beans.xsd
               http://www.springframework.org/schema/context
               http://www.springframework.org/schema/context/spring-context.xsd">
-      
+
       <context:property-placeholder location="jdbc.properties"/>
-      
+
       <bean id="bookDao" class="com.itheima.dao.impl.BookDaoImpl">
           <property name="name" value="${username}"/>
       </bean>
@@ -2885,7 +2884,7 @@ public class App {
               http://www.springframework.org/schema/beans/spring-beans.xsd
               http://www.springframework.org/schema/context
               http://www.springframework.org/schema/context/spring-context.xsd">
-      
+
       <context:property-placeholder location="jdbc.properties" system-properties-mode="NEVER"/>
   </beans>
   ```
@@ -3265,13 +3264,13 @@ Spring的IOC/DI对应的配置开发就已经讲解完成，但是使用起来�
   public interface BookService {
       public void save();
   }
-  
+
   public class BookServiceImpl implements BookService {
       public void save() {
           System.out.println("book service save ...");
       }
   }
-  
+
   ```
 
 - 创建运行类App
@@ -3827,7 +3826,7 @@ Spring为了使用注解简化开发，并没有提供`构造函数注入`、`se
 public class BookServiceImpl implements BookService {
     @Autowired
     private BookDao bookDao;
-    
+
 //	  public void setBookDao(BookDao bookDao) {
 //        this.bookDao = bookDao;
 //    }
@@ -3903,7 +3902,7 @@ public class BookServiceImpl implements BookService {
     @Autowired
     @Qualifier("bookDao1")
     private BookDao bookDao;
-    
+
     public void save() {
         System.out.println("book service save ...");
         bookDao.save();
@@ -4011,7 +4010,6 @@ public class BookDaoImpl implements BookDao {
   ```
 
 #### 知识点1：@Autowired
-
 
 | 名称 | @Autowired                                                   |
 | ---- | ------------------------------------------------------------ |
@@ -4214,7 +4212,7 @@ public class JdbcConfig {
 @Configuration
 @ComponentScan("com.itheima.config")
 public class SpringConfig {
-	
+
 }
 ```
 
@@ -4272,7 +4270,7 @@ public class JdbcConfig {
 //@ComponentScan("com.itheima.config")
 @Import({JdbcConfig.class})
 public class SpringConfig {
-	
+
 }
 ```
 
@@ -4290,7 +4288,7 @@ public class SpringConfig {
   @Import(JdbcConfig.class)
   @Import(Xxx.class)
   public class SpringConfig {
-  	
+
   }
   ```
 
@@ -4458,8 +4456,6 @@ public DataSource dataSource(BookDao bookDao){
 ###### 步骤3:运行程序
 
 ![1630125475609](./images/1630125475609.png)
-
-
 
 ## 5，注解开发总结
 
@@ -4939,7 +4935,6 @@ public class AccountServiceTest {
 | 作用 | 设置JUnit加载的Spring核心配置                                |
 | 属性 | classes：核心配置类，可以使用数组的格式设定加载多个配置类<br/>locations:配置文件，可以使用数组的格式设定加载多个配置文件名称 |
 
-
 ## Spring_day03
 
 **今日目标**
@@ -5112,15 +5107,15 @@ public class BookDaoImpl implements BookDao {
       public void save();
       public void update();
   }
-  
+
   @Repository
   public class BookDaoImpl implements BookDao {
-  
+
       public void save() {
           System.out.println(System.currentTimeMillis());
           System.out.println("book dao save ...");
       }
-  
+
       public void update(){
           System.out.println("book dao update ...");
       }
@@ -5157,8 +5152,6 @@ public class BookDaoImpl implements BookDao {
 * 目前打印save方法的时候，因为方法中有打印系统时间，所以运行的时候是可以看到系统时间
 * 对于update方法来说，就没有该功能
 * 我们要使用SpringAOP的方式在不改变update方法的前提下让其具有打印系统时间的功能。
-
-
 
 ### 2.4 AOP实现步骤
 
@@ -5226,7 +5219,7 @@ public class MyAdvice {
 public class MyAdvice {
     @Pointcut("execution(void com.itheima.dao.BookDao.update())")
     private void pt(){}
-    
+
     @Before("pt()")
     public void method(){
         System.out.println(System.currentTimeMillis());
@@ -5248,7 +5241,7 @@ public class MyAdvice {
 public class MyAdvice {
     @Pointcut("execution(void com.itheima.dao.BookDao.update())")
     private void pt(){}
-    
+
     @Before("pt()")
     public void method(){
         System.out.println(System.currentTimeMillis());
@@ -5399,7 +5392,7 @@ public class App {
 public class MyAdvice {
     @Pointcut("execution(void com.itheima.dao.BookDao.update1())")
     private void pt(){}
-    
+
     @Before("pt()")
     public void method(){
         System.out.println(System.currentTimeMillis());
@@ -5423,7 +5416,7 @@ public class MyAdvice {
 public class MyAdvice {
     @Pointcut("execution(void com.itheima.dao.BookDao.update())")
     private void pt(){}
-    
+
     @Before("pt()")
     public void method(){
         System.out.println(System.currentTimeMillis());
@@ -5667,7 +5660,7 @@ execution(* com.itheima.*.*Service.save*(..))
       public void update();
       public int select();
   }
-  
+
   @Repository
   public class BookDaoImpl implements BookDao {
       public void update(){
@@ -5698,24 +5691,24 @@ execution(* com.itheima.*.*Service.save*(..))
   public class MyAdvice {
       @Pointcut("execution(void com.itheima.dao.BookDao.update())")
       private void pt(){}
-  
+
       public void before() {
           System.out.println("before advice ...");
       }
-  
+
       public void after() {
           System.out.println("after advice ...");
       }
-  
+
       public void around(){
           System.out.println("around before advice ...");
           System.out.println("around after advice ...");
       }
-  
+
       public void afterReturning() {
           System.out.println("afterReturning advice ...");
       }
-      
+
       public void afterThrowing() {
           System.out.println("afterThrowing advice ...");
       }
@@ -5750,7 +5743,7 @@ execution(* com.itheima.*.*Service.save*(..))
 public class MyAdvice {
     @Pointcut("execution(void com.itheima.dao.BookDao.update())")
     private void pt(){}
-    
+
     @Before("pt()")
     //此处也可以写成 @Before("MyAdvice.pt()"),不建议
     public void before() {
@@ -5769,7 +5762,7 @@ public class MyAdvice {
 public class MyAdvice {
     @Pointcut("execution(void com.itheima.dao.BookDao.update())")
     private void pt(){}
-    
+
     @Before("pt()")
     public void before() {
         System.out.println("before advice ...");
@@ -5793,7 +5786,7 @@ public class MyAdvice {
 public class MyAdvice {
     @Pointcut("execution(void com.itheima.dao.BookDao.update())")
     private void pt(){}
-    
+
     @Around("pt()")
     public void around(){
         System.out.println("around before advice ...");
@@ -5814,7 +5807,7 @@ public class MyAdvice {
 public class MyAdvice {
     @Pointcut("execution(void com.itheima.dao.BookDao.update())")
     private void pt(){}
-    
+
     @Around("pt()")
     public void around(ProceedingJoinPoint pjp) throws Throwable{
         System.out.println("around before advice ...");
@@ -5847,10 +5840,10 @@ public class MyAdvice {
 public class MyAdvice {
     @Pointcut("execution(void com.itheima.dao.BookDao.update())")
     private void pt(){}
-    
+
     @Pointcut("execution(int com.itheima.dao.BookDao.select())")
     private void pt2(){}
-    
+
     @Around("pt2()")
     public void aroundSelect(ProceedingJoinPoint pjp) throws Throwable {
         System.out.println("around before advice ...");
@@ -5894,10 +5887,10 @@ Exception in thread "main" org.springframework.aop.AopInvocationException: **Nul
 public class MyAdvice {
     @Pointcut("execution(void com.itheima.dao.BookDao.update())")
     private void pt(){}
-    
+
     @Pointcut("execution(int com.itheima.dao.BookDao.select())")
     private void pt2(){}
-    
+
     @Around("pt2()")
     public Object aroundSelect(ProceedingJoinPoint pjp) throws Throwable {
         System.out.println("around before advice ...");
@@ -5923,10 +5916,10 @@ public class MyAdvice {
 public class MyAdvice {
     @Pointcut("execution(void com.itheima.dao.BookDao.update())")
     private void pt(){}
-    
+
     @Pointcut("execution(int com.itheima.dao.BookDao.select())")
     private void pt2(){}
-    
+
     @AfterReturning("pt2()")
     public void afterReturning() {
         System.out.println("afterReturning advice ...");
@@ -5935,8 +5928,6 @@ public class MyAdvice {
 ```
 
 ![1630169124446](./images/1630169124446.png)
-
-
 
 **注意：**返回后通知是需要在原始方法`select`正常执行后才会被执行，如果`select()`方法执行的过程中出现了异常，那么返回后通知是不会被执行。后置通知是不管原始方法有没有抛出异常都会被执行。这个案例大家下去可以自己练习验证下。
 
@@ -5948,10 +5939,10 @@ public class MyAdvice {
 public class MyAdvice {
     @Pointcut("execution(void com.itheima.dao.BookDao.update())")
     private void pt(){}
-    
+
     @Pointcut("execution(int com.itheima.dao.BookDao.select())")
     private void pt2(){}
-    
+
     @AfterReturning("pt2()")
     public void afterThrowing() {
         System.out.println("afterThrowing advice ...");
@@ -6106,53 +6097,53 @@ public class MyAdvice {
       List<Account> findAll();
       Account findById(Integer id);
   }
-  
+
   @Service
   public class AccountServiceImpl implements AccountService {
-  
+
       @Autowired
       private AccountDao accountDao;
-  
+
       public void save(Account account) {
           accountDao.save(account);
       }
-  
+
       public void update(Account account){
           accountDao.update(account);
       }
-  
+
       public void delete(Integer id) {
           accountDao.delete(id);
       }
-  
+
       public Account findById(Integer id) {
           return accountDao.findById(id);
       }
-  
+
       public List<Account> findAll() {
           return accountDao.findAll();
       }
   }
   public interface AccountDao {
-  
+
       @Insert("insert into tbl_account(name,money)values(#{name},#{money})")
       void save(Account account);
-  
+
       @Delete("delete from tbl_account where id = #{id} ")
       void delete(Integer id);
-  
+
       @Update("update tbl_account set name = #{name} , money = #{money} where id = #{id} ")
       void update(Account account);
-  
+
       @Select("select * from tbl_account")
       List<Account> findAll();
-  
+
       @Select("select * from tbl_account where id = #{id} ")
       Account findById(Integer id);
   }
-  
+
   public class Account implements Serializable {
-  
+
       private Integer id;
       private String name;
       private Double money;
@@ -6189,7 +6180,7 @@ public class MyAdvice {
       private String userName;
       @Value("${jdbc.password}")
       private String password;
-  
+
       @Bean
       public DataSource dataSource(){
           DruidDataSource ds = new DruidDataSource();
@@ -6202,7 +6193,7 @@ public class MyAdvice {
   }
   //MybatisConfig配置类
   public class MybatisConfig {
-  
+
       @Bean
       public SqlSessionFactoryBean sqlSessionFactory(DataSource dataSource){
           SqlSessionFactoryBean ssfb = new SqlSessionFactoryBean();
@@ -6210,7 +6201,7 @@ public class MyAdvice {
           ssfb.setDataSource(dataSource);
           return ssfb;
       }
-  
+
       @Bean
       public MapperScannerConfigurer mapperScannerConfigurer(){
           MapperScannerConfigurer msc = new MapperScannerConfigurer();
@@ -6218,7 +6209,7 @@ public class MyAdvice {
           return msc;
       }
   }
-  
+
   ```
 
 - 编写Spring整合Junit的测试类
@@ -6229,17 +6220,17 @@ public class MyAdvice {
   public class AccountServiceTestCase {
       @Autowired
       private AccountService accountService;
-  
+
       @Test
       public void testFindById(){
           Account ac = accountService.findById(2);
       }
-  
+
       @Test
       public void testFindAll(){
           List<Account> all = accountService.findAll();
       }
-  
+
   }
   ```
 
@@ -6271,9 +6262,9 @@ public class ProjectAdvice {
     //配置业务层的所有方法
     @Pointcut("execution(* com.itheima.service.*Service.*(..))")
     private void servicePt(){}
-    
+
     public void runSpeed(){
-        
+
     } 
 }
 ```
@@ -6312,7 +6303,7 @@ public class ProjectAdvice {
     //@Around("ProjectAdvice.servicePt()") 可以简写为下面的方式
     @Around("servicePt()")
     public void runSpeed(ProceedingJoinPoint pjp){
-        
+
         long start = System.currentTimeMillis();
         for (int i = 0; i < 10000; i++) {
            pjp.proceed();
@@ -6353,7 +6344,7 @@ public class ProjectAdvice {
         String className = signature.getDeclaringTypeName();
         //通过签名获取执行操作名称(方法名)
         String methodName = signature.getName();
-        
+
         long start = System.currentTimeMillis();
         for (int i = 0; i < 10000; i++) {
            pjp.proceed();
@@ -6367,8 +6358,6 @@ public class ProjectAdvice {
 ##### 步骤7:运行单元测试类
 
 ![1630215743444](./images/1630215743444.png)
-
-
 
 **补充说明**
 
@@ -6423,7 +6412,7 @@ public class ProjectAdvice {
   }
   @Repository
   public class BookDaoImpl implements BookDao {
-  
+
       public String findName(int id) {
           System.out.println("id:"+id);
           return "itcast";
@@ -6449,17 +6438,17 @@ public class ProjectAdvice {
   public class MyAdvice {
       @Pointcut("execution(* com.itheima.dao.BookDao.findName(..))")
       private void pt(){}
-  
+
       @Before("pt()")
       public void before() {
           System.out.println("before advice ..." );
       }
-  
+
       @After("pt()")
       public void after() {
           System.out.println("after advice ...");
       }
-  
+
       @Around("pt()")
       public Object around() throws Throwable{
           Object ret = pjp.proceed();
@@ -6469,8 +6458,7 @@ public class ProjectAdvice {
       public void afterReturning() {
           System.out.println("afterReturning advice ...");
       }
-  
-  
+
       @AfterThrowing("pt()")
       public void afterThrowing() {
           System.out.println("afterThrowing advice ...");
@@ -6609,7 +6597,7 @@ public class MyAdvice {
     public class MyAdvice {
         @Pointcut("execution(* com.itheima.dao.BookDao.findName(..))")
         private void pt(){}
-    
+
         @Around("pt()")
         public Object around(ProceedingJoinPoint pjp) throws Throwable{
             Object[] args = pjp.getArgs();
@@ -6761,8 +6749,6 @@ public class BookDaoImpl implements BookDao {
 
 ![1630239997560](./images/1630239997560.png)
 
-
-
 至此，AOP通知如何获取数据就已经讲解完了，数据中包含`参数`、`返回值`、`异常(了解)`。
 
 ### 4.5 百度网盘密码数据兼容处理
@@ -6848,12 +6834,12 @@ public class BookDaoImpl implements BookDao {
   public class ResourcesServiceImpl implements ResourcesService {
       @Autowired
       private ResourcesDao resourcesDao;
-  
+
       public boolean openURL(String url, String password) {
           return resourcesDao.readResources(url,password);
       }
   }
-  
+
   ```
 
 - 创建Spring的配置类
@@ -6906,7 +6892,7 @@ public class SpringConfig {
 public class DataAdvice {
     @Pointcut("execution(boolean com.itheima.service.*Service.*(*,*))")
     private void servicePt(){}
-    
+
 }
 ```
 
@@ -6918,14 +6904,14 @@ public class DataAdvice {
 public class DataAdvice {
     @Pointcut("execution(boolean com.itheima.service.*Service.*(*,*))")
     private void servicePt(){}
-    
+
     @Around("DataAdvice.servicePt()")
     // @Around("servicePt()")这两种写法都对
     public Object trimStr(ProceedingJoinPoint pjp) throws Throwable {
         Object ret = pjp.proceed();
         return ret;
     }
-    
+
 }
 ```
 
@@ -6937,7 +6923,7 @@ public class DataAdvice {
 public class DataAdvice {
     @Pointcut("execution(boolean com.itheima.service.*Service.*(*,*))")
     private void servicePt(){}
-    
+
     @Around("DataAdvice.servicePt()")
     // @Around("servicePt()")这两种写法都对
     public Object trimStr(ProceedingJoinPoint pjp) throws Throwable {
@@ -6953,7 +6939,7 @@ public class DataAdvice {
         Object ret = pjp.proceed(args);
         return ret;
     }
-    
+
 }
 ```
 
@@ -7482,8 +7468,6 @@ public class SpringConfig {
 
 通过上面例子的分析，我们就可以得到如下概念:
 
-
-
 - 事务管理员：发起事务方，在Spring中通常指代业务层开启事务的方法
 - 事务协调员：加入事务方，在Spring中通常指代数据层方法，也可以是业务层方法
 
@@ -7530,10 +7514,10 @@ public class SpringConfig {
           //配置当前接口方法具有事务
           public void transfer(String out,String in ,Double money) throws IOException;
       }
-      
+
       @Service
       public class AccountServiceImpl implements AccountService {
-      
+
           @Autowired
           private AccountDao accountDao;
       	@Transactional
@@ -7545,19 +7529,18 @@ public class SpringConfig {
               }
               accountDao.inMoney(in,money);
           }
-      
+
       }
       ```
 
 * 出现这个问题的原因是，Spring的事务只会对`Error异常`和`RuntimeException异常`及其子类进行事务回顾，其他的异常类型是不会回滚的，对应IOException不符合上述条件所以不回滚
-      
 
   * 此时就可以使用rollbackFor属性来设置出现IOException异常不回滚
 
     ```java
     @Service
     public class AccountServiceImpl implements AccountService {
-    
+
         @Autowired
         private AccountDao accountDao;
     	 @Transactional(rollbackFor = {IOException.class})
@@ -7569,7 +7552,7 @@ public class SpringConfig {
             }
             accountDao.inMoney(in,money);
         }
-    
+
     }
     ```
 
@@ -7586,7 +7569,6 @@ public class SpringConfig {
   * SERIALIZABLE: 串行化
 
 介绍完上述属性后，还有最后一个事务的传播行为，为了讲解该属性的设置，我们需要完成下面的案例。
-
 
 #### 6.3.2 转账业务追加日志案例
 

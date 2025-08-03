@@ -165,8 +165,6 @@ touch [options] filename
 
 例如，我有一个旧文件，上次修改是在4月12日：
 
-
-
 要将其修改日期更改为当前时间，我们需要使用`-m`标志：
 
 ```sh
@@ -929,8 +927,6 @@ top -u mysql
 htop
 ```
 
-
-
 只需在命令行中输入 `htop`，即可查看进程。
 
 与 `top` 相比， `htop` 的用户界面元素得到了增强，增加了颜色、滚动和鼠标支持，导航更加方便。非常适合调查进程。
@@ -1151,12 +1147,6 @@ groupadd -r sysadmin
 ```sh
 passwd
 ```
-
-
-
-
-
-  
 
 **例子：**
 
@@ -1842,7 +1832,6 @@ service iptables start
 alias ls="ls --color=auto"
 ```
 
-
 正如你所看到的，`alias`命令需要一个关键值对参数：`alias NAME="VALUE"` .请注意，该值必须是使用引号。  
 如果你想列出你的shell会话中所有的别名，你可不使用argument运行命令`alias`。
 
@@ -1850,10 +1839,7 @@ alias ls="ls --color=auto"
 alias
 ```
 
-
-
 alias命令。
-
 
 **88.`jobs` – 列出当前在后台运行任务的程序。**
 
@@ -1868,10 +1854,7 @@ alias命令。
 history
 ```
 
-
-
 history命令.
-
 
 **92.`man` – 直接在终端中访问命令的帮助手册。**  
 另一个重要的Linux命令是`man`。它显示任何其他命令的手册页面（只要有）。要查看`mkdir`命令的手册页，请键入：
@@ -1880,17 +1863,13 @@ history命令.
 man mkdir
 ```
 
-
 您甚至可以查看 `man` 命令手册页面：
 
 ```sh
 man man
 ```
 
-
-
 man命令手册页面。
-
 
 **93.`screen` – 从一个窗口管理多个终端会话。**
 
@@ -1933,7 +1912,6 @@ for i in range(20):
 print(f"This is a cool script {i}")
 ```
 
-
 下面是我们如何将脚本转换为可执行文件并运行它：
 
 ```sh
@@ -1951,20 +1929,17 @@ exit
 **105\. `apt`, `yum`, `pacman` 命令**  
 无论您使用的是哪个Linux发行版，您都可能使用package管理器来安装、更新和删除您每天使用的软件。您可以通过命令行访问这些package管理器，并根据您的计算机运行的发行版使用其中一个或另一个package管理器。以下示例将安装GIMP，这是一种通常在大多数package管理器中可用的免费开源软件：
 
-
 **1\. Debian-based (Ubuntu, Linux Mint)**
 
 ```sh
 sudo apt install gimp
 ```
 
-
 **2\. Red Hat-based (Fedora, CentOS)**
 
 ```sh
 sudo yum install gimp
 ```
-
 
 **3\. Arch-based (Manjaro, Arco Linux)**
 
@@ -1979,10 +1954,7 @@ sudo pacman -S gimp
 echo "Cool message"
 ```
 
-
-
 echo命令
-
 
 它的主要用途是在这些消息中打印环境变量：
 
@@ -1999,10 +1971,7 @@ echo "Hey $USER"
 cat long_text_file.txt
 ```
 
-
-
 cat命令.
-
 
 **108\. `vim`– 使用高效的键绑定编辑纯文本文件。**  
 `vim` 是一个免费的开源终端文本编辑器，从90年代开始使用。它允许您使用高效的键绑定编辑纯文本文件。有些人认为使用困难——退出VIM是最常见的StackOverflow问题之一，但一旦习惯了，它就成为命令行中最好的盟友。要启动Vim，只需键入：
@@ -2011,10 +1980,7 @@ cat命令.
 vim
 ```
 
-
-
 vim文本编辑器.
-
 
 **109.`which`– 输出shell命令的完整路径。**  
 `which`命令输出shell命令的完整路径。如果它不能识别给定的命令，它将抛出一个错误。例如，我们可以使用它来检查Python和Brave web浏览器的二进制路径：
@@ -2029,10 +1995,7 @@ which brave
 **110\. `shred`– 此命令会重复覆盖文件的内容。**  
 如果您希望文件几乎无法恢复，`shred` 可以帮助您完成此任务。此命令会重复覆盖文件的内容，因此，给定的文件极难恢复。下面是一个内容很少的文件：
 
-
-
 粉碎文件.
-
 
 现在，让我们通过键入`shred`命令来完成工作：
 
@@ -2040,10 +2003,7 @@ which brave
 shred file_to_shred.txt
 ```
 
-
-
 覆盖内容.
-
 
 如果要立即删除文件，可以使用`-u`标志：
 
@@ -2058,10 +2018,7 @@ shred -u file_to_shred.txt
 less large_text_file.txt
 ```
 
-
-
 less命令.
-
 
 `less`的优点在于它在其界面中包含了更多和`vim`命令。如果您需要比`cat`更具交互性的东西，`less`是一个不错的选择。
 
@@ -2072,10 +2029,7 @@ less命令.
 tail long.txt
 ```
 
-
-
 tail命令.
-
 
 要仅查看最后四行，请执行以下操作：
 
@@ -2083,11 +2037,7 @@ tail命令.
 tail -n 4 long.txt
 ```
 
-
-
 tail命令尾四行.
-
-  
 
 **113.`head`– 输出文本文件的前10行。**  
 这是对`tail`命令的补充。`head`输出文本文件的前10行，但您可以使用`-n`标志设置要显示的任意行数：
@@ -2096,8 +2046,6 @@ tail命令尾四行.
 head long.txt
 head -n 5 long.txt
 ```
-
-  
 
 **114.`whatis`– 打印任何其他命令的说明。**  
 
@@ -2116,7 +2064,6 @@ Neofetch是一个CLI（命令行界面）工具，它在Linux发行版的ASCII�
 ```bash
 neofetch
 ```
-
 
 在大多数计算机中，此命令在默认情况下不可用，因此请确保首先使用package管理器安装它。
 
@@ -2178,5 +2125,4 @@ neofetch
 | neofetch | 显示操作系统和硬件信息 |
 | find | 搜索遵循模式的文件 |
 | wget | 从互联网检索文件 |
-
 

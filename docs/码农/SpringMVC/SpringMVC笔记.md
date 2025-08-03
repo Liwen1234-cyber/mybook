@@ -62,8 +62,6 @@ SSM整合是把咱们所学习的SpringMVC+Spring+Mybatis整合在一起来完�
 
 ![1630427769938](./images/1630427769938.png)
 
-
-
 * 因为是异步调用，所以后端不需要返回view视图，将其去除
 * 前端如果通过异步调用的方式进行交互，后台就需要将返回的数据转换成json格式进行返回
 * SpringMVC**主要**负责的就是
@@ -193,7 +191,7 @@ public class SpringMvcConfig {
 ```java
 @Controller
 public class UserController {
-    
+
     @RequestMapping("/save")
     public void save(){
         System.out.println("user save ...");
@@ -252,7 +250,7 @@ public class ServletContainersInitConfig extends AbstractDispatcherServletInitia
 ```java
 @Controller
 public class UserController {
-    
+
     @RequestMapping("/save")
     public String save(){
         System.out.println("user save ...");
@@ -275,7 +273,7 @@ public class UserController {
 ```java
 @Controller
 public class UserController {
-    
+
     @RequestMapping("/save")
     @ResponseBody
     public String save(){
@@ -375,7 +373,6 @@ public class UserController {
 
    * `/`代表所拦截请求的路径规则，只有被拦截后才能交给SpringMVC来处理请求
 
-
 #### 2.4.2 单次请求过程
 
 1. 发送请求`http://localhost/save`
@@ -448,16 +445,16 @@ controller、service和dao这些类都需要被容器管理成bean对象，那�
 
   ```xml
   <?xml version="1.0" encoding="UTF-8"?>
-  
+
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
-  
+
     <groupId>com.itheima</groupId>
     <artifactId>springmvc_02_bean_load</artifactId>
     <version>1.0-SNAPSHOT</version>
     <packaging>war</packaging>
-  
+
     <dependencies>
       <dependency>
         <groupId>javax.servlet</groupId>
@@ -475,32 +472,32 @@ controller、service和dao这些类都需要被容器管理成bean对象，那�
         <artifactId>druid</artifactId>
         <version>1.1.16</version>
       </dependency>
-  
+
       <dependency>
         <groupId>org.mybatis</groupId>
         <artifactId>mybatis</artifactId>
         <version>3.5.6</version>
       </dependency>
-  
+
       <dependency>
         <groupId>mysql</groupId>
         <artifactId>mysql-connector-java</artifactId>
         <version>5.1.47</version>
       </dependency>
-  
+
       <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-jdbc</artifactId>
         <version>5.2.10.RELEASE</version>
       </dependency>
-  
+
       <dependency>
         <groupId>org.mybatis</groupId>
         <artifactId>mybatis-spring</artifactId>
         <version>1.3.0</version>
       </dependency>
     </dependencies>
-  
+
     <build>
       <plugins>
         <plugin>
@@ -515,7 +512,7 @@ controller、service和dao这些类都需要被容器管理成bean对象，那�
       </plugins>
     </build>
   </project>
-  
+
   ```
 
 - 创建对应的配置类
@@ -534,17 +531,17 @@ controller、service和dao这些类都需要被容器管理成bean对象，那�
         return null;
       }
   }
-  
+
   @Configuration
   @ComponentScan("com.itheima.controller")
   public class SpringMvcConfig {
   }
-  
+
   @Configuration
   @ComponentScan("com.itheima")
   public class SpringConfig {
   }
-  
+
   ```
 
 - 编写Controller，Service，Dao，Domain类
@@ -552,7 +549,7 @@ controller、service和dao这些类都需要被容器管理成bean对象，那�
   ```java
   @Controller
   public class UserController {
-  
+
       @RequestMapping("/save")
       @ResponseBody
       public String save(){
@@ -560,18 +557,18 @@ controller、service和dao这些类都需要被容器管理成bean对象，那�
           return "{'info':'springmvc'}";
       }
   }
-  
+
   public interface UserService {
       public void save(User user);
   }
-  
+
   @Service
   public class UserServiceImpl implements UserService {
       public void save(User user) {
           System.out.println("user service ...");
       }
   }
-  
+
   public interface UserDao {
       @Insert("insert into tbl_user(name,age)values(#{name},#{age})")
       public void save(User user);
@@ -695,8 +692,6 @@ public class ServletContainersInitConfig extends AbstractAnnotationConfigDispatc
 }
 ```
 
-
-
 ### 知识点1：@ComponentScan
 
 | 名称     | @ComponentScan                                               |
@@ -770,16 +765,16 @@ public class ServletContainersInitConfig extends AbstractAnnotationConfigDispatc
 
   ```xml
   <?xml version="1.0" encoding="UTF-8"?>
-  
+
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
-  
+
     <groupId>com.itheima</groupId>
     <artifactId>springmvc_03_request_mapping</artifactId>
     <version>1.0-SNAPSHOT</version>
     <packaging>war</packaging>
-  
+
     <dependencies>
       <dependency>
         <groupId>javax.servlet</groupId>
@@ -793,7 +788,7 @@ public class ServletContainersInitConfig extends AbstractAnnotationConfigDispatc
         <version>5.2.10.RELEASE</version>
       </dependency>
     </dependencies>
-  
+
     <build>
       <plugins>
         <plugin>
@@ -808,14 +803,14 @@ public class ServletContainersInitConfig extends AbstractAnnotationConfigDispatc
       </plugins>
     </build>
   </project>
-  
+
   ```
 
 - 创建对应的配置类
 
   ```java
   public class ServletContainersInitConfig extends AbstractAnnotationConfigDispatcherServletInitializer {
-  
+
       protected Class<?>[] getServletConfigClasses() {
           return new Class[]{SpringMvcConfig.class};
       }
@@ -826,12 +821,12 @@ public class ServletContainersInitConfig extends AbstractAnnotationConfigDispatc
           return new Class[0];
       }
   }
-  
+
   @Configuration
   @ComponentScan("com.itheima.controller")
   public class SpringMvcConfig {
   }
-  
+
   ```
 
 - 编写BookController和UserController
@@ -839,14 +834,14 @@ public class ServletContainersInitConfig extends AbstractAnnotationConfigDispatc
   ```java
   @Controller
   public class UserController {
-  
+
       @RequestMapping("/save")
       @ResponseBody
       public String save(){
           System.out.println("user save ...");
           return "{'module':'user save'}";
       }
-      
+
       @RequestMapping("/delete")
       @ResponseBody
       public String save(){
@@ -854,10 +849,10 @@ public class ServletContainersInitConfig extends AbstractAnnotationConfigDispatc
           return "{'module':'user delete'}";
       }
   }
-  
+
   @Controller
   public class BookController {
-  
+
       @RequestMapping("/save")
       @ResponseBody
       public String save(){
@@ -907,7 +902,7 @@ public class UserController {
         System.out.println("user save ...");
         return "{'module':'user save'}";
     }
-    
+
     @RequestMapping("/user/delete")
     @ResponseBody
     public String save(){
@@ -945,7 +940,7 @@ public class UserController {
         System.out.println("user save ...");
         return "{'module':'user save'}";
     }
-    
+
     @RequestMapping("/delete")
     @ResponseBody
     public String save(){
@@ -995,16 +990,16 @@ public class BookController {
 
   ```xml
   <?xml version="1.0" encoding="UTF-8"?>
-  
+
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
-  
+
     <groupId>com.itheima</groupId>
     <artifactId>springmvc_03_request_mapping</artifactId>
     <version>1.0-SNAPSHOT</version>
     <packaging>war</packaging>
-  
+
     <dependencies>
       <dependency>
         <groupId>javax.servlet</groupId>
@@ -1018,7 +1013,7 @@ public class BookController {
         <version>5.2.10.RELEASE</version>
       </dependency>
     </dependencies>
-  
+
     <build>
       <plugins>
         <plugin>
@@ -1033,14 +1028,14 @@ public class BookController {
       </plugins>
     </build>
   </project>
-  
+
   ```
 
 - 创建对应的配置类
 
   ```java
   public class ServletContainersInitConfig extends AbstractAnnotationConfigDispatcherServletInitializer {
-  
+
       protected Class<?>[] getServletConfigClasses() {
           return new Class[]{SpringMvcConfig.class};
       }
@@ -1051,12 +1046,12 @@ public class BookController {
           return new Class[0];
       }
   }
-  
+
   @Configuration
   @ComponentScan("com.itheima.controller")
   public class SpringMvcConfig {
   }
-  
+
   ```
 
 - 编写UserController
@@ -1064,7 +1059,7 @@ public class BookController {
   ```java
   @Controller
   public class UserController {
-  
+
       @RequestMapping("/commonParam")
       @ResponseBody
       public String commonParam(){
@@ -1738,8 +1733,6 @@ public String dataParam(Date date,
 
 ![1630495507353](./images/1630495507353.png)
 
-
-
 #### 知识点1：@DateTimeFormat
 
 | 名称     | @DateTimeFormat                 |
@@ -1824,16 +1817,16 @@ SpringMVC接收到请求和数据后，进行一些了的处理，当然这个�
 
   ```xml
   <?xml version="1.0" encoding="UTF-8"?>
-  
+
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
-  
+
     <groupId>com.itheima</groupId>
     <artifactId>springmvc_05_response</artifactId>
     <version>1.0-SNAPSHOT</version>
     <packaging>war</packaging>
-  
+
     <dependencies>
       <dependency>
         <groupId>javax.servlet</groupId>
@@ -1852,7 +1845,7 @@ SpringMVC接收到请求和数据后，进行一些了的处理，当然这个�
         <version>2.9.0</version>
       </dependency>
     </dependencies>
-  
+
     <build>
       <plugins>
         <plugin>
@@ -1867,7 +1860,7 @@ SpringMVC接收到请求和数据后，进行一些了的处理，当然这个�
       </plugins>
     </build>
   </project>
-  
+
   ```
 
 - 创建对应的配置类
@@ -1877,15 +1870,15 @@ SpringMVC接收到请求和数据后，进行一些了的处理，当然这个�
       protected Class<?>[] getRootConfigClasses() {
           return new Class[0];
       }
-  
+
       protected Class<?>[] getServletConfigClasses() {
           return new Class[]{SpringMvcConfig.class};
       }
-  
+
       protected String[] getServletMappings() {
           return new String[]{"/"};
       }
-  
+
       //乱码处理
       @Override
       protected Filter[] getServletFilters() {
@@ -1894,15 +1887,14 @@ SpringMVC接收到请求和数据后，进行一些了的处理，当然这个�
           return new Filter[]{filter};
       }
   }
-  
+
   @Configuration
   @ComponentScan("com.itheima.controller")
   //开启json数据类型自动转换
   @EnableWebMvc
   public class SpringMvcConfig {
   }
-  
-  
+
   ```
 
 - 编写模型类User
@@ -1930,8 +1922,7 @@ SpringMVC接收到请求和数据后，进行一些了的处理，当然这个�
   ```java
   @Controller
   public class UserController {
-  
-      
+
   }
   ```
 
@@ -1946,7 +1937,7 @@ SpringMVC接收到请求和数据后，进行一些了的处理，当然这个�
 ```java
 @Controller
 public class UserController {
-    
+
     @RequestMapping("/toJumpPage")
     //注意
     //1.此处不能添加@ResponseBody,如果加了该注入，会直接将page.jsp当字符串返回前端
@@ -1955,7 +1946,7 @@ public class UserController {
         System.out.println("跳转页面");
         return "page.jsp";
     }
-    
+
 }
 ```
 
@@ -1974,7 +1965,7 @@ public class UserController {
 ```java
 @Controller
 public class UserController {
-    
+
    	@RequestMapping("/toText")
 	//注意此处该注解就不能省略，如果省略了,会把response text当前页面名称去查找，如果没有回报404错误
     @ResponseBody
@@ -1982,7 +1973,7 @@ public class UserController {
         System.out.println("返回纯文本数据");
         return "response text";
     }
-    
+
 }
 ```
 
@@ -1999,7 +1990,7 @@ public class UserController {
 ```java
 @Controller
 public class UserController {
-    
+
     @RequestMapping("/toJsonPOJO")
     @ResponseBody
     public User toJsonPOJO(){
@@ -2009,7 +2000,7 @@ public class UserController {
         user.setAge(15);
         return user;
     }
-    
+
 }
 ```
 
@@ -2024,7 +2015,7 @@ public class UserController {
 ```java
 @Controller
 public class UserController {
-    
+
     @RequestMapping("/toJsonList")
     @ResponseBody
     public List<User> toJsonList(){
@@ -2043,7 +2034,7 @@ public class UserController {
 
         return userList;
     }
-    
+
 }
 
 ```
@@ -2147,16 +2138,16 @@ public class UserController {
 
   ```xml
   <?xml version="1.0" encoding="UTF-8"?>
-  
+
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
-  
+
     <groupId>com.itheima</groupId>
     <artifactId>springmvc_06_rest</artifactId>
     <version>1.0-SNAPSHOT</version>
     <packaging>war</packaging>
-  
+
     <dependencies>
       <dependency>
         <groupId>javax.servlet</groupId>
@@ -2175,7 +2166,7 @@ public class UserController {
         <version>2.9.0</version>
       </dependency>
     </dependencies>
-  
+
     <build>
       <plugins>
         <plugin>
@@ -2190,7 +2181,7 @@ public class UserController {
       </plugins>
     </build>
   </project>
-  
+
   ```
 
 - 创建对应的配置类
@@ -2200,15 +2191,15 @@ public class UserController {
       protected Class<?>[] getRootConfigClasses() {
           return new Class[0];
       }
-  
+
       protected Class<?>[] getServletConfigClasses() {
           return new Class[]{SpringMvcConfig.class};
       }
-  
+
       protected String[] getServletMappings() {
           return new String[]{"/"};
       }
-  
+
       //乱码处理
       @Override
       protected Filter[] getServletFilters() {
@@ -2217,15 +2208,14 @@ public class UserController {
           return new Filter[]{filter};
       }
   }
-  
+
   @Configuration
   @ComponentScan("com.itheima.controller")
   //开启json数据类型自动转换
   @EnableWebMvc
   public class SpringMvcConfig {
   }
-  
-  
+
   ```
 
 - 编写模型类User和Book
@@ -2236,7 +2226,7 @@ public class UserController {
       private int age;
       //getter...setter...toString省略
   }
-  
+
   public class Book {
       private String name;
       private double price;
@@ -2255,28 +2245,28 @@ public class UserController {
           System.out.println("user save..."+user);
           return "{'module':'user save'}";
       }
-  
+
       @RequestMapping("/delete")
       @ResponseBody
       public String delete(Integer id) {
           System.out.println("user delete..." + id);
           return "{'module':'user delete'}";
       }
-  
+
       @RequestMapping("/update")
       @ResponseBody
       public String update(@RequestBody User user) {
           System.out.println("user update..." + user);
           return "{'module':'user update'}";
       }
-  
+
       @RequestMapping("/getById")
       @ResponseBody
       public String getById(Integer id) {
           System.out.println("user getById..." + id);
           return "{'module':'user getById'}";
       }
-  
+
       @RequestMapping("/findAll")
       @ResponseBody
       public String getAll() {
@@ -2284,46 +2274,45 @@ public class UserController {
           return "{'module':'user getAll'}";
       }
   }
-  
-  
+
   @Controller
   public class BookController {
-      
+
   	@RequestMapping(value = "/books",method = RequestMethod.POST)
       @ResponseBody
       public String save(@RequestBody Book book){
           System.out.println("book save..." + book);
           return "{'module':'book save'}";
       }
-  
+
       @RequestMapping(value = "/books/{id}",method = RequestMethod.DELETE)
       @ResponseBody
       public String delete(@PathVariable Integer id){
           System.out.println("book delete..." + id);
           return "{'module':'book delete'}";
       }
-  
+
       @RequestMapping(value = "/books",method = RequestMethod.PUT)
       @ResponseBody
       public String update(@RequestBody Book book){
           System.out.println("book update..." + book);
           return "{'module':'book update'}";
       }
-  
+
       @RequestMapping(value = "/books/{id}",method = RequestMethod.GET)
       @ResponseBody
       public String getById(@PathVariable Integer id){
           System.out.println("book getById..." + id);
           return "{'module':'book getById'}";
       }
-  
+
       @RequestMapping(value = "/books",method = RequestMethod.GET)
       @ResponseBody
       public String getAll(){
           System.out.println("book getAll...");
           return "{'module':'book getAll'}";
       }
-      
+
   }
   ```
 
@@ -2555,7 +2544,7 @@ public String delete(**@PathVariable** Integer **id**){
 @RestController //@Controller + ReponseBody
 @RequestMapping("/books")
 public class BookController {
-    
+
 	//@RequestMapping(method = RequestMethod.POST)
     @PostMapping
     public String save(@RequestBody Book book){
@@ -2590,7 +2579,7 @@ public class BookController {
         System.out.println("book getAll...");
         return "{'module':'book getAll'}";
     }
-    
+
 }
 ```
 
@@ -2672,16 +2661,16 @@ public class BookController {
 
   ```xml
   <?xml version="1.0" encoding="UTF-8"?>
-  
+
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
-  
+
     <groupId>com.itheima</groupId>
     <artifactId>springmvc_07_rest_case</artifactId>
     <version>1.0-SNAPSHOT</version>
     <packaging>war</packaging>
-  
+
     <dependencies>
       <dependency>
         <groupId>javax.servlet</groupId>
@@ -2700,7 +2689,7 @@ public class BookController {
         <version>2.9.0</version>
       </dependency>
     </dependencies>
-  
+
     <build>
       <plugins>
         <plugin>
@@ -2715,7 +2704,7 @@ public class BookController {
       </plugins>
     </build>
   </project>
-  
+
   ```
 
 - 创建对应的配置类
@@ -2725,15 +2714,15 @@ public class BookController {
       protected Class<?>[] getRootConfigClasses() {
           return new Class[0];
       }
-  
+
       protected Class<?>[] getServletConfigClasses() {
           return new Class[]{SpringMvcConfig.class};
       }
-  
+
       protected String[] getServletMappings() {
           return new String[]{"/"};
       }
-  
+
       //乱码处理
       @Override
       protected Filter[] getServletFilters() {
@@ -2742,15 +2731,14 @@ public class BookController {
           return new Filter[]{filter};
       }
   }
-  
+
   @Configuration
   @ComponentScan("com.itheima.controller")
   //开启json数据类型自动转换
   @EnableWebMvc
   public class SpringMvcConfig {
   }
-  
-  
+
   ```
 
 - 编写模型类Book
@@ -2770,8 +2758,7 @@ public class BookController {
   ```java
   @Controller
   public class BookController {
-  
-      
+
   }
   ```
 
@@ -3052,10 +3039,6 @@ public class SpringMvcConfig {
 </html>
 ```
 
-
-
-
-
 ## SpringMVC_day02
 
 **今日内容**
@@ -3227,7 +3210,6 @@ pom.xml添加SSM所需要的依赖jar包
     </plugins>
   </build>
 </project>
-
 
 ```
 
@@ -3502,8 +3484,6 @@ public class BookServiceImpl implements BookService {
 
     ![](./images/1630600227357.png)
 
-
-
 #### 步骤5:编写Contorller类
 
 ```java
@@ -3566,7 +3546,6 @@ public class BookServiceTest {
 
     @Autowired
     private BookService bookService;
-
 
 }
 ```
@@ -4091,7 +4070,6 @@ public class BusinessException extends RuntimeException{
     }
 
 }
-
 
 ```
 
@@ -4680,7 +4658,6 @@ handleDelete(row) {
 
                                 </el-row>
 
-
                                 <el-row>
 
                                     <el-col :span="24">
@@ -4972,16 +4949,16 @@ handleDelete(row) {
 
   ```xml
   <?xml version="1.0" encoding="UTF-8"?>
-  
+
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
-  
+
     <groupId>com.itheima</groupId>
     <artifactId>springmvc_12_interceptor</artifactId>
     <version>1.0-SNAPSHOT</version>
     <packaging>war</packaging>
-  
+
     <dependencies>
       <dependency>
         <groupId>javax.servlet</groupId>
@@ -5000,7 +4977,7 @@ handleDelete(row) {
         <version>2.9.0</version>
       </dependency>
     </dependencies>
-  
+
     <build>
       <plugins>
         <plugin>
@@ -5023,7 +5000,7 @@ handleDelete(row) {
       </plugins>
     </build>
   </project>
-  
+
   ```
 
 - 创建对应的配置类
@@ -5033,15 +5010,15 @@ handleDelete(row) {
       protected Class<?>[] getRootConfigClasses() {
           return new Class[0];
       }
-  
+
       protected Class<?>[] getServletConfigClasses() {
           return new Class[]{SpringMvcConfig.class};
       }
-  
+
       protected String[] getServletMappings() {
           return new String[]{"/"};
       }
-  
+
       //乱码处理
       @Override
       protected Filter[] getServletFilters() {
@@ -5050,12 +5027,12 @@ handleDelete(row) {
           return new Filter[]{filter};
       }
   }
-  
+
   @Configuration
   @ComponentScan({"com.itheima.controller"})
   @EnableWebMvc
   public class SpringMvcConfig{
-     
+
   }
   ```
 
@@ -5065,23 +5042,23 @@ handleDelete(row) {
   public class Book {
       private String name;
       private double price;
-  
+
       public String getName() {
           return name;
       }
-  
+
       public void setName(String name) {
           this.name = name;
       }
-  
+
       public double getPrice() {
           return price;
       }
-  
+
       public void setPrice(double price) {
           this.price = price;
       }
-  
+
       @Override
       public String toString() {
           return "Book{" +
@@ -5098,31 +5075,31 @@ handleDelete(row) {
   @RestController
   @RequestMapping("/books")
   public class BookController {
-  
+
       @PostMapping
       public String save(@RequestBody Book book){
           System.out.println("book save..." + book);
           return "{'module':'book save'}";
       }
-  
+
       @DeleteMapping("/{id}")
       public String delete(@PathVariable Integer id){
           System.out.println("book delete..." + id);
           return "{'module':'book delete'}";
       }
-  
+
       @PutMapping
       public String update(@RequestBody Book book){
           System.out.println("book update..."+book);
           return "{'module':'book update'}";
       }
-  
+
       @GetMapping("/{id}")
       public String getById(@PathVariable Integer id){
           System.out.println("book getById..."+id);
           return "{'module':'book getById'}";
       }
-  
+
       @GetMapping
       public String getAll(){
           System.out.println("book getAll...");
@@ -5197,7 +5174,7 @@ public class SpringMvcSupport extends WebMvcConfigurationSupport {
 @ComponentScan({"com.itheima.controller","com.itheima.config"})
 @EnableWebMvc
 public class SpringMvcConfig{
-   
+
 }
 ```
 

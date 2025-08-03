@@ -1,19 +1,4 @@
----
-title: Terraform CheatSheet
-description: The most commonly used Terraform commands are given here.
-created: 2022-10-27
----
 
-## Table of Contents
-
-- [Terraform CheatSheet for Developers](#terraform-cheatsheet-for-developers)
-  - [Format and Validate Terraform code](#format-and-validate-terraform-code)
-  - [Initialize your Terraform working directory](#initialize-your-terraform-working-directory)
-  - [Plan, Deploy and Cleanup Infrastructure](#plan-deploy-and-cleanup-infrastructure)
-  - [Terraform Workspace](#terraform-workspace)
-  - [Terraform State Manipulation](#terraform-state-manipulation)
-  - [Terraform Import And Outputs](#terraform-import-and-outputs)
-  - [Terraform Miscelleneous commands](#terraform-miscelleneous-commands)
 
 # Terraform CheatSheet for Developers
 

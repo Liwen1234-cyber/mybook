@@ -1,28 +1,11 @@
----
-title: NumPy CheatSheet
-description: The most commonly used NumPy commands are given here.
-created: 2022-10-23
----
 
-## Table of Contents
-
-- [NumPy CheatSheet for Developers](#numpy-cheatsheet-for-developers)
-  - [Introduction-What-is-NumPy?](#introduction-what-is-numpy)
-  - [Key and Imports](#key-and-imports)
-  - [Data Types In NumPy](#data-types-in-numpy)
-  - [Save And Load Data](#save-and-load-data)
-    - [Text/CSV files:](#textcsv-files)
-    - [Properties:](#properties)
-  - [Operations](#operations)
-  - [Array Mathematics](#array-mathematics)
-  - [Functions](#functions)
 
 # NumPy CheatSheet for Developers
 
 ## Introduction-What-is-NumPy?
 
 > A library consisting of **multidimensional array objects** and a collection of routines for processing those arrays. 
- 
+
 **[🔼Back to Top](#table-of-contents)**
 
 ## Key and Imports

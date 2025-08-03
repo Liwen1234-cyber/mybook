@@ -1,30 +1,4 @@
----
-title: Scikit-learn CheatSheet
-description: The most important and useful methods and functions of scikit-learn are given here.
-created: 2022-10-31
----
 
-## Table of Contents
-
-- [Scikit-learn CheatSheet for Developers](#scikit-learn-cheatsheet-for-developers)
-  - [Training, Validation, and Test Sets](#training-validation-and-test-sets)
-  - [Preprocessing](#preprocessing)
-  - [Modeling](#modeling)
-    - [Supervised Learning](#supervised-learning)
-      - [`Linear Regression`](#linear-regression)
-      - [`Logistic Regression`](#logistic-regression)
-      - [`Support Vector Machines`](#support-vector-machines)
-      - [`Naive Bayes`](#naive-bayes)
-      - [`KNN`](#knn)
-      - [`Decision Tree`](#decision-tree)
-      - [`Gradient Boosting`](#gradient-boosting)
-      - [`Random Forest` (Bagged Decision Trees)](#random-forest-bagged-decision-trees)
-    - [Unsupervised Learning](#unsupervised-learning)
-      - [`PCA`](#pca)
-      - [`k-Means Clustering`](#k-means-clustering)
-  - [Additional Notes](#additional-notes)
-    - [Decision Tree Boosting](#decision-tree-boosting)
-    - [Cross Validation and Grid Search](#cross-validation-and-grid-search)
 
 # Scikit-learn CheatSheet for Developers
 

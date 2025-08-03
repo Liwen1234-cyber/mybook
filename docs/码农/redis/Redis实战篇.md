@@ -40,8 +40,6 @@
 
 以上这些内容咱们统统都会给小伙伴们讲解清楚，让大家充分理解如何使用Redis
 
-
-
 ![1653056228879](./images/1653056228879.png)
 
 # 1、短信登录
@@ -76,8 +74,6 @@ http://localhost:8081/shop-type/list
 
 ![1653060588190](./images/1653060588190.png)
 
-
-
 ## 1.2 、基于Session实现登录流程
 
 **发送验证码：**
@@ -93,8 +89,6 @@ http://localhost:8081/shop-type/list
 **校验登录状态:**
 
 用户在请求时候，会从cookie中携带者JsessionId到后台，后台通过JsessionId从session中拿到用户信息，如果没有session信息，则进行拦截，如果有session信息，则将用户信息保存到threadLocal中，并且放行
-
-
 
 ![1653066208144](./images/1653066208144.png)
 
@@ -185,13 +179,9 @@ private User createUserWithPhone(String phone) {
 
 通过以上讲解，我们可以得知 每个用户其实对应都是去找tomcat线程池中的一个线程来完成工作的， 使用完成后再进行回收，既然每个请求都是独立的，所以在每个用户去访问我们的工程时，我们可以使用threadlocal来做到线程隔离，每个线程操作自己的一份数据
 
-
-
 **温馨小贴士：关于threadlocal**
 
 如果小伙伴们看过threadLocal的源码，你会发现在threadLocal中，无论是他的put方法和他的get方法， 都是先从获得当前用户的线程，然后从线程中取出线程的成员变量map，只要线程不一样，map就不一样，所以可以通过这种方式来做到线程隔离
-
-
 
 ![1653068874258](./images/1653068874258.png)
 
@@ -325,8 +315,6 @@ tomcat服务器**session不共享**
 
 ![1653319474181](./images/1653319474181.png)
 
-
-
 ## 1.8 基于Redis实现短信登录
 
 这里具体逻辑就不分析了，之前咱们已经重点分析过这个逻辑啦。
@@ -452,7 +440,7 @@ public class RefreshTokenInterceptor implements HandlerInterceptor {
         UserHolder.removeUser();
     }
 }
-	
+
 ```
 
 **LoginInterceptor**
@@ -555,12 +543,6 @@ public class MvcConfig implements WebMvcConfigurer {
 
 ![](./images/image-20220523212915666.png)
 
-
-
-
-
-
-
 ## 2.2 添加商户缓存
 
 在我们查询商户信息时，我们是直接操作从数据库中去进行查询的，大致逻辑是这样，直接查询数据库那肯定慢咯，所以我们需要增加缓存
@@ -608,8 +590,6 @@ public Result queryById(Long id) {
 }
 ```
 
-
-
 小测试：自己完成shop-type的代码：（使用list）
 
 ```java
@@ -621,7 +601,7 @@ public Result queryById(Long id) {
         if (!typeList.isEmpty()) {
             return Result.ok(typeList);
         }
-        
+
         //redis中不存在
         List<ShopType> list = this.query().orderByAsc("sort").list();
         if (list.isEmpty()) {
@@ -632,8 +612,6 @@ public Result queryById(Long id) {
         return Result.ok(list);
     }
 ```
-
-
 
 ## 2.3 缓存更新策略
 
@@ -648,8 +626,6 @@ public Result queryById(Long id) {
 ![1653322506393](./images/1653322506393.png)
 
 ### 2.3.1 、数据库缓存不一致的3种解决方案：
-
-
 
 由于我们的**缓存的数据源来自于数据库**,而数据库的**数据是会发生变化的**,因此,如果当数据库中**数据发生变化,而缓存却没有同步**,此时就会有**一致性问题存在**,其后果是:
 
@@ -742,8 +718,6 @@ Write Behind Caching Pattern ：调用者只操作缓存，其他线程去异步
 
 操作缓存和数据库时有三个问题需要考虑：
 
-
-
 如果采用第一个方案，那么假设我们每次操作数据库后，都操作缓存，但是中间如果没有人查询，那么这个更新动作实际上只有最后一次生效，中间的更新动作意义并不大，我们可以把缓存删除，等待再次查询时，将缓存中的数据加载出来
 
 * 删除缓存还是更新缓存？
@@ -786,8 +760,6 @@ Write Behind Caching Pattern ：调用者只操作缓存，其他线程去异步
 >    - 写操作（方案01: 调用者同步更新）：
 >      - 先写数据库，然后再删除缓存
 >      - 要确保数据库与缓存操作的原子性
-
-
 
 ## 2.4 实现商铺和缓存与数据库**双写一致**
 
@@ -865,11 +837,7 @@ public Result update(Shop shop) {
     * 实现复杂
     * 存在误判可能
 
-
-
 **缓存空对象思路分析：**当我们客户端访问不存在的数据时，先请求redis，但是此时redis中没有数据，此时会访问到数据库，但是数据库中也没有数据，这个数据穿透了缓存，直击数据库，我们都知道数据库能够承载的并发不如redis这么高，如果大量的请求同时过来访问这种不存在的数据，这些请求就都会访问到数据库，简单的解决方案就是哪怕这个数据在数据库中也不存在，我们也把这个数据存入到redis中去，这样，下次用户过来访问这个不存在的数据，那么在redis中也能找到这个数据就不会进入到缓存了
-
-
 
 **布隆过滤：**布隆过滤器其实采用的是哈希思想来解决这个问题，**通过一个庞大的二进制数组**，走哈希思想去判断当前这个要查询的这个数据是否存在，如果布隆过滤器判断存在，则放行，这个请求会去访问redis，哪怕此时redis中的数据过期了，但是数据库中一定存在这个数据，在数据库中查询出来这个数据后，再将其放入到redis中，
 
@@ -879,8 +847,6 @@ public Result update(Shop shop) {
 
 ![1653326156516](./images/1653326156516.png)
 
-
-
 ## 2.6 利用返回空值解决缓存穿透问题
 
 核心思路如下：
@@ -888,8 +854,6 @@ public Result update(Shop shop) {
 在原来的逻辑中，我们如果发现这个数据在mysql中不存在，直接就返回404了，这样是会存在缓存穿透问题的
 
 现在的逻辑中：如果这个数据不存在，我们不会返回404 ，还是会把这个数据写入到Redis中，并且将value设置为空，欧当再次发起查询时，我们如果发现命中之后，判断这个value是否是null，如果是null，则是之前写入的数据，证明是缓存穿透数据，如果不是，则直接返回数据。
-
-
 
 ![1653327124561](./images/1653327124561.png)
 
@@ -912,7 +876,7 @@ public Result update(Shop shop) {
         if (shopJson == null){
             return Result.fail("店铺不存在！");
         }
-        
+
         //4 不存在，根据id查询数据库
         Shop shop = this.getById(id);
         //5 数据库不存在，返回错误
@@ -945,8 +909,6 @@ public Result update(Shop shop) {
 * 加强用户权限校验
 * 做好热点参数的限流
 
-
-
 ## 2.7 利用**布隆过滤器**解决缓存穿透问题
 
 **布隆过滤器**：由一个初值都为零的bit数组和多个哈希函数构成，用来快速判断集合中是否存在某个元素
@@ -955,15 +917,11 @@ public Result update(Shop shop) {
 
 注意：布隆过滤器是一种**类似set**的数据结构，只是统计结果在巨量数据下有点小瑕疵，不够完美
 
-
-
 **布隆过滤器的作用：**高效地插入和查询，占用空间少，但是返回的结果是不确定性+不够完美。
 
 1. 一个元素如果判断结果：**存在时**，元素**不一定存在**，但是判断结果为**不存在时**，则**一定不存在**
 2. 布隆过滤器**可以添加**元素，但是**不能删除**元素由于涉及hashcode判断依据，删掉元素会导致**误判率增加**。
    因为删除元素的时候会将一个hash槽位中的所有元素都删除，若该槽中不止一个元素，则会导致误判率增加
-
-
 
 **优缺点：**
 
@@ -972,8 +930,6 @@ public Result update(Shop shop) {
   - 存在hash冲突，会出现误判
   - 不能删除，增加误判率
 
-
-
 **布隆过滤器的原理：**
 
 布隆过滤器(Bloom Filter)是一种专门用来解决去重问题的高级数据结构。
@@ -981,13 +937,9 @@ public Result update(Shop shop) {
 实质就是**一个大型二进制数组**和**几个不同的无偏hash函数**（无偏表示分布均匀）。由一个初值都为零的bit数组和移个个哈希函数构成，用来快速判断某个数据是否存在。但是跟HyperLogLog一样，它也一样有那么一点点不精确，也存在一定的误判概率
 ![image-20231031165531777](./images/image-20231031165531777.png)
 
-
-
 添加key：使用**多个hash函数**对key进行hash运算得到一个整数索引值，对位数组长度进行取模运算得到一个位置，每个hash函数都会得到一个不同的位置，**将这几个位置都置1**就完成了add操作。
 
 查询key：**只要有其中一位是零就表示这个key不存在**，但如果都是1，则不一定存在对应的key。
-
-
 
 **哈希冲突/碰撞：**
 
@@ -1000,10 +952,10 @@ public Result update(Shop shop) {
 void test() {
 	System.out.println("Aa".hashCode());
     System.out.println("BB".hashCode());
-    
+
     System.out.println("柳柴".hashCode());
     System.out.println("柴杼".hashCode());
-    
+
     Set<Integer> set = new HashSet<>();
     int hashCode;
     for(int i = 0; i <= 200000; i++) {
@@ -1033,14 +985,10 @@ void test() {
 
 如此看来，出现hash冲突的概率还是挺高的
 
-
-
 **使用建议：**
 
 1. 使用时最好不要让实际元素数量远大于初始化数量，一次给够避免扩容
 2. 当实际元素数量超过初始化数量时，应该对布隆过滤器进行重建，重新分配一个size更大的过滤器，再将所有的历史元素批量add进行（重建代替删除）
-
-
 
 使用bitmap模拟布隆过滤器：
 
@@ -1095,8 +1043,6 @@ public Customer findCustomerByIdWithBloomFilter (Integer customerId){
 }
 ```
 
-
-
 ## 2.7 **缓存雪崩**问题及解决思路
 
 缓存雪崩是指在同一时段大量的缓存key同时失效或者Redis服务宕机，导致大量请求到达数据库，带来巨大压力。
@@ -1116,18 +1062,12 @@ public Customer findCustomerByIdWithBloomFilter (Integer customerId){
 
 逻辑分析：假设线程1在查询缓存之后，本来应该去查询数据库，然后把这个数据重新加载到缓存的，此时只要线程1走完这个逻辑，其他线程就都能从缓存中加载这些数据了，但是假设在线程1没有走完的时候，后续的线程2，线程3，线程4同时过来访问当前这个方法， 那么这些线程都不能从缓存中查询到数据，那么他们就会同一时刻来访问查询缓存，都没查到，接着同一时间去访问数据库，同时的去执行数据库代码，对数据库访问压力过大
 
-
-
 ![1653328022622](./images/1653328022622.png)
-
-
 
 常见的解决方案有两种：
 
 * 互斥锁
 * 逻辑过期
-
-
 
 **解决方案一、使用锁来解决：**
 
@@ -1149,8 +1089,6 @@ public Customer findCustomerByIdWithBloomFilter (Integer customerId){
 
 ![1653328663897](./images/1653328663897.png)
 
-
-
 进行**对比**
 
 **互斥锁方案：**由于保证了互斥性，所以数据一致，且实现简单，因为仅仅只需要加一把锁而已，也没其他的事情需要操心，所以没有额外的内存消耗，缺点在于有锁就有死锁问题的发生，且只能串行执行性能肯定受到影响
@@ -1158,8 +1096,6 @@ public Customer findCustomerByIdWithBloomFilter (Integer customerId){
 **逻辑过期方案：** 线程读取过程中不需要等待，性能好，有一个额外的线程持有锁去进行重构数据，但是在重构数据完成前，其他的线程只能返回之前的数据，且实现起来麻烦
 
 ![1653357522914](./images/1653357522914.png)
-
-
 
 > 两种方案分别为**CP**和**AP**的需求，根据需求选择方案，选择**一致性**还是**可用性**
 
@@ -1170,8 +1106,6 @@ public Customer findCustomerByIdWithBloomFilter (Integer customerId){
 如果获取到了锁的线程，再去进行查询，查询后将数据写入redis，再释放锁，返回数据，利用互斥锁就能保证只有一个线程去执行操作数据库的逻辑，防止缓存击穿
 
 ![1653357860001](./images/1653357860001.png)
-
-
 
 **操作锁的代码：**
 
@@ -1288,7 +1222,7 @@ private Result queryWithMutex(Long id) {
     if (shopJson != null) {
         return Result.fail("店铺不存在！");
     }
-  
+
     try {
         // TODO 4 实现缓存重建
         // TODO 4.1 获取互斥锁
@@ -1303,7 +1237,7 @@ private Result queryWithMutex(Long id) {
         shopJson = stringRedisTemplate.opsForValue().get(key);
         if(StrUtil.isNotBlank(shopJson)) {
             return Result.ok(JSONUtil.toBean(shopJson, Shop.class));
-      
+
         // TODO 4.4 成功，根据id查询数据库
         Shop shop = this.getById(id);
         // 模拟缓存击穿重建业务耗时久情况
@@ -1328,8 +1262,6 @@ private Result queryWithMutex(Long id) {
     }
 }
 ```
-
-
 
 ##  2.10 利用逻辑过期解决缓存击穿问题
 
@@ -1442,7 +1374,7 @@ private Result queryWithLogicalExpire(Long id) {
             this.unlock(lockKey);
             return Result.ok(shop);
         }
-        
+
         //还是过期，开启新线程
         // TODO 6.3 成功，开启独立线程，实现缓存重建你
         CompletableFuture.runAsync(() -> {
@@ -1501,7 +1433,7 @@ public Shop queryWithLogicalExpire( Long id ) {
             this.unlock(lockKey);
             return Result.ok(shop);
         }
-        
+
         //还是过期，开启新线程
         CACHE_REBUILD_EXECUTOR.submit( ()->{
 
@@ -1578,7 +1510,7 @@ import java.util.function.Function;
 @Component
 @Slf4j
 public class RedisCacheHelper {
-    
+
     private final StringRedisTemplate stringRedisTemplate;
 
     // 使用构造注入，也可以使用自动注入
@@ -1840,7 +1772,7 @@ public class RedisCacheHelper {
     private void unlock(String key) {
         stringRedisTemplate.delete(key);
     }
-    
+
 }
 ```
 
@@ -1855,12 +1787,11 @@ public Result queryById(Long id) {
     // 缓存穿透
     // return queryWithPassThrough(id);
 
-
     /**
      * 互斥锁解决缓存击穿
      */
     // return queryWithMutex(id);
-    
+
     //使用封装好的工具类
     // Shop shop = redisCacheHelper.queryWithPassThrough(RedisConstants.CACHE_SHOP_KEY, id, Shop.class, this::getById,
     //         RedisConstants.CACHE_SHOP_TTL, TimeUnit.MINUTES);
@@ -1868,7 +1799,6 @@ public Result queryById(Long id) {
     //     return Result.fail("店铺信息不存在！");
     // } 
     // return Result.ok(shop);
-
 
     /**
      * 逻辑过期解决缓存击穿
@@ -1921,13 +1851,12 @@ public Result queryById(Long id) {
 
 - 序列号：32bit，秒内的计数器，支持每秒产生2^32^个不同ID
 
-
 ## 3.2 -Redis实现全局唯一Id
 
 ```java
 @Component
 public class RedisIdWorker {
-    
+
     @Resource
     private StringRedisTemplate stringRedisTemplate;
 
@@ -1951,7 +1880,7 @@ public class RedisIdWorker {
         LocalDateTime now = LocalDateTime.now();
         long nowSecond = now.toEpochSecond(ZoneOffset.UTC);
         long timestamp = nowSecond - BEGIN_TIMESTAMP;
-        
+
         //2 生成序列号
         //2.1 获取当前日期，精确到天，每天一个key，方便统计
         String date = now.format(DateTimeFormatter.ofPattern("yyyy:MM:dd"));
@@ -1983,7 +1912,7 @@ await 方法 是阻塞方法，我们担心分线程没有执行完时，main线
 ```java
 @Resource
 private RedisIdWorker redisIdWorker;
-    
+
 private ExecutorService threadPool = Executors.newFixedThreadPool(500);
 @Test
 void testIdWorker() throws InterruptedException {
@@ -2059,8 +1988,6 @@ public void addSeckillVoucher(Voucher voucher) {
 }
 ```
 
-
-
 使用工具保存一个优惠券
 
 POST：http://localhost:8081/voucher/seckill
@@ -2079,8 +2006,6 @@ POST：http://localhost:8081/voucher/seckill
   "endTime": "2023-10-26T23:09:04" 
 }
 ```
-
-
 
 ## 3.4 实现秒杀下单
 
@@ -2439,8 +2364,6 @@ synchronized (userId.toString().intern()) {
 
 以及在启动类上添加 **@EnableAspectJAutoProxy(exposeProxy = true)** 注解
 
-
-
 > 本节**亮点**：
 >
 > - 乐观锁解决超卖（减库存时额外判断是否大于0）
@@ -2492,9 +2415,6 @@ synchronized (userId.toString().intern()) {
 
 - 安全性：安全也是程序中必不可少的一环
 
-
-
-
 ![1653381992018](./images/1653381992018.png)
 
 常见的分布式锁有三种
@@ -2504,7 +2424,6 @@ synchronized (userId.toString().intern()) {
 2. Redis：redis作为分布式锁是非常常见的一种使用方式，现在企业级开发中基本都使用redis或者zookeeper作为分布式锁，利用setnx这个方法，如果插入key成功，则表示获得到了锁，如果有人插入成功，其他人插入失败则表示无法获得到锁，利用这套逻辑来实现分布式锁
 
 3. Zookeeper：zookeeper也是企业级开发中较好的一个实现分布式锁的方案，由于本套视频并不讲解zookeeper的原理和分布式锁的实现，所以不过多阐述
-
 
 ![1653382219377](./images/1653382219377.png)
 
@@ -2631,7 +2550,7 @@ public void unlock() {
             // 失败，返回错误信息
             return Result.fail("不允许重复下单！");
         }
-        
+
         // 成功，执行业务
         try {
             IVoucherOrderService proxy = (IVoucherOrderService) AopContext.currentProxy();
@@ -2656,8 +2575,6 @@ public void unlock() {
 
 ![1653385920025](./images/1653385920025.png)
 
-
-
 ## 4.5 解决Redis分布式锁误删问题
 
 需求：修改之前的分布式锁实现，满足：在获取锁时存入线程标示（可以用UUID表示）
@@ -2674,7 +2591,7 @@ public void unlock() {
 
 ```java
 public class SimpleRedisLock implements ILock{
-    
+
     public static final String KEY_PREFIX = "lock:";
     /**
      * 使用public static final的UUID作为JVM的区分，同一个JVM获取到的SimpleRedisLock实例ID_PREFIX相同
@@ -2790,8 +2707,6 @@ end
 -- 不一致，则直接返回
 return 0
 ```
-
-
 
 ## 4.8 利用Java代码调用Lua脚本改造分布式锁
 
@@ -2944,8 +2859,6 @@ public class SimpleRedisLock implements ILock{
 }
 ```
 
-
-
 ## 小总结
 
 基于Redis的分布式锁实现思路：
@@ -3080,7 +2993,7 @@ public Result seckillVoucher(Long voucherId) {
         RLock lock = redissonClient.getLock("lock:order:" + userId);
         //获取锁对象
         boolean isLock = lock.tryLock();
-       
+
 		//加锁失败
         if (!isLock) {
             return Result.fail("不允许重复下单");
@@ -3106,8 +3019,6 @@ public Result seckillVoucher(Long voucherId) {
 
 在分布式锁中，他采用hash结构用来存储锁，其中大key表示表示这把锁是否存在，用小key表示当前这把锁被哪个线程持有，所以接下来我们一起分析一下当前的这个lua表达式
 
-
-
 **获得锁：**
 
 ![image-20231003230525033](./images/image-20231003230525033.png)
@@ -3120,13 +3031,9 @@ public Result seckillVoucher(Long voucherId) {
 
 **ARGV[2]：  id + ":" + threadId; 锁的小key**
 
-
-
 **释放锁：**
 
 ![image-20231003230754547](./images/image-20231003230754547.png)
-
-
 
 ## 5.4 分布式锁-redission锁重试和WatchDog机制
 
@@ -3137,13 +3044,9 @@ public Result seckillVoucher(Long voucherId) {
 > - **锁重试：**当获取锁成功，返回ttl为null；当获取锁失败时，将返回剩余有效期，然后将会判断设置的等待锁的时间是否还有，如果还有则使用订阅机制，订阅锁释放的信号，收到信号后再次判断是否还有剩余时间，有就再次尝试获取锁，若获取锁失败则再次循环上面步骤
 > - **WatchDog机制：**设置锁TTL超时释放时间是因为怕业务宕机过后，造成无人能获取锁的现象，但是如果业务没有宕机也有可能被超时释放，所以设置了WatchDog机制，当**没有设置TTL时，默认为-1，才会有看门狗机制**，默认TTL时间为30s，**只要业务没有宕机**，每过1/3TTL时间即10s，就会重新设置TTL时间，达到不会过期的目的，若是自己设置了TTL时间，则没有看门狗机制，**若是业务宕机**，将无法重置TTL，过期后自动释放锁
 
-
-
 > 1. 可重入：利用hash结构记录线程id和重入次数
 > 2. 可重试：利用信号量和PubSub功能实现等待、唤醒，获取锁失败的重试机制
 > 3. 超时续约：利用watchDog,每隔一段时间(releaseTime/3),重置超时时间
-
-
 
 **说明**：由于课程中已经说明了有关tryLock的源码解析以及其看门狗原理，所以笔者在这里给大家分析lock()方法的源码解析，希望大家在学习过程中，能够掌握更多的知识
 
@@ -3209,7 +3112,7 @@ private void renewExpiration() {
     if (ee == null) {
         return;
     }
-    
+
     Timeout task = commandExecutor.getConnectionManager().newTimeout(new TimerTask() {
         @Override
         public void run(Timeout timeout) throws Exception {
@@ -3221,14 +3124,14 @@ private void renewExpiration() {
             if (threadId == null) {
                 return;
             }
-            
+
             RFuture<Boolean> future = renewExpirationAsync(threadId);
             future.onComplete((res, e) -> {
                 if (e != null) {
                     log.error("Can't update lock " + getName() + " expiration", e);
                     return;
                 }
-                
+
                 if (res) {
                     // reschedule itself
                     renewExpiration();
@@ -3236,7 +3139,7 @@ private void renewExpiration() {
             });
         }
     }, internalLockLeaseTime / 3, TimeUnit.MILLISECONDS);
-    
+
     ee.setTimeout(task);
 }
 ```
@@ -3253,15 +3156,11 @@ private void renewExpiration() {
 
 ![1653554055048](./images/1653554055048.png)
 
-
-
 那么MutiLock（连锁） 加锁原理是什么呢？笔者画了一幅图来说明
 
 > **MutiLock（连锁）：**当我们去设置了多个锁时，redission会将多个锁添加到一个集合中，然后用while循环去不停去尝试拿锁，但是会有一个总共的加锁时间，这个时间是用 需要加锁的个数 * 1500ms ，假设有3个锁，那么时间就是4500ms，假设在这4500ms内，所有的锁都加锁成功（获取到的锁会放到一个acquiredLocks列表里），那么此时才算是加锁成功，如果在4500ms有线程加锁失败，则会释放掉所有已经获得成功的锁，再次去进行重试。
 
 ![1653553093967](./images/1653553093967.png)
-
-
 
 **使用：**
 
@@ -3271,8 +3170,6 @@ RLock lock2 = redissonClient.getLock("order" + userId);
 RLock lock3 = redissonClient.getLock("order" + userId);
 RLock multiLock = redissonClient.getMultiLock(lock1, lock2, lock3);
 ```
-
-
 
 ## 5.6 分布式锁-redission锁的红锁RedLock
 
@@ -3295,8 +3192,6 @@ RedLock解决的问题和联锁一样，都是为了解决单机情况下的**�
 - 条件1：客户端从超过半数（大于等于N/2+1）的Redis实例上成功获取到了锁；
 - 条件2：客户端获取锁的总耗时没有超过锁的有效时间。
 
-
-
 计算 独立master数量 的**容错公式**：
 
 **N = 2X + 1**  (N是最终部署机器数，X是容错机器数)
@@ -3305,13 +3200,9 @@ eg：若允许1台机器出错的情况下还能有效提供服务，那么需�
 **为什么是奇数？**
 因为+1就已经可以保证X不变的情况下提供有效服务，不需要多一台机器
 
-
-
 RedLock 和 MutiLock 的区别：
 
 - RedLock只需要超过半数获得锁成功即可，成功率大于MutiLock
-
-
 
 ## 5.7 分布式锁-解锁异常问题
 
@@ -3351,8 +3242,6 @@ if(lock.isLocked() && lock.isHeldByCurrentThread()){
 }//这里为什么还要再判断一次，在5.7中讲解
 ```
 
-
-
 ## 小总结
 
 1. 不可重入Redis分布式锁：
@@ -3366,7 +3255,6 @@ if(lock.isLocked() && lock.isHeldByCurrentThread()){
    - 缺陷：运维成本高、实现复杂
 4. Redisson的RedLock：
    - 原理：多个独立的Redis节点，必须超过半数(N/2+1)都获取重入锁，才算获取锁成功
-
 
 # 6、秒杀优化
 
@@ -3394,8 +3282,6 @@ if(lock.isLocked() && lock.isHeldByCurrentThread()){
 
 ![1653560986599](./images/1653560986599.png)
 
-
-
 优化方案：我们将耗时比较短的逻辑判断放入到redis中，比如是否库存足够，比如是否一人一单，这样的操作，只要这种逻辑可以完成，就意味着我们是一定可以下单完成的，我们只需要进行快速的逻辑判断，根本就不用等下单逻辑走完，我们直接给用户返回成功， 再在后台开一个线程，后台线程慢慢的去执行queue里边的消息，这样程序不就超级快了吗？而且也不用担心线程池消耗殆尽的问题，因为这里我们的程序中并没有手动使用任何线程池，当然这里边有两个难点
 
 第一个难点是我们怎么在redis中去快速校验一人一单，还有库存判断
@@ -3404,13 +3290,9 @@ if(lock.isLocked() && lock.isHeldByCurrentThread()){
 
 ![1653561657295](./images/1653561657295.png)
 
-
-
 我们现在来看看整体思路：当用户下单之后，判断库存是否充足只需要导redis中去根据key找对应的value是否大于0即可，如果不充足，则直接结束，如果充足，继续在redis中判断用户是否可以下单，如果set集合中没有这条数据，说明他可以下单，如果set集合中没有这条记录，则将userId和优惠卷存入到redis中，并且返回0，整个过程需要保证是原子性的，我们可以使用lua来操作
 
 当以上判断逻辑走完之后，我们可以判断当前redis中返回的结果是否是0 ，如果是0，则表示可以下单，则将之前说的信息存入到到queue中去，然后返回，然后再来个线程异步的下单，前端可以通过返回的订单id来判断是否下单成功。
-
-
 
 ![1653562234886](./images/1653562234886.png)
 

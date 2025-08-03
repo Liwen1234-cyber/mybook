@@ -1,25 +1,5 @@
 <!-- Heading section doesn't work -->
-<!-- ---
-title: Linux CheatSheet
-description: The most commonly used linux commands are given here.
-created: 2022-10-21
---- -->
-
-## Table of Contents
-
-- [Linux CheatSheet for Developers](#linux-cheatsheet-for-developers)
-  - [File Commands](#file-commands)
-  - [File Permissions](#file-permissions)
-  - [Privilege Escalation](#privilege-escalation)
-  - [SSH](#ssh)
-  - [System Info](#system-info)
-  - [Shortcuts](#shortcuts)
-  - [Text Editors](#text-editors)
-  - [Archives](#archives)
-  - [Disk Usage](#disk-usage)
-  - [Search](#search)
-  - [Networking](#networking)
-  - [Environment Variables command](#environment-variables-command)
+<!--  -->
 
 # Linux CheatSheet for Developers
 
@@ -65,7 +45,7 @@ created: 2022-10-21
 **[🔼Back to Top](#table-of-contents)**
 
  ## Privilege Escalation
- 
+
 | Command | Description |
 | ------- | ----------- |
 | `sudo command` | Runs *command* as root. (If a command requires a higher permission you might have to run it with sudo)|

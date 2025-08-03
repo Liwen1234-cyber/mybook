@@ -1,23 +1,4 @@
----
-title: VSCode CheatSheet
-description: The most commonly used vscode keyboard shortcuts are given here.
-created: 2022-10-20
----
 
-## Table of Contents
-
-- [VSCode Keyboard Shortcuts for Developers](#vscode-keyboard-shortcuts-for-developers)
-  - [General Shortcuts](#general-shortcuts)
-  - [Basic Editing](#basic-editing)
-  - [Rich Languages Editing](#rich-languages-editing)
-  - [Multi-cursor and Selection](#multi-cursor-and-selection)
-  - [Display](#display)
-  - [Search and Replace](#search-and-replace)
-  - [Navigation](#navigation)
-  - [Editor Management](#editor-management)
-  - [File Management](#file-management)
-  - [Debug](#debug)
-  - [Integrated Terminal](#integrated-terminal)
 
 # VSCode Keyboard Shortcuts for Developers
 
@@ -134,7 +115,6 @@ created: 2022-10-20
 | `Ctrl + Shift + S` | Save As |
 | `Ctrl + W` | Close |
 | `Ctrl + Shift + T` | Open Recently Closed Editor |
-
 
 **[🔼Back to Top](#table-of-contents)**
 

@@ -1,36 +1,3 @@
----
-title: PHP CheatSheet
-description: The most commonly used php concepts are given here.
-created: 2022-10-23
----
-
-## Table of Contents
-
-- [PHP CheatSheet for Developers](#php-cheatsheet-for-developers)
-  - [Escape Sequence](#escape-sequence)
-  - [Operators](#operators)
-    - [Arithmetic Operators](#arithmetic-operators)
-    - [Comparison Operators](#comparison-operators)
-    - [Logical	Operators](#logicaloperators)
-    - [String Operators](#string-operators)
-    - [Array Operators](#array-operators)
-    - [Conditional Assignment Operators](#conditional-assignment-operators)
-    - [Increment/Decrement Operators](#incrementdecrement-operators)
-  - [Super global variable](#super-global-variable)
-  - [Important keywords $_SERVER](#important-keywords-_server)
-  - [Functions](#functions)
-    - [Array Function](#array-function)
-    - [PHP standard functions](#php-standard-functions)
-    - [String function](#string-function)
-    - [File function](#file-function)
-  - [Read File](#read-file)
-  - [Cookies and Session](#cookies-and-session)
-  - [Most Important Function](#most-important-function)
-    - [calender function](#calender-function)
-    - [Date/time Function](#datetime-function)
-    - [Filter Function](#filter-function)
-    - [MySQLi  Function](#mysqli--function)
-    - [PHP Regular Expression Functions](#php-regular-expression-functions)
 
 
 # PHP CheatSheet for Developers

@@ -1,37 +1,4 @@
----
-title: SQL CheatSheet
-description: The most commonly used sql queries are given here.
-created: 2022-10-22
----
 
-## Table of Contents
-
-- [SQL CheatSheet for Developers](#sql-cheatsheet-for-developers)
-- [Introduction-What-is-SQL?](#introduction-what-is-sql)
-- [SQL-Features?](#sql-features)
-- [Basic SQL](#basic-sql)
-  - [Create Database and drop database](#create-database-and-drop-database)
-  - [String Datatype](#string-datatype)
-  - [Numeric Datatype:](#numeric-datatype)
-  - [Date/Time Datatype:](#datetime-datatype)
-- [Tables](#tables)
-  - [Alter Table](#alter-table)
-  - [Insert Table](#insert-table)
-  - [Update Table](#update-table)
-  - [Delete Table](#delete-table)
-- [Important-Sql-Keywords](#important-sql-keywords)
-- [clauses-in-SQL](#clauses-in-sql)
-- [SQL-Operators](#sql-operators)
-  - [Arithmetic Operators](#arithmetic-operators)
-  - [Bitwise Operators](#bitwise-operators)
-  - [Relational Operators](#relational-operators)
-  - [Compound Operators](#compound-operators)
-  - [Logical Operators](#logical-operators)
-- [Function in sql](#function-in-sql)
-  - [SQL Server Numeric Functions](#sql-server-numeric-functions)
-  - [SQL Server Date Functions](#sql-server-date-functions)
-  - [SQL Server Advanced Functions](#sql-server-advanced-functions)
-- [Joins in SQL](#joins-in-sql)
 
 # SQL CheatSheet for Developers
 
@@ -153,7 +120,6 @@ created: 2022-10-22
 
 **[🔼Back to Top](#table-of-contents)**
 
-
 ## Update Table
 
 | COMMAND  | SYNTAX | DESCRIPTION |
@@ -163,7 +129,6 @@ created: 2022-10-22
 
 **[🔼Back to Top](#table-of-contents)**
 
-
 ## Delete Table 
 
 | COMMAND  | SYNTAX | DESCRIPTION |
@@ -172,7 +137,6 @@ created: 2022-10-22
 | DELETE| DELETE FROM table_name;| Used to delete data for all row exist in existing table        |
 
 **[🔼Back to Top](#table-of-contents)**
-
 
 # Important-Sql-Keywords
 
@@ -214,10 +178,7 @@ created: 2022-10-22
 
 **[🔼Back to Top](#table-of-contents)**
 
-
-
 # clauses-in-SQL
-
 
 |Name|	Description|	Example|
 |-------|-------|-------|
@@ -233,9 +194,9 @@ created: 2022-10-22
 **[🔼Back to Top](#table-of-contents)**
 
  # SQL-Operators
- 
+
  There are 3 main types of operators: Arithmetic, Comparision and Logical operators, each of which will be described below.
- 
+
 ## Arithmetic Operators
 
 Arithmetic Operators allows the user to perform arithmetic operations in SQL. The table below shows the list of arithmetic operators available in SQL:

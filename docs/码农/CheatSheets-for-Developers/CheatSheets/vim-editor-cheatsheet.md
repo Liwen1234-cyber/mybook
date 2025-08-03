@@ -1,25 +1,4 @@
----
-title: VIM-Editor CheatSheet
-description: The most commonly used vim-editor keyboard shortcuts are given here.
-created: 2022-10-23
----
 
-## Table of Contents
-
-- [VIM-Editor CheatSheet for Developers](#vim-editor-cheatsheet-for-developers)
-  - [Introduction](#introduction)
-  - [How to open a file in vim](#how-to-open-a-file-in-vim)
-  - [Moving by Characters, Words and Tokens](#moving-by-characters-words-and-tokens)
-  - [Moving by Lines](#moving-by-lines)
-  - [Moving by Screens](#moving-by-screens)
-  - [Inserting Text](#inserting-text)
-  - [Editing Text](#editing-text)
-  - [Cutting, Copying And Pasting](#cutting-copying-and-pasting)
-  - [Marking Text (Visual Mode)](#marking-text-visual-mode)
-  - [Visual Commands](#visual-commands)
-  - [Search in File](#search-in-file)
-  - [Saving and Exiting File](#saving-and-exiting-file)
-  - [Enabling Vim Color Schemes](#enabling-vim-color-schemes)
 
 # VIM-Editor CheatSheet for Developers
 
@@ -141,7 +120,7 @@ created: 2022-10-23
 |`#dd`            | cut the specified number of lines                      |
 |`p`              | paste after the cursor                                 |
 |`P`              | paste before the cursor                                |
-  
+
 > Replace # by number
 
 **[🔼Back to Top](#table-of-contents)**

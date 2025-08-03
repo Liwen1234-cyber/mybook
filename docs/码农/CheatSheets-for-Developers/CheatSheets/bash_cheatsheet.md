@@ -1,31 +1,4 @@
----
-title: BASH CheatSheet
-description: The most commonly used bash commands are given here.
-created: 2022-10-23
----
 
-## Table of Contents
-
-- [BASH CheatSheet for Developers](#bash-cheatsheet-for-developers)
-  - [Commands](#commands)
-    - [`tr command`](#tr-command)
-  - [One Liners](#one-liners)
-    - [`Block Bad IPs`](#block-bad-ips)
-  - [If Statements](#if-statements)
-    - [`Check if args are passed`](#check-if-args-are-passed)
-    - [`Check if required variables exist`](#check-if-required-variables-exist)
-    - [`Check if environment variables exists`](#check-if-environment-variables-exists)
-  - [While Loops](#while-loops)
-    - [`Run process for 5 Seconds`](#run-process-for-5-seconds)
-    - [`Run until state changes within ttl`](#run-until-state-changes-within-ttl)
-  - [for Loops](#for-loops)
-    - [`Upload all docker image`](#upload-all-docker-image)
-  - [Functions](#functions)
-  - [Redirecting Outputs](#redirecting-outputs)
-    - [`Stdout, Stderr`](#stdout-stderr)
-  - [Manipulating Text](#manipulating-text)
-    - [`Remove first 3 characters`](#remove-first-3-characters)
-    - [`Only show last 3 characters`](#only-show-last-3-characters)
 
 # BASH CheatSheet for Developers
 

@@ -1,14 +1,4 @@
----
-title: Conda CheatSheet
-description: The most commonly used conda commands are given here.
-created: 2022-10-22
----
 
-## Table of Contents
-
-- [Conda CheatSheet for Developers](#conda-cheatsheet-for-developers)
-  - [Basic Syntax of conda env](#basic-syntax-of-conda-env)
-  - [Using Environment](#using-environment)
 
 # Conda CheatSheet for Developers
 

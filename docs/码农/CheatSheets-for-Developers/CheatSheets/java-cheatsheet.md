@@ -1,46 +1,4 @@
----
-title: Java CheatSheet
-description: The most commonly used java concepts are given here.
-created: 2022-10-21
----
 
-## Table of Contents
-
-- [Java CheatSheet for Developers](#java-cheatsheet-for-developers)
-	- [Data Types](#data-types)
-	- [Data Conversion](#data-conversion)
-		- [String to Number](#string-to-number)
-		- [Any Type to String](#any-type-to-string)
-		- [Numeric Conversions](#numeric-conversions)
-	- [Operators](#operators)
-	- [Statements](#statements)
-		- [If Statement](#if-statement)
-		- [While Loop](#while-loop)
-		- [Do-While Loop](#do-while-loop)
-		- [For Loop](#for-loop)
-		- [For Each Loop](#for-each-loop)
-		- [Switch Statement](#switch-statement)
-		- [Exception Handling](#exception-handling)
-	- [String Methods](#string-methods)
-	- [Math Library Methods](#math-library-methods)
-	- [Types of Variables](#types-of-variables)
-	- [Java Regex](#java-regex)
-		- [Matcher Class](#matcher-class)
-	- [Inheritance in Java](#inheritance-in-java)
-		- [Single Inheritance:](#single-inheritance)
-		- [Multi-Level Inheritance:](#multi-level-inheritance)
-		- [Hierarchical Inheritance](#hierarchical-inheritance)
-		- [Hybrid Inheritance:](#hybrid-inheritance)
-	- [NOTE](#note)
-	- [Encapsulation in Java](#encapsulation-in-java)
-		- [Java Packages](#java-packages)
-	- [Abstraction in Java](#abstraction-in-java)
-		- [Abstract Class](#abstract-class)
-		- [Interface](#interface)
-	- [Polymorphism in Java](#polymorphism-in-java)
-		- [Method Overloading](#method-overloading)
-		- [Method Overriding](#method-overriding)
-	- [Collections](#collections)
 
 # Java CheatSheet for Developers
 

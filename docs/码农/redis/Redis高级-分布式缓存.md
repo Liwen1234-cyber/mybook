@@ -4,19 +4,11 @@
 
 -- 基于Redis集群解决单机Redis存在的问题
 
-
-
 单机的Redis存在四大问题：
 
 ![image-20210725144240631](./images/image-20210725144240631.png)
 
-
-
-
-
 # 0.学习目标
-
-
 
 # 1.Redis持久化
 
@@ -24,8 +16,6 @@ Redis有两种持久化方案：
 
 - RDB持久化
 - AOF持久化
-
-
 
 ## 1.1.RDB持久化
 
@@ -40,8 +30,6 @@ RDB持久化在四种情况下会执行：
 3. Redis停机时
 4. 触发RDB条件时
 
-
-
 **1）save命令**
 
 执行下面的命令，可以立即执行一次RDB：
@@ -49,8 +37,6 @@ RDB持久化在四种情况下会执行：
 ![image-20210725144536958](./images/image-20210725144536958.png)
 
 save命令会导致主进程执行RDB，这个过程中其它所有命令都会被阻塞。只有在数据迁移时可能用到。
-
-
 
 **2）bgsave命令**
 
@@ -60,13 +46,9 @@ save命令会导致主进程执行RDB，这个过程中其它所有命令都会�
 
 这个命令执行后会开启独立进程完成RDB，主进程可以持续处理用户请求，不受影响。
 
-
-
 **3）停机时**
 
 Redis停机时会执行一次save命令，实现RDB持久化。
-
-
 
 **4）触发RDB条件**
 
@@ -89,8 +71,6 @@ save 300 100
 save 60 10000
 ```
 
-
-
 RDB的其它配置也可以在redis.conf文件中设置：
 
 ```properties
@@ -104,8 +84,6 @@ dbfilename dump.rdb
 dir ./ 
 ```
 
-
-
 ### 1.1.2.RDB原理
 
 bgsave开始时会**fork**主进程得到子进程，子进程**共享**主进程的内存数据。完成fork后读取**共享**内存数据并写入 RDB 文件**替换**旧的RDB文件。
@@ -116,8 +94,6 @@ bgsave开始时会**fork**主进程得到子进程，子进程**共享**主进�
 - 当主进程执行**写操作**时，将共享数据设置为read-only，**拷贝**一份数据，执行**写**操作，之后的**读**也会在副本上进行。
 
 ![image-20210725151319695](./images/image-20210725151319695.png)
-
-
 
 ### 1.1.3.小结
 
@@ -138,19 +114,13 @@ RDB的缺点？
 - RDB执行间隔时间长，两次RDB之间写入数据有丢失的风险
 - fork子进程、压缩、写出RDB文件都比较耗时
 
-
-
 ## 1.2.AOF持久化
-
-
 
 ### 1.2.1.AOF原理
 
 AOF全称为Append Only File（追加文件）。Redis处理的每一个写命令都会记录在AOF文件，可以看做是命令日志文件。
 
 ![image-20210725151543640](./images/image-20210725151543640.png)
-
-
 
 ### 1.2.2.AOF配置
 
@@ -163,8 +133,6 @@ appendonly yes
 appendfilename "appendonly.aof"
 ```
 
-
-
 AOF的命令记录的频率也可以通过redis.conf文件来配：
 
 ```properties
@@ -176,13 +144,9 @@ appendfsync everysec
 appendfsync no
 ```
 
-
-
 三种策略对比：
 
 ![image-20210725151654046](./images/image-20210725151654046.png)
-
-
 
 ### 1.2.3.AOF文件重写
 
@@ -193,8 +157,6 @@ appendfsync no
 如图，AOF原本有三个命令，但是`set num 123 和 set num 666`都是对num的操作，第二次会覆盖第一次的值，因此第一个命令记录下来没有意义。
 
 所以重写命令后，AOF文件内容就是：`mset name jack num 666`
-
-
 
 Redis也会在触发阈值时**自动去重写AOF文件**。阈值也可以在redis.conf中配置：
 
@@ -215,8 +177,6 @@ aof文件保存位置：
 
 **==redis7：会在RAB文件保存的位置上加上一个自己设定的appenddirname目录，保存在其中==**
 
-
-
 文件格式：
 
 redis6：apendfilename.aof
@@ -227,15 +187,11 @@ redis7：**aof文件被拆分为三个**
 
 ![image-20231013214141914](./images/image-20231013214141914.png)
 
-
-
 ## 1.3.RDB与AOF对比
 
 RDB和AOF各有自己的优缺点，如果对数据安全性要求较高，在实际开发中往往会**结合**两者来使用。
 
 ![image-20210725151940515](./images/image-20210725151940515.png)
-
-
 
 ## 1.4 RDB和AOF混合使用
 
@@ -259,10 +215,6 @@ RDB和AOF各有自己的优缺点，如果对数据安全性要求较高，在�
 
 **情况4：设置了save参数以开启自动触发RDB，若未开启AOF，则由RDB独自完成备份，若开启了AOF且开启了混合模式，则由RDB和AOF混合完成备份，生成的AOF文件包括RDB头部和AOF混写，若未开启混合模式，则以AOF为主，AOF优先级高**
 
-
-
-
-
 # 2.Redis主从
 
 ## 2.1.搭建主从架构
@@ -275,21 +227,13 @@ RDB和AOF各有自己的优缺点，如果对数据安全性要求较高，在�
 
 ![image-20210725152052501](./images/image-20210725152052501.png) 
 
-
-
-
-
 ## 2.2.主从数据同步原理
-
-
 
 ### 2.2.1.全量同步
 
 主从第一次建立连接时，会执行**全量同步**，将master节点的所有数据都拷贝给slave节点，流程：
 
 ![image-20210725152222497](./images/image-20210725152222497.png)
-
-
 
 这里有一个问题，**master如何得知salve是第一次来连接呢**？？
 
@@ -299,8 +243,6 @@ RDB和AOF各有自己的优缺点，如果对数据安全性要求较高，在�
 - **offset**：偏移量，随着记录在repl_baklog中的数据增多而逐渐增大。slave完成同步时也会记录当前同步的offset。如果slave的offset小于master的offset，说明slave数据落后于master，需要更新。
 
 因此slave做数据同步，必须向master声明自己的replication id 和offset，master才可以判断到底需要同步哪些数据。
-
-
 
 因为slave原本也是一个master，有自己的replid和offset，当第一次变成slave，与master建立连接时，发送的replid和offset是自己的replid和offset。
 
@@ -314,8 +256,6 @@ master会将自己的replid和offset都发送给这个slave，slave保存这些�
 
 ![image-20210725152700914](./images/image-20210725152700914.png)
 
-
-
 完整流程描述：
 
 - slave节点请求增量同步
@@ -325,8 +265,6 @@ master会将自己的replid和offset都发送给这个slave，slave保存这些�
 - master将RDB期间的命令记录在repl_baklog，并持续将log中的命令发送给slave
 - slave执行接收到的命令，保持与master之间的同步
 
-
-
 ### 2.2.2.增量同步
 
 全量同步需要先做RDB，然后将RDB文件通过网络传输个slave，成本太高了。因此除了第一次做全量同步，其它大多数时候slave与master都是做**增量同步**。
@@ -335,11 +273,7 @@ master会将自己的replid和offset都发送给这个slave，slave保存这些�
 
 ![image-20210725153201086](./images/image-20210725153201086.png)
 
-
-
 那么master怎么知道slave与自己的数据差异在哪里呢?
-
-
 
 ### 2.2.3.repl_backlog原理
 
@@ -359,15 +293,11 @@ slave与master的offset之间的差异，就是salve需要增量拷贝的数据�
 
 ![image-20210725153524190](./images/image-20210725153524190.png) 
 
-
-
 直到数组被填满：
 
 ![image-20210725153715910](./images/image-20210725153715910.png) 
 
 此时，如果有新的数据写入，就会覆盖数组中的旧数据。不过，旧的数据只要是绿色的，说明是已经被同步到slave的数据，即便被覆盖了也没什么影响。因为未同步的仅仅是红色部分。
-
-
 
 但是，如果slave出现网络阻塞，导致master的offset远远超过了slave的offset： 
 
@@ -377,15 +307,9 @@ slave与master的offset之间的差异，就是salve需要增量拷贝的数据�
 
 ![image-20210725154155984](./images/image-20210725154155984.png) 
 
-
-
 棕色框中的红色部分，就是尚未同步，但是却已经被覆盖的数据。此时如果slave恢复，需要同步，却**发现自己的offset都没有了，无法完成增量同步了**。`只能做全量同步`。
 
 ![image-20210725154216392](./images/image-20210725154216392.png)
-
-
-
-
 
 ## 2.3.主从同步优化
 
@@ -404,8 +328,6 @@ slave与master的offset之间的差异，就是salve需要增量拷贝的数据�
 
 ![image-20210725154405899](./images/image-20210725154405899.png)
 
-
-
 ## 2.4.小结
 
 简述全量同步和增量同步区别？
@@ -421,10 +343,6 @@ slave与master的offset之间的差异，就是salve需要增量拷贝的数据�
 什么时候执行增量同步？
 
 - slave节点断开又恢复，并且在repl_baklog中能找到offset时
-
-
-
-
 
 # 3.Redis哨兵
 
@@ -444,8 +362,6 @@ Redis提供了哨兵（Sentinel）机制来实现主从集群的自动故障恢�
 - **自动故障恢复**：如果master故障，Sentinel会将一个slave提升为master。当故障实例恢复后也以新的master为主
 - **通知**：Sentinel充当Redis客户端的服务发现来源，当集群发生故障转移时，会将最新信息推送给Redis的客户端
 
-
-
 ### 3.1.2.集群监控原理
 
 Sentinel基于心跳机制监测服务状态，**每隔1秒向集群的每个实例发送ping命令**：
@@ -456,16 +372,12 @@ Sentinel基于心跳机制监测服务状态，**每隔1秒向集群的每个实
 
 ![image-20210725154632354](./images/image-20210725154632354.png)
 
-
-
 ### 3.1.3.集群故障恢复原理
 
 一旦发现master故障，会在sentinel集群中**选出一个sentinel-leader**，采用**Raft算法**
 
 - Raft算法的基本思路是**先到先得**
 - 比如sentinel 1首先发现master宕机，那么他就会向sentinel 2和3发送请求成为leader，若sentinel 2和3没有接受/同意过别人的请求，就会同意sentinel 1的请求
-
-
 
 一旦发现master故障，sentinel-leader需要在salve中**选择**一个作为**新的master**，选择依据是这样的：
 
@@ -474,8 +386,6 @@ Sentinel基于心跳机制监测服务状态，**每隔1秒向集群的每个实
 - 如果slave-prority一样，则判断slave节点的**offset值，越大说明数据越新，优先级越高**
 - 最后是判断slave节点的**运行id大小**，越小优先级越高。
 
-
-
 当选出一个新的master后，该**如何实现切换**呢？
 
 流程如下：
@@ -483,8 +393,6 @@ Sentinel基于心跳机制监测服务状态，**每隔1秒向集群的每个实
 - sentinel给备选的slave1节点发送**slaveof no one**命令，让该节点成为master
 - sentinel给所有其它slave发送slaveof 192.168.111.100 7002 命令，让这些slave成为新master的从节点，开始从新的master上同步数据。
 - 最后，sentinel**将故障节点标记为slave**，当故障节点恢复后会自动成为新的master的slave节点
-
-
 
 ![image-20210725154816841](./images/image-20210725154816841.png)
 
@@ -524,15 +432,11 @@ Sentinel如何判断一个redis实例是否健康？
 - 然后让所有节点都执行slaveof 新master
 - 修改故障节点配置，添加slaveof 新master
 
-
-
 ## 3.2.搭建哨兵集群
 
 具体搭建流程参考课前资料《Redis集群.md》：
 
 ![image-20210725155019276](./images/image-20210725155019276.png) 
-
-
 
 ## 3.3.RedisTemplate
 
@@ -546,8 +450,6 @@ Sentinel如何判断一个redis实例是否健康？
 
 ![image-20210725155124958](./images/image-20210725155124958.png) 
 
-
-
 ### 3.3.2.引入依赖
 
 在项目的pom文件中引入依赖：
@@ -558,8 +460,6 @@ Sentinel如何判断一个redis实例是否健康？
     <artifactId>spring-boot-starter-data-redis</artifactId>
 </dependency>
 ```
-
-
 
 ### 3.3.3.配置Redis地址
 
@@ -576,8 +476,6 @@ spring:
         - 192.168.111.100:27003
 ```
 
-
-
 ### 3.3.4.配置读写分离
 
 在项目的启动类中，添加一个新的bean：
@@ -589,8 +487,6 @@ public LettuceClientConfigurationBuilderCustomizer clientConfigurationBuilderCus
 }
 ```
 
-
-
 这个bean中配置的就是读写策略，包括四种：
 
 - MASTER：从主节点读取
@@ -598,13 +494,7 @@ public LettuceClientConfigurationBuilderCustomizer clientConfigurationBuilderCus
 - REPLICA：从slave（replica）节点读取
 - REPLICA_PREFERRED：优先从slave（replica）节点读取，所有的slave都不可用才读取master
 
-
-
-
-
 # 4.Redis分片集群
-
-
 
 ## 4.1.分片集群的特征
 
@@ -618,8 +508,6 @@ public LettuceClientConfigurationBuilderCustomizer clientConfigurationBuilderCus
 
 ![image-20210725155747294](./images/image-20210725155747294.png)
 
-
-
 分片集群特征：
 
 - 集群中有多个master，每个master保存不同数据
@@ -630,15 +518,11 @@ public LettuceClientConfigurationBuilderCustomizer clientConfigurationBuilderCus
 
 - 客户端请求可以访问集群任意节点，最终都会被转发到正确节点
 
-
-
 ## 4.2.搭建分片集群
 
 具体搭建流程参考课前资料《Redis集群.md》：
 
 ![image-20210725155806288](./images/image-20210725155806288.png) 
-
-
 
 ## 4.3.散列插槽slot
 
@@ -648,14 +532,10 @@ Redis会把每一个master节点映射到0~16383共16384个插槽（hash slot）
 
 ![image-20210725155820320](./images/image-20210725155820320.png)
 
-
-
 数据key不是与节点绑定，而是与插槽绑定。redis会根据key的有效部分计算插槽值，分两种情况：
 
 - key中包含"{}"，且“{}”中至少包含1个字符，“{}”中的部分是有效部分
 - key中不包含“{}”，整个key都是有效部分
-
-
 
 **为什么是16384（2^14^）个槽**，CRC16算法产生的hash值有16bit，为什么不使用2^16^=65536个槽位呢？
 
@@ -670,8 +550,6 @@ Redis会把每一个master节点映射到0~16383共16384个插槽（hash slot）
 ![image-20230410223913265](./images/image-20230410223913265.png)
 
 > **（3）在节点少的情况下，即小型集群中，因为填充率为slots/N，若采用65536的话，填充率将会很高，压缩比将会很低，不容易传输，但是采用16384的话，填充率低一些，压缩比将会高很多，容易传输些**
-
-
 
 ### 4.3.2.槽位映射算法：一致性哈希算法
 
@@ -696,8 +574,6 @@ Redis会把每一个master节点映射到0~16383共16384个插槽（hash slot）
      例如：新增了一个节点，那么该节点逆时针到上一个节点之间的数据归新节点所有；删除了一个节点，那么该节点逆时针到上一个节点之间的数据归顺时针下一个节点所有
    - 缺点：当节点太少时，容易发生数据倾斜问题![](./images/image-20231027233202077.png)
 
-
-
 ### 4.3.3.客户端操作
 
 **连接客户端集群模式：**
@@ -714,8 +590,6 @@ redis-cli -a 123456 -p 6381 -c
 
 - -c：集群模式，若不加-c，根据key映射的slot不在此节点时将会报错
 
-
-
 例如：key是num，那么就根据num计算，如果是{itcast}num，则根据itcast计算。计算方式是利用CRC16算法得到一个hash值，然后对16384取余，得到的结果就是slot值。
 
 ![image-20210725155850200](./images/image-20210725155850200.png) 
@@ -724,13 +598,9 @@ redis-cli -a 123456 -p 6381 -c
 
 到了7003后，执行`get num`时，对num做hash运算，对16384取余，得到的结果是2765，因此需要切换到7001节点
 
-
-
 如何将同一类数据固定的**保存在同一个Redis实例**？
 
 - 这一类数据使用相同的有效部分，例如key都以**{typeId}为前缀**
-
-
 
 **查看集群节点信息：**
 
@@ -742,15 +612,11 @@ redis-cli -a 123456 -p 6381 -c
 redis-cli -a 123456 -p 7001 cluster nodes
 ```
 
-
-
 **查看某个key对应的slot：**
 
 ```
 cluster keyslot key
 ```
-
-
 
 **查看slot是否被使用：**
 
@@ -760,8 +626,6 @@ cluster countkeysinslot 槽位数字编号
 
 - 返回0：没被使用
 - 返回1：已被使用
-
-
 
 ### 4.3.4.小结
 
@@ -775,12 +639,6 @@ Redis如何判断某个key应该在哪个实例？
 
 - 这一类数据使用相同的有效部分，例如key都以{typeId}为前缀
 
-
-
-
-
-
-
 ## 4.4.集群伸缩
 
 redis-cli --cluster提供了很多操作集群的命令，可以通过下面方式查看：
@@ -791,8 +649,6 @@ redis-cli --cluster提供了很多操作集群的命令，可以通过下面方�
 
 ![image-20210725160448139](./images/image-20210725160448139.png)
 
-
-
 ### 4.4.1.需求分析
 
 需求：向集群中添加一个新的master节点，并向其中存储 num = 10
@@ -801,14 +657,10 @@ redis-cli --cluster提供了很多操作集群的命令，可以通过下面方�
 - 添加7004到之前的集群，并作为一个master节点
 - 给7004节点分配插槽，使得num这个key可以存储到7004实例
 
-
-
 这里需要两个新的功能：
 
 - 添加一个节点到集群中
 - 将部分插槽分配到新插槽
-
-
 
 ### 4.4.2.创建新的redis实例
 
@@ -836,8 +688,6 @@ sed /s/6379/7004/g 7004/redis.conf
 redis-server 7004/redis.conf
 ```
 
-
-
 ### 4.4.3.添加新节点到redis
 
 我的：
@@ -854,21 +704,15 @@ redis-cli -a 111111 --cluster add-node 192.168.111.100:6388 192.168.111.100:6387
 redis-cli -a 111111 --cluster check 192.168.111.100:6381		#第三c
 ```
 
-
-
 添加节点的语法如下：
 
 ![image-20210725160448139](./images/image-20210725160448139.png)
-
-
 
 执行命令：
 
 ```sh
 redis-cli --cluster add-node 192.168.111.100:7004 192.168.111.100:7001
 ```
-
-
 
 通过命令查看集群状态：
 
@@ -882,15 +726,11 @@ redis-cli -p 7001 cluster nodes
 redis-cli -a 111111 --cluster check 192.168.111.100:6381
 ```
 
-
-
 如图，7004加入了集群，并且默认是一个master节点：
 
 ![image-20210725161007099](./images/image-20210725161007099.png)
 
 但是，可以看到7004节点的插槽数量为0，因此没有任何数据可以存储到7004上
-
-
 
 ### 4.4.4.转移插槽
 
@@ -900,13 +740,9 @@ redis-cli -a 111111 --cluster check 192.168.111.100:6381
 
 如上图所示，num的插槽为2765.
 
-
-
 我们可以将0~3000的插槽从7001转移到7004，命令格式如下：
 
 ![image-20210725161401925](./images/image-20210725161401925.png)
-
-
 
 具体命令如下：
 
@@ -917,8 +753,6 @@ redis-cli -a 111111 --cluster check 192.168.111.100:6381
 得到下面的反馈：
 
 ![image-20210725161540841](./images/image-20210725161540841.png)
-
-
 
 询问要移动多少个插槽，我们计划是3000个：
 
@@ -942,8 +776,6 @@ redis-cli -a 111111 --cluster check 192.168.111.100:6381
 - 具体的id：目标节点的id
 - done：没有了
 
-
-
 这里我们要从7001获取，因此填写7001的id：
 
 ![image-20210725162030478](./images/image-20210725162030478.png)
@@ -964,10 +796,6 @@ redis-cli -a 111111 --cluster check 192.168.111.100:6381
 
 目的达成。
 
-
-
-
-
 ### 4.4.5.集群缩容
 
 我的：
@@ -982,8 +810,6 @@ redis-cli -a 111111 --cluster del-node 192.168.111.100:6387 xxxxxxxx(6387id)  #�
 redis-cli -a 111111 --cluster check 192.168.111.100:6381	#第三次检查
 ```
 
-
-
 ## 4.5.故障转移
 
 集群初识状态是这样的：
@@ -991,8 +817,6 @@ redis-cli -a 111111 --cluster check 192.168.111.100:6381	#第三次检查
 ![image-20210727161152065](./images/image-20210727161152065.png)
 
 其中7001、7002、7003都是master，我们计划让7002宕机。
-
-
 
 ### 4.5.1.自动故障转移
 
@@ -1003,8 +827,6 @@ redis-cli -a 111111 --cluster check 192.168.111.100:6381	#第三次检查
 ```sh
 redis-cli -p 7002 shutdown
 ```
-
-
 
 1）首先是该实例与其它实例失去连接
 
@@ -1020,25 +842,17 @@ redis-cli -p 7002 shutdown
 
 ![image-20210727160803386](./images/image-20210727160803386.png)
 
-
-
-
-
 ### 4.5.2.手动故障转移
 
 利用cluster failover命令可以手动让集群中的某个master宕机，切换到执行cluster failover命令的这个slave节点，实现无感知的数据迁移。其流程如下：
 
 ![image-20210725162441407](./images/image-20210725162441407.png)
 
-
-
 这种failover命令可以指定三种模式：
 
 - 缺省：默认的流程，如图1~6歩
 - force：省略了对offset的一致性校验
 - takeover：直接执行第5歩，忽略数据一致性、忽略master状态和其它master的意见
-
-
 
 **案例需求**：在7002这个slave节点执行手动故障转移，重新夺回master地位
 
@@ -1051,8 +865,6 @@ redis-cli -p 7002 shutdown
 如图：
 
 ![image-20210727160037766](./images/image-20210727160037766.png)
-
-
 
 效果：
 
@@ -1117,6 +929,4 @@ spring:
         - 192.168.111.100:8002
         - 192.168.111.100:8003
 ```
-
-
 

@@ -1,8 +1,4 @@
----
-title: Python CheatSheet
-description: The most commonly used Python concepts are given here.
-created: 2022-10-20
----
+
 
 # Python CheatSheet for Developers
 
@@ -16,7 +12,6 @@ created: 2022-10-20
 **&nbsp;&nbsp;&nbsp;** **6. Advanced:** **&nbsp;&nbsp;&nbsp;**  **[`Threading`](#threading)**__,__ **[`Operator`](#operator)**__,__ **[`Introspection`](#introspection)**__,__ **[`Metaprograming`](#metaprogramming)**__,__ **[`Eval`](#eval)**__,__ **[`Coroutines`](#coroutines)**__.__  
 **&nbsp;&nbsp;&nbsp;** **7. Libraries:** **&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**  **[`Progress_Bar`](#progress-bar)**__,__ **[`Plot`](#plot)**__,__ **[`Table`](#table)**__,__ **[`Curses`](#curses)**__,__ **[`Logging`](#logging)**__,__ **[`Scraping`](#scraping)**__,__ **[`Web`](#web)**__,__ **[`Profile`](#profiling)**__,__  
 **&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;** **[`NumPy`](#numpy)**__,__ **[`Image`](#image)**__,__ **[`Audio`](#audio)**__,__ **[`PyGames`](#pygame)**__,__ **[`Pandas`](#pandas)**__,__ **[`OpenCV`](#opencv)**__,__ **[`DataFrame`](#dataframe)**__.__
-
 
 Main
 ----
@@ -709,7 +704,6 @@ def func(<nondefault_args>, <default_args>): ...  # def func(x, y=0): ...
 * **Default values are evaluated when function is first encountered in the scope.**
 * **Any mutation of a mutable default value will persist between invocations.**
 
-
 Splat Operator
 --------------
 ### Inside Function Call
@@ -851,7 +845,6 @@ import <package>.<module>  # Imports a built-in or '<package>/<module>.py'.
 * **Package is a collection of modules, but it can also define its own objects.**
 * **On a filesystem this corresponds to a directory of Python files with an optional init script.**
 * **Running `'import <package>'` does not automatically provide access to the package's modules unless they are explicitly imported in its init script.**
-
 
 Closure
 -------
@@ -1248,7 +1241,6 @@ class MyOpen:
 ...     print(file.read())
 Hello World!
 ```
-
 
 Iterable Duck Types
 -------------------
@@ -1751,7 +1743,6 @@ os.makedirs(<path>, mode=0o777)     # Creates all path's dirs. Also: `exist_ok=F
 shutil.copy(from, to)               # Copies the file. 'to' can exist or be a dir.
 shutil.copytree(from, to)           # Copies the directory. 'to' must not exist.
 ```
-
 
 ```python
 os.rename(from, to)                 # Renames/moves the file or directory.
@@ -2767,7 +2758,6 @@ right = [[0.1,  0.6,  0.8],                             # Shape: (3, 3) <- !
 
 #### 3. If neither non-matching dimension has size 1, raise an error.
 
-
 ### Example
 #### For each point returns index of its nearest point (`[0.1, 0.6, 0.8] => [1, 2, 1]`):
 
@@ -2872,7 +2862,6 @@ from PIL import ImageDraw
 * **Use `'width=<int>'` to set the width of lines or contours.**
 * **Use `'outline=<color>'` to set the color of the contours.**
 * **Color can be an int, tuple, `'#rrggbb[aa]'` string or a color name.**
-
 
 Animation
 ---------
@@ -2999,7 +2988,6 @@ engine = pyttsx3.init()
 engine.say('Sally sells seashells by the seashore.')
 engine.runAndWait()
 ```
-
 
 Synthesizer
 -----------
@@ -3540,7 +3528,6 @@ c  7  8
 <Sr/DF>       = <R>.mean/sum/max()             # Or: <R>.apply/agg(<agg_func/str>)
 ```
 
-
 Plotly
 ------
 ```python
@@ -3552,9 +3539,6 @@ from plotly.express import line
 ```
 
 #### Covid deaths by continent:
-
-![Covid Deaths](web/covid_deaths.png)
-<div id="2a950764-39fc-416d-97fe-0a6226a3095f" class="plotly-graph-div" style="height:340px; width:100%;"></div>
 
 ```python
 covid = pd.read_csv('https://covid.ourworldindata.org/data/owid-covid-data.csv',
@@ -3571,9 +3555,6 @@ line(df, x='Date', y='Total Deaths per Million', color='Continent').show()
 ```
 
 #### Confirmed covid cases, Dow Jones, Gold, and Bitcoin price:
-
-![Covid Cases](web/covid_cases.png)
-<div id="e23ccacc-a456-478b-b467-7282a2165921" class="plotly-graph-div" style="height:315px; width:100%;"></div>
 
 ```python
 import pandas as pd
@@ -3620,7 +3601,6 @@ if __name__ == '__main__':
     main()
 ```
 
-
 PySimpleGUI
 -----------
 ```python
@@ -3631,7 +3611,6 @@ window = sg.Window('Window Title', layout)
 event, values = window.read()
 print(f'Hello {values[0]}!' if event == 'Ok' else '')
 ```
-
 
 Appendix
 --------
@@ -3689,10 +3668,8 @@ from dataclasses import make_dataclass
 from enum import Enum
 import functools as ft, itertools as it, operator as op, re
 
-
 def main():
     pass
-
 
 ###
 ##  UTIL
@@ -3702,11 +3679,9 @@ def read_file(filename):
     with open(filename, encoding='utf-8') as file:
         return file.readlines()
 
-
 if __name__ == '__main__':
     main()
 ```
-
 
 Index
 -----

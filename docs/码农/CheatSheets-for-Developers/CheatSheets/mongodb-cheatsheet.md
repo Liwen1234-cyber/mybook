@@ -1,23 +1,4 @@
----
-title: MongoDB CheatSheet
-description: The most commonly used MongoDB commands are given here.
-created: 2022-10-27
----
 
-## Table of Contents
-
-- [Mongo-DB CheatSheet for Developers](#mongo-db-cheatsheet-for-developers)
-  - [Database Commands](#database-commands)
-  - [Collection Commands](#collection-commands)
-  - [Row(Document) Commands](#rowdocument-commands)
-  - [MongoDB Query Operators](#mongodb-query-operators)
-    - [Comparison Operators](#comparison-operators)
-    - [Logical Operators](#logical-operators)
-    - [Evaluation Operators](#evaluation-operators)
-  - [MongoDB Update Operators](#mongodb-update-operators)
-    - [Fields](#fields)
-    - [Array](#array)
-  - [MongoDB - Aggregation](#mongodb---aggregation)
 
 # Mongo-DB CheatSheet for Developers
 

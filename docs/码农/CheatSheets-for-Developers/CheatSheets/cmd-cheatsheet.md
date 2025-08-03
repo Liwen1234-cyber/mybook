@@ -1,19 +1,4 @@
----
-title: CMD CheatSheet
-description: The most commonly used cmd commands are given here.
-created: 2022-10-25
----
 
-## Table of Contents
-
-- [CMD CheatSheet for Developers](#cmd-cheatsheet-for-developers)
-- [RAA (Run As Administrator)](#raa-run-as-administrator)
-  - [File and Folder Management:](#file-and-folder-management)
-  - [Applications and Processes:](#applications-and-processes)
-  - [Disk Management:](#disk-management)
-  - [System Information:](#system-information)
-  - [Network:](#network)
-  - [Command Line Setup:](#command-line-setup)
 
 # CMD CheatSheet for Developers
 
@@ -112,7 +97,7 @@ created: 2022-10-25
 **[🔼Back to Top](#table-of-contents)**
 
 ## Command Line Setup: 
- 
+
 |    Command    | Description                                                                    |
 | :-----------: | ------------------------------------------------------------------------------ |
 |     `cls`     | Clear screen.                                                                  |

@@ -1,48 +1,4 @@
----
-title: CPP-STL CheatSheet
-description: Some STL library are implemented here.
-created: 2022-10-22
----
 
-## Table of Contents
-
-- [CPP STL CheatSheet for Developers](#cpp-stl-cheatsheet-for-developers)
-	- [Vector](#vector)
-		- [Vector insertion](#vector)
-		- [Vector Display](#vector)
-		- [Vector Maximum element](#vector)
-		- [Vector Minimum element](#vector)
-		- [Vector sort](#vector)
-		- [Vector reverse](#vector)
-		- [Vector deletion](#vector)
-	- [Set](#set)
-		- [Set insertion](#set)
-		- [Set Display](#set)
-	- [Unordered Set](#unordered-set)
-		- [Unordered insertion](#unordered-set)
-		- [Unordered Display](#unordered-set)
-	- [Map](#map)
-		- [Map insertion](#map)
-		- [Map Display](#map)
-	- [Stack](#stack)
-		- [Stack insertion](#stack)
-		- [Stack Display](#stack)
-	- [Queue](#queue)
-		- [Queue insertion](#queue)
-		- [Queue Display](#queue)
-	- [Deque](#deque)
-		- [Deque insertion](#deque)
-		- [Deque Display](#deque)
-    - [Vector Pair](#vector-pair)
-		- [Vector pair insertion](#vector-pair)
-		- [Vector pair Display](#vector-pair)
-	- [List](#list)
-		- [List insertion](#list)
-		- [List Display](#list)
-		- [List deletion](#list)
-	- [Priority Queue](#priority-queue)
-		- [Priority Queue insertion](#priority-queue)
-		- [Priority Queue Display](#priority-queue)
 
 # C++ STL CheatSheet for Developers
 
@@ -51,7 +7,7 @@ created: 2022-10-22
 ```cpp 
     // Vector  initialization 
     vector <int> v;
-    
+
     // Vector  Insertion element
     cout << "Insertion of element in vector: " << endl;
     cout << endl;
@@ -60,7 +16,7 @@ created: 2022-10-22
     {
         v.push_back(a[i]);
     }
-    
+
     // Vector  Display element
     cout << "Display element of vector " << endl;
 
@@ -69,10 +25,10 @@ created: 2022-10-22
         cout << v[i] << " ";
     }
     cout << endl;
-    
+
     // Vector maximum element
     int maximum = *max_element(v.begin(), v.end());
-    
+
     // Vector minimum element
     int minimum = *min_element(v.begin(), v.end());
 
@@ -141,7 +97,7 @@ created: 2022-10-22
     // Unordered Set initialization 
     unordered_set <int> s1;
     cout << endl;
-    
+
     // Unordered set insertion 
     cout << "Insertion in unordered set " << endl;
 
@@ -149,7 +105,7 @@ created: 2022-10-22
     {
         s1.insert(a[i]);
     }
-    
+
     // Unordered set display
     cout << "Display of unordered set element" << endl;
 
@@ -167,7 +123,7 @@ created: 2022-10-22
     // Map initialization 
     map <int, int> m;
     cout << endl;
-    
+
     // Map insertion
     cout << "Insertion in map " << endl;
     for (int i = 0; i < n; i++)
@@ -175,7 +131,7 @@ created: 2022-10-22
         m[a[i]]++;
     }
     cout << "Display of map element" << endl;
-    
+
     // Map display
     for (auto i = m.begin(); i != m.end(); i++)
     {
@@ -199,7 +155,7 @@ created: 2022-10-22
     {
         st.push(a[i]);
     }
-    
+
     // Stack display
     cout << "Display and removal of stack element" << endl;
 
@@ -226,7 +182,7 @@ created: 2022-10-22
     {
         q.push(a[i]);
     }
-    
+
     // Queue display
     cout << "Display of queue element" << endl;
 
@@ -272,7 +228,7 @@ created: 2022-10-22
 ```cpp
     // Vector pair initialization 
     vector<pair<int, int>> p;
-    
+
     // Vector pair insertion
     cout << "Insertion in vector pair " << endl;
     cout << endl;
@@ -290,12 +246,12 @@ created: 2022-10-22
         cout << p[i].first << " " << p[i].second << endl;
     }
     cout << endl;
-    
+
     // Vector pair sorting according to first element
     cout << "Sorting according to first element\n";
     sort (v.begin(), v.end());
     cout << "\n";
-    
+
     // Vector pair sorting according to second element
     cout << "Sorting according to second element\n";
     bool second_sorter (const pair <int,int> &a, const pair <int,int> &b) // comparator function, to be put outside main
@@ -314,7 +270,7 @@ created: 2022-10-22
     // List initialization 
     list <int> LI;
     list <int>::iterator it;
-    
+
     // Inserts elements at end of list
     LI.push_back(4);
 
@@ -342,7 +298,7 @@ created: 2022-10-22
 
     // Removes last element from list
     LI.pop_back();
-	
+
     // Removes first element from list
     LI.pop_front();
 ```
@@ -365,10 +321,10 @@ created: 2022-10-22
 		g.pop();
 	}
 	cout << '\n';
-	
+
 	cout << "\n size if pq : " << pq.size();
 	cout << "\n top element of pq : " << pq.top();
-	
+
 	// Priority queue deletion
 	pq.pop();
 ```

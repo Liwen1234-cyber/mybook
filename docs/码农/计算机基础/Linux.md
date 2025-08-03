@@ -1,6 +1,5 @@
 # Linux
 
-
 ## 前言
 
 为了便于理解，本文从常用操作和概念开始讲起。虽然已经尽量做到简化，但是涉及到的内容还是有点多。在面试中，Linux 知识点相对于网络和操作系统等知识点而言不是那么重要，只需要重点掌握一些原理和命令即可。为了方便大家准备面试，在此先将一些比较重要的知识点列出来：
@@ -95,8 +94,6 @@ Linux 发行版是 Linux 内核及各种应用软件的集成版本。
 ### VIM 三个模式
 
 ![](./images/image-20191209002818626.png)
-
-
 
 - 一般指令模式（Command mode）：VIM 的默认模式，可以用于移动游标查看内容；
 - 编辑模式（Insert mode）：按下 "i" 等按键之后进入，可以对文本进行编辑；
@@ -470,7 +467,6 @@ cp [-adfilprsu] source destination
 ### 链接
 
 ![](./images/1e46fd03-0cda-4d60-9b1c-0c256edaf6b2.png)
-
 
 ```html
 ## ln [-sf] source_filename dist_filename

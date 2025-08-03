@@ -1,38 +1,4 @@
----
-title: Kotlin CheatSheet
-description: You can have the most important elements of Kotlin right under your grasp.
-created: 2022-10-18
----
 
-## Table of Contents
-
-- [Git CheatSheet for Developers](#git-cheatsheet-for-developers)
-  - [About Kotlin](#about-kotlin)
-  - [Basics](#basics)
-    - [`Print Syntax`](#print-syntax)
-    - [`Declaring function`](#declaring-function)
-    - [`Single-expression function`](#single-expression-function)
-    - [`Declaring variables`](#declaring-variables)
-    - [`Variables with nullable types`](#variables-with-nullable-types)
-  - [Control Structures](#control-structures)
-  - [Classes](#classes)
-    - [`Primary constructor`](#primary-constructor)
-    - [`Inheritance`](#inheritance)
-    - [`Properties with assessors`](#properties-with-assessors)
-    - [`Data classes`](#data-classes)
-  - [Collection Literals](#collection-literals)
-  - [Collection Processing](#collection-processing)
-    - [`students`](#students)
-    - [`Most important functions for collection processing`](#most-important-functions-for-collection-processing)
-    - [`Mutable vs immutable collection processing functions`](#mutable-vs-immutable-collection-processing-functions)
-  - [Extension Functions -> Object](#extension-functions---object)
-  - [Functions](#functions)
-    - [`Function types`](#function-types)
-    - [`Function literals`](#function-literals)
-    - [`Extension functions`](#extension-functions)
-  - [Delegates](#delegates)
-  - [Visibility Modifiers](#visibility-modifiers)
-  - [Variance Modifiers](#variance-modifiers)
 
 # Git CheatSheet for Developers
 
@@ -264,7 +230,7 @@ generateSequence(4) { it + 2 } ## Sequence<Int>
   *// Starting from ones with biggest grades*
 
 - **.take(10)** <br>*// Take first 10*
-  
+
 - **.sortedWith(compareBy({ it.surname }, { it.name }))** <br>
  *// Sort by surname and then name*
 
@@ -272,9 +238,9 @@ generateSequence(4) { it + 2 } ## Sequence<Int>
 // Infinitive sequence of next numbers starting on 0
 
 - **.filter { it % 2 == 0 }**<br> *// Keep only even*
- 
+
 - **.map { it * 3 }**<br> *// Triple every one*
- 
+
 - **.take(100)**<br> *// Take first 100*
 
 - **.average()** <br>*// Count average*
@@ -415,7 +381,7 @@ print(listOf(1, 2, 3, 4).average()) ## 2
 ```
 
 **[🔼Back to Top](#table-of-contents)**
-   
+
 ## Delegates
 
 ```bash
@@ -424,7 +390,6 @@ Lazy - calculates value before first usage
 val i by lazy { print("init "); 10 }
 print(i) ## Prints: init 10
 print(i) ## Prints: 10
-
 
 notNull - returns last setted value, or throws error
 
@@ -438,7 +403,6 @@ var name by observable("Unset") { p, old, new ->
 }
 name = "Marcin"
 ## Prints: name changed Unset -> Marcin
-
 
 Map/MutableMap - finds value on map by property
 name

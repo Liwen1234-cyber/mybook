@@ -1,71 +1,4 @@
----
-title: JavaScript CheatSheet
-description: The most commonly used JavaScript concepts are given here.
-created: 2022-10-21
----
 
-## Table of Contents
-
-- [JavaScript CheatSheet for Developers](#javascript-cheatsheet-for-developers)
-  - [JavaScript Basics](#javascript-basics)
-    - [JavaScript Code in the HTML Page](#javascript-code-in-the-html-page)
-    - [Comments](#comments)
-    - [Variables](#variables)
-    - [Arrays](#arrays)
-    - [Array Methods](#array-methods)
-      - [Array.Prototype.Push()](#arrayprototypepush)
-      - [Array.Prototype.Pop()](#arrayprototypepop)
-      - [Array.Prototype.Shift()](#arrayprototypeshift)
-      - [Array.Prototype.Unshift()](#arrayprototypeunshift)
-      - [Array.Prototype.Slice()](#arrayprototypeslice)
-      - [Array.Prototype.Splice()](#arrayprototypesplice)
-      - [Array.Prototype.Concat()](#arrayprototypeconcat)
-      - [Array.Prototype.IndexOf()](#arrayprototypeindexof)
-      - [Array.Prototype.LastIndexOf()](#arrayprototypelastindexof)
-      - [Array.Prototype.Join()](#arrayprototypejoin)
-      - [Array.Prototype.Reverse()](#arrayprototypereverse)
-      - [Array.Prototype.Sort()](#arrayprototypesort)
-      - [Array.Prototype.ForEach()](#arrayprototypeforeach)
-      - [Array.Prototype.Map()](#arrayprototypemap)
-      - [Array.Prototype.Filter()](#arrayprototypefilter)
-      - [Array.Prototype.Reduce()](#arrayprototypereduce)
-      - [Array.Prototype.ReduceRight()](#arrayprototypereduceright)
-      - [Array.Prototype.Every()](#arrayprototypeevery)
-      - [Array.Prototype.Some()](#arrayprototypesome)
-      - [Array.Prototype.Find()](#arrayprototypefind)
-      - [Array.Prototype.FindIndex()](#arrayprototypefindindex)
-      - [Array.Prototype.Fill()](#arrayprototypefill)
-      - [Array.Prototype.CopyWithin()](#arrayprototypecopywithin)
-      - [Array.Prototype.Includes()](#arrayprototypeincludes)
-      - [Array.Prototype.Flat()](#arrayprototypeflat)
-      - [Array.Prototype.FlatMap()](#arrayprototypeflatmap)
-      - [Array.Prototype.Keys()](#arrayprototypekeys)
-      - [Array.Prototype.Values()](#arrayprototypevalues)
-      - [Array.Prototype.Entries()](#arrayprototypeentries)
-      - [Array.Prototype.at()](#arrayprototypeat)
-    - [Functions](#functions)
-    - [Loops](#loops)
-      - [For](#for)
-      - [While](#while)
-      - [Do While](#do-while)
-      - [Break](#break)
-    - [Strings](#strings)
-    - [String Methods](#string-methods)
-  - [Numbers and Math](#numbers-and-math)
-    - [Number Properties](#number-properties)
-    - [Dealing with Dates](#dealing-with-dates)
-      - [Setting Dates](#setting-dates)
-      - [Pulling Date and Time Values](#pulling-date-and-time-values)
-      - [Setting Part of a Date](#setting-part-of-a-date)
-      - [Format Date Object](#format-date-object)
-  - [DOM (Document Object Modulation)](#dom-document-object-modulation)
-    - [Element Methods](#element-methods)
-  - [Events](#events)
-    - [Mouse](#mouse)
-    - [Keyboard](#keyboard)
-    - [Frame](#frame)
-    - [Form](#form)
-  - [Errors](#errors)
 
 # JavaScript CheatSheet for Developers
 
@@ -780,7 +713,7 @@ var event = "Hacktoberfest 2022";
 ## DOM (Document Object Modulation)
 
 ### Element Methods
-  
+
 | Method                     | Description                                                                                                         |
 | :------------------------: | :------------------------------------------------------------------------------------------------------------------ |
 | `getAttribute()`           | Returns the specified attribute value of an element node                                                            |
@@ -847,7 +780,7 @@ var event = "Hacktoberfest 2022";
 **[🔼Back to Top](#table-of-contents)**
 
 ### Form
-  
+
 | Method       | Description                                 |
 | :----------: | :------------------------------------------ |
 | `onblur`     | When an element loses focus                 |

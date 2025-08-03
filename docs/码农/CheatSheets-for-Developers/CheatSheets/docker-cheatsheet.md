@@ -1,17 +1,4 @@
----
-title: Docker CheatSheet
-description: The most commonly used docker commands are given here.
-created: 2022-10-22
----
 
-## Table of Contents
-
-- [Docker CheatSheet for Developers](#docker-cheatsheet-for-developers)
-  - [Run a New Container](#run-a-new-container) 
-  - [Manage Containers](#manage-containers)
-  - [Manage Images](#manage-images)
-  - [Manage System](#manage-system)
-  - [Info and Stats](#info-and-stats)
 
 # Docker CheatSheet for Developers
 

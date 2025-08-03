@@ -1,33 +1,4 @@
----
-title: NodeJS CheatSheet
-description: The most commonly used node commands are given here.
-created: 2022-10-27
----
 
-## Table of Contents
-
-- [NodeJS CheatSheet for Developers](#nodejs-cheatsheet-for-developers)
-  - [NodeJS Basic Commands](#nodejs-basic-commands)
-  - [Built In Methods](#built-in-methods)
-  - [Important keyword](#important-keyword)
-  - [Console](#console)
-  - [Timers](#timers)
-  - [Modules](#modules)
-  - [Process](#process)
-  - [Child Process](#child-process)
-  - [UTIL](#util)
-  - [EVENTS](#events)
-  - [STREAM](#stream)
-    - [Read](#read)
-    - [Write](#write)
-  - [FILE SYSTEM](#file-system)
-  - [PATH](#path)
-  - [HTTP](#http)
-  - [URL](#url)
-  - [QUERY STRING](#query-string)
-  - [ASSERT](#assert)
-  - [OS](#os)
-  - [BUFFER](#buffer)
 
 # NodeJS CheatSheet for Developers
 
@@ -54,7 +25,7 @@ created: 2022-10-27
 | `process` | information about the currently running process, e.g. <br /> - `process.argv` for arguments passed in <br /> - `process.env` for environment variables |
 
 **[🔼Back to Top](#table-of-contents)**
- 
+
 ## Important keyword
 
 |   keyword    | description                                                                                                                                       |
@@ -192,7 +163,6 @@ created: 2022-10-27
 |              `util.promisify(fn)`              | Takes a function whose last argument is a callback and returns a version that returns promises.                              |
 | `util.inherits(constructor, superConstructor)` | Inherit the prototype methods from one constructor into another.                                                             |
 
-
 **[🔼Back to Top](#table-of-contents)**
 
 ## EVENTS
@@ -321,7 +291,7 @@ created: 2022-10-27
 **[🔼Back to Top](#table-of-contents)**
 
 ## PATH
- 
+
 |               keyword                | description                                                                                           |
 | :----------------------------------: | ----------------------------------------------------------------------------------------------------- |
 |         `path.normalize(p)`          | Normalize a string path, taking care of '..' and '.' parts.                                           |
@@ -412,9 +382,9 @@ created: 2022-10-27
 | `querystring.parse(str, [sep], [eq], [options])` | Deserialize a query string to an object. Optionally override the default separator ('&') and assignment ('=') characters. |
 
 **[🔼Back to Top](#table-of-contents)**
- 
+
 ## ASSERT
- 
+
 |                       keyword                        | description                                                                                                                    |
 | :--------------------------------------------------: | ------------------------------------------------------------------------------------------------------------------------------ |
 |  `assert.fail(actual, expected, message, operator)`  | Throws an exception that displays the values for actual and expected separated by the provided operator.                       |
@@ -453,7 +423,7 @@ created: 2022-10-27
 **[🔼Back to Top](#table-of-contents)**
 
 ## BUFFER
- 
+
 |                               keyword                               | description                                                                                                                                                                                                           |
 | :-----------------------------------------------------------------: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |                         `Buffer.from(size)`                         | Allocates a new buffer of size octets.                                                                                                                                                                                |

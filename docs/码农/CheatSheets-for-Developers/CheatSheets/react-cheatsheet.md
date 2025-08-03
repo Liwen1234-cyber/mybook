@@ -4,17 +4,6 @@ description: The most important and useful methods of React are given here.
 created: 2022-10-30
 ---
 
-## Table of Contents
-
-- [React CheatSheet for Developers](#react-cheatsheet-for-developers)
-  - [Create React App](#create-react-app)
-  - [React Components](#react-components)
-  - [React Props](#react-props)
-  - [React Children Props](#react-children-props)
-  - [React Conditionals](#react-conditionals)
-  - [React Context](#react-context)
-  - [React useEffect Hooks](#react-useeffect-hooks)
-
 # React CheatSheet for Developers
 
 ## Create React App

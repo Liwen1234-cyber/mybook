@@ -170,7 +170,7 @@ public class JedisTest {
             }
         } while (!cursor.equals("0"));
     }
-    
+
     @AfterEach
     void tearDown() {
         if (jedis != null) {
@@ -277,7 +277,6 @@ BigKey内存占用较多，即便是删除这样的key也需要耗费很长时�
 - 可以通过**hash-max-ziplist-entries**配置entry上限。但是如果entry过多就会导致BigKey问题
   - config set/get hash-max-ziplist-entries (默认是512)
   - 前面说过集合类型的长度最好不要超过1000，因此不推荐该参数设置的过大
-
 
 > 可以使用命令	info memory 查看redis实例使用的内存数量
 
@@ -545,8 +544,6 @@ void testPipeline() {
 ①批处理时不建议一次携带太多命令
 ②Pipeline的多个命令之间**不具备原子性**，而M操作具有原子性
 
-
-
 ## 2.2、集群下的批处理
 
 如MSET或Pipeline这样的批处理需要在一次请求中携带多条命令，而此时如果Redis是一个集群，那**批处理命令的多个key必须落在一个`插槽`中**，否则就会导致执行失败。大家可以想一想这样的要求其实很难实现，因为我们在批处理时，可能一次要插入很多条数据，这些数据很有可能不会都落在相同的节点上，这就会导致报错了
@@ -640,7 +637,6 @@ public class JedisClusterTest {
         map.put("sex", "Female");
         stringRedisTemplate.opsForValue().multiSet(map);
 
-
         List<String> strings = stringRedisTemplate.opsForValue().multiGet(Arrays.asList("name", "age", "sex"));
         strings.forEach(System.out::println);
 
@@ -680,8 +676,6 @@ public RedisFuture<String> mset(Map<K, V> map) {
 }
 ```
 
-
-
 ## 2.3、Redis事务
 
 ### 2.3.1 Redis事务的含义和与MySQL事务的对比
@@ -689,8 +683,6 @@ public RedisFuture<String> mset(Map<K, V> map) {
 **数据库事务**：在一次跟数据库的连接会话当中，所有执行的SQL，要么一起成功，要么一起失败
 
 **原子性**：一个事务中的所有操作要么全部成功，要么全部失败回滚，不能只执行其中的一部分操作
-
-
 
 **Redis事务**：可以一次执行多个命令，本质是**一组命令的集合**。一个事务中的所有命令都会序列化，按顺序地串行化执行而**不会被其它命令插入，不许加塞**，即一个队列中，一次性、顺序性、排他性的执行一系列命令
 
@@ -702,8 +694,6 @@ Redis事务与MySQL事务的**区别**：
 > 2. 没有隔离级别的概念：**事务提交前任何命令都不会被实际执行**，所以不会存在并发安全问题
 > 3. 不保证原子性：若开始执行事务内的所有命令，若其中有命令执行失败，**不提供回滚机制**
 > 4. 排他性：Redis会**保证一个事务内的命令依次执行，而不会被其它命令插入**
-
-
 
 ### 2.3.2 Redis事务的使用和细节
 
@@ -741,7 +731,7 @@ Redis事务的使用：
   set k3 	#故意写错语法
   ...
   EXEC
-  
+
   # 虽然只有一条语句语法错误，可是所有的命令都不被执行
   ```
 
@@ -753,11 +743,9 @@ Redis事务的使用：
   set email "spongehah@163.com"
   INCR email  	#对字符串做自增操作，编译不会出错，但运行会出错
   EXEC
-  
+
   # 语法没错，编译时没检查出错误，对的命令执行，不对的不执行
   ```
-
-
 
 ### 2.3.3 Redis开启Watch监控（乐观锁的使用）
 
@@ -766,8 +754,6 @@ Redis Watch机制采用**乐观锁**，watch key时**不会上锁**，但**提�
 当一个会话监听了某个key，然后使用MULTI开启事务后，要对该key进行操作，但是还未使用EXEC进行执行，此时**另一个会话**若是**修改了这个被监控的key**，那么前一个会话执行EXEC时**所有命令将会不被执行**
 
 ![image-20231027224800985](./images/image-20231027224800985.png)
-
-
 
 ### 2.3.4 Pipeline与原生批处理命令、Redis事务的对比
 
@@ -778,8 +764,6 @@ Redis Watch机制采用**乐观锁**，watch key时**不会上锁**，但**提�
 - pipeline与事务对比：
   - 事务具有排他性，管道不具有排他性
   - 管道一次性将多条命令发送到服务器，事务是一条一条的发，只有在接收到exec命令后才会执行，**管道**不执行事务时**会被其它命令插入、加塞**，而**Redis事务**中的所有命令**开始执行后不会被插入、加塞**
-
-
 
 # 3、服务器端优化-持久化配置
 
@@ -892,7 +876,6 @@ Redis底层分配并不是这个key有多大，他就会分配多大，而是有
   * memory usage key：查看某个key的内存占用情况
   * memory stats：查看统一的内存占用情况
 
-
 ![1653132098823](./images/1653132098823.png)
 
 接下来我们看到了这些配置，最关键的缓存区内存如何定位和解决呢？
@@ -915,8 +898,6 @@ Redis底层分配并不是这个key有多大，他就会分配多大，而是有
 
 2、增加我们带宽的大小，避免我们出现大量数据从而直接超过了redis的承受能力
 
-
-
 ### 6.1 Redis内存碎片问题
 
 1. Redis为什么会有内存碎片？
@@ -933,19 +914,17 @@ Redis底层分配并不是这个key有多大，他就会分配多大，而是有
 
    - ```shell
      config set activedefrag yes
-     
+
      # 内存碎片占用空间达到 500mb 的时候开始清理
      config set active-defrag-ignore-bytes 500mb
      # 内存碎片率大于 1.5 的时候开始清理
      config set active-defrag-threshold-lower 50
-     
+
      # 内存碎片清理所占用 CPU 时间的比例不低于 20%
      config set active-defrag-cycle-min 20
      # 内存碎片清理所占用 CPU 时间的比例不高于 50%
      config set active-defrag-cycle-max 50
      ```
-
-
 
 # 7、服务器端集群优化-集群还是主从
 
@@ -964,8 +943,6 @@ Redis底层分配并不是这个key有多大，他就会分配多大，而是有
 
 ![1653132740637](./images/1653132740637.png)
 
-
-
 **问题2、集群带宽问题**
 
 集群节点之间会不断的互相Ping来确定集群中其它节点的状态。每次Ping携带的信息至少包括：
@@ -981,8 +958,6 @@ Redis底层分配并不是这个key有多大，他就会分配多大，而是有
 * 避免在单个物理机中运行太多Redis实例
 * 配置合适的cluster-node-timeout值
 
-
-
 **问题3、命令的集群兼容性问题**
 
 有关这个问题咱们已经探讨过了，当我们使用批处理的命令时，redis要求我们的key必须落在相同的slot上，然后大量的key同时操作时，是无法完成的，所以客户端必须要对这样的数据进行处理，这些方案我们之前已经探讨过了，所以不再这个地方赘述了。
@@ -990,8 +965,6 @@ Redis底层分配并不是这个key有多大，他就会分配多大，而是有
 **问题4、lua和事务的问题**
 
 lua和事务都是要保证原子性问题，如果你的key不在一个节点，那么是无法保证lua的执行和事务的特性的，所以在集群模式是没有办法执行lua和事务的
-
-
 
 **那我们到底是集群还是主从**
 

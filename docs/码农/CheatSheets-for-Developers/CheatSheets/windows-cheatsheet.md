@@ -1,28 +1,4 @@
----
-title: Windows CheatSheet
-description: The most commonly used windows keyboard shortcuts are given here.
-created: 2022-10-20
----
 
-## Table of Contents
-
-- [Windows Keyboard Shortcuts for Developers](#windows-keyboard-shortcuts-for-developers)
-  - [General Shortcuts](#general-shortcuts)
-  - [Windows Keys Shortcuts](#windows-keys-shortcuts)
-  - [Dialog Box Shortcuts](#dialog-box-shortcuts)
-  - [File Explorer Shortcuts](#file-explorer-shortcuts)
-  - [Taskbar Shortcuts](#taskbar-shortcuts)
-  - [Ease of Access Shortcuts](#ease-of-access-shortcuts)
-  - [Magnifier Shortcuts](#magnifier-shortcuts)
-  - [Narrator Shortcuts](#narrator-shortcuts)
-  - [Remote Desktop Connection Shortcuts](#remote-desktop-connection-shortcuts)
-  - [Help Viewer Shortcuts](#help-viewer-shortcuts)
-  - [App Rearrangement Shortcuts (Metro)](#app-rearrangement-shortcuts-metro)
-  - [Open Task Manager](#open-task-manager)
-  - [Settings Shortcuts](#settings-shortcuts)
-  - [TouchPad Shortcuts](#touchpad-shortcuts)
-  - [Take Screenshot Shortcut](#take-screenshot-shortcut)
-  - [Command Prompt Shortcuts](#command-prompt-shortcuts)
 
 # Windows Keyboard Shortcuts for Developers
 
@@ -51,7 +27,6 @@ created: 2022-10-20
 |` Ctrl + Left arrow`| Move the cursor to the beginning of the previous word|
 |` Ctrl + Down arrow `| Move the cursor to the beginning of the next paragraph|
 |` Ctrl + up arrow`| Move the cursor to the beginning of the previous paragraph|
-
 
 **[🔼Back to Top](#table-of-contents)**
 
@@ -102,8 +77,6 @@ created: 2022-10-20
 | `Crtl + Shift + N`| Create a New Folder         |
 | `Alt + ←`| Navigate to previous folder |
 | `Ctrl + L` | Navigate to the address bar |
-
-
 
 **[🔼Back to Top](#table-of-contents)**
 

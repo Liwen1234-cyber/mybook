@@ -1,25 +1,4 @@
----
-title: Git CheatSheet
-description: The most commonly used git commands are given here.
-created: 2022-10-18
----
 
-## Table of Contents
-
-- [Git CheatSheet for Developers](#git-cheatsheet-for-developers)
-  - [Git Configuration](#git-configuration)
-  - [Getting & Creating Projects](#getting--creating-projects)
-  - [Basic Commands](#basic-commands)
-  - [Branching & Merging](#branching--merging)
-  - [Discard Changes](#discard-changes)
-  - [Set Upstream Branch](#set-upstream-branch)
-  - [Sharing & Updating Projects](#sharing--updating-projects)
-  - [Inspection & Comparison](#inspection--comparison)
-  - [Tracking Path Changes](#tracking-path-changes)
-  - [Setting up Alias](#setting-up-alias)
-  - [Rewrite History](#rewrite-history)
-  - [Deletion](#deletion)
-  - [Temporary Commits](#temporary-commits)
 
 # Git CheatSheet for Developers
 
@@ -120,7 +99,6 @@ created: 2022-10-18
 | `git pull origin [branch name]` | Pull a branch from your remote repository |
 | `git remote origin [branch name]` | Connect repository to local server |
 | `git push <remote> --force` | Forces the push even if it results in a non-fast-forward merge. Be sure that nobody has pulled the commits before using the `--force` option. |
-
 
 **[🔼Back to Top](#table-of-contents)**
 
