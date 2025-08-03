@@ -10,7 +10,7 @@ slug: /
 [![](/img/68747470733a2f2f692e696d6775722e636f6d2f5a64686174626a2e6a7067.jpg)](./分享/好玩的网站、工具)
 
 ## 🎯Latest ARTICLES
-<details open>
+<details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
 <li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/08/02/1e117267d714/">在macOS上编译OpenJDK8</a>- by lozhu - Aug 2, 2025</li>
