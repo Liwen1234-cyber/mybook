@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/03/%e8%bd%a6%e7%a5%b8-vi/">车祸 VI</a>- by onojyun - Aug 3, 2025</li>
 <li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/08/02/1e117267d714/">在macOS上编译OpenJDK8</a>- by lozhu - Aug 2, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11206">基于树莓派Zero2W搭建一个随身旁路由</a>- by sci_spaces - Aug 2, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/02/%e5%bf%ab%e6%9d%a5%e7%94%a8-ai-%e6%9d%a5%e5%b1%8e%e4%b8%8a%e9%9b%95%e8%8a%b1%e5%90%a7%ef%bc%81/">快来用 AI 来屎上雕花吧！</a>- by onojyun - Aug 2, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/28/%e5%a5%bd%e6%80%81%e5%ba%a6%e5%86%b3%e5%ae%9a%e7%94%b7%e4%ba%ba%e7%9a%84%e4%b8%80%e7%94%9f/">好态度决定男人的一生</a>- by onojyun - Jul 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/the-economic-factors-behind-the-conservative-turn-in-the-mindset-of-chinese-youth/?utm_source=rss&utm_medium=rss&utm_campaign=the-economic-factors-behind-the-conservative-turn-in-the-mindset-of-chinese-youth">中国年轻人心态的保守化的经济因素</a>- by stephenleng - Jul 27, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/26/%e8%bd%a6%e7%a5%b8-iv-2/">车祸 V</a>- by onojyun - Jul 26, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/25/%e5%a4%96%e5%bd%92%e5%9b%a0%e7%bb%99%e7%a4%be%e4%bc%9a%e5%b0%b1%e6%8b%a5%e6%9c%89%e6%9d%80%e4%ba%ba%e6%9d%83%e5%8a%9b%e4%ba%86%e5%90%97%ef%bc%9f/">外归因给社会就拥有杀人权力了吗？</a>- by onojyun - Jul 25, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/inventeams-turns-students-into-inventors-0725">InvenTeams turns students into inventors</a>- by MIT - Jul 25, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/25/%e5%a4%96%e5%bd%92%e5%9b%a0%e7%bb%99%e7%a4%be%e4%bc%9a%e5%b0%b1%e6%8b%a5%e6%9c%89%e6%9d%80%e4%ba%ba%e6%9d%83%e5%8a%9b%e4%ba%86%e5%90%97%ef%bc%9f/">外归因给社会就拥有杀人权力了吗？</a>- by onojyun - Jul 25, 2025</li><!-- BLOG:END -->
 
 </details>
 
