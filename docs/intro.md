@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-meschers-tool-visualizes-edits-physically-impossible-objects-0804">MIT tool visualizes and edits “physically impossible” objects</a>- by MIT - Aug 4, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/04/%e5%a6%82%e4%bd%95%e7%9c%8b%e5%88%b0%e5%ae%a2%e8%a7%82%e4%b8%96%e7%95%8c%ef%bc%9f/">如何看到客观世界？</a>- by onojyun - Aug 4, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/the-narcissism-of-small-differences-among-chinese-people/?utm_source=rss&utm_medium=rss&utm_campaign=the-narcissism-of-small-differences-among-chinese-people">中国人的“小差别的自恋”</a>- by stephenleng - Aug 3, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/03/%e8%bd%a6%e7%a5%b8-vi/">车祸 VI</a>- by onojyun - Aug 3, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/07/28/174112c250b1/">Debian12主机无法被ping通的问题</a>- by lozhu - Jul 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/07/28/3bf22fba5636/">Debian12配置Clash代理拉取docker镜像</a>- by lozhu - Jul 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/famous-double-slit-experiment-holds-when-stripped-to-quantum-essentials-0728">Famous double-slit experiment holds up when stripped to its quantum essentials</a>- by MIT - Jul 28, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/28/%e5%a5%bd%e6%80%81%e5%ba%a6%e5%86%b3%e5%ae%9a%e7%94%b7%e4%ba%ba%e7%9a%84%e4%b8%80%e7%94%9f/">好态度决定男人的一生</a>- by onojyun - Jul 28, 2025</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/the-economic-factors-behind-the-conservative-turn-in-the-mindset-of-chinese-youth/?utm_source=rss&utm_medium=rss&utm_campaign=the-economic-factors-behind-the-conservative-turn-in-the-mindset-of-chinese-youth">中国年轻人心态的保守化的经济因素</a>- by stephenleng - Jul 27, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/28/%e5%a5%bd%e6%80%81%e5%ba%a6%e5%86%b3%e5%ae%9a%e7%94%b7%e4%ba%ba%e7%9a%84%e4%b8%80%e7%94%9f/">好态度决定男人的一生</a>- by onojyun - Jul 28, 2025</li><!-- BLOG:END -->
 
 </details>
 
