@@ -13,6 +13,9 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/05/%e7%ba%a2/">红</a>- by onojyun - Aug 5, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ai-helps-chemists-develop-tougher-plastics-0805">AI helps chemists develop tougher plastics</a>- by MIT - Aug 5, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/05/%e5%ae%bf%e5%91%bd%e8%ae%ba%e4%bf%9d%e6%8a%a4%e7%9d%80%e8%87%aa%e7%94%b1%e6%84%8f%e5%bf%97%e4%b8%8d%e8%a6%81%e5%81%9a%e5%87%ba%e3%80%8c%e9%94%99%e8%af%af%e3%80%8d%e7%9a%84%e9%80%89%e6%8b%a9/">宿命论保护着自由意志不要做出「错误」的选择</a>- by onojyun - Aug 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-meschers-tool-visualizes-edits-physically-impossible-objects-0804">MIT tool visualizes and edits “physically impossible” objects</a>- by MIT - Aug 4, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/04/%e5%a6%82%e4%bd%95%e7%9c%8b%e5%88%b0%e5%ae%a2%e8%a7%82%e4%b8%96%e7%95%8c%ef%bc%9f/">如何看到客观世界？</a>- by onojyun - Aug 4, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/the-narcissism-of-small-differences-among-chinese-people/?utm_source=rss&utm_medium=rss&utm_campaign=the-narcissism-of-small-differences-among-chinese-people">中国人的“小差别的自恋”</a>- by stephenleng - Aug 3, 2025</li>
@@ -39,10 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/why-animals-are-critical-forest-carbon-absorption-0728">Why animals are a critical part of forest carbon absorption</a>- by MIT - Jul 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/staff-members-honored-excellence-awards-collier-medal-staff-award-distinction-service-0728">Staff members honored with 2025 Excellence Awards, Collier Medal, and Staff Award for Distinction in Service</a>- by MIT - Jul 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-system-dramatically-speeds-polymer-materials-search-0728">New system dramatically speeds the search for polymer materials</a>- by MIT - Jul 28, 2025</li>
-<li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/07/28/174112c250b1/">Debian12主机无法被ping通的问题</a>- by lozhu - Jul 28, 2025</li>
-<li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/07/28/3bf22fba5636/">Debian12配置Clash代理拉取docker镜像</a>- by lozhu - Jul 28, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/famous-double-slit-experiment-holds-when-stripped-to-quantum-essentials-0728">Famous double-slit experiment holds up when stripped to its quantum essentials</a>- by MIT - Jul 28, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/28/%e5%a5%bd%e6%80%81%e5%ba%a6%e5%86%b3%e5%ae%9a%e7%94%b7%e4%ba%ba%e7%9a%84%e4%b8%80%e7%94%9f/">好态度决定男人的一生</a>- by onojyun - Jul 28, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/07/28/174112c250b1/">Debian12主机无法被ping通的问题</a>- by lozhu - Jul 28, 2025</li><!-- BLOG:END -->
 
 </details>
 
