@@ -25,7 +25,6 @@ module.exports = {
         '分享/emoji',
         '分享/AI工具',
         '分享/认知负荷是关键',
-        '分享/resilio-sync',
         '分享/MrBeast',
         '分享/不确定性',
         '分享/自我管理',
