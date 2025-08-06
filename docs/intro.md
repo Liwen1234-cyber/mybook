@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-mit-lgo-alumni-power-amazon-global-operations-0805">How MIT LGO alumni are powering Amazon’s global operations</a>- by MIT - Aug 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/05/%e7%ba%a2/">红</a>- by onojyun - Aug 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ai-helps-chemists-develop-tougher-plastics-0805">AI helps chemists develop tougher plastics</a>- by MIT - Aug 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/05/%e5%ae%bf%e5%91%bd%e8%ae%ba%e4%bf%9d%e6%8a%a4%e7%9d%80%e8%87%aa%e7%94%b1%e6%84%8f%e5%bf%97%e4%b8%8d%e8%a6%81%e5%81%9a%e5%87%ba%e3%80%8c%e9%94%99%e8%af%af%e3%80%8d%e7%9a%84%e9%80%89%e6%8b%a9/">宿命论保护着自由意志不要做出「错误」的选择</a>- by onojyun - Aug 5, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-transmitter-could-make-wireless-devices-more-energy-efficient-0729">New transmitter could make wireless devices more energy-efficient</a>- by MIT - Jul 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/why-animals-are-critical-forest-carbon-absorption-0728">Why animals are a critical part of forest carbon absorption</a>- by MIT - Jul 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/staff-members-honored-excellence-awards-collier-medal-staff-award-distinction-service-0728">Staff members honored with 2025 Excellence Awards, Collier Medal, and Staff Award for Distinction in Service</a>- by MIT - Jul 28, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-system-dramatically-speeds-polymer-materials-search-0728">New system dramatically speeds the search for polymer materials</a>- by MIT - Jul 28, 2025</li>
-<li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/07/28/174112c250b1/">Debian12主机无法被ping通的问题</a>- by lozhu - Jul 28, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-system-dramatically-speeds-polymer-materials-search-0728">New system dramatically speeds the search for polymer materials</a>- by MIT - Jul 28, 2025</li><!-- BLOG:END -->
 
 </details>
 
