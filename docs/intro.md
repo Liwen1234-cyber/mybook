@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11215">流形上的最速下降：2. Muon + 正交</a>- by sci_spaces - Aug 6, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/cloudian-helps-data-storage-keep-up-with-ai-revolution-0806">Helping data storage keep up with the AI revolution</a>- by MIT - Aug 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-mit-lgo-alumni-power-amazon-global-operations-0805">How MIT LGO alumni are powering Amazon’s global operations</a>- by MIT - Aug 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/05/%e7%ba%a2/">红</a>- by onojyun - Aug 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ai-helps-chemists-develop-tougher-plastics-0805">AI helps chemists develop tougher plastics</a>- by MIT - Aug 5, 2025</li>
@@ -40,9 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-algorithms-enable-efficient-machine-learning-with-symmetric-data-0730">New algorithms enable efficient machine learning with symmetric data</a>- by MIT - Jul 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/future-phases-showcase-new-frontiers-music-technology-interactive-performance-0729">“FUTURE PHASES” showcases new frontiers in music technology and interactive performance</a>- by MIT - Jul 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-transmitter-could-make-wireless-devices-more-energy-efficient-0729">New transmitter could make wireless devices more energy-efficient</a>- by MIT - Jul 29, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/why-animals-are-critical-forest-carbon-absorption-0728">Why animals are a critical part of forest carbon absorption</a>- by MIT - Jul 28, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/staff-members-honored-excellence-awards-collier-medal-staff-award-distinction-service-0728">Staff members honored with 2025 Excellence Awards, Collier Medal, and Staff Award for Distinction in Service</a>- by MIT - Jul 28, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-system-dramatically-speeds-polymer-materials-search-0728">New system dramatically speeds the search for polymer materials</a>- by MIT - Jul 28, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/why-animals-are-critical-forest-carbon-absorption-0728">Why animals are a critical part of forest carbon absorption</a>- by MIT - Jul 28, 2025</li><!-- BLOG:END -->
 
 </details>
 
