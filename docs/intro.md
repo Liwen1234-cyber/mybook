@@ -13,6 +13,9 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-africa-launches-new-collaboration-with-angola-0806">MIT-Africa launches new collaboration with Angola</a>- by MIT - Aug 6, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/school-architecture-planning-welcomes-new-faculty-0806">School of Architecture and Planning welcomes new faculty for 2025</a>- by MIT - Aug 6, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/professor-emeritus-peter-temin-dies-0806">Professor Emeritus Peter Temin, influential and prolific economic historian, dies at 87</a>- by MIT - Aug 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11215">流形上的最速下降：2. Muon + 正交</a>- by sci_spaces - Aug 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/cloudian-helps-data-storage-keep-up-with-ai-revolution-0806">Helping data storage keep up with the AI revolution</a>- by MIT - Aug 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-mit-lgo-alumni-power-amazon-global-operations-0805">How MIT LGO alumni are powering Amazon’s global operations</a>- by MIT - Aug 5, 2025</li>
@@ -39,10 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/scientists-observe-salt-creep-single-crystal-scale-0730">Creeping crystals: Scientists observe “salt creep” at the single-crystal scale</a>- by MIT - Jul 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/30/%e4%b8%ad%e6%af%92/">中毒</a>- by onojyun - Jul 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/how-rational-is-it-to-join-the-civil-service-during-an-economic-downturn/?utm_source=rss&utm_medium=rss&utm_campaign=how-rational-is-it-to-join-the-civil-service-during-an-economic-downturn">在经济下行期进入体制有多理性？</a>- by stephenleng - Jul 30, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-algorithms-enable-efficient-machine-learning-with-symmetric-data-0730">New algorithms enable efficient machine learning with symmetric data</a>- by MIT - Jul 30, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/future-phases-showcase-new-frontiers-music-technology-interactive-performance-0729">“FUTURE PHASES” showcases new frontiers in music technology and interactive performance</a>- by MIT - Jul 29, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-transmitter-could-make-wireless-devices-more-energy-efficient-0729">New transmitter could make wireless devices more energy-efficient</a>- by MIT - Jul 29, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/why-animals-are-critical-forest-carbon-absorption-0728">Why animals are a critical part of forest carbon absorption</a>- by MIT - Jul 28, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-algorithms-enable-efficient-machine-learning-with-symmetric-data-0730">New algorithms enable efficient machine learning with symmetric data</a>- by MIT - Jul 30, 2025</li><!-- BLOG:END -->
 
 </details>
 
