@@ -13,6 +13,9 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/anger-at-capital-is-an-aim-inhibited-impulse/?utm_source=rss&utm_medium=rss&utm_campaign=anger-at-capital-is-an-aim-inhibited-impulse">对资本的愤怒是一种目的受抑制的冲动</a>- by stephenleng - Aug 7, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/eco-driving-measures-could-significantly-reduce-vehicle-emissions-0807">Eco-driving measures could significantly reduce vehicle emissions</a>- by MIT - Aug 7, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/07/%e5%b9%b8%e7%a6%8f%e6%98%af%e4%b8%bb%e8%a7%82%e5%ad%98%e5%9c%a8%e8%bf%98%e6%98%af%e5%ae%a2%e8%a7%82%e5%ad%98%e5%9c%a8%ef%bc%9f-ii/">幸福是主观存在还是客观存在？ II</a>- by onojyun - Aug 7, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-africa-launches-new-collaboration-with-angola-0806">MIT-Africa launches new collaboration with Angola</a>- by MIT - Aug 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/school-architecture-planning-welcomes-new-faculty-0806">School of Architecture and Planning welcomes new faculty for 2025</a>- by MIT - Aug 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/professor-emeritus-peter-temin-dies-0806">Professor Emeritus Peter Temin, influential and prolific economic historian, dies at 87</a>- by MIT - Aug 6, 2025</li>
@@ -39,10 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-brain-distinguishes-oozing-fluids-from-solid-objects-0731">How the brain distinguishes oozing fluids from solid objects</a>- by MIT - Jul 31, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/31/%e6%89%be%e4%b8%80%e4%b8%aa%e4%ba%ba%e6%8e%a5%e5%8f%97%e4%b8%8d%e5%ae%8c%e7%be%8e%e7%9a%84%e8%87%aa%e5%b7%b1/">找一个人接受不完美的自己</a>- by onojyun - Jul 31, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-tool-reveals-detailed-history-of-tumor-growth-0730">Mapping cells in time and space: New tool reveals a detailed history of tumor growth</a>- by MIT - Jul 30, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/scientists-observe-salt-creep-single-crystal-scale-0730">Creeping crystals: Scientists observe “salt creep” at the single-crystal scale</a>- by MIT - Jul 30, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/07/30/%e4%b8%ad%e6%af%92/">中毒</a>- by onojyun - Jul 30, 2025</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/how-rational-is-it-to-join-the-civil-service-during-an-economic-downturn/?utm_source=rss&utm_medium=rss&utm_campaign=how-rational-is-it-to-join-the-civil-service-during-an-economic-downturn">在经济下行期进入体制有多理性？</a>- by stephenleng - Jul 30, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-algorithms-enable-efficient-machine-learning-with-symmetric-data-0730">New algorithms enable efficient machine learning with symmetric data</a>- by MIT - Jul 30, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/scientists-observe-salt-creep-single-crystal-scale-0730">Creeping crystals: Scientists observe “salt creep” at the single-crystal scale</a>- by MIT - Jul 30, 2025</li><!-- BLOG:END -->
 
 </details>
 
