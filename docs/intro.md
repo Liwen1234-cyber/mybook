@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11221">流形上的最速下降：3. Muon + Stiefel</a>- by sci_spaces - Aug 8, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/08/weekly-issue-360.html">科技爱好者周刊（第 360 期）：Dan Wang 的新书</a>- by ruanyifeng - Aug 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-documentary-wins-new-england-emmy-award-0807">MIT documentary “That Creative Spark” wins New England Emmy Award</a>- by MIT - Aug 7, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3q-measuring-financial-impact-of-design-in-built-environment-0807">3 Questions: Measuring the financial impact of design in the built environment</a>- by MIT - Aug 7, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11196">流形上的最速下降：1.  SGD + 超球面</a>- by sci_spaces - Aug 1, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/08/weekly-issue-359.html">科技爱好者周刊（第 359 期）：Palantir 值得关注</a>- by ruanyifeng - Aug 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-government-accountability-responsiveness-affect-tax-payment-0731">How government accountability and responsiveness affect tax payment</a>- by MIT - Jul 31, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-shass-welcomes-new-faculty-0731">School of Humanities, Arts, and Social Sciences welcomes 14 new faculty for 2025</a>- by MIT - Jul 31, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-brain-distinguishes-oozing-fluids-from-solid-objects-0731">How the brain distinguishes oozing fluids from solid objects</a>- by MIT - Jul 31, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-shass-welcomes-new-faculty-0731">School of Humanities, Arts, and Social Sciences welcomes 14 new faculty for 2025</a>- by MIT - Jul 31, 2025</li><!-- BLOG:END -->
 
 </details>
 
