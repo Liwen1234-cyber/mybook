@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=k3gNe-1HUrA"><img width="200px" src="http://img.youtube.com/vi/k3gNe-1HUrA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=k3gNe-1HUrA">Jiangyou -  Police crack down on peaceful demonstration by citizens</a></td>
+<td>Aug 8, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=9C-E_jvCaYc"><img width="200px" src="http://img.youtube.com/vi/9C-E_jvCaYc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=9C-E_jvCaYc">昆明市市中心发生汽车无差别撞人事件，肇事车主疑被当场击毙；铅中毒事件官方调查报告公布，天水医院的确修改过血铅检测数据；西藏雅鲁藏布江水电工程开工，总装机量是三峡的三倍【雪花每日新闻】</a></td>
 <td>Jul 21, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Jul 10, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=5QMJ0OUtevI"><img width="200px" src="http://img.youtube.com/vi/5QMJ0OUtevI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=5QMJ0OUtevI">武汉原市长周先旺落马，曾暗示疫情初期隐瞒数据是中央指示；官方称天水铅中毒系后厨用颜料做发糕，网友怀疑附近的铅锌公司【雪花每日新闻】</a></td>
-<td>Jul 9, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=xC1pZ_-5BUc"><img width="200px" src="http://img.youtube.com/vi/xC1pZ_-5BUc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=xC1pZ_-5BUc">甘肃天水幼儿集体血铅超标，当地官员前往西安干预医院检测；青岛大学学生献花悼念中暑去世的宿管爷爷；华为被曝光旗下盘古大模型是套壳【雪花每日新闻】</a></td>
-<td>Jul 8, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Jul 9, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
