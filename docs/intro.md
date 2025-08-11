@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/three-approaches-to-marriage-finances-joint-partially-joint-and-separate/?utm_source=rss&utm_medium=rss&utm_campaign=three-approaches-to-marriage-finances-joint-partially-joint-and-separate">家庭财务的三种模式：完全合并、部分合并与完全分离</a>- by stephenleng - Aug 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-engineering-faculty-receive-awards-0808">MIT School of Engineering faculty receive awards in spring 2025</a>- by MIT - Aug 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11221">流形上的最速下降：3. Muon + Stiefel</a>- by sci_spaces - Aug 8, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/08/weekly-issue-360.html">科技爱好者周刊（第 360 期）：Dan Wang 的新书</a>- by ruanyifeng - Aug 8, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ultrasmall-optical-devices-rewrite-rules-light-manipulation-0801">Ultrasmall optical devices rewrite the rules of light manipulation</a>- by MIT - Aug 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ushering-new-era-suture-free-tissue-reconstruction-better-healing-0801">Ushering in a new era of suture-free tissue reconstruction for better healing</a>- by MIT - Aug 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11196">流形上的最速下降：1.  SGD + 超球面</a>- by sci_spaces - Aug 1, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/08/weekly-issue-359.html">科技爱好者周刊（第 359 期）：Palantir 值得关注</a>- by ruanyifeng - Aug 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-government-accountability-responsiveness-affect-tax-payment-0731">How government accountability and responsiveness affect tax payment</a>- by MIT - Jul 31, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/08/weekly-issue-359.html">科技爱好者周刊（第 359 期）：Palantir 值得关注</a>- by ruanyifeng - Aug 1, 2025</li><!-- BLOG:END -->
 
 </details>
 
