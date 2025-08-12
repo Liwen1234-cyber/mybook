@@ -13,6 +13,12 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/jessika-trancik-named-director-sociotechnical-systems-research-center-0811">Jessika Trancik named director of the Sociotechnical Systems Research Center</a>- by MIT - Aug 11, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/harvey-kent-bowen-dies-0811">Harvey Kent Bowen, ceramics scholar and MIT Leaders for Global Operations co-founder, dies at 83</a>- by MIT - Aug 11, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/planets-without-water-could-still-produce-certain-liquids-0811">Planets without water could still produce certain liquids, a new study finds</a>- by MIT - Aug 11, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/surprisingly-diverse-innovations-led-to-dramatically-cheaper-solar-panels-0811">Surprisingly diverse innovations led to dramatically cheaper solar panels</a>- by MIT - Aug 11, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/better-public-service-data-0811">Better public service with data</a>- by MIT - Aug 11, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ianacare-builds-lifeline-for-family-caregivers-across-us-0811">Building a lifeline for family caregivers across the US</a>- by MIT - Aug 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/three-approaches-to-marriage-finances-joint-partially-joint-and-separate/?utm_source=rss&utm_medium=rss&utm_campaign=three-approaches-to-marriage-finances-joint-partially-joint-and-separate">家庭财务的三种模式：完全合并、部分合并与完全分离</a>- by stephenleng - Aug 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-engineering-faculty-receive-awards-0808">MIT School of Engineering faculty receive awards in spring 2025</a>- by MIT - Aug 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11221">流形上的最速下降：3. Muon + Stiefel</a>- by sci_spaces - Aug 8, 2025</li>
@@ -36,13 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/the-narcissism-of-small-differences-among-chinese-people/?utm_source=rss&utm_medium=rss&utm_campaign=the-narcissism-of-small-differences-among-chinese-people">中国人的“小差别的自恋”</a>- by stephenleng - Aug 3, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/03/%e8%bd%a6%e7%a5%b8-vi/">车祸 VI</a>- by onojyun - Aug 3, 2025</li>
 <li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/08/02/1e117267d714/">在macOS上编译OpenJDK8</a>- by lozhu - Aug 2, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11206">基于树莓派Zero2W搭建一个随身旁路由</a>- by sci_spaces - Aug 2, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/02/%e5%bf%ab%e6%9d%a5%e7%94%a8-ai-%e6%9d%a5%e5%b1%8e%e4%b8%8a%e9%9b%95%e8%8a%b1%e5%90%a7%ef%bc%81/">快来用 AI 来屎上雕花吧！</a>- by onojyun - Aug 2, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/youssef-marzouk-appointed-associate-dean-mit-schwarzman-college-computing-0801">Youssef Marzouk appointed associate dean of MIT Schwarzman College of Computing</a>- by MIT - Aug 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ultrasmall-optical-devices-rewrite-rules-light-manipulation-0801">Ultrasmall optical devices rewrite the rules of light manipulation</a>- by MIT - Aug 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ushering-new-era-suture-free-tissue-reconstruction-better-healing-0801">Ushering in a new era of suture-free tissue reconstruction for better healing</a>- by MIT - Aug 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11196">流形上的最速下降：1.  SGD + 超球面</a>- by sci_spaces - Aug 1, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/08/weekly-issue-359.html">科技爱好者周刊（第 359 期）：Palantir 值得关注</a>- by ruanyifeng - Aug 1, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11206">基于树莓派Zero2W搭建一个随身旁路由</a>- by sci_spaces - Aug 2, 2025</li><!-- BLOG:END -->
 
 </details>
 
