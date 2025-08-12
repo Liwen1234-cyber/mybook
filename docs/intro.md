@@ -13,11 +13,13 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/12/%e6%ad%a3%e5%a6%82%e4%b8%8a%e5%b8%9d%e6%89%80%e8%af%b4/">正如上帝所说——用神创造的 Prompt</a>- by onojyun - Aug 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/jessika-trancik-named-director-sociotechnical-systems-research-center-0811">Jessika Trancik named director of the Sociotechnical Systems Research Center</a>- by MIT - Aug 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/harvey-kent-bowen-dies-0811">Harvey Kent Bowen, ceramics scholar and MIT Leaders for Global Operations co-founder, dies at 83</a>- by MIT - Aug 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/planets-without-water-could-still-produce-certain-liquids-0811">Planets without water could still produce certain liquids, a new study finds</a>- by MIT - Aug 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/surprisingly-diverse-innovations-led-to-dramatically-cheaper-solar-panels-0811">Surprisingly diverse innovations led to dramatically cheaper solar panels</a>- by MIT - Aug 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/better-public-service-data-0811">Better public service with data</a>- by MIT - Aug 11, 2025</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-04">敬语和咒语</a>- by est - Aug 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ianacare-builds-lifeline-for-family-caregivers-across-us-0811">Building a lifeline for family caregivers across the US</a>- by MIT - Aug 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/three-approaches-to-marriage-finances-joint-partially-joint-and-separate/?utm_source=rss&utm_medium=rss&utm_campaign=three-approaches-to-marriage-finances-joint-partially-joint-and-separate">家庭财务的三种模式：完全合并、部分合并与完全分离</a>- by stephenleng - Aug 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-engineering-faculty-receive-awards-0808">MIT School of Engineering faculty receive awards in spring 2025</a>- by MIT - Aug 8, 2025</li>
@@ -40,9 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-meschers-tool-visualizes-edits-physically-impossible-objects-0804">MIT tool visualizes and edits “physically impossible” objects</a>- by MIT - Aug 4, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/04/%e5%a6%82%e4%bd%95%e7%9c%8b%e5%88%b0%e5%ae%a2%e8%a7%82%e4%b8%96%e7%95%8c%ef%bc%9f/">如何看到客观世界？</a>- by onojyun - Aug 4, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/the-narcissism-of-small-differences-among-chinese-people/?utm_source=rss&utm_medium=rss&utm_campaign=the-narcissism-of-small-differences-among-chinese-people">中国人的“小差别的自恋”</a>- by stephenleng - Aug 3, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/03/%e8%bd%a6%e7%a5%b8-vi/">车祸 VI</a>- by onojyun - Aug 3, 2025</li>
-<li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/08/02/1e117267d714/">在macOS上编译OpenJDK8</a>- by lozhu - Aug 2, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11206">基于树莓派Zero2W搭建一个随身旁路由</a>- by sci_spaces - Aug 2, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/03/%e8%bd%a6%e7%a5%b8-vi/">车祸 VI</a>- by onojyun - Aug 3, 2025</li><!-- BLOG:END -->
 
 </details>
 
