@@ -13,6 +13,10 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-way-test-how-well-ai-systems-classify-text-0813">A new way to test how well AI systems classify text</a>- by MIT - Aug 13, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-gears-transform-manufacturing-0813">MIT gears up to transform manufacturing</a>- by MIT - Aug 13, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/art-science-being-mit-teaching-assistant-0813">The art and science of being an MIT teaching assistant</a>- by MIT - Aug 13, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-iron-iodine-microparticles-for-fortifying-foods-0813">Would you like that coffee with iron?</a>- by MIT - Aug 13, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/13/%e7%88%b1%e7%9a%84%e6%88%90%e6%96%87%e8%af%97/">爱的成文诗</a>- by onojyun - Aug 13, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/12/%e6%ad%a3%e5%a6%82%e4%b8%8a%e5%b8%9d%e6%89%80%e8%af%b4/">正如上帝所说——用神创造的 Prompt</a>- by onojyun - Aug 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/jessika-trancik-named-director-sociotechnical-systems-research-center-0811">Jessika Trancik named director of the Sociotechnical Systems Research Center</a>- by MIT - Aug 11, 2025</li>
@@ -38,11 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/cloudian-helps-data-storage-keep-up-with-ai-revolution-0806">Helping data storage keep up with the AI revolution</a>- by MIT - Aug 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-mit-lgo-alumni-power-amazon-global-operations-0805">How MIT LGO alumni are powering Amazon’s global operations</a>- by MIT - Aug 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/05/%e7%ba%a2/">红</a>- by onojyun - Aug 5, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ai-helps-chemists-develop-tougher-plastics-0805">AI helps chemists develop tougher plastics</a>- by MIT - Aug 5, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/05/%e5%ae%bf%e5%91%bd%e8%ae%ba%e4%bf%9d%e6%8a%a4%e7%9d%80%e8%87%aa%e7%94%b1%e6%84%8f%e5%bf%97%e4%b8%8d%e8%a6%81%e5%81%9a%e5%87%ba%e3%80%8c%e9%94%99%e8%af%af%e3%80%8d%e7%9a%84%e9%80%89%e6%8b%a9/">宿命论保护着自由意志不要做出「错误」的选择</a>- by onojyun - Aug 5, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-meschers-tool-visualizes-edits-physically-impossible-objects-0804">MIT tool visualizes and edits “physically impossible” objects</a>- by MIT - Aug 4, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/04/%e5%a6%82%e4%bd%95%e7%9c%8b%e5%88%b0%e5%ae%a2%e8%a7%82%e4%b8%96%e7%95%8c%ef%bc%9f/">如何看到客观世界？</a>- by onojyun - Aug 4, 2025</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/the-narcissism-of-small-differences-among-chinese-people/?utm_source=rss&utm_medium=rss&utm_campaign=the-narcissism-of-small-differences-among-chinese-people">中国人的“小差别的自恋”</a>- by stephenleng - Aug 3, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ai-helps-chemists-develop-tougher-plastics-0805">AI helps chemists develop tougher plastics</a>- by MIT - Aug 5, 2025</li><!-- BLOG:END -->
 
 </details>
 
