@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/14/%e8%bf%9e%e6%80%9d%e8%80%83%e9%83%bd%e8%a6%81%e4%ba%a4%e7%bb%99%e5%88%ab%e4%ba%ba%ef%bc%9f/">连思考都要交给别人？</a>- by onojyun - Aug 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-way-test-how-well-ai-systems-classify-text-0813">A new way to test how well AI systems classify text</a>- by MIT - Aug 13, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-gears-transform-manufacturing-0813">MIT gears up to transform manufacturing</a>- by MIT - Aug 13, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/art-science-being-mit-teaching-assistant-0813">The art and science of being an MIT teaching assistant</a>- by MIT - Aug 13, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11215">流形上的最速下降：2. Muon + 正交</a>- by sci_spaces - Aug 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/cloudian-helps-data-storage-keep-up-with-ai-revolution-0806">Helping data storage keep up with the AI revolution</a>- by MIT - Aug 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-mit-lgo-alumni-power-amazon-global-operations-0805">How MIT LGO alumni are powering Amazon’s global operations</a>- by MIT - Aug 5, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/05/%e7%ba%a2/">红</a>- by onojyun - Aug 5, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ai-helps-chemists-develop-tougher-plastics-0805">AI helps chemists develop tougher plastics</a>- by MIT - Aug 5, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/05/%e7%ba%a2/">红</a>- by onojyun - Aug 5, 2025</li><!-- BLOG:END -->
 
 </details>
 
