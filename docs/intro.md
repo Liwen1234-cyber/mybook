@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-ai-could-speed-development-rna-vaccines-and-other-rna-therapies-0815">How AI could speed the development of RNA vaccines and other RNA therapies</a>- by MIT - Aug 15, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/15/%e5%a4%a7%e8%b1%a1%e4%bc%9a%e5%9c%a8%e4%b9%8e%e8%87%aa%e5%b7%b1%e8%b8%a9%e6%ad%bb%e4%ba%86%e4%b8%80%e5%8f%aa%e8%9a%82%e8%9a%81%e5%90%97%ef%bc%9f/">大象会在乎自己踩死了一只蚂蚁吗？</a>- by onojyun - Aug 15, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/08/weekly-issue-361.html">科技爱好者周刊（第 361 期）：暗网 Tor 安全吗？</a>- by ruanyifeng - Aug 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-sheds-light-graphites-lifespan-nuclear-reactors-0814">Study sheds light on graphite’s lifespan in nuclear reactors</a>- by MIT - Aug 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/using-generative-ai-researchers-design-compounds-kill-drug-resistant-bacteria-0814">Using generative AI, researchers design compounds that can kill drug-resistant bacteria</a>- by MIT - Aug 14, 2025</li>
@@ -40,9 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/eco-driving-measures-could-significantly-reduce-vehicle-emissions-0807">Eco-driving measures could significantly reduce vehicle emissions</a>- by MIT - Aug 7, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/07/%e5%b9%b8%e7%a6%8f%e6%98%af%e4%b8%bb%e8%a7%82%e5%ad%98%e5%9c%a8%e8%bf%98%e6%98%af%e5%ae%a2%e8%a7%82%e5%ad%98%e5%9c%a8%ef%bc%9f-ii/">幸福是主观存在还是客观存在？ II</a>- by onojyun - Aug 7, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-africa-launches-new-collaboration-with-angola-0806">MIT-Africa launches new collaboration with Angola</a>- by MIT - Aug 6, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/school-architecture-planning-welcomes-new-faculty-0806">School of Architecture and Planning welcomes new faculty for 2025</a>- by MIT - Aug 6, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/professor-emeritus-peter-temin-dies-0806">Professor Emeritus Peter Temin, influential and prolific economic historian, dies at 87</a>- by MIT - Aug 6, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11215">流形上的最速下降：2. Muon + 正交</a>- by sci_spaces - Aug 6, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/school-architecture-planning-welcomes-new-faculty-0806">School of Architecture and Planning welcomes new faculty for 2025</a>- by MIT - Aug 6, 2025</li><!-- BLOG:END -->
 
 </details>
 
