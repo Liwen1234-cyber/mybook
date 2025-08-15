@@ -94,6 +94,7 @@ slug: /
 ## GitHub Trending
 ### All language
 
+* 【2025-08-15】[manycore-research / SpatialLM](https://github.com/manycore-research/SpatialLM) - SpatialLM: Training Large Language Models for Structured Indoor Modeling
 * 【2025-08-12】[microsoft / poml](https://github.com/microsoft/poml) - Prompt Orchestration Markup Language
 * 【2025-08-12】[apple / embedding-atlas](https://github.com/apple/embedding-atlas) - Embedding Atlas is a tool that provides interactive visualizations for large embeddings. It allows you to visualize, cross-filter, and search embeddings and metadata.
 * 【2025-08-12】[actions / checkout](https://github.com/actions/checkout) - Action for checking out a repo
@@ -114,6 +115,7 @@ slug: /
 
 ### Java
 
+* 【2025-08-15】[sepinf-inc / IPED](https://github.com/sepinf-inc/IPED) - IPED Digital Forensic Tool. It is an open source software that can be used to process and analyze digital evidence, often seized at crime scenes by law enforcement or in a corporate investigation by private examiners.
 * 【2025-08-14】[kishanrajput23 / Java-Projects-Collections](https://github.com/kishanrajput23/Java-Projects-Collections) - Contribute in this repository by raising a genuine PR. Then get verified, and earn the free swags from Hacktoberfest 2023.
 * 【2025-08-11】[TownyAdvanced / Towny](https://github.com/TownyAdvanced/Towny) - Towny Advanced Minecraft plugin for Bukkit/Spigot.
 * 【2025-08-10】[helge17 / tuxguitar](https://github.com/helge17/tuxguitar) - Open source guitar tablature editor
@@ -164,6 +166,8 @@ slug: /
 
 ### Jupyter-notebook
 
+* 【2025-08-15】[facebookresearch / perception_models](https://github.com/facebookresearch/perception_models) - State-of-the-art Image & Video CLIP, Multimodal Large Language Models, and More!
+* 【2025-08-15】[shafu0x / evm-from-scratch-book](https://github.com/shafu0x/evm-from-scratch-book) - The EVM from scratch book
 * 【2025-08-14】[LinkedInLearning / python-ET-4314028](https://github.com/LinkedInLearning/python-ET-4314028) - This repo is for linkedin learning course: Python Essential Training (UPDATE FY24 Q4)
 * 【2025-08-10】[nv-tlabs / GEN3C](https://github.com/nv-tlabs/GEN3C) - [CVPR 2025 Highlight] GEN3C: 3D-Informed World-Consistent Video Generation with Precise Camera Control
 * 【2025-08-09】[imanoop7 / Ollama-OCR](https://github.com/imanoop7/Ollama-OCR) - 
@@ -189,6 +193,7 @@ slug: /
 
 ### C
 
+* 【2025-08-15】[tsoding / nob.h](https://github.com/tsoding/nob.h) - Header only library for writing build recipes in C.
 * 【2025-08-12】[armink / FlashDB](https://github.com/armink/FlashDB) - An ultra-lightweight database that supports key-value and time series data | 一款支持 KV 数据和时序数据的超轻量级数据库
 * 【2025-08-10】[TEN-framework / ten-vad](https://github.com/TEN-framework/ten-vad) - Voice Activity Detector(VAD) from TEN: low-latency, high-performance and lightweight
 * 【2025-08-06】[TinyCC / tinycc](https://github.com/TinyCC/tinycc) - Unofficial mirror of mob development branch
