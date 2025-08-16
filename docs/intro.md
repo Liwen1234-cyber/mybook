@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11233">ReLU/GeLU/Swish的一个恒等式</a>- by sci_spaces - Aug 16, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/16/%e6%88%91%e6%98%af%e4%b8%8a%e7%ad%89%e9%a9%ac%ef%bc%8c%e5%bf%ab%e7%bb%99%e6%88%91%e7%94%b0%e5%bf%8c%e5%90%a7/">我是上等马，快给我田忌吧</a>- by onojyun - Aug 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-ai-could-speed-development-rna-vaccines-and-other-rna-therapies-0815">How AI could speed the development of RNA vaccines and other RNA therapies</a>- by MIT - Aug 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/15/%e5%a4%a7%e8%b1%a1%e4%bc%9a%e5%9c%a8%e4%b9%8e%e8%87%aa%e5%b7%b1%e8%b8%a9%e6%ad%bb%e4%ba%86%e4%b8%80%e5%8f%aa%e8%9a%82%e8%9a%81%e5%90%97%ef%bc%9f/">大象会在乎自己踩死了一只蚂蚁吗？</a>- by onojyun - Aug 15, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/08/weekly-issue-361.html">科技爱好者周刊（第 361 期）：暗网 Tor 安全吗？</a>- by ruanyifeng - Aug 15, 2025</li>
@@ -40,9 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3q-measuring-financial-impact-of-design-in-built-environment-0807">3 Questions: Measuring the financial impact of design in the built environment</a>- by MIT - Aug 7, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/anger-at-capital-is-an-aim-inhibited-impulse/?utm_source=rss&utm_medium=rss&utm_campaign=anger-at-capital-is-an-aim-inhibited-impulse">对资本的愤怒是一种目的受抑制的冲动</a>- by stephenleng - Aug 7, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/eco-driving-measures-could-significantly-reduce-vehicle-emissions-0807">Eco-driving measures could significantly reduce vehicle emissions</a>- by MIT - Aug 7, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/07/%e5%b9%b8%e7%a6%8f%e6%98%af%e4%b8%bb%e8%a7%82%e5%ad%98%e5%9c%a8%e8%bf%98%e6%98%af%e5%ae%a2%e8%a7%82%e5%ad%98%e5%9c%a8%ef%bc%9f-ii/">幸福是主观存在还是客观存在？ II</a>- by onojyun - Aug 7, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-africa-launches-new-collaboration-with-angola-0806">MIT-Africa launches new collaboration with Angola</a>- by MIT - Aug 6, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/school-architecture-planning-welcomes-new-faculty-0806">School of Architecture and Planning welcomes new faculty for 2025</a>- by MIT - Aug 6, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/07/%e5%b9%b8%e7%a6%8f%e6%98%af%e4%b8%bb%e8%a7%82%e5%ad%98%e5%9c%a8%e8%bf%98%e6%98%af%e5%ae%a2%e8%a7%82%e5%ad%98%e5%9c%a8%ef%bc%9f-ii/">幸福是主观存在还是客观存在？ II</a>- by onojyun - Aug 7, 2025</li><!-- BLOG:END -->
 
 </details>
 
