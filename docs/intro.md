@@ -14,6 +14,7 @@ slug: /
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/17/%e8%84%91%e7%98%ab%e5%86%99%e7%a4%be%e8%af%84%e7%bb%99%e8%84%91%e7%98%ab%e7%9c%8b%ef%bc%8c%e5%85%b3%e9%94%ae%e6%98%af%e8%84%91%e7%98%ab%e8%bf%98%e7%9c%8b%e4%b8%8d%e6%87%82%e5%8f%aa%e5%85%b3%e5%bf%83/">脑瘫写社评给脑瘫看，关键是脑瘫还看不懂只关心结论是什么</a>- by onojyun - Aug 17, 2025</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-05">gitweets：单html实现独立微博，拿git历史当feed流发推</a>- by est - Aug 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11233">ReLU/GeLU/Swish的一个恒等式</a>- by sci_spaces - Aug 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/16/%e6%88%91%e6%98%af%e4%b8%8a%e7%ad%89%e9%a9%ac%ef%bc%8c%e5%bf%ab%e7%bb%99%e6%88%91%e7%94%b0%e5%bf%8c%e5%90%a7/">我是上等马，快给我田忌吧</a>- by onojyun - Aug 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-ai-could-speed-development-rna-vaccines-and-other-rna-therapies-0815">How AI could speed the development of RNA vaccines and other RNA therapies</a>- by MIT - Aug 15, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/08/weekly-issue-360.html">科技爱好者周刊（第 360 期）：Dan Wang 的新书</a>- by ruanyifeng - Aug 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-documentary-wins-new-england-emmy-award-0807">MIT documentary “That Creative Spark” wins New England Emmy Award</a>- by MIT - Aug 7, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3q-measuring-financial-impact-of-design-in-built-environment-0807">3 Questions: Measuring the financial impact of design in the built environment</a>- by MIT - Aug 7, 2025</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/anger-at-capital-is-an-aim-inhibited-impulse/?utm_source=rss&utm_medium=rss&utm_campaign=anger-at-capital-is-an-aim-inhibited-impulse">对资本的愤怒是一种目的受抑制的冲动</a>- by stephenleng - Aug 7, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/eco-driving-measures-could-significantly-reduce-vehicle-emissions-0807">Eco-driving measures could significantly reduce vehicle emissions</a>- by MIT - Aug 7, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/anger-at-capital-is-an-aim-inhibited-impulse/?utm_source=rss&utm_medium=rss&utm_campaign=anger-at-capital-is-an-aim-inhibited-impulse">对资本的愤怒是一种目的受抑制的冲动</a>- by stephenleng - Aug 7, 2025</li><!-- BLOG:END -->
 
 </details>
 
