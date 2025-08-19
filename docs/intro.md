@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-model-predicts-how-molecules-will-dissolve-in-different-solvents-0819">A new model predicts how molecules will dissolve in different solvents</a>- by MIT - Aug 19, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/researchers-glimpse-inner-workings-protein-language-models-0818">Researchers glimpse the inner workings of protein language models</a>- by MIT - Aug 18, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/shape-changing-antenna-more-versatile-sensing-and-communication-0818">A shape-changing antenna for more versatile sensing and communication</a>- by MIT - Aug 18, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/17/%e8%84%91%e7%98%ab%e5%86%99%e7%a4%be%e8%af%84%e7%bb%99%e8%84%91%e7%98%ab%e7%9c%8b%ef%bc%8c%e5%85%b3%e9%94%ae%e6%98%af%e8%84%91%e7%98%ab%e8%bf%98%e7%9c%8b%e4%b8%8d%e6%87%82%e5%8f%aa%e5%85%b3%e5%bf%83/">脑瘫写社评给脑瘫看，关键是脑瘫还看不懂只关心结论是什么</a>- by onojyun - Aug 17, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/three-approaches-to-marriage-finances-joint-partially-joint-and-separate/?utm_source=rss&utm_medium=rss&utm_campaign=three-approaches-to-marriage-finances-joint-partially-joint-and-separate">家庭财务的三种模式：完全合并、部分合并与完全分离</a>- by stephenleng - Aug 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-engineering-faculty-receive-awards-0808">MIT School of Engineering faculty receive awards in spring 2025</a>- by MIT - Aug 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11221">流形上的最速下降：3. Muon + Stiefel</a>- by sci_spaces - Aug 8, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/08/weekly-issue-360.html">科技爱好者周刊（第 360 期）：Dan Wang 的新书</a>- by ruanyifeng - Aug 8, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-documentary-wins-new-england-emmy-award-0807">MIT documentary “That Creative Spark” wins New England Emmy Award</a>- by MIT - Aug 7, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/08/weekly-issue-360.html">科技爱好者周刊（第 360 期）：Dan Wang 的新书</a>- by ruanyifeng - Aug 8, 2025</li><!-- BLOG:END -->
 
 </details>
 
