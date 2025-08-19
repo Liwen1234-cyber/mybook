@@ -135,16 +135,6 @@ LLaMA这个工作的贡献之一就是证明了只用开源数据也能训练出
 - 激活函数常见的有哪些
 - 定量了解为什么需要激活函数
 
-
-
-
-
-
-
-
-
----
-
 ### 模型
 
 #### Transformer
@@ -156,6 +146,8 @@ LLaMA这个工作的贡献之一就是证明了只用开源数据也能训练出
 > [The Encoder1](https://medium.com/dissecting-bert/dissecting-bert-part-1-d3c3d495cdb3)、[The Encoder2](https://medium.com/dissecting-bert/dissecting-bert-part2-335ff2ed9c73)
 >
 > [代码](https://nlp.seas.harvard.edu/2018/04/03/attention.html)
+>
+> [关于Transformer的那些个为什么](https://zhuanlan.zhihu.com/p/360144789)
 >
 > [BERT和transformer的区别](https://ai.stackexchange.com/questions/23221/how-is-bert-different-from-the-original-transformer-architecture)
 >
@@ -259,12 +251,240 @@ GPT-3的预训练方法和GPT-2类似，不过GPT-3扩大了模型的大小（�
 
 
 
+### Parameter-Efficient Fine-Tuning & Prompt Tuning
+
+GPT-3之后，大模型的概念逐渐明朗（也很好理解，毕竟GPT-3都有了175B的参数量了），但是很明显，此时的显卡并不能很好的装载这些大模型，以FP16半精度格式计算，一个175B的GPT-3模型都需要320GB存储空间了，而训练时的梯度数据则更是会成倍的增加显存的占用，这将导致模型的训练时间变得恐怖，以前一天就能训练好的模型现在则需要数月，而且单个任务的全参数微调也容易造成通用性的损失，容易使模型陷入过拟合中
+
+为了解决上述问题，从GPT-2开始，一种新的思维被提出：与其全参微调模型，不如固定模型大部分参数，在Transformer层中添加额外的参数，并只微调这一小部分来达到Fine Tuning的效果，这种范式我们称之为PEFT（Parameter-Efficient Fine-Tuning），其主要有Adapter Tuning和LoRA等。不过随着Prefix Tuning和P-Tuning等被提出，一个更加有意思的命题也诞生了——Prompt Tuning。
+
+不同于PEFT在Transformer层添加额外参数训练，Prompt Tuning似乎更加喜欢修改输入序列的embedding，类似于在把输入语句嵌入一个模板一样。Prompt Tuning也被分为Discret Template（可以理解为添加离散的token序列）和Continuous Template（可以理解为生成连续的embedding），其中比较关键的几种方案有Soft Prompt Tuning， Prefix Tuning，P-Tuning和P-Tuning V2，它们的异同我将在本章最后展开
+
+#### Adapter Tuning
+
+![img](./images/v2-1fecb0d8c162d53077f46216080e95f0_1440w.jpg)
+
+adapter tuning就不用看论文了，其原理一张图就能看懂。精调时，在预训练好的transformer模型中的每个前向传播层后添加一个`adapter layer`，该层会对输入进行一次降维和升维操作，并且为了防止最差的情况也设计了`skip-connection`结构（可以直接identity）
+
+该方法最终用3.6%的参数量获得了和精调差距在0.4%以内的效果，并且收敛速度也大幅度增加
+
+![img](./images/v2-e872d8c6bf5626e48d1213c13dd14787_1440w.jpg)
+
+Adapter Tuning其实和后来的Prompt Tuning没有太多关系，它主要证明了对于Transformer架构的模型，通过固定模型参数+添加部分可训练参数的精调模式是可行的，为后来的Prompt Tuning打下了基础
+
+本节需要了解：
+
+- 定性了解Adapter Tuning的原理
+
+#### LoRA
+
+[论文](https://arxiv.org/pdf/2106.09685.pdf)和[解读](https://zhuanlan.zhihu.com/p/646791309)
+
+LoRA其实和Adapter Tuning类似，是一种低资源量微调大模型的方法，它的原理其实很简单，给Multi Head Attention内的 矩阵添加一个低维0映射+MLP+高维映射来更新参数，这些低秩分解的输出最终会和矩阵输出求和，然后精调时冻结模型只更新这些低秩参数，和Adapter Tuning比起来，由于它的参数计算是并行，所以它并不影响模型的推理速度，换句话说，精调速度很快
+
+![img](./images/v2-a7e4013e20b6d899ee80caa7d53bfaf7_1440w.jpg)
+
+和Adapter Tuning一样，这个东西不太需要定量了解，只需要知道它证明了大模型内在秩和小参数量更新是有效的即可，如果你要定量了解原理的话可能你还得去复习下线代里矩阵秩的相关知识
+
+本节需要了解：
+
+- 定性了解LoRA的原理
+
+#### Pattern-Exploiting Training
+
+PET（Pattern-Exploiting Training）可以简单理解为人工构建模板，即Discrete Template，这种构建出来的模板称为Hard Prompt，该方法将情感分类等NLU任务通过完型填空的模板变为NLG任务，它通过在输入中嵌入人工固定的语句来增加大模型在某类任务上的评估指标。举个例子，现在有感情分类任务`I love this movie.`，为了让这个输入更贴近预训练的预料，我们可以将其改为完型填空的格式`I love this movie. The movie is <MASK>`，然后让模型预测下一个词（即这句话的情感分类结果），如此便将NLU任务变为了NLG任务
+
+这种手动构造prompt的模式有一定的局限性，因为离散化寻找出的结果可能不是最优，而且对token的变动十分敏感，所以后续的研究大多都是基于Continuous Prompt进行，相关的[论文](https://arxiv.org/pdf/2001.07676v3.pdf)感兴趣可以看一看
+
+本节你需要了解：
+
+- PET是如何把NLU任务转化为NLG任务的？
+
+#### Soft Prompt Tuning
+
+[论文](https://arxiv.org/abs/2104.08691)和[代码](https://github.com/kipgparker/soft-prompt-tuning)
+
+![img](./images/v2-8dad4b8f915dd7dca5e49d8dc8f0f1dc_1440w.jpg)
+
+Soft Prompt Tuning的原理很简单，从清华给出的[代码](https://github.com/kipgparker/soft-prompt-tuning/blob/main/soft_embedding.py)里就可以理解。在tuning阶段冻结模型的参数，然后将输入文本的embedding的输入序列左侧拼接一个soft embedding作为最终的输入embedding传递给Multi Head Attention层（注意这里的Soft Prompt也是占用input seq length一部分的），tuning阶段的目标便是训练这个soft embedding，所以这种PEFT的方法又称为Soft Prompt，其原理如下图所示：
+
+![img](./images/v2-c7c3c8666c264689fd08a794981755e8_1440w.jpg)
+
+Soft Prompt Tuning是一种Continuous Template，针对的模型是T5等MLM的NLG任务，但很明显这种prompt不具备通用性，每种下游任务只能精调一种，而且作为早期的Prompt Tuning方法，和后面的Tuning方法比起来，其评测指标已经没有了参考价值
+
+本节需要了解：
+
+- Prompt Tuning的原理，看懂代码实现
+- Prompt Tuning是如何修改embedding的
+
+
+
+#### Prefix Tuning
+
+先附上[论文](https://arxiv.org/abs/2101.00190)和[中文翻译](https://zhuanlan.zhihu.com/p/639685912)，看完后可以再看看[这个](https://zhuanlan.zhihu.com/p/673985751)里的prefix-tuning部分和[实现代码](https://github.com/XiangLi1999/PrefixTuning)
+
+![img](./images/v2-fb80b789c0f66892278b712b5e6b38b8_1440w.jpg)
+
+Prefix Tuning你可以理解为给每个Transformer层的输出都加了不同的Soft Prefix（注意Soft Prefix是不占用seq length的），tuning时只更新这些Soft Prefix的参数。不过在具体实现上，为了防止直接更新Prefix的参数导致训练不稳定和性能下降，论文作者在Prefix层前面添加了一个MLP结构（每层都保留一个），通过一个小维度embedding和每层的MLP生成每层的Soft Prefix Embedding，增加了可训练的参数量，在训练结束后模型只保留MLP生成后的Prefix Embedding。其具体到某个Multi Head Attention层计算的原理如下图所示（注意里面忽略了softmax等操作，只关注矩阵的dim变化）：
+
+![img](./images/v2-32e3979bee45b0aea6502a1e986299e3_1440w.jpg)
+
+Prefix Tuning也是一种Continuous Template，论文的实验中用在GPT-2和BERT等模型的NLG任务
+
+本节需要了解：
+
+- Prefix Tuning中，每层transformer层输入添加的prefix是如何生成的？
+- 论文中Prefix Tuning可训练的参数量和模型整体相比如何？
+- prefix和prompt有什么区别？
+
+
+
+---
+
+#### P-Tuning
+
+[论文](https://arxiv.org/abs/2103.10385)和[解读](https://zhuanlan.zhihu.com/p/364141928)，[代码](https://github.com/THUDM/P-tuning)
+
+![img](./images/v2-f6a5eebdbda586f77a17939d1330af15_1440w.jpg)
+
+P-Tuning其实和Soft Prompt相似，通过给输入序列的Embedding前添加额外的Soft Prompt Embedding实现tuning，训练时冻结模型参数，只训练Soft Prompt Embedding参数。不过论文是通过一个小型的LSTM给出Soft Prompt Embedding，并且作者表示在训练SuperGLUE数据时甚至没有冻结预训练模型的参数，这一系列实验也确实证明Prompt Tuning这个思路是可行的。
+
+![img](./images/v2-62217fd7040527482876357250f8c56c_1440w.jpg)
+
+P-Tuning更加聚焦于NLU任务（这也是此前GPT一直不擅长的领域任务），借助P-Tuning，GPT首次在SuperGLUE上成绩超过了同等级别的BERT模型，颠覆了一直以来“GPT不擅长NLU”的结论，这也是该论文的题目由来。
+
+本节需要了解：
+
+- P-Tuning中有哪些参数被训练的，这些参数是如何注入到模型中的？
+- P-Tuning和Prefix Tuning有什么异同？
+
+#### P-Tuning V2
+
+[论文](https://arxiv.org/pdf/2110.07602.pdf)，[解读](https://zhuanlan.zhihu.com/p/673985751)，[代码](https://github.com/THUDM/P-tuning-v2)，和P-Tuning一个团队写的论文
+
+P-Tuning V2和Prefix Tuning很相似（甚至Huggingface上的实现这俩都一样），通过给每个Transformer层添加一个Soft Prefix来精调，其原理和Prefix Tuning基本没有差异，不过论文中做了大量NLU任务实验，同时做了一些模型架构和训练上的改进：移除重参数化的编码器（比如Prefix Tuning的MLP和P-Tuning的LSTM），针对不同任务采用不同Prefix长度，引入Prompt预训练+下游适配，分类任务回归传统分类标签范式
+
+本节需要了解：
+
+- P-Tuning V2和Prefix Tuning有什么不同？
+- P-Tuning V2和P-Tuning有什么不同？
+
+#### ICL
+
+[论文](https://arxiv.org/pdf/2205.05638.pdf)，[解读](https://zhuanlan.zhihu.com/p/609954679)
+
+![img](./images/v2-ad9d21a50bc249973a72f5f99ec70ae9_1440w.jpg)
+
+ICL作为PEFT方法，在 K，V和非线性层后点乘一个可训练参数，精调时只训练这几个参数。不过该论文不止提出了一种PEFT方法，也提出了叫做T-Few的训练方法，这个可以自行了解了
+
+#### 一点小总结
+
+对于上述的PEFT范式，这篇高分[论文](https://arxiv.org/abs/2110.04366)给了一个很好的全局视野，作者在不同的NLP领域任务上做实验对比不同PEFT方法的性能，并提出了一种Mix-And-Match Adapter的方法融合了Prefix Tuning和Scaled Parallel Adapter结构。我们在精调自己的LLM模型时，便可以结合自己的场景参考这篇论文选择合适的精调方式。
 
 
 
 
 
+### RLHF
+
+RLHF也是InstructGPT精调时主要用到的方法，因此在介绍Instruction Tuning前，我们先看看RLHF的相关概念
+
+本章引用的部分论文不需要完全阅读，因为后面Instruction Tuning会展开介绍
+
+#### Reinforcement Learning
+
+![img](./images/v2-c60240dcbf3d806cb12a07204191be2f_1440w.jpg)
+
+如图所示，被训练实体Agent从环境 Enviroment收到$t$时刻动作 $a_t$的反馈$r_t$和实体状态$s_t$后，对$t+1$时刻的环境采取行动 , $t+1$时刻的环境再次给予实体反馈$r_{t+1}$和实体的下一个状态$s_{t+1}$ 。符合这一范式的学习过程都可以称之为RL，比如马尔科夫决策过程就是一个RL过程，贪心算法也是一个RL过程。对于RL我们了解到这个程度即可，深入了解诶的话就涉及到很多和LLM无关的数学推导了
+
+#### 范式
+
+RLHF（Reinforcement Learning from Human Feedback）就是用强化学习的方式依据人类反馈去优化语言模型
+
+RLHF框架有三步：
+
+- 预训练语言模型：选择自己的模型架构(Encoder？Decoder？激活函数？归一化层？)，选择自己的预训练数据集，开启无监督训练
+- 训练奖励模型RM（Reward Model）：训练一个打分模型，这个模型接受一系列文本并返回一个人类偏好值，这个模型可以用与训练模型精调，也可以从头开始训练，架构自选，不过目前主流都认为RM应该和生成模型一样需要类似的文本理解能力
+- 强化学习微调：利用Proximal Policy Optimization算法和RM对预训练语言模型的输出进行微调
+
+这套框架也是符合RL范式的，我们基于训练数据集输入 Prompt，从原始模型 $\pi_{base}$和精调模型 $\pi_{tuned}$中获得两段输出$p_{\pi_{base}}(y|x)$和 $p_{\pi_{rl}}(y|x)$，然后利用奖励模型 RM对两个结果进行打分得到分差 $r_\theta(y|x)$（精调模型评分和原始模型评分分差自然是越大越好），然后用PPO算法来更新模型参数
+
+当然整个流程也会有很多细节，比如分差也需要考虑大模型大幅偏离原始模型的问题，避免输出乱码的情况，接下来会对细节做梳理
+
+#### Reward Model
+
+![img](./images/v2-724df42c0f824ecb08b56bf99d1f8960_1440w.jpg)
+
+RM要干的事说简单点就是文本多分类器，把每一段文本都分类到某一个得分上，RM的训练是监督训练，训练数据喂给待精调模型，生成的数据人工打分从而得到训练集，其中得分排名的构建可以参考Elo或者人工构建，[这里](https://huggingface.co/datasets/Anthropic/hh-rlhf)有开源的RM训练数据可以参考
+
+对于RM的模型架构，论文中大多数用预训练好的大模型进行下游精调得到，因为模型也需要有语言理解能力来对文本进行解读。不过从论文中来看，RLHF系统的LM和RM未必需要大小相同：
+
+- OpenAI使用了[6B的RM](https://arxiv.org/pdf/2203.02155.pdf)微调175B的GPT-3
+- DeepMind使用同一个[70B的Chinchilla模型](https://arxiv.org/pdf/2209.14375.pdf)作为LM和RM
+
+#### 精调
+
+![img](./images/v2-d2b9bb6c4b4feb7117dc10b83facad27_1440w.jpg)
+
+在获得了预训练大模型LM和RM后，接下来便是用训练集和RM来对LM进行精调
+
+首先我们确定 Reward的计算方法，对于两个模型$\pi_{base}$ 和$\pi_{tuned}$ ，我们能得到RM的打分差值$r'_{\theta}=\pi_{base}-\pi_{tuned}$ ，但是为了防止精调模型过于远离原始模型导致语序混乱，OpenAI和DeepMind都给公式添加了词分布序列的KL散度作为惩罚，使得最终的 Reward为$r_{\theta}=r'_{\theta}-\lambda r_{KL}$ 
+
+获得了$r_{\theta}$ 后，我们再用RL的优化算法针对精调模型进行参数更新$\theta-\Delta_{\theta}J(\theta)$ ，不同的RLHF论文也会使用不同的优化算法（大多论文用的是PPO算法），这个也可以自行阅读论文了解不同算法在不同模型上的差异性，具体算法的原理由于涉及太多太多数学公式推导，这里就不展开了，感兴趣的可以自行在[这里](https://hrl.boyuai.com/chapter/2/dqn%E7%AE%97%E6%B3%95)查看
 
 
 
-未完待续~~~
+## Instruction Tuning
+
+和PEFT以及Prompt Tuning不同，Instruction Tuning的目的是激发语言模型的理解能力而不是补全能力。Instruction Tuning并不会冻结模型，它针对每个任务都生成instruction（可以理解为Hard Prompt），并在若干个full-shot任务上进行微调，最后在具体的任务上进行评估zero-shot泛化能力
+
+Instruction Tuning其实主要是训练数据集的范式，原理上都不难理解，我们学习时其实更加需要关注不同方法的评估结果，要知道instructGPT就是靠Instruction Tuning训练出来的
+
+### FLAN
+
+[论文](https://arxiv.org/pdf/2109.01652.pdf),[解读](https://zhuanlan.zhihu.com/p/558286175)
+
+这篇论文首次提到Instruction Tuning的概念，并提出一种叫FLAN的tuning方法——一种通过提升语言模型对instructions的理解能力从而提高语言模型zero-shot学习能力的方法，该方法在大部分场景下对比GPT-3 175B的one-shot和few-shot都有明显的优势。Instruction Tuning和Fine Tuning、Prompt Tuning的区别如下图所示：
+
+![img](./images/v2-585e342dc2b7d9d1d59412a0ac36b476_1440w.jpg)
+
+![img](./images/v2-5b63ccc43653f342cc7f12ad3749d54b_1440w.jpg)
+
+Instruction Tuning会针对NLU和NLG的数据集构建任务，每条数据都会人工构建10个模板填入形成新的数据集，评估某个任务时，会把属于该任务的所有数据从训练集中剔除并基于137B LaMDA-PT训练模型。最终25个训练集中的20个上，FLAN都超过了zero-shot的175B GPT-3
+
+本节需要了解：
+
+- FLAN的tuning方法
+
+### T0
+
+[论文](https://arxiv.org/pdf/2110.08207.pdf),[解读](https://zhuanlan.zhihu.com/p/558286175)
+
+![img](./images/v2-6c82bd8038a118e14e1c943d49ef3ebd_1440w.jpg)
+
+T0其实理解起来也很简单，相较于FLAN，T0使用了一个更小的11B encoder+decoder T5模型，针对171个多任务数据集创建了1939个精致的prompt，这些prompt都[开源了](https://github.com/bigscience-workshop/promptsource)，这些数据全部提供给模型训练，有且只训练一个模型以证明多任务学习能提升模型泛化能力。结果来看，T0模型用1/160的参数量在8/11个评估任务中超越了GPT-3
+
+本节需要了解：
+
+- T0的tuning方法？和FLAN有什么不同？
+
+### InstructGPT
+
+[论文](https://arxiv.org/pdf/2203.02155.pdf),[解读](https://zhuanlan.zhihu.com/p/558286175)
+
+该文章就是InstructGPT的论文，文章作者提出了一套基于RLHF的训练Instruction Tuning方法：
+
+1. 通过语言学家生成的数据集对待训练模型精调；
+2. 对多个prompt下的模型输出打分得到打分数据集，然后根据打分数据集训练Reward Model；
+3. 构建一个新Prompt，并通过上一步训练的Reward Model给待训练的模型进行RLHF
+
+其中InstructGPT的RLHF优化算法使用一种叫PPO-ptx的新算法，它将预训练模型的梯度混合进PPO的梯度（具体的公式可以查看论文中的公式2），并得到了更好的效果
+
+![img](./images/v2-fb8059eaf13888364b6918f2c4a9ada1_1440w.jpg)
+
+该论文的数据都是不开源的（OpenAI一贯风格），论文大量篇幅都集中评估和对比上，本身原理其实很好理解
+
+本节需要了解：
+
+- InstructGPT是如何训练的？
+
+到此，你已经完整的了解了OpenAI截止InstructGPT的相关技术原理
