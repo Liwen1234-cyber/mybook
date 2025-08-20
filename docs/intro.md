@@ -58,36 +58,36 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=UKmfM09wX_4"><img width="200px" src="http://img.youtube.com/vi/UKmfM09wX_4/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=UKmfM09wX_4">又被“开盒”了，我该怎么办？“我有你的个人信息！现在命令你删掉所有YouTube影片！”</a></td>
+<td>Aug 16, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=d9PpP8Y-oAg"><img width="200px" src="http://img.youtube.com/vi/d9PpP8Y-oAg/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=d9PpP8Y-oAg">欧洲福利制度是马克思的功劳？拜托小粉红别再意淫了！《福利大博弈》[美] 彼得·鲍德温（The Politics of Social Solidarity by Peter Baldwin）</a></td>
+<td>Aug 9, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=k3gNe-1HUrA"><img width="200px" src="http://img.youtube.com/vi/k3gNe-1HUrA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=k3gNe-1HUrA">Jiangyou -  Police crack down on peaceful demonstration by citizens</a></td>
 <td>Aug 8, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=Lh1L1jubm_U"><img width="200px" src="http://img.youtube.com/vi/Lh1L1jubm_U/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Lh1L1jubm_U">“虽然我强奸杀人，但我有信仰！”基督徒VS穆斯林，谁能贏得天下？拜占庭史诗《狄吉尼斯·阿克里特》（Digenes Akritas）</a></td>
+<td>Aug 2, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=VszLD7pTMLc"><img width="200px" src="http://img.youtube.com/vi/VszLD7pTMLc/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=VszLD7pTMLc">我们拥有的自由，或许还不如古代的奴隶！你也是又穷又忙的“现代奴隶阶级”吗？《一间自己的屋子》[英]弗吉尼亚·伍尔夫（A Room of One’s Own, by Virginia Woolf）</a></td>
+<td>Jul 26, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=9C-E_jvCaYc"><img width="200px" src="http://img.youtube.com/vi/9C-E_jvCaYc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=9C-E_jvCaYc">昆明市市中心发生汽车无差别撞人事件，肇事车主疑被当场击毙；铅中毒事件官方调查报告公布，天水医院的确修改过血铅检测数据；西藏雅鲁藏布江水电工程开工，总装机量是三峡的三倍【雪花每日新闻】</a></td>
 <td>Jul 21, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=zm1TQoT3tHM"><img width="200px" src="http://img.youtube.com/vi/zm1TQoT3tHM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=zm1TQoT3tHM">官方通报杭州臭水来自藻类，媒体给出数据怀疑不能排除粪水；习近平罕见批评地方官员不懂装懂，做三拍干部；俄罗斯近日对年轻人提出新法案：要么约会，要么劳改【雪花每日新闻】</a></td>
 <td>Jul 20, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=14-rWGEgSwI"><img width="200px" src="http://img.youtube.com/vi/14-rWGEgSwI/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=14-rWGEgSwI">我大受震撼……难道有才就能无德？？这种人，就该被审判！《知识分子》[英]保罗·约翰逊（Intellectuals, by Paul Johnson）</a></td>
+<td>Jul 19, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=vTIn_5F2PPU"><img width="200px" src="http://img.youtube.com/vi/vTIn_5F2PPU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=vTIn_5F2PPU">杭州发生水污染事件，自来水臭如粪水；马云被拍摄到在杭州西湖边骑自行车；美国驻武汉总领馆宣布因物业“虐待“来申签的中国人，停止预约面试【雪花每日新闻】</a></td>
 <td>Jul 18, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Hao0TmMcKqQ"><img width="200px" src="http://img.youtube.com/vi/Hao0TmMcKqQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Hao0TmMcKqQ">撞脸圣上，干犯天颜！B站清空刘克清的视频；黄仁勋着唐装亮相链博会，称英伟达将努力向华为学习；宗庆后曝出美国私生子和财产，当初捧娃哈哈的网友情感受伤【雪花每日新闻】</a></td>
-<td>Jul 16, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=9k0AmWQd3pw"><img width="200px" src="http://img.youtube.com/vi/9k0AmWQd3pw/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=9k0AmWQd3pw">讽刺“有辱国格”说法，女性网友把来月经叫“国潮来袭”；外卖商战引发底层矛盾，外卖员和奶茶店员激烈冲突；国家统计局宣布上半年中国GDP同比增长5.3%【雪花每日新闻】</a></td>
-<td>Jul 16, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=kvT207-vvIo"><img width="200px" src="http://img.youtube.com/vi/kvT207-vvIo/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=kvT207-vvIo">网证网号将于今日起正式施行；大连工业大学女生被指“有辱国格”遭开除和网暴；刘克清因长得像习近平，儿歌视频评论区一夜被清空【雪花每日新闻】</a></td>
-<td>Jul 14, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=FXlNlq8pq80"><img width="200px" src="http://img.youtube.com/vi/FXlNlq8pq80/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=FXlNlq8pq80">甘肃宣布提级调查天水幼儿铅中毒事件；上海医生不敢再接收治疗天水铅中毒患儿；餐馆发布展示菜品的广告先被罚45万后处罚又被撤销【雪花每日新闻】</a></td>
-<td>Jul 13, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=zlBEuEf-BKA"><img width="200px" src="http://img.youtube.com/vi/zlBEuEf-BKA/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=zlBEuEf-BKA">709维权律师大抓捕10周年；天水铅中毒幼儿家长围堵幼儿园讨说法；曾在泰山高举‘日本投降’的少年发视频哭诉工作环境恶劣10分钟【雪花每日新闻】</a></td>
-<td>Jul 10, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=5QMJ0OUtevI"><img width="200px" src="http://img.youtube.com/vi/5QMJ0OUtevI/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=5QMJ0OUtevI">武汉原市长周先旺落马，曾暗示疫情初期隐瞒数据是中央指示；官方称天水铅中毒系后厨用颜料做发糕，网友怀疑附近的铅锌公司【雪花每日新闻】</a></td>
-<td>Jul 9, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Jul 16, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
