@@ -13,6 +13,10 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/learning-from-punishment-0820">Learning from punishment</a>- by MIT - Aug 20, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/boost-precision-genome-editing-0820">A boost for the precision of genome editing</a>- by MIT - Aug 20, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/driving-interdisciplinary-materials-research-0820">Materials Research Laboratory: Driving interdisciplinary materials research at MIT</a>- by MIT - Aug 20, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-laser-comb-can-enable-rapid-identification-chemicals-extreme-precision-0820">New laser “comb” can enable rapid identification of chemicals with extreme precision</a>- by MIT - Aug 20, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/impactful-graduate-work-big-cities-campus-nick-allen-0820">Graduate work with an impact — in big cities and on campus</a>- by MIT - Aug 20, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/professor-john-joannopoulos-dies-0819">Professor John Joannopoulos, photonics pioneer and Institute for Soldier Nanotechnologies director, dies at 78</a>- by MIT - Aug 19, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-model-predicts-how-molecules-will-dissolve-in-different-solvents-0819">A new model predicts how molecules will dissolve in different solvents</a>- by MIT - Aug 19, 2025</li>
@@ -38,11 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/harvey-kent-bowen-dies-0811">Harvey Kent Bowen, ceramics scholar and MIT Leaders for Global Operations co-founder, dies at 83</a>- by MIT - Aug 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/planets-without-water-could-still-produce-certain-liquids-0811">Planets without water could still produce certain liquids, a new study finds</a>- by MIT - Aug 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/surprisingly-diverse-innovations-led-to-dramatically-cheaper-solar-panels-0811">Surprisingly diverse innovations led to dramatically cheaper solar panels</a>- by MIT - Aug 11, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/better-public-service-data-0811">Better public service with data</a>- by MIT - Aug 11, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-04">敬语和咒语</a>- by est - Aug 11, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ianacare-builds-lifeline-for-family-caregivers-across-us-0811">Building a lifeline for family caregivers across the US</a>- by MIT - Aug 11, 2025</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/three-approaches-to-marriage-finances-joint-partially-joint-and-separate/?utm_source=rss&utm_medium=rss&utm_campaign=three-approaches-to-marriage-finances-joint-partially-joint-and-separate">家庭财务的三种模式：完全合并、部分合并与完全分离</a>- by stephenleng - Aug 11, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-engineering-faculty-receive-awards-0808">MIT School of Engineering faculty receive awards in spring 2025</a>- by MIT - Aug 8, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/better-public-service-data-0811">Better public service with data</a>- by MIT - Aug 11, 2025</li><!-- BLOG:END -->
 
 </details>
 
