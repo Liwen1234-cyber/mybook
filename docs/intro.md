@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=HRx-tO_b8YI"><img width="200px" src="http://img.youtube.com/vi/HRx-tO_b8YI/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=HRx-tO_b8YI">广东防疫上演水泥封菜地；台湾网红馆长自曝被中国用完即弃；程序员被美国指控为间谍被捕，妻子在国内求助发声，账号被全网删除【雪花每日新闻】</a></td>
+<td>Aug 21, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=UKmfM09wX_4"><img width="200px" src="http://img.youtube.com/vi/UKmfM09wX_4/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=UKmfM09wX_4">又被“开盒”了，我该怎么办？“我有你的个人信息！现在命令你删掉所有YouTube影片！”</a></td>
 <td>Aug 16, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Jul 19, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=vTIn_5F2PPU"><img width="200px" src="http://img.youtube.com/vi/vTIn_5F2PPU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=vTIn_5F2PPU">杭州发生水污染事件，自来水臭如粪水；马云被拍摄到在杭州西湖边骑自行车；美国驻武汉总领馆宣布因物业“虐待“来申签的中国人，停止预约面试【雪花每日新闻】</a></td>
-<td>Jul 18, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=Hao0TmMcKqQ"><img width="200px" src="http://img.youtube.com/vi/Hao0TmMcKqQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Hao0TmMcKqQ">撞脸圣上，干犯天颜！B站清空刘克清的视频；黄仁勋着唐装亮相链博会，称英伟达将努力向华为学习；宗庆后曝出美国私生子和财产，当初捧娃哈哈的网友情感受伤【雪花每日新闻】</a></td>
-<td>Jul 16, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Jul 18, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
