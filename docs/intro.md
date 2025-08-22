@@ -13,6 +13,10 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/08/weekly-issue-362.html">科技爱好者周刊（第 362 期）：GitHub 工程师谈系统设计</a>- by ruanyifeng - Aug 22, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/astronomers-detect-all-time-brightest-fast-radio-burst-0821">Astronomers detect the brightest fast radio burst of all time</a>- by MIT - Aug 21, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-links-rising-temperatures-and-declining-moods-0821">Study links rising temperatures and declining moods</a>- by MIT - Aug 21, 2025</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11241">流形上的最速下降：4. Muon + 谱球面</a>- by sci_spaces - Aug 21, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mississippi-bubble-complex-history-haiti-malick-ghachem-book-0821">The “Mississippi Bubble” and the complex history of Haiti</a>- by MIT - Aug 21, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/airborne-threat-mitigation-nyc-subway-0821">Lincoln Laboratory reports on airborne threat mitigation for the NYC subway</a>- by MIT - Aug 21, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/learning-from-punishment-0820">Learning from punishment</a>- by MIT - Aug 20, 2025</li>
@@ -38,11 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-gears-transform-manufacturing-0813">MIT gears up to transform manufacturing</a>- by MIT - Aug 13, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/art-science-being-mit-teaching-assistant-0813">The art and science of being an MIT teaching assistant</a>- by MIT - Aug 13, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-iron-iodine-microparticles-for-fortifying-foods-0813">Would you like that coffee with iron?</a>- by MIT - Aug 13, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/13/%e7%88%b1%e7%9a%84%e6%88%90%e6%96%87%e8%af%97/">爱的成文诗</a>- by onojyun - Aug 13, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/12/%e6%ad%a3%e5%a6%82%e4%b8%8a%e5%b8%9d%e6%89%80%e8%af%b4/">正如上帝所说——用神创造的 Prompt</a>- by onojyun - Aug 12, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/jessika-trancik-named-director-sociotechnical-systems-research-center-0811">Jessika Trancik named director of the Sociotechnical Systems Research Center</a>- by MIT - Aug 11, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/harvey-kent-bowen-dies-0811">Harvey Kent Bowen, ceramics scholar and MIT Leaders for Global Operations co-founder, dies at 83</a>- by MIT - Aug 11, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/planets-without-water-could-still-produce-certain-liquids-0811">Planets without water could still produce certain liquids, a new study finds</a>- by MIT - Aug 11, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/13/%e7%88%b1%e7%9a%84%e6%88%90%e6%96%87%e8%af%97/">爱的成文诗</a>- by onojyun - Aug 13, 2025</li><!-- BLOG:END -->
 
 </details>
 
