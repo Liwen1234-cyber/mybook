@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/marcus-stergio-named-ombudsperson-0822">Marcus Stergio named ombudsperson</a>- by MIT - Aug 22, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/08/weekly-issue-362.html">科技爱好者周刊（第 362 期）：GitHub 工程师谈系统设计</a>- by ruanyifeng - Aug 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/astronomers-detect-all-time-brightest-fast-radio-burst-0821">Astronomers detect the brightest fast radio burst of all time</a>- by MIT - Aug 21, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-links-rising-temperatures-and-declining-moods-0821">Study links rising temperatures and declining moods</a>- by MIT - Aug 21, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-way-test-how-well-ai-systems-classify-text-0813">A new way to test how well AI systems classify text</a>- by MIT - Aug 13, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-gears-transform-manufacturing-0813">MIT gears up to transform manufacturing</a>- by MIT - Aug 13, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/art-science-being-mit-teaching-assistant-0813">The art and science of being an MIT teaching assistant</a>- by MIT - Aug 13, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-iron-iodine-microparticles-for-fortifying-foods-0813">Would you like that coffee with iron?</a>- by MIT - Aug 13, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/13/%e7%88%b1%e7%9a%84%e6%88%90%e6%96%87%e8%af%97/">爱的成文诗</a>- by onojyun - Aug 13, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-iron-iodine-microparticles-for-fortifying-foods-0813">Would you like that coffee with iron?</a>- by MIT - Aug 13, 2025</li><!-- BLOG:END -->
 
 </details>
 
