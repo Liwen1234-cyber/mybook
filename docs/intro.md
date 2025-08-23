@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/transforming-boating-solar-power-0822">Transforming boating, with solar power</a>- by MIT - Aug 22, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/imaging-tech-promises-deepest-looks-yet-brain-tissue-single-cell-resolution-0822">Imaging tech promises deepest looks yet into living brain tissue at single-cell resolution</a>- by MIT - Aug 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/marcus-stergio-named-ombudsperson-0822">Marcus Stergio named ombudsperson</a>- by MIT - Aug 22, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/08/weekly-issue-362.html">科技爱好者周刊（第 362 期）：GitHub 工程师谈系统设计</a>- by ruanyifeng - Aug 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/astronomers-detect-all-time-brightest-fast-radio-burst-0821">Astronomers detect the brightest fast radio burst of all time</a>- by MIT - Aug 21, 2025</li>
@@ -40,9 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/using-generative-ai-researchers-design-compounds-kill-drug-resistant-bacteria-0814">Using generative AI, researchers design compounds that can kill drug-resistant bacteria</a>- by MIT - Aug 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/14/%e8%bf%9e%e6%80%9d%e8%80%83%e9%83%bd%e8%a6%81%e4%ba%a4%e7%bb%99%e5%88%ab%e4%ba%ba%ef%bc%9f/">连思考都要交给别人？</a>- by onojyun - Aug 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-way-test-how-well-ai-systems-classify-text-0813">A new way to test how well AI systems classify text</a>- by MIT - Aug 13, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-gears-transform-manufacturing-0813">MIT gears up to transform manufacturing</a>- by MIT - Aug 13, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/art-science-being-mit-teaching-assistant-0813">The art and science of being an MIT teaching assistant</a>- by MIT - Aug 13, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-iron-iodine-microparticles-for-fortifying-foods-0813">Would you like that coffee with iron?</a>- by MIT - Aug 13, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-gears-transform-manufacturing-0813">MIT gears up to transform manufacturing</a>- by MIT - Aug 13, 2025</li><!-- BLOG:END -->
 
 </details>
 
