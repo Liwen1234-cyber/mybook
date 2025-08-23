@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=6xH37JVBQnY"><img width="200px" src="http://img.youtube.com/vi/6xH37JVBQnY/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=6xH37JVBQnY">无法独立的女性，能以母职为退路吗？生完孩子后悔了，还能否过好这一生？《暗处的女儿》[意]埃莱娜·费兰特（The Lost Daughter by Elena Ferrante）</a></td>
+<td>Aug 23, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=HRx-tO_b8YI"><img width="200px" src="http://img.youtube.com/vi/HRx-tO_b8YI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=HRx-tO_b8YI">广东防疫上演水泥封菜地；台湾网红馆长自曝被中国用完即弃；程序员被美国指控为间谍被捕，妻子在国内求助发声，账号被全网删除【雪花每日新闻】</a></td>
 <td>Aug 21, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Jul 20, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=14-rWGEgSwI"><img width="200px" src="http://img.youtube.com/vi/14-rWGEgSwI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=14-rWGEgSwI">我大受震撼……难道有才就能无德？？这种人，就该被审判！《知识分子》[英]保罗·约翰逊（Intellectuals, by Paul Johnson）</a></td>
-<td>Jul 19, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=vTIn_5F2PPU"><img width="200px" src="http://img.youtube.com/vi/vTIn_5F2PPU/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=vTIn_5F2PPU">杭州发生水污染事件，自来水臭如粪水；马云被拍摄到在杭州西湖边骑自行车；美国驻武汉总领馆宣布因物业“虐待“来申签的中国人，停止预约面试【雪花每日新闻】</a></td>
-<td>Jul 18, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Jul 19, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
