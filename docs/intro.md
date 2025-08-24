@@ -58,8 +58,11 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=2cOyQXJYcCc"><img width="200px" src="http://img.youtube.com/vi/2cOyQXJYcCc/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=2cOyQXJYcCc">上海公安内部报告流出，曝光中共微信全方位监控细节；中国历史研究院发文：不能夸大国民党的抗战作用；男子因在暗网扬言炸上海地铁，获刑6个月。中国外交部再发“阴阳通稿”，印度强硬否认【雪花每日新闻】</a></td>
+<td>Aug 23, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=6xH37JVBQnY"><img width="200px" src="http://img.youtube.com/vi/6xH37JVBQnY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=6xH37JVBQnY">无法独立的女性，能以母职为退路吗？生完孩子后悔了，还能否过好这一生？《暗处的女儿》[意]埃莱娜·费兰特（The Lost Daughter by Elena Ferrante）</a></td>
+<td><a href="https://www.youtube.com/watch?v=6xH37JVBQnY">无法独立的女性，能以母职为退路吗？生育前务必要想清楚的事！《暗处的女儿》[意]埃莱娜·费兰特（The Lost Daughter by Elena Ferrante）</a></td>
 <td>Aug 23, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=HRx-tO_b8YI"><img width="200px" src="http://img.youtube.com/vi/HRx-tO_b8YI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=HRx-tO_b8YI">广东防疫上演水泥封菜地；台湾网红馆长自曝被中国用完即弃；程序员被美国指控为间谍被捕，妻子在国内求助发声，账号被全网删除【雪花每日新闻】</a></td>
@@ -84,10 +87,7 @@ slug: /
 <td>Jul 21, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=zm1TQoT3tHM"><img width="200px" src="http://img.youtube.com/vi/zm1TQoT3tHM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=zm1TQoT3tHM">官方通报杭州臭水来自藻类，媒体给出数据怀疑不能排除粪水；习近平罕见批评地方官员不懂装懂，做三拍干部；俄罗斯近日对年轻人提出新法案：要么约会，要么劳改【雪花每日新闻】</a></td>
-<td>Jul 20, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=14-rWGEgSwI"><img width="200px" src="http://img.youtube.com/vi/14-rWGEgSwI/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=14-rWGEgSwI">我大受震撼……难道有才就能无德？？这种人，就该被审判！《知识分子》[英]保罗·约翰逊（Intellectuals, by Paul Johnson）</a></td>
-<td>Jul 19, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Jul 20, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
