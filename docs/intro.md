@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=r5Pudvek2Xo"><img width="200px" src="http://img.youtube.com/vi/r5Pudvek2Xo/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=r5Pudvek2Xo">疫情扩大，广东开启防疫怀旧服，一人感染全楼隔离；湖北公安高铁上截访，乘警号召乘客监督。香港前特首梁振英在芬兰对法轮功学员进行公开警告；金正恩含泪迎接俄乌战争阵亡朝鲜士兵。【雪花每日新闻】</a></td>
+<td>Aug 25, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=2cOyQXJYcCc"><img width="200px" src="http://img.youtube.com/vi/2cOyQXJYcCc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=2cOyQXJYcCc">上海公安内部报告流出，曝光中共微信全方位监控细节；中国历史研究院发文：不能夸大国民党的抗战作用；男子因在暗网扬言炸上海地铁，获刑6个月。中国外交部再发“阴阳通稿”，印度强硬否认【雪花每日新闻】</a></td>
 <td>Aug 23, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Jul 26, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=9C-E_jvCaYc"><img width="200px" src="http://img.youtube.com/vi/9C-E_jvCaYc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=9C-E_jvCaYc">昆明市市中心发生汽车无差别撞人事件，肇事车主疑被当场击毙；铅中毒事件官方调查报告公布，天水医院的确修改过血铅检测数据；西藏雅鲁藏布江水电工程开工，总装机量是三峡的三倍【雪花每日新闻】</a></td>
-<td>Jul 21, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=zm1TQoT3tHM"><img width="200px" src="http://img.youtube.com/vi/zm1TQoT3tHM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=zm1TQoT3tHM">官方通报杭州臭水来自藻类，媒体给出数据怀疑不能排除粪水；习近平罕见批评地方官员不懂装懂，做三拍干部；俄罗斯近日对年轻人提出新法案：要么约会，要么劳改【雪花每日新闻】</a></td>
-<td>Jul 20, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Jul 21, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
