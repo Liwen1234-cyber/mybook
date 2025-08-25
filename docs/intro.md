@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11250">Cool Papers更新：简单适配Zotero Connector</a>- by sci_spaces - Aug 25, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/25/%e6%89%8d%e5%8d%8e%e4%b8%8e%e6%83%85%e7%bb%aa%e6%98%af%e6%ad%a3%e7%9b%b8%e5%85%b3%e7%9a%84%e5%90%97%ef%bc%9f/">才华与情绪是正相关的吗？</a>- by onojyun - Aug 25, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/transforming-boating-solar-power-0822">Transforming boating, with solar power</a>- by MIT - Aug 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/imaging-tech-promises-deepest-looks-yet-brain-tissue-single-cell-resolution-0822">Imaging tech promises deepest looks yet into living brain tissue at single-cell resolution</a>- by MIT - Aug 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/marcus-stergio-named-ombudsperson-0822">Marcus Stergio named ombudsperson</a>- by MIT - Aug 22, 2025</li>
@@ -40,9 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/08/weekly-issue-361.html">科技爱好者周刊（第 361 期）：暗网 Tor 安全吗？</a>- by ruanyifeng - Aug 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-sheds-light-graphites-lifespan-nuclear-reactors-0814">Study sheds light on graphite’s lifespan in nuclear reactors</a>- by MIT - Aug 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/using-generative-ai-researchers-design-compounds-kill-drug-resistant-bacteria-0814">Using generative AI, researchers design compounds that can kill drug-resistant bacteria</a>- by MIT - Aug 14, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/14/%e8%bf%9e%e6%80%9d%e8%80%83%e9%83%bd%e8%a6%81%e4%ba%a4%e7%bb%99%e5%88%ab%e4%ba%ba%ef%bc%9f/">连思考都要交给别人？</a>- by onojyun - Aug 14, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-way-test-how-well-ai-systems-classify-text-0813">A new way to test how well AI systems classify text</a>- by MIT - Aug 13, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-gears-transform-manufacturing-0813">MIT gears up to transform manufacturing</a>- by MIT - Aug 13, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/14/%e8%bf%9e%e6%80%9d%e8%80%83%e9%83%bd%e8%a6%81%e4%ba%a4%e7%bb%99%e5%88%ab%e4%ba%ba%ef%bc%9f/">连思考都要交给别人？</a>- by onojyun - Aug 14, 2025</li><!-- BLOG:END -->
 
 </details>
 
