@@ -13,6 +13,9 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/professor-emeritus-rainer-weiss-dies-0826">Professor Emeritus Rainer Weiss, influential physicist who forged new paths to understanding the universe, dies at 92</a>- by MIT - Aug 26, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/simpler-models-can-outperform-deep-learning-climate-prediction-0826">Simpler models can outperform deep learning at climate prediction</a>- by MIT - Aug 26, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/joys-being-head-house-mit-dorm-0826">On the joys of being head of house at McCormick Hall</a>- by MIT - Aug 26, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/erik-ballesteros-engineers-fantasy-into-reality-0826">Engineering fantasy into reality</a>- by MIT - Aug 26, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/26/%e5%a9%9a%e5%a7%bb%e6%98%af%e8%bf%9d%e5%8f%8d%e5%a4%a9%e6%80%a7%e7%9a%84%e5%88%b6%e5%ba%a6%ef%bc%9f/">婚姻是违反天性的制度？</a>- by onojyun - Aug 26, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-technologies-tackle-brain-health-assessment-for-military-0825">New technologies tackle brain health assessment for the military</a>- by MIT - Aug 25, 2025</li>
@@ -39,10 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/researchers-glimpse-inner-workings-protein-language-models-0818">Researchers glimpse the inner workings of protein language models</a>- by MIT - Aug 18, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/shape-changing-antenna-more-versatile-sensing-and-communication-0818">A shape-changing antenna for more versatile sensing and communication</a>- by MIT - Aug 18, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/17/%e8%84%91%e7%98%ab%e5%86%99%e7%a4%be%e8%af%84%e7%bb%99%e8%84%91%e7%98%ab%e7%9c%8b%ef%bc%8c%e5%85%b3%e9%94%ae%e6%98%af%e8%84%91%e7%98%ab%e8%bf%98%e7%9c%8b%e4%b8%8d%e6%87%82%e5%8f%aa%e5%85%b3%e5%bf%83/">脑瘫写社评给脑瘫看，关键是脑瘫还看不懂只关心结论是什么</a>- by onojyun - Aug 17, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-05">gitweets：单html实现独立微博，拿git历史当feed流发推</a>- by est - Aug 16, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11233">ReLU/GeLU/Swish的一个恒等式</a>- by sci_spaces - Aug 16, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/16/%e6%88%91%e6%98%af%e4%b8%8a%e7%ad%89%e9%a9%ac%ef%bc%8c%e5%bf%ab%e7%bb%99%e6%88%91%e7%94%b0%e5%bf%8c%e5%90%a7/">我是上等马，快给我田忌吧</a>- by onojyun - Aug 16, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-ai-could-speed-development-rna-vaccines-and-other-rna-therapies-0815">How AI could speed the development of RNA vaccines and other RNA therapies</a>- by MIT - Aug 15, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-05">gitweets：单html实现独立微博，拿git历史当feed流发推</a>- by est - Aug 16, 2025</li><!-- BLOG:END -->
 
 </details>
 
