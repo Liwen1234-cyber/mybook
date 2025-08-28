@@ -13,6 +13,9 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-self-assembling-material-could-be-key-recyclable-ev-batteries-0828">New self-assembling material could be the key to recyclable EV batteries</a>- by MIT - Aug 28, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/why-countries-trade-each-other-while-fighting-mariya-grinberg-book-0828">Why countries trade with each other while fighting</a>- by MIT - Aug 28, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/28/r-i-p-iii/">R.I.P III</a>- by onojyun - Aug 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/locally-produced-proteins-help-mitochondria-function-0827">Locally produced proteins help mitochondria function</a>- by MIT - Aug 27, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/shass-appointments-program-section-heads-0827">SHASS announces appointments of new program and section heads for 2025-26</a>- by MIT - Aug 27, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/fikile-brushett-named-director-chemical-engineering-practice-school-0827">Fikile Brushett named director of MIT chemical engineering practice school</a>- by MIT - Aug 27, 2025</li>
@@ -39,10 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/airborne-threat-mitigation-nyc-subway-0821">Lincoln Laboratory reports on airborne threat mitigation for the NYC subway</a>- by MIT - Aug 21, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/learning-from-punishment-0820">Learning from punishment</a>- by MIT - Aug 20, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/boost-precision-genome-editing-0820">A boost for the precision of genome editing</a>- by MIT - Aug 20, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/driving-interdisciplinary-materials-research-0820">Materials Research Laboratory: Driving interdisciplinary materials research at MIT</a>- by MIT - Aug 20, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-laser-comb-can-enable-rapid-identification-chemicals-extreme-precision-0820">New laser “comb” can enable rapid identification of chemicals with extreme precision</a>- by MIT - Aug 20, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/impactful-graduate-work-big-cities-campus-nick-allen-0820">Graduate work with an impact — in big cities and on campus</a>- by MIT - Aug 20, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/professor-john-joannopoulos-dies-0819">Professor John Joannopoulos, photonics pioneer and Institute for Soldier Nanotechnologies director, dies at 78</a>- by MIT - Aug 19, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/driving-interdisciplinary-materials-research-0820">Materials Research Laboratory: Driving interdisciplinary materials research at MIT</a>- by MIT - Aug 20, 2025</li><!-- BLOG:END -->
 
 </details>
 
