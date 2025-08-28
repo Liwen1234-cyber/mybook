@@ -13,6 +13,10 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/locally-produced-proteins-help-mitochondria-function-0827">Locally produced proteins help mitochondria function</a>- by MIT - Aug 27, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/shass-appointments-program-section-heads-0827">SHASS announces appointments of new program and section heads for 2025-26</a>- by MIT - Aug 27, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/fikile-brushett-named-director-chemical-engineering-practice-school-0827">Fikile Brushett named director of MIT chemical engineering practice school</a>- by MIT - Aug 27, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-method-could-monitor-corrosion-and-cracking-nuclear-reactor-0827">New method could monitor corrosion and cracking in a nuclear reactor</a>- by MIT - Aug 27, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/27/%e6%97%a0%e6%b3%95%e9%80%83%e8%84%b1%e7%9a%84%e4%ba%ba%e7%94%9f-8-%e5%8f%b7%e5%87%ba%e5%8f%a3/">无法逃脱的人生 8 号出口</a>- by onojyun - Aug 27, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/professor-emeritus-rainer-weiss-dies-0826">Professor Emeritus Rainer Weiss, influential physicist who forged new paths to understanding the universe, dies at 92</a>- by MIT - Aug 26, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/simpler-models-can-outperform-deep-learning-climate-prediction-0826">Simpler models can outperform deep learning at climate prediction</a>- by MIT - Aug 26, 2025</li>
@@ -38,11 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/driving-interdisciplinary-materials-research-0820">Materials Research Laboratory: Driving interdisciplinary materials research at MIT</a>- by MIT - Aug 20, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-laser-comb-can-enable-rapid-identification-chemicals-extreme-precision-0820">New laser “comb” can enable rapid identification of chemicals with extreme precision</a>- by MIT - Aug 20, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/impactful-graduate-work-big-cities-campus-nick-allen-0820">Graduate work with an impact — in big cities and on campus</a>- by MIT - Aug 20, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/professor-john-joannopoulos-dies-0819">Professor John Joannopoulos, photonics pioneer and Institute for Soldier Nanotechnologies director, dies at 78</a>- by MIT - Aug 19, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-model-predicts-how-molecules-will-dissolve-in-different-solvents-0819">A new model predicts how molecules will dissolve in different solvents</a>- by MIT - Aug 19, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/researchers-glimpse-inner-workings-protein-language-models-0818">Researchers glimpse the inner workings of protein language models</a>- by MIT - Aug 18, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/shape-changing-antenna-more-versatile-sensing-and-communication-0818">A shape-changing antenna for more versatile sensing and communication</a>- by MIT - Aug 18, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/17/%e8%84%91%e7%98%ab%e5%86%99%e7%a4%be%e8%af%84%e7%bb%99%e8%84%91%e7%98%ab%e7%9c%8b%ef%bc%8c%e5%85%b3%e9%94%ae%e6%98%af%e8%84%91%e7%98%ab%e8%bf%98%e7%9c%8b%e4%b8%8d%e6%87%82%e5%8f%aa%e5%85%b3%e5%bf%83/">脑瘫写社评给脑瘫看，关键是脑瘫还看不懂只关心结论是什么</a>- by onojyun - Aug 17, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/professor-john-joannopoulos-dies-0819">Professor John Joannopoulos, photonics pioneer and Institute for Soldier Nanotechnologies director, dies at 78</a>- by MIT - Aug 19, 2025</li><!-- BLOG:END -->
 
 </details>
 
