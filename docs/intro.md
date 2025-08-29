@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=6pDca7gjPG0"><img width="200px" src="http://img.youtube.com/vi/6pDca7gjPG0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=6pDca7gjPG0">阅兵在即，北京周边电线杆频繁出现反共标语。为争夺抗战胜利主导权，两岸掀起隔空骂战。日本提出交涉，要求中国视频平台停止侮辱昭和天皇。广西横县强推“数字茉莉”APP，引发当地花农不满【雪花每日新闻】</a></td>
+<td>Aug 29, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=CG3HPSbU3Ww"><img width="200px" src="http://img.youtube.com/vi/CG3HPSbU3Ww/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=CG3HPSbU3Ww">孟村杀妻案：县城婆罗门的黑暗时刻；近期中国国内发生多起暴力事件；杭州电子科技大学提醒师生不要翻墙【雪花每日新闻】</a></td>
 <td>Aug 28, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Aug 8, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Lh1L1jubm_U"><img width="200px" src="http://img.youtube.com/vi/Lh1L1jubm_U/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Lh1L1jubm_U">“虽然我强奸杀人，但我有信仰！”基督徒VS穆斯林，谁能贏得天下？拜占庭史诗《狄吉尼斯·阿克里特》（Digenes Akritas）</a></td>
-<td>Aug 2, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=VszLD7pTMLc"><img width="200px" src="http://img.youtube.com/vi/VszLD7pTMLc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=VszLD7pTMLc">我们拥有的自由，或许还不如古代的奴隶！你也是又穷又忙的“现代奴隶阶级”吗？《一间自己的屋子》[英]弗吉尼亚·伍尔夫（A Room of One’s Own, by Virginia Woolf）</a></td>
-<td>Jul 26, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Aug 2, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
