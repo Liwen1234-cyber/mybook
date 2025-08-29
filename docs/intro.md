@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=CG3HPSbU3Ww"><img width="200px" src="http://img.youtube.com/vi/CG3HPSbU3Ww/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=CG3HPSbU3Ww">孟村杀妻案：县城婆罗门的黑暗时刻；近期中国国内发生多起暴力事件；杭州电子科技大学提醒师生不要翻墙【雪花每日新闻】</a></td>
+<td>Aug 28, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=r5Pudvek2Xo"><img width="200px" src="http://img.youtube.com/vi/r5Pudvek2Xo/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=r5Pudvek2Xo">疫情扩大，广东开启防疫怀旧服，一人感染全楼隔离；湖北公安高铁上截访，乘警号召乘客监督。香港前特首梁振英在芬兰对法轮功学员进行公开警告；金正恩含泪迎接俄乌战争阵亡朝鲜士兵。【雪花每日新闻】</a></td>
 <td>Aug 25, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Aug 2, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=VszLD7pTMLc"><img width="200px" src="http://img.youtube.com/vi/VszLD7pTMLc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=VszLD7pTMLc">我们拥有的自由，或许还不如古代的奴隶！你也是又穷又忙的“现代奴隶阶级”吗？《一间自己的屋子》[英]弗吉尼亚·伍尔夫（A Room of One’s Own, by Virginia Woolf）</a></td>
-<td>Jul 26, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=9C-E_jvCaYc"><img width="200px" src="http://img.youtube.com/vi/9C-E_jvCaYc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=9C-E_jvCaYc">昆明市市中心发生汽车无差别撞人事件，肇事车主疑被当场击毙；铅中毒事件官方调查报告公布，天水医院的确修改过血铅检测数据；西藏雅鲁藏布江水电工程开工，总装机量是三峡的三倍【雪花每日新闻】</a></td>
-<td>Jul 21, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Jul 26, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
