@@ -13,6 +13,9 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/08/weekly-issue-363.html">科技爱好者周刊（第 363 期）：最好懂的神经网络解释</a>- by ruanyifeng - Aug 29, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/understanding-shocks-to-welfare-systems-0828">Understanding shocks to welfare systems</a>- by MIT - Aug 28, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/vaxseer-ai-tool-to-improve-flu-vaccine-strain-selection-0828">MIT researchers develop AI tool to improve flu vaccine strain selection</a>- by MIT - Aug 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-self-assembling-material-could-be-key-recyclable-ev-batteries-0828">New self-assembling material could be the key to recyclable EV batteries</a>- by MIT - Aug 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/why-countries-trade-each-other-while-fighting-mariya-grinberg-book-0828">Why countries trade with each other while fighting</a>- by MIT - Aug 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/28/r-i-p-iii/">R.I.P III</a>- by onojyun - Aug 28, 2025</li>
@@ -39,10 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-links-rising-temperatures-and-declining-moods-0821">Study links rising temperatures and declining moods</a>- by MIT - Aug 21, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11241">流形上的最速下降：4. Muon + 谱球面</a>- by sci_spaces - Aug 21, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mississippi-bubble-complex-history-haiti-malick-ghachem-book-0821">The “Mississippi Bubble” and the complex history of Haiti</a>- by MIT - Aug 21, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/airborne-threat-mitigation-nyc-subway-0821">Lincoln Laboratory reports on airborne threat mitigation for the NYC subway</a>- by MIT - Aug 21, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/learning-from-punishment-0820">Learning from punishment</a>- by MIT - Aug 20, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/boost-precision-genome-editing-0820">A boost for the precision of genome editing</a>- by MIT - Aug 20, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/driving-interdisciplinary-materials-research-0820">Materials Research Laboratory: Driving interdisciplinary materials research at MIT</a>- by MIT - Aug 20, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/airborne-threat-mitigation-nyc-subway-0821">Lincoln Laboratory reports on airborne threat mitigation for the NYC subway</a>- by MIT - Aug 21, 2025</li><!-- BLOG:END -->
 
 </details>
 
