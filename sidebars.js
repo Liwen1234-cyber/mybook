@@ -59,28 +59,6 @@ module.exports = {
     },
     {
       type: 'category',
-      label: '技巧',
-      collapsible: true,
-      collapsed: true,
-      link: {
-        type: 'generated-index',
-        slug: '/技巧',
-        title: '技巧',
-        description: 'Tips.',
-      },
-      items: [
-        '技巧/域名注册解析',
-        '技巧/conda管理python',
-        '技巧/Github搜索技巧',
-        '技巧/Hexo版本升级指南',
-        '技巧/MarkdownSyntax',
-        '技巧/提问躺枪',
-        '技巧/提高chrome使用效率',
-        '技巧/Github搜索技巧',
-      ],
-    },
-    {
-      type: 'category',
       label: '数学',
       collapsible: true,
       collapsed: true,
