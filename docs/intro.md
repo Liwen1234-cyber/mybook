@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=Abmq4dBXpLc"><img width="200px" src="http://img.youtube.com/vi/Abmq4dBXpLc/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Abmq4dBXpLc">警察想抓我，随时可以来，这里根本没有隐私！“1984”已经不远了……《智人之上》[以]尤瓦尔·赫拉利（Nexus, by Yuval Noah Harari）</a></td>
+<td>Aug 30, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=m1YLmv1JcJI"><img width="200px" src="http://img.youtube.com/vi/m1YLmv1JcJI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=m1YLmv1JcJI">重庆大学城惊现巨幅反共标语，独家过程全记录；9.3阅兵：全球独裁者齐聚一堂，民主国家和非洲兄弟集体缺席。中俄无上限！普京开启“史无前例”的访华之旅。【雪花每日新闻】</a></td>
 <td>Aug 30, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Aug 16, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=d9PpP8Y-oAg"><img width="200px" src="http://img.youtube.com/vi/d9PpP8Y-oAg/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=d9PpP8Y-oAg">欧洲福利制度是马克思的功劳？拜托小粉红别再意淫了！《福利大博弈》[美] 彼得·鲍德温（The Politics of Social Solidarity by Peter Baldwin）</a></td>
-<td>Aug 9, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=k3gNe-1HUrA"><img width="200px" src="http://img.youtube.com/vi/k3gNe-1HUrA/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=k3gNe-1HUrA">Jiangyou -  Police crack down on peaceful demonstration by citizens</a></td>
-<td>Aug 8, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Aug 9, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
