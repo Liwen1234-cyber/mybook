@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=m1YLmv1JcJI"><img width="200px" src="http://img.youtube.com/vi/m1YLmv1JcJI/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=m1YLmv1JcJI">重庆大学城惊现巨幅反共标语，独家过程全记录；9.3阅兵：全球独裁者齐聚一堂，民主国家和非洲兄弟集体缺席。中俄无上限！普京开启“史无前例”的访华之旅。【雪花每日新闻】</a></td>
+<td>Aug 30, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=6pDca7gjPG0"><img width="200px" src="http://img.youtube.com/vi/6pDca7gjPG0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=6pDca7gjPG0">阅兵在即，北京周边电线杆频繁出现反共标语。为争夺抗战胜利主导权，两岸掀起隔空骂战。日本提出交涉，要求中国视频平台停止侮辱昭和天皇。广西横县强推“数字茉莉”APP，引发当地花农不满【雪花每日新闻】</a></td>
 <td>Aug 29, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Aug 9, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=k3gNe-1HUrA"><img width="200px" src="http://img.youtube.com/vi/k3gNe-1HUrA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=k3gNe-1HUrA">Jiangyou -  Police crack down on peaceful demonstration by citizens</a></td>
-<td>Aug 8, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=Lh1L1jubm_U"><img width="200px" src="http://img.youtube.com/vi/Lh1L1jubm_U/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Lh1L1jubm_U">“虽然我强奸杀人，但我有信仰！”基督徒VS穆斯林，谁能贏得天下？拜占庭史诗《狄吉尼斯·阿克里特》（Digenes Akritas）</a></td>
-<td>Aug 2, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Aug 8, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
