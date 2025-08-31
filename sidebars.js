@@ -110,6 +110,8 @@ module.exports = {
       items: [
         '周报/index',
         '学习/我的八股',
+        '学习/AI/LLM',
+        '学习/AI/DeepSpeed',
         '学习/工程矩阵/工程矩阵笔记',
         '学习/DOA估计',
         '学习/克拉美-罗界',
