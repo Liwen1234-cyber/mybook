@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=RnsRIqCW158"><img width="200px" src="http://img.youtube.com/vi/RnsRIqCW158/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=RnsRIqCW158">铁拳砸向小粉红！成都网安内部文件曝光，要求警惕极端民族主义和民粹。不满公务员薪水太高，印尼人民走上街头。因二十年前辱毛被捕，艺术家高兟狱中求救。孟村杀妻案逝者出殡，当地千人悼念。【雪花每日新闻】</a></td>
+<td>Aug 30, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Abmq4dBXpLc"><img width="200px" src="http://img.youtube.com/vi/Abmq4dBXpLc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Abmq4dBXpLc">警察想抓我，随时可以来，这里根本没有隐私！“1984”已经不远了……《智人之上》[以]尤瓦尔·赫拉利（Nexus, by Yuval Noah Harari）</a></td>
 <td>Aug 30, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Aug 21, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=UKmfM09wX_4"><img width="200px" src="http://img.youtube.com/vi/UKmfM09wX_4/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=UKmfM09wX_4">又被“开盒”了，我该怎么办？“我有你的个人信息！现在命令你删掉所有YouTube影片！”</a></td>
-<td>Aug 16, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=d9PpP8Y-oAg"><img width="200px" src="http://img.youtube.com/vi/d9PpP8Y-oAg/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=d9PpP8Y-oAg">欧洲福利制度是马克思的功劳？拜托小粉红别再意淫了！《福利大博弈》[美] 彼得·鲍德温（The Politics of Social Solidarity by Peter Baldwin）</a></td>
-<td>Aug 9, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Aug 16, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
