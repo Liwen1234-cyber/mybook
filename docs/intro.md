@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11260">重新思考学习率与Batch Size的关系（一）：现状</a>- by sci_spaces - Sep 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/30/%e5%8a%9f%e5%88%a9%e4%b8%bb%e4%b9%89%e4%b8%8b%e7%9a%84%e6%9c%80%e5%a4%a7%e5%b9%b8%e7%a6%8f/">功利主义下的最大幸福</a>- by onojyun - Aug 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/29/%e5%9c%a8%e7%94%9f%e6%ad%bb%e9%9d%a2%e5%89%8d%ef%bc%8c%e7%90%86%e6%80%a7%e4%b8%8d%e5%a0%aa%e4%b8%80%e5%87%bb%ef%bc%9f/">在生死面前，理性不堪一击？</a>- by onojyun - Aug 29, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/08/weekly-issue-363.html">科技爱好者周刊（第 363 期）：最好懂的神经网络解释</a>- by ruanyifeng - Aug 29, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/marcus-stergio-named-ombudsperson-0822">Marcus Stergio named ombudsperson</a>- by MIT - Aug 22, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/08/weekly-issue-362.html">科技爱好者周刊（第 362 期）：GitHub 工程师谈系统设计</a>- by ruanyifeng - Aug 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/astronomers-detect-all-time-brightest-fast-radio-burst-0821">Astronomers detect the brightest fast radio burst of all time</a>- by MIT - Aug 21, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-links-rising-temperatures-and-declining-moods-0821">Study links rising temperatures and declining moods</a>- by MIT - Aug 21, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11241">流形上的最速下降：4. Muon + 谱球面</a>- by sci_spaces - Aug 21, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-links-rising-temperatures-and-declining-moods-0821">Study links rising temperatures and declining moods</a>- by MIT - Aug 21, 2025</li><!-- BLOG:END -->
 
 </details>
 
