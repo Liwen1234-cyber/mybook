@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=VSULBP0QIYM"><img width="200px" src="http://img.youtube.com/vi/VSULBP0QIYM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=VSULBP0QIYM">对话重庆投影事件当事人戚洪 ：“自由不是恩赐，要去夺回。”【特别节目】</a></td>
+<td>Sep 1, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=RnsRIqCW158"><img width="200px" src="http://img.youtube.com/vi/RnsRIqCW158/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=RnsRIqCW158">铁拳砸向小粉红！成都网安内部文件曝光，要求警惕极端民族主义和民粹。不满公务员薪水太高，印尼人民走上街头。因二十年前辱毛被捕，艺术家高兟狱中求救。孟村杀妻案逝者出殡，当地千人悼念。【雪花每日新闻】</a></td>
 <td>Aug 30, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Aug 23, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=HRx-tO_b8YI"><img width="200px" src="http://img.youtube.com/vi/HRx-tO_b8YI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=HRx-tO_b8YI">广东防疫上演水泥封菜地；台湾网红馆长自曝被中国用完即弃；程序员被美国指控为间谍被捕，妻子在国内求助发声，账号被全网删除【雪花每日新闻】</a></td>
-<td>Aug 21, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=UKmfM09wX_4"><img width="200px" src="http://img.youtube.com/vi/UKmfM09wX_4/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=UKmfM09wX_4">又被“开盒”了，我该怎么办？“我有你的个人信息！现在命令你删掉所有YouTube影片！”</a></td>
-<td>Aug 16, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Aug 21, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
