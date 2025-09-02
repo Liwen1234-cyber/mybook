@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=TMoN7k3v2Ws"><img width="200px" src="http://img.youtube.com/vi/TMoN7k3v2Ws/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=TMoN7k3v2Ws">北京街头出现大字报，要求习近平下台。上合天津峰会召开，习近平再度大撒币。学习软件变监控软件？“学习强国”推出舆情监测平台。印度尼西亚抗议持续升级，印尼总统宣布取消参加九三阅兵【雪花每日新闻】</a></td>
+<td>Sep 2, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=VSULBP0QIYM"><img width="200px" src="http://img.youtube.com/vi/VSULBP0QIYM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=VSULBP0QIYM">对话重庆投影事件当事人戚洪 ：“自由不是恩赐，要去夺回。”【特别节目】</a></td>
 <td>Sep 1, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Aug 23, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=6xH37JVBQnY"><img width="200px" src="http://img.youtube.com/vi/6xH37JVBQnY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=6xH37JVBQnY">无法独立的女性，能以母职为退路吗？生育前务必要想清楚的事！《暗处的女儿》[意]埃莱娜·费兰特（The Lost Daughter by Elena Ferrante）</a></td>
-<td>Aug 23, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=HRx-tO_b8YI"><img width="200px" src="http://img.youtube.com/vi/HRx-tO_b8YI/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=HRx-tO_b8YI">广东防疫上演水泥封菜地；台湾网红馆长自曝被中国用完即弃；程序员被美国指控为间谍被捕，妻子在国内求助发声，账号被全网删除【雪花每日新闻】</a></td>
-<td>Aug 21, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Aug 23, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
