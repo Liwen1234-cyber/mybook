@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=ML9KIVX2wr0"><img width="200px" src="http://img.youtube.com/vi/ML9KIVX2wr0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=ML9KIVX2wr0">金正恩携女儿金主爱抵达北京。沈阳师范大学东校区发生集体中毒。《财经》杂志发出社评，呼吁散户为国买单【雪花每日新闻】</a></td>
+<td>Sep 3, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=TMoN7k3v2Ws"><img width="200px" src="http://img.youtube.com/vi/TMoN7k3v2Ws/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=TMoN7k3v2Ws">北京街头出现大字报，要求习近平下台。上合天津峰会召开，习近平再度大撒币。学习软件变监控软件？“学习强国”推出舆情监测平台。印度尼西亚抗议持续升级，印尼总统宣布取消参加九三阅兵【雪花每日新闻】</a></td>
 <td>Sep 2, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Aug 25, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=2cOyQXJYcCc"><img width="200px" src="http://img.youtube.com/vi/2cOyQXJYcCc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=2cOyQXJYcCc">上海公安内部报告流出，曝光中共微信全方位监控细节；中国历史研究院发文：不能夸大国民党的抗战作用；男子因在暗网扬言炸上海地铁，获刑6个月。中国外交部再发“阴阳通稿”，印度强硬否认【雪花每日新闻】</a></td>
-<td>Aug 23, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=6xH37JVBQnY"><img width="200px" src="http://img.youtube.com/vi/6xH37JVBQnY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=6xH37JVBQnY">无法独立的女性，能以母职为退路吗？生育前务必要想清楚的事！《暗处的女儿》[意]埃莱娜·费兰特（The Lost Daughter by Elena Ferrante）</a></td>
 <td>Aug 23, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
