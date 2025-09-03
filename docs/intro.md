@@ -13,6 +13,9 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-pros-cons-synthetic-data-ai-kalyan-veeramachaneni-0903">3 Questions: The pros and cons of synthetic data in AI</a>- by MIT - Sep 3, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/soft-materials-hold-past-memories-longer-previously-thought-0903">Soft materials hold onto “memories” of their past, for longer than previously thought</a>- by MIT - Sep 3, 2025</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-06">抗日</a>- by est - Sep 3, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-caroline-uhler-biology-medicine-data-revolution-0902">3 Questions: On biology and medicine’s “data revolution”</a>- by MIT - Sep 2, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-gift-expands-mental-illness-studies-poitras-center-psychiatric-disorders-research-0902">New gift expands mental illness studies at Poitras Center for Psychiatric Disorders Research</a>- by MIT - Sep 2, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-particle-detector-passes-standard-candle-test-0902">New particle detector passes the “standard candle” test</a>- by MIT - Sep 2, 2025</li>
@@ -39,10 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/joys-being-head-house-mit-dorm-0826">On the joys of being head of house at McCormick Hall</a>- by MIT - Aug 26, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/erik-ballesteros-engineers-fantasy-into-reality-0826">Engineering fantasy into reality</a>- by MIT - Aug 26, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/26/%e5%a9%9a%e5%a7%bb%e6%98%af%e8%bf%9d%e5%8f%8d%e5%a4%a9%e6%80%a7%e7%9a%84%e5%88%b6%e5%ba%a6%ef%bc%9f/">婚姻是违反天性的制度？</a>- by onojyun - Aug 26, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-technologies-tackle-brain-health-assessment-for-military-0825">New technologies tackle brain health assessment for the military</a>- by MIT - Aug 25, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/can-large-language-models-figure-out-real-world-0825">Can large language models figure out the real world?</a>- by MIT - Aug 25, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/convocation-president-kornbluth-greets-class-of-2029-0825">At convocation, President Kornbluth greets the Class of 2029</a>- by MIT - Aug 25, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11250">Cool Papers更新：简单适配Zotero Connector</a>- by sci_spaces - Aug 25, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-technologies-tackle-brain-health-assessment-for-military-0825">New technologies tackle brain health assessment for the military</a>- by MIT - Aug 25, 2025</li><!-- BLOG:END -->
 
 </details>
 
