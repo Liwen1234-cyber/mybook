@@ -44,16 +44,6 @@
 
 - 定性掌握Map Reduce原理
 
-
-
-
-
-
-
-
-
----
-
 ### 通信原语
 
 通信原语就是分布式训练用到的数据交换方式的原子操作
@@ -66,8 +56,6 @@
 
 - 定性了解各个通信原语的定义
 - 最好能用Pytorch上手使用一下这几个通信原语
-
-
 
 ### 训练流程
 
@@ -103,23 +91,21 @@ fwd and bwd
 
 数据并行是比较早期的模型训练方法，在CPU训练或单张GPU能装载下模型的场景下，我们可以用数据并行的思路加速模型的收敛，这是一种很直观的分布式模型加速方案
 
-其实数据并行主要就是Ring All Reduce（无master节点）和Parameter Server（有master节点），其他的方案（如Spark MLlib）原理上都大同小异，因此本章只介绍这俩
+其实数据并行主要就是Ring All Reduce（无master节点）和Parameter Server（有master节点），其他的方案（如Spark MLlib）原理上都大同小异
 
 ### Ring All-reduce
 
 原理建议直接看[这个文章](https://zhuanlan.zhihu.com/p/504957661)，代码可以参考[这个](https://zhuanlan.zhihu.com/p/482557067)，其实Ring All-reduce在Pytorch里的实现就是DistributedDataParallel，Ring All-reduce本身流程也是reduce-scatter+all-gather的组合
 
-Ring All-reduce其实是数据并行训练中一轮迭代完成后的参数同步流程，比如下图的例子，模型有 参数量，并且被四台机器分为了四块，每台机器的出入带宽都为 ：
+Ring All-reduce其实是数据并行训练中一轮迭代完成后的参数同步流程，比如下图的例子，模型有$\Psi$参数量，并且被四台机器分为了四块，每台机器的出入带宽都为$\beta$：
 
 ![img](./images/v2-5a0bd9de404649d09e2fa960ec7af472_r.jpg)
 
-all reduce machines
+如果要实现一次All Reduce，最直观的就是把0、1、2节点的参数同步到3，等待3计算完成后再把参数反向同步回0、1、2，该方法的时间约为$\frac{6\Psi}{\beta}$。
 
-如果要实现一次All Reduce，最直观的就是把0、1、2节点的参数同步到3，等待3计算完成后再把参数反向同步回0、1、2，该方法的时间约为 。
+但如果是Ring All-reduce，时间可以为$\frac{2(N-1)\Psi}{N\beta}$，时延有明显的削减
 
-但如果是Ring All-reduce，时间可以为 ，时延有明显的削减
-
-不过，不管哪种其实单台机器的出入数据量是差不多的（少了大概 ），只是通过环状算法将出入带宽利用率拉到最大实现加速
+不过，不管哪种其实单台机器的出入数据量是差不多的（少了大概$\frac{\Psi}{N}$），只是通过环状算法将出入带宽利用率拉到最大实现加速
 
 本节需要了解：
 
@@ -132,8 +118,6 @@ all reduce machines
 [论文](https://www.cs.cmu.edu/~muli/file/ps.pdf)，随便找了篇[中文解读](https://www.zhihu.com/tardis/zm/art/82116922?source_id=1003)
 
 ![img](./images/v2-85e54fee3bdad611072235264df95b66_r.jpg)
-
-parameter server
 
 简单来说PS设计了一套分布式训练框架，将训练拆分为一个master节点和多个worker节点，其中worker节点每轮迭代执行：从master pull参数 -> 加载训练数据 -> 计算梯度训练 -> push梯度到master -> 等待master完成一次全worker同步
 
@@ -156,8 +140,6 @@ parameter server
 这是最初级的模型拆分多卡的方案，该方案将模型根据层拆分到不同机器上，但该方法的训练效率也是大打折扣的，，每一张卡在大部分时间下都是空闲的。**因此我们可以认为，管线并行主要是为了解决下图的问题：**
 
 ![img](./images/v2-a2c0059f72e0e121520b6fce2027deaf_r.jpg)
-
-pipeline
 
 本章会选择PipeDream和GPipe两个最知名的Pipeline并行方式进行展开
 
@@ -211,17 +193,17 @@ GPipe是通过将一个batch的数据拆分为micro-batch实现，并且每一�
 其实Megatron的原理就下面的公式：
 
 - 横切map：
-  - ，split操作
-  -  ，all-gather操作
+  - split操作
+  -  all-gather操作
 - 横切reduce：
-  -  ，all-reduce操作
-  -  ，identity操作
+  -  all-reduce操作
+  -  identity操作
 - 纵切map：
-  -  ，identity操作
-  - ，all-reduce操作
+  -  identity操作
+  - all-reduce操作
 - 纵切reduce：
-  -  ，all-gather操作
-  - ，split操作
+  -  all-gather操作
+  - split操作
 
 不过要注意下，实际的横切和纵切是分为map和reduce两步操作的，所以前向和后向的传播对于横切和纵切也有两步。根据这些，我们可以将Transformer的MLP和Multi Head Attention通过上面两种矩阵切分形式组合为下面的计算流程：
 
@@ -238,3 +220,148 @@ Megatron多用于训练BERT、GPT和T5等几十B的大参数模型，算大模�
 - MLP计算时是如何结合应用纵切和横切的？
 - Multi Head Attention计算时是如何结合应用纵切和横切的？
 
+
+
+随着GPT-3把LLM的参数量推到了175B，训练所需参数大小更是到达了万亿规模，Megatron面对如此大规模的参数也变得无能为力，而DeepSpeed的ZeRO方法问世则很好的解决了这个问题
+
+### ZeRO-DP
+
+[论文](https://arxiv.org/pdf/1910.02054.pdf%22%20%5Ct%20%22_blank)和[中文解读](https://zhuanlan.zhihu.com/p/663517415)
+
+ZeRO-DP简单来说就是想办法在数据并行的管线上把模型的参数分配到不同的显卡上，而不用所有显卡都装载所有参数
+
+该论文把训练期间的内存消耗归结为三类：
+
+- OS：优化器状态（如Adam的momentum和variance）
+- G：梯度
+- P：模型参数
+
+如前文”大模型内存开销“小节有提到，混合精度下的Adam三种消耗占比大约为$12\Psi$,$2\Psi$ 和$2\Psi$。同样的，ZeRO-DP根据显存优化粒度也分为$P_{os}$，$P_{g}$ ，$P_{p}$ 三种
+
+接下来介绍三种优化方案，其中N 是机器数量，$\Psi$是模型参数量，$\theta_{os}$ 、$\theta_{g}$ 、$\theta_{p}$ 分别代表优化器状态、梯度和模型参数，$\beta$ 为单台机器的出入带宽
+
+$P_{os}$
+
+会让每台设备上都有完整的$\theta_{g}$ 、$\theta_{p}$，但是只保留$\frac{1}{N}$的 $\theta_{os}$，训练时也只更新这部分状态对应的参数，每轮训练完成后进行reduce-scatter将所有机器上所有参数的梯度合并到负责的机器上去，然后再用all-gather将每台机器计算出的参数分发给全局，因此参数同步时间为 $\frac{2(N-1)\Psi}{N\beta}$,其具体流程和数据并行类似
+
+$P_g$
+
+假设在于每台设备只能训练部分参数，所以单台设备上其他参数的梯度其实不需要保存。每台设备有完整的$\theta_{p}$ ，但是只保留 $\frac{1}{N}$的$\theta_{os}$ 、$\theta_{g}$。反向传播时每经过一层参数就开启一轮reduce-scatter将梯度整合到一个节点，计算出下一层梯度后删除前一层梯度。参数同步时间为$\frac{2(N-1)\Psi}{N\beta}$ ，和数据并行一致
+
+![img](./images/v2-9c3e72196c612e7243bc68783b7c3ec9_1440w.jpg)
+
+$P_p$
+
+简单来说就是在 $P_g$的基础上每一轮加上一次broadcast，把模型参数分发到各个设备上，因此时延相较前两个有显著提升，参数同步时间为应为$\frac{3(N-1)\Psi}{N\beta}$ ，约为正常数据并行的1.5倍
+
+上述三个级别的内存优化效率如下图所示：
+
+![img](./images/v2-329ab3acf3cffbf7d51ddaa44ee125b1_1440w.jpg)
+
+该方法能有效地降低单卡的内存，可以看到120GB的单卡所需训练内存最大可以压缩到1.9GB
+
+本节需要了解：
+
+- ZeRO-DP的三种方法分别是什么？是通过什么原理实现的内存节约？
+- ZeRO-DP的三种方法的通讯时间分别为多少？
+
+
+
+---
+
+### ZeRO-R
+
+ZeRO-R和ZeRO-DP在同一个[论文](https://arxiv.org/pdf/1910.02054.pdf%22%20%5Ct%20%22_blank)里出现（[中文解读](https://zhuanlan.zhihu.com/p/663517415)也是同一篇），我理解是一些单节点显存节约方法
+
+$P_a$
+
+该方法使用类似Re-materilization的方法，在正向传播时设置激活值的存档，反向传播时用存档重新计算激活值，不过该方法更进一步地把激活值拆分到了不同机器上，每次计算时先进行一轮all-gather操作合并激活值，甚至论文中还提到可以把激活值存档放到CPU上去，用额外的通信成本降低激活值的显存开销
+
+$C_B$
+
+这个就偏向显存管理了，对于矩阵计算申请的临时显存而言，由于显存管理策略申请的显存可能远大于实际使用到的显存（例如伙伴算法会申请2幂次方显存大小），该方法便是解决这种显存浪费导致的模型无法装载问题，它设置了一个静态的缓冲区大小，使更多的显存可以拿来装载模型，当然这也会带来一定的显存分配延迟（比如静态的缓冲区满了要等待释放）
+
+该方法也偏向显存管理，其目的就是降低显存的碎片，简单来说就是预先分配好激活值和梯度的显存块，并及时化显存整理，降低显存碎片的问题来使大块的张量可以得到分配，当然，这也会带来时间成本（毕竟显存整理也需要时间）
+
+本节需要了解：
+
+- 定性了解ZeRO-R三个方法的原理
+
+### ZeRO-Offload
+
+[论文](https://www.usenix.org/system/files/atc21-ren-jie.pdf)和[中文解读](https://zhuanlan.zhihu.com/p/513571706)
+
+![img](./images/v2-c476b637dda9652cfb90984b054a7420_1440w.jpg)
+
+ZeRO-Offload的核心思路就是让CPU和内存也参与到训练中去，回顾一下前文用到的训练流程的图，ZeRO-Offload就是把这个流程用上图的方式把fp32参数的更新和float2half操作拆分到了CPU和内存上计算，而前向和后向传播依然由GPU负责
+
+那么，在单卡场景下，流程大概如下图所示：
+
+![img](./images/v2-5f1de807855d6496218c41e5877fad3c_1440w.jpg)
+
+GPU在计算时异步的把已经计算好的参数传递给CPU，同样的，CPU也会异步的传递计算好的参数给GPU。多卡场景其实也一样，每张卡把自己负责的参数传递给CPU计算即可，甚至由于每个CPU负责的数据变少了，CPU的时延也大大的降低了
+
+同时，文章进一步提出了One-Step Delayed，在模型后期得到了充分的收敛后，CPU的参数计算和更新可以放到下一轮迭代期间完成。当然，这会带来振荡的收敛，但是同时也大幅度的稀释了CPU计算的时间，论文中有证明在模型训练的后期开启该方案是可行的，虽然会带来一定的振荡，但总体不会对训练的收敛效果产生影响
+
+![img](./images/v2-9cf814269813ebba639c839904ef85a6_1440w.jpg)
+
+本节需要了解：
+
+- 定性地知道单卡和多卡场景下ZeRO-Offload如何将训练流程拆分到CPU的
+- 定量的了解ZeRO-Offload降低显存消耗的比例
+- 定性地了解One-Step Delayed机制和它带来的影响
+
+### ZeRO-Infinity
+
+[论文](https://arxiv.org/pdf/2104.07857.pdf)和[中文解读](https://zhuanlan.zhihu.com/p/666244126)，代码就是[DeepSpeed开源项目](https://github.com/microsoft/DeepSpeed)
+
+ZeRO-Infinity结合了ZeRO系列的论文，直接把分布式训练的方案推到一个目前来说接近终点的位置，改论文探讨的模型大小甚至直接到达了Trillion参数量级别（1 Trillion=1000 Billion），因此有很多之前不用考虑的场景在这里都涉及到了。强烈推荐自行阅读论文或者解读，下面本文简单介绍下该论文的思路
+
+**显存评估**
+
+作者先对显存进行了评估。对于超大的模型，它们的参数量如下图所示（注意模型参数量的单位为Trillions）：
+
+![img](./images/v2-cebe3802f259083a0eaf6ff56dda01b0_1440w.jpg)
+
+这种规模的模型很明显是没办法交给GPU去装载的，自然而然会用到CPU和NVME，其中(a)图内的Working Mem per GPU就是把所有的模型状态offload到CPU或者NVME后GPU所需要的工作显存，其中Model State就是计算FWD和BWD所需显存，Act.是激活层重新计算（就是激活层ckpt，或者本文提到的re-materilization）所需要的显存
+
+**带宽评估**
+
+然后作者又对带宽的需求进行了评估，作者推导了效率的表达式，并结合测试给出了不同带宽和超参数情况下的效率对比，这里直接给个论文结论，具体推导可以看论文或解读
+
+![img](./images/v2-f3077bcf0806a50d1af2547daf7f493e_1440w.jpg)
+
+依赖这个结论，我们可以根据需要的效率推导所需的带宽约为多少
+
+**设计**
+
+![img](./images/v2-1f05ed0980c4be266ac927dc3b95e21e_1440w.jpg)
+
+ZeRO-Infinity的设计分为几个关键点，这里定性展开下，定量建议看论文或解读
+
+**解决超大规模的设计（Design for Unprecedented Scale）**
+
+1. Infinity offload engine for model states：用到了ZeRO-DP的 模式，把模型状态都进行了分区，并且所有模型参数存储都放到了CPU或者NVME上
+2. CPU Offload for activations：激活值的ckpt也放到了CPU内存中
+3. Memory-centric tiling for working memory：可以简单理解为把大张量的计算拆分成多个较小的线性算子序列，用时间换空间的方式防止显存不够用
+
+**解决训练效率的设计（Design for Excellent Training Efficiency）**
+
+1. Efficiency w.r.t Parameter and Gradients：提出一种基于带宽的划分策略来提高参数和梯度的传递效率，并允许通过PCIe的重叠通信
+2. Efficiency w.r.t Optimizer States：其实就是基于ZeRO-Offload的优化器状态参数传递策略，CPU一边计算参数一边并行传递给GPU，不过在这里用NVME offload时需要经过一次NVME
+3. Efficiency w.r.t Activations：也是基于ZeRO-Offload的激活值传递策略，每个GPU通过PCIe并行写数据到CPU，可以超过80%的效率，很显然如果减少激活值ckpt的频率的话也能提升该效率（代价就是增加激活值重算的时间）
+
+**解决易用性的设计（Design for Ease of Use）**
+
+其实就是基于PyTorch在代码层封装好了各种算子操作（如reduce-scatter和all-gather等），不需要用户自行再写相关的代码了
+
+1. automated data movement：自动在FWD和BWD后触发收集和分区的相关操作，把数据同步到CPU或者NVME
+2. automated model partitioning during initialization：初始化时自动分区模型和参数
+
+然后论文后续对上述提到的所有设计进行了原理展开，最后给出了效果和结论，具体的原理本文就不讲了，希望读者能结合梳理出来的脉络通读一下论文，然后再结合论文的原理阅读DeepSpeed的源码
+
+本节需要了解：
+
+- 定性的了解ZeRO-Infinity做了哪些事
+- 了解ZeRO-Infinity每个设计所需方法的原理（如Bandwidth-Centric Partitioning，Overlap Centric Design等论文第六章和第七章内容）
+- 最好能结合了解到的原理读一读DeepSpeed的开源代码
