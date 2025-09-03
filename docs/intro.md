@@ -13,11 +13,15 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-caroline-uhler-biology-medicine-data-revolution-0902">3 Questions: On biology and medicine’s “data revolution”</a>- by MIT - Sep 2, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-gift-expands-mental-illness-studies-poitras-center-psychiatric-disorders-research-0902">New gift expands mental illness studies at Poitras Center for Psychiatric Disorders Research</a>- by MIT - Sep 2, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-particle-detector-passes-standard-candle-test-0902">New particle detector passes the “standard candle” test</a>- by MIT - Sep 2, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/02/%e4%b8%ba%e4%bb%80%e4%b9%88%e8%b7%9f%e5%82%bb%e5%b1%84%e5%90%b5%e6%9e%b6%e5%90%b5%e4%b8%8d%e5%88%b0%e7%82%b9%e4%b8%8a/">为什么跟傻屄吵架吵不到点上</a>- by onojyun - Sep 2, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11267">为什么Adam的Update RMS是0.2？</a>- by sci_spaces - Sep 2, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/02/%e8%b0%a8%e8%a8%80%e6%85%8e%e8%a1%8c/">谨言慎行</a>- by onojyun - Sep 2, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11260">重新思考学习率与Batch Size的关系（一）：现状</a>- by sci_spaces - Sep 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/30/%e5%8a%9f%e5%88%a9%e4%b8%bb%e4%b9%89%e4%b8%8b%e7%9a%84%e6%9c%80%e5%a4%a7%e5%b9%b8%e7%a6%8f/">功利主义下的最大幸福</a>- by onojyun - Aug 30, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/advancing-career-academic-ambitions-mitx-micromasters-program-finance-0829">Advancing career and academic ambitions with MITx MicroMasters Program in Finance</a>- by MIT - Aug 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/29/%e5%9c%a8%e7%94%9f%e6%ad%bb%e9%9d%a2%e5%89%8d%ef%bc%8c%e7%90%86%e6%80%a7%e4%b8%8d%e5%a0%aa%e4%b8%80%e5%87%bb%ef%bc%9f/">在生死面前，理性不堪一击？</a>- by onojyun - Aug 29, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/08/weekly-issue-363.html">科技爱好者周刊（第 363 期）：最好懂的神经网络解释</a>- by ruanyifeng - Aug 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/understanding-shocks-to-welfare-systems-0828">Understanding shocks to welfare systems</a>- by MIT - Aug 28, 2025</li>
@@ -38,11 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-technologies-tackle-brain-health-assessment-for-military-0825">New technologies tackle brain health assessment for the military</a>- by MIT - Aug 25, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/can-large-language-models-figure-out-real-world-0825">Can large language models figure out the real world?</a>- by MIT - Aug 25, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/convocation-president-kornbluth-greets-class-of-2029-0825">At convocation, President Kornbluth greets the Class of 2029</a>- by MIT - Aug 25, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11250">Cool Papers更新：简单适配Zotero Connector</a>- by sci_spaces - Aug 25, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/25/%e6%89%8d%e5%8d%8e%e4%b8%8e%e6%83%85%e7%bb%aa%e6%98%af%e6%ad%a3%e7%9b%b8%e5%85%b3%e7%9a%84%e5%90%97%ef%bc%9f/">才华与情绪是正相关的吗？</a>- by onojyun - Aug 25, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/transforming-boating-solar-power-0822">Transforming boating, with solar power</a>- by MIT - Aug 22, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/imaging-tech-promises-deepest-looks-yet-brain-tissue-single-cell-resolution-0822">Imaging tech promises deepest looks yet into living brain tissue at single-cell resolution</a>- by MIT - Aug 22, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/marcus-stergio-named-ombudsperson-0822">Marcus Stergio named ombudsperson</a>- by MIT - Aug 22, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11250">Cool Papers更新：简单适配Zotero Connector</a>- by sci_spaces - Aug 25, 2025</li><!-- BLOG:END -->
 
 </details>
 
