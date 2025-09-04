@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=Pb6CSyWuY9Q"><img width="200px" src="http://img.youtube.com/vi/Pb6CSyWuY9Q/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Pb6CSyWuY9Q">习近平与普京畅谈如何长生不老。中朝俄三轴心时隔七十年天安门聚首，军概股集体暴跌。广州发生无差别撞人事件【雪花每日新闻】</a></td>
+<td>Sep 3, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ML9KIVX2wr0"><img width="200px" src="http://img.youtube.com/vi/ML9KIVX2wr0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ML9KIVX2wr0">金正恩携女儿金主爱抵达北京。沈阳师范大学东校区发生集体中毒。《财经》杂志发出社评，呼吁散户为国买单【雪花每日新闻】</a></td>
 <td>Sep 3, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Aug 28, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=r5Pudvek2Xo"><img width="200px" src="http://img.youtube.com/vi/r5Pudvek2Xo/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=r5Pudvek2Xo">疫情扩大，广东开启防疫怀旧服，一人感染全楼隔离；湖北公安高铁上截访，乘警号召乘客监督。香港前特首梁振英在芬兰对法轮功学员进行公开警告；金正恩含泪迎接俄乌战争阵亡朝鲜士兵。【雪花每日新闻】</a></td>
-<td>Aug 25, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=2cOyQXJYcCc"><img width="200px" src="http://img.youtube.com/vi/2cOyQXJYcCc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=2cOyQXJYcCc">上海公安内部报告流出，曝光中共微信全方位监控细节；中国历史研究院发文：不能夸大国民党的抗战作用；男子因在暗网扬言炸上海地铁，获刑6个月。中国外交部再发“阴阳通稿”，印度强硬否认【雪花每日新闻】</a></td>
-<td>Aug 23, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Aug 25, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
