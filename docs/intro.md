@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/generative-ai-approach-to-predicting-chemical-reactions-0903">A new generative AI approach to predicting chemical reactions</a>- by MIT - Sep 3, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-pros-cons-synthetic-data-ai-kalyan-veeramachaneni-0903">3 Questions: The pros and cons of synthetic data in AI</a>- by MIT - Sep 3, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/soft-materials-hold-past-memories-longer-previously-thought-0903">Soft materials hold onto “memories” of their past, for longer than previously thought</a>- by MIT - Sep 3, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-06">抗日</a>- by est - Sep 3, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/simpler-models-can-outperform-deep-learning-climate-prediction-0826">Simpler models can outperform deep learning at climate prediction</a>- by MIT - Aug 26, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/joys-being-head-house-mit-dorm-0826">On the joys of being head of house at McCormick Hall</a>- by MIT - Aug 26, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/erik-ballesteros-engineers-fantasy-into-reality-0826">Engineering fantasy into reality</a>- by MIT - Aug 26, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/26/%e5%a9%9a%e5%a7%bb%e6%98%af%e8%bf%9d%e5%8f%8d%e5%a4%a9%e6%80%a7%e7%9a%84%e5%88%b6%e5%ba%a6%ef%bc%9f/">婚姻是违反天性的制度？</a>- by onojyun - Aug 26, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-technologies-tackle-brain-health-assessment-for-military-0825">New technologies tackle brain health assessment for the military</a>- by MIT - Aug 25, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/26/%e5%a9%9a%e5%a7%bb%e6%98%af%e8%bf%9d%e5%8f%8d%e5%a4%a9%e6%80%a7%e7%9a%84%e5%88%b6%e5%ba%a6%ef%bc%9f/">婚姻是违反天性的制度？</a>- by onojyun - Aug 26, 2025</li><!-- BLOG:END -->
 
 </details>
 
