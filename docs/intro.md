@@ -13,6 +13,10 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/j-wafs-welcomes-daniela-giardina-executive-director-0904">J-WAFS welcomes Daniela Giardina as new executive director</a>- by MIT - Sep 5, 2025</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-364.html">科技爱好者周刊（第 364 期）：最难还原的魔方</a>- by ruanyifeng - Sep 5, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/comprehensive-cellular-resolution-map-brain-activity-0904">A comprehensive cellular-resolution map of brain activity</a>- by MIT - Sep 4, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/greener-way-3d-print-stronger-stuff-0904">A greener way to 3D print stronger stuff</a>- by MIT - Sep 4, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/generative-ai-approach-to-predicting-chemical-reactions-0903">A new generative AI approach to predicting chemical reactions</a>- by MIT - Sep 3, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-pros-cons-synthetic-data-ai-kalyan-veeramachaneni-0903">3 Questions: The pros and cons of synthetic data in AI</a>- by MIT - Sep 3, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/soft-materials-hold-past-memories-longer-previously-thought-0903">Soft materials hold onto “memories” of their past, for longer than previously thought</a>- by MIT - Sep 3, 2025</li>
@@ -38,11 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/fikile-brushett-named-director-chemical-engineering-practice-school-0827">Fikile Brushett named director of MIT chemical engineering practice school</a>- by MIT - Aug 27, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-method-could-monitor-corrosion-and-cracking-nuclear-reactor-0827">New method could monitor corrosion and cracking in a nuclear reactor</a>- by MIT - Aug 27, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/27/%e6%97%a0%e6%b3%95%e9%80%83%e8%84%b1%e7%9a%84%e4%ba%ba%e7%94%9f-8-%e5%8f%b7%e5%87%ba%e5%8f%a3/">无法逃脱的人生 8 号出口</a>- by onojyun - Aug 27, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/professor-emeritus-rainer-weiss-dies-0826">Professor Emeritus Rainer Weiss, influential physicist who forged new paths to understanding the universe, dies at 92</a>- by MIT - Aug 26, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/simpler-models-can-outperform-deep-learning-climate-prediction-0826">Simpler models can outperform deep learning at climate prediction</a>- by MIT - Aug 26, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/joys-being-head-house-mit-dorm-0826">On the joys of being head of house at McCormick Hall</a>- by MIT - Aug 26, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/erik-ballesteros-engineers-fantasy-into-reality-0826">Engineering fantasy into reality</a>- by MIT - Aug 26, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/26/%e5%a9%9a%e5%a7%bb%e6%98%af%e8%bf%9d%e5%8f%8d%e5%a4%a9%e6%80%a7%e7%9a%84%e5%88%b6%e5%ba%a6%ef%bc%9f/">婚姻是违反天性的制度？</a>- by onojyun - Aug 26, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/professor-emeritus-rainer-weiss-dies-0826">Professor Emeritus Rainer Weiss, influential physicist who forged new paths to understanding the universe, dies at 92</a>- by MIT - Aug 26, 2025</li><!-- BLOG:END -->
 
 </details>
 
