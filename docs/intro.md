@@ -58,6 +58,12 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=dCkxBefoLic"><img width="200px" src="http://img.youtube.com/vi/dCkxBefoLic/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=dCkxBefoLic">陕西教委下发文件：小学生也要对习近平思想“入脑入心入魂”。阅兵成为敏感话题，多人因在网络上嘲讽阅兵被抓捕。【雪花每日新闻】</a></td>
+<td>Sep 6, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=VzVhFQXr8f8"><img width="200px" src="http://img.youtube.com/vi/VzVhFQXr8f8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=VzVhFQXr8f8">首长真能活到150岁吗？靠科技永生还要多久能实现？从传播学看《人类未来进化史》（Visions of Technological Transcendence, by James A. Herrick）</a></td>
+<td>Sep 6, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ML9KIVX2wr0"><img width="200px" src="http://img.youtube.com/vi/ML9KIVX2wr0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ML9KIVX2wr0">金正恩携女儿金主爱抵达北京。沈阳师范大学东校区发生集体中毒。《财经》杂志发出社评，呼吁散户为国买单【雪花每日新闻】</a></td>
 <td>Sep 3, 2025</td></tr>
@@ -81,13 +87,7 @@ slug: /
 <td>Aug 29, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=CG3HPSbU3Ww"><img width="200px" src="http://img.youtube.com/vi/CG3HPSbU3Ww/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=CG3HPSbU3Ww">孟村杀妻案：县城婆罗门的黑暗时刻；近期中国国内发生多起暴力事件；杭州电子科技大学提醒师生不要翻墙【雪花每日新闻】</a></td>
-<td>Aug 28, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=r5Pudvek2Xo"><img width="200px" src="http://img.youtube.com/vi/r5Pudvek2Xo/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=r5Pudvek2Xo">疫情扩大，广东开启防疫怀旧服，一人感染全楼隔离；湖北公安高铁上截访，乘警号召乘客监督。香港前特首梁振英在芬兰对法轮功学员进行公开警告；金正恩含泪迎接俄乌战争阵亡朝鲜士兵。【雪花每日新闻】</a></td>
-<td>Aug 25, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=2cOyQXJYcCc"><img width="200px" src="http://img.youtube.com/vi/2cOyQXJYcCc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=2cOyQXJYcCc">上海公安内部报告流出，曝光中共微信全方位监控细节；中国历史研究院发文：不能夸大国民党的抗战作用；男子因在暗网扬言炸上海地铁，获刑6个月。中国外交部再发“阴阳通稿”，印度强硬否认【雪花每日新闻】</a></td>
-<td>Aug 23, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Aug 28, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
