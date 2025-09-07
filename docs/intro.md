@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ai-machine-learning-for-engineering-design-0907">AI and machine learning for engineering design</a>- by MIT - Sep 7, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/human-centered-approach-data-visualization-arvind-satyanarayan-0905">A human-centered approach to data visualization</a>- by MIT - Sep 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/j-wafs-welcomes-daniela-giardina-executive-director-0904">J-WAFS welcomes Daniela Giardina as new executive director</a>- by MIT - Sep 5, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-364.html">科技爱好者周刊（第 364 期）：最难还原的魔方</a>- by ruanyifeng - Sep 5, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/locally-produced-proteins-help-mitochondria-function-0827">Locally produced proteins help mitochondria function</a>- by MIT - Aug 27, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/shass-appointments-program-section-heads-0827">SHASS announces appointments of new program and section heads for 2025-26</a>- by MIT - Aug 27, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/fikile-brushett-named-director-chemical-engineering-practice-school-0827">Fikile Brushett named director of MIT chemical engineering practice school</a>- by MIT - Aug 27, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-method-could-monitor-corrosion-and-cracking-nuclear-reactor-0827">New method could monitor corrosion and cracking in a nuclear reactor</a>- by MIT - Aug 27, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/27/%e6%97%a0%e6%b3%95%e9%80%83%e8%84%b1%e7%9a%84%e4%ba%ba%e7%94%9f-8-%e5%8f%b7%e5%87%ba%e5%8f%a3/">无法逃脱的人生 8 号出口</a>- by onojyun - Aug 27, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-method-could-monitor-corrosion-and-cracking-nuclear-reactor-0827">New method could monitor corrosion and cracking in a nuclear reactor</a>- by MIT - Aug 27, 2025</li><!-- BLOG:END -->
 
 </details>
 
