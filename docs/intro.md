@@ -58,12 +58,18 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=FN4TmdioAOY"><img width="200px" src="http://img.youtube.com/vi/FN4TmdioAOY/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=FN4TmdioAOY">钦州一学校通报了三起学生“翻墙”事件，打CS竟被通报批评。武汉大学开学典礼，椅子“酷似日本国旗”被批斗。国有银行要求全体员工不得前往“五眼联盟”国家【雪花每日新闻】</a></td>
+<td>Sep 7, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=dCkxBefoLic"><img width="200px" src="http://img.youtube.com/vi/dCkxBefoLic/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=dCkxBefoLic">陕西教委下发文件：小学生也要对习近平思想“入脑入心入魂”。阅兵成为敏感话题，多人因在网络上嘲讽阅兵被抓捕。【雪花每日新闻】</a></td>
 <td>Sep 6, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=VzVhFQXr8f8"><img width="200px" src="http://img.youtube.com/vi/VzVhFQXr8f8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=VzVhFQXr8f8">首长真能活到150岁吗？靠科技永生还要多久能实现？从传播学看《人类未来进化史》（Visions of Technological Transcendence, by James A. Herrick）</a></td>
 <td>Sep 6, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=Pb6CSyWuY9Q"><img width="200px" src="http://img.youtube.com/vi/Pb6CSyWuY9Q/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Pb6CSyWuY9Q">习近平与普京畅谈如何长生不老。中朝俄三轴心时隔七十年天安门聚首，军概股集体暴跌。广州发生无差别撞人事件【雪花每日新闻】</a></td>
+<td>Sep 3, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ML9KIVX2wr0"><img width="200px" src="http://img.youtube.com/vi/ML9KIVX2wr0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ML9KIVX2wr0">金正恩携女儿金主爱抵达北京。沈阳师范大学东校区发生集体中毒。《财经》杂志发出社评，呼吁散户为国买单【雪花每日新闻】</a></td>
 <td>Sep 3, 2025</td></tr>
@@ -81,13 +87,7 @@ slug: /
 <td>Aug 30, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=m1YLmv1JcJI"><img width="200px" src="http://img.youtube.com/vi/m1YLmv1JcJI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=m1YLmv1JcJI">重庆大学城惊现巨幅反共标语，独家过程全记录；9.3阅兵：全球独裁者齐聚一堂，民主国家和非洲兄弟集体缺席。中俄无上限！普京开启“史无前例”的访华之旅。【雪花每日新闻】</a></td>
-<td>Aug 30, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=6pDca7gjPG0"><img width="200px" src="http://img.youtube.com/vi/6pDca7gjPG0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=6pDca7gjPG0">阅兵在即，北京周边电线杆频繁出现反共标语。为争夺抗战胜利主导权，两岸掀起隔空骂战。日本提出交涉，要求中国视频平台停止侮辱昭和天皇。广西横县强推“数字茉莉”APP，引发当地花农不满【雪花每日新闻】</a></td>
-<td>Aug 29, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=CG3HPSbU3Ww"><img width="200px" src="http://img.youtube.com/vi/CG3HPSbU3Ww/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=CG3HPSbU3Ww">孟村杀妻案：县城婆罗门的黑暗时刻；近期中国国内发生多起暴力事件；杭州电子科技大学提醒师生不要翻墙【雪花每日新闻】</a></td>
-<td>Aug 28, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Aug 30, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
