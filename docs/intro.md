@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/08/%e9%9d%9e%e5%af%b9%e7%a7%b0%e4%bf%a1%e6%81%af%e5%b9%bb%e8%a7%89%e7%8e%87/">非对称信息幻觉率</a>- by onojyun - Sep 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ai-machine-learning-for-engineering-design-0907">AI and machine learning for engineering design</a>- by MIT - Sep 7, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/human-centered-approach-data-visualization-arvind-satyanarayan-0905">A human-centered approach to data visualization</a>- by MIT - Sep 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/j-wafs-welcomes-daniela-giardina-executive-director-0904">J-WAFS welcomes Daniela Giardina as new executive director</a>- by MIT - Sep 5, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/28/r-i-p-iii/">R.I.P III</a>- by onojyun - Aug 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/locally-produced-proteins-help-mitochondria-function-0827">Locally produced proteins help mitochondria function</a>- by MIT - Aug 27, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/shass-appointments-program-section-heads-0827">SHASS announces appointments of new program and section heads for 2025-26</a>- by MIT - Aug 27, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/fikile-brushett-named-director-chemical-engineering-practice-school-0827">Fikile Brushett named director of MIT chemical engineering practice school</a>- by MIT - Aug 27, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-method-could-monitor-corrosion-and-cracking-nuclear-reactor-0827">New method could monitor corrosion and cracking in a nuclear reactor</a>- by MIT - Aug 27, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/fikile-brushett-named-director-chemical-engineering-practice-school-0827">Fikile Brushett named director of MIT chemical engineering practice school</a>- by MIT - Aug 27, 2025</li><!-- BLOG:END -->
 
 </details>
 
