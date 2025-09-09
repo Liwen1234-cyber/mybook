@@ -13,6 +13,10 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/remembering-david-baltimore-0908">Remembering David Baltimore, influential biologist and founding director of the Whitehead Institute</a>- by MIT - Sep 9, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/alzheimers-erodes-brain-cells-control-gene-expression-undermining-function-cognition-0908">Alzheimer’s erodes brain cells’ control of gene expression, undermining function, cognition</a>- by MIT - Sep 8, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/physicists-devise-idea-lasers-shoot-beams-neutrinos-0908">Physicists devise an idea for lasers that shoot beams of neutrinos</a>- by MIT - Sep 8, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-finds-habitable-zone-planet-unlikely-have-venus-or-mars-like-atmosphere-0908">Study finds exoplanet TRAPPIST-1e is unlikely to have a Venus- or Mars-like atmosphere</a>- by MIT - Sep 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/08/%e9%9d%9e%e5%af%b9%e7%a7%b0%e4%bf%a1%e6%81%af%e5%b9%bb%e8%a7%89%e7%8e%87/">非对称信息幻觉率</a>- by onojyun - Sep 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ai-machine-learning-for-engineering-design-0907">AI and machine learning for engineering design</a>- by MIT - Sep 7, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/human-centered-approach-data-visualization-arvind-satyanarayan-0905">A human-centered approach to data visualization</a>- by MIT - Sep 5, 2025</li>
@@ -38,11 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/understanding-shocks-to-welfare-systems-0828">Understanding shocks to welfare systems</a>- by MIT - Aug 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/vaxseer-ai-tool-to-improve-flu-vaccine-strain-selection-0828">MIT researchers develop AI tool to improve flu vaccine strain selection</a>- by MIT - Aug 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-self-assembling-material-could-be-key-recyclable-ev-batteries-0828">New self-assembling material could be the key to recyclable EV batteries</a>- by MIT - Aug 28, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/why-countries-trade-each-other-while-fighting-mariya-grinberg-book-0828">Why countries trade with each other while fighting</a>- by MIT - Aug 28, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/28/r-i-p-iii/">R.I.P III</a>- by onojyun - Aug 28, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/locally-produced-proteins-help-mitochondria-function-0827">Locally produced proteins help mitochondria function</a>- by MIT - Aug 27, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/shass-appointments-program-section-heads-0827">SHASS announces appointments of new program and section heads for 2025-26</a>- by MIT - Aug 27, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/fikile-brushett-named-director-chemical-engineering-practice-school-0827">Fikile Brushett named director of MIT chemical engineering practice school</a>- by MIT - Aug 27, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/why-countries-trade-each-other-while-fighting-mariya-grinberg-book-0828">Why countries trade with each other while fighting</a>- by MIT - Aug 28, 2025</li><!-- BLOG:END -->
 
 </details>
 
