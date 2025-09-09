@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=-r1w8m8Azvs"><img width="200px" src="http://img.youtube.com/vi/-r1w8m8Azvs/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=-r1w8m8Azvs">神秘文档揭露39名院士候选人学术腐败。小红书网友号召抵制非双休企业产品。7日凌晨，国内多所职业学校爆发抗议。中国农业银行下发通知，限制员工出国。【雪花每日新闻】</a></td>
+<td>Sep 9, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=FN4TmdioAOY"><img width="200px" src="http://img.youtube.com/vi/FN4TmdioAOY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=FN4TmdioAOY">钦州一学校通报了三起学生“翻墙”事件，打CS竟被通报批评。武汉大学开学典礼，椅子“酷似日本国旗”被批斗。国有银行要求全体员工不得前往“五眼联盟”国家【雪花每日新闻】</a></td>
 <td>Sep 7, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Aug 30, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Abmq4dBXpLc"><img width="200px" src="http://img.youtube.com/vi/Abmq4dBXpLc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Abmq4dBXpLc">警察想抓我，随时可以来，这里根本没有隐私！“1984”已经不远了……《智人之上》[以]尤瓦尔·赫拉利（Nexus, by Yuval Noah Harari）</a></td>
-<td>Aug 30, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=m1YLmv1JcJI"><img width="200px" src="http://img.youtube.com/vi/m1YLmv1JcJI/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=m1YLmv1JcJI">重庆大学城惊现巨幅反共标语，独家过程全记录；9.3阅兵：全球独裁者齐聚一堂，民主国家和非洲兄弟集体缺席。中俄无上限！普京开启“史无前例”的访华之旅。【雪花每日新闻】</a></td>
 <td>Aug 30, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
