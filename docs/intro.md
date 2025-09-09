@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/bottlebrush-particles-deliver-big-chemotherapy-payloads-directly-cancer-cells-0909">“Bottlebrush” particles deliver big chemotherapy payloads directly to cancer cells</a>- by MIT - Sep 9, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/09/%e5%a5%b3%e6%80%a7%e4%b9%8b%e9%97%b4%e6%9c%89%e7%ba%af%e5%8f%8b%e8%b0%8a%e5%90%97%ef%bc%9f/">女性之间有纯友谊吗？</a>- by onojyun - Sep 9, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/remembering-david-baltimore-0908">Remembering David Baltimore, influential biologist and founding director of the Whitehead Institute</a>- by MIT - Sep 9, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/alzheimers-erodes-brain-cells-control-gene-expression-undermining-function-cognition-0908">Alzheimer’s erodes brain cells’ control of gene expression, undermining function, cognition</a>- by MIT - Sep 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/physicists-devise-idea-lasers-shoot-beams-neutrinos-0908">Physicists devise an idea for lasers that shoot beams of neutrinos</a>- by MIT - Sep 8, 2025</li>
@@ -40,9 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/29/%e5%9c%a8%e7%94%9f%e6%ad%bb%e9%9d%a2%e5%89%8d%ef%bc%8c%e7%90%86%e6%80%a7%e4%b8%8d%e5%a0%aa%e4%b8%80%e5%87%bb%ef%bc%9f/">在生死面前，理性不堪一击？</a>- by onojyun - Aug 29, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/08/weekly-issue-363.html">科技爱好者周刊（第 363 期）：最好懂的神经网络解释</a>- by ruanyifeng - Aug 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/understanding-shocks-to-welfare-systems-0828">Understanding shocks to welfare systems</a>- by MIT - Aug 28, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/vaxseer-ai-tool-to-improve-flu-vaccine-strain-selection-0828">MIT researchers develop AI tool to improve flu vaccine strain selection</a>- by MIT - Aug 28, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-self-assembling-material-could-be-key-recyclable-ev-batteries-0828">New self-assembling material could be the key to recyclable EV batteries</a>- by MIT - Aug 28, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/why-countries-trade-each-other-while-fighting-mariya-grinberg-book-0828">Why countries trade with each other while fighting</a>- by MIT - Aug 28, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/vaxseer-ai-tool-to-improve-flu-vaccine-strain-selection-0828">MIT researchers develop AI tool to improve flu vaccine strain selection</a>- by MIT - Aug 28, 2025</li><!-- BLOG:END -->
 
 </details>
 
