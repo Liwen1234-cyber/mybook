@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=m7gyJVc1QpY"><img width="200px" src="http://img.youtube.com/vi/m7gyJVc1QpY/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=m7gyJVc1QpY">大批“躺平”博主遭遇全平台封禁。中国黑客冒充美国高级议员，在贸易战谈判期间刺探情报。七个省份存在违规发放养老金的情况，“死亡、服刑人员被发放养老金。【雪花每日新闻】</a></td>
+<td>Sep 10, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=-r1w8m8Azvs"><img width="200px" src="http://img.youtube.com/vi/-r1w8m8Azvs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=-r1w8m8Azvs">神秘文档揭露39名院士候选人学术腐败。小红书网友号召抵制非双休企业产品。7日凌晨，国内多所职业学校爆发抗议。中国农业银行下发通知，限制员工出国。【雪花每日新闻】</a></td>
 <td>Sep 9, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Sep 1, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=RnsRIqCW158"><img width="200px" src="http://img.youtube.com/vi/RnsRIqCW158/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=RnsRIqCW158">铁拳砸向小粉红！成都网安内部文件曝光，要求警惕极端民族主义和民粹。不满公务员薪水太高，印尼人民走上街头。因二十年前辱毛被捕，艺术家高兟狱中求救。孟村杀妻案逝者出殡，当地千人悼念。【雪花每日新闻】</a></td>
-<td>Aug 30, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=Abmq4dBXpLc"><img width="200px" src="http://img.youtube.com/vi/Abmq4dBXpLc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Abmq4dBXpLc">警察想抓我，随时可以来，这里根本没有隐私！“1984”已经不远了……《智人之上》[以]尤瓦尔·赫拉利（Nexus, by Yuval Noah Harari）</a></td>
 <td>Aug 30, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
