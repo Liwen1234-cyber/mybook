@@ -13,6 +13,9 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/technology-originating-at-mit-approved-bladder-cancer-treatment-0911">Technology originating at MIT leads to approved bladder cancer treatment</a>- by MIT - Sep 11, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/better-understanding-debilitating-head-pain-tom-zeller-book-0911">A better understanding of debilitating head pain</a>- by MIT - Sep 11, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/11/%e5%ae%97%e6%95%99%e6%98%af%e5%ba%95%e5%b1%82%e9%80%bb%e8%be%91%e8%bf%98%e6%98%af%e8%a7%a3%e5%86%b3%e6%96%b9%e6%a1%88%ef%bc%9f/">宗教是底层逻辑还是解决方案？</a>- by onojyun - Sep 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/fabobscura-turns-everyday-objects-into-animated-displays-0910">MIT software tool turns everyday objects into animated, eye-catching displays</a>- by MIT - Sep 10, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/demo-day-features-hormone-tracking-sensors-desalination-systems-and-other-innovations-0910">Demo Day features hormone-tracking sensors, desalination systems, and other innovations</a>- by MIT - Sep 10, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-center-exascale-simulation-coupled-high-enthalpy-fluid-solid-interactions-0910">DOE selects MIT to establish a Center for the Exascale Simulation of Coupled High-Enthalpy Fluid–Solid Interactions</a>- by MIT - Sep 10, 2025</li>
@@ -39,10 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/generative-ai-approach-to-predicting-chemical-reactions-0903">A new generative AI approach to predicting chemical reactions</a>- by MIT - Sep 3, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-pros-cons-synthetic-data-ai-kalyan-veeramachaneni-0903">3 Questions: The pros and cons of synthetic data in AI</a>- by MIT - Sep 3, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/soft-materials-hold-past-memories-longer-previously-thought-0903">Soft materials hold onto “memories” of their past, for longer than previously thought</a>- by MIT - Sep 3, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-06">抗日</a>- by est - Sep 3, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-caroline-uhler-biology-medicine-data-revolution-0902">3 Questions: On biology and medicine’s “data revolution”</a>- by MIT - Sep 2, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-gift-expands-mental-illness-studies-poitras-center-psychiatric-disorders-research-0902">New gift expands mental illness studies at Poitras Center for Psychiatric Disorders Research</a>- by MIT - Sep 2, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-particle-detector-passes-standard-candle-test-0902">New particle detector passes the “standard candle” test</a>- by MIT - Sep 2, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-06">抗日</a>- by est - Sep 3, 2025</li><!-- BLOG:END -->
 
 </details>
 
