@@ -13,6 +13,12 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/fabobscura-turns-everyday-objects-into-animated-displays-0910">MIT software tool turns everyday objects into animated, eye-catching displays</a>- by MIT - Sep 10, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/demo-day-features-hormone-tracking-sensors-desalination-systems-and-other-innovations-0910">Demo Day features hormone-tracking sensors, desalination systems, and other innovations</a>- by MIT - Sep 10, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-center-exascale-simulation-coupled-high-enthalpy-fluid-solid-interactions-0910">DOE selects MIT to establish a Center for the Exascale Simulation of Coupled High-Enthalpy Fluid–Solid Interactions</a>- by MIT - Sep 10, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ten-years-later-ligo-black-hole-hunting-machine-0910">Ten years later, LIGO is a black-hole hunting machine</a>- by MIT - Sep 10, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-explains-how-rare-gene-variant-contributes-alzheimers-disease-0910">Study explains how a rare gene variant contributes to Alzheimer’s disease</a>- by MIT - Sep 10, 2025</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-07">disqus已卸载，手搓了套blog评论系统 - req4cmt</a>- by est - Sep 10, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/10/%e7%bd%aa%e5%90%8d/">罪名</a>- by onojyun - Sep 10, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11280">重新思考学习率与Batch Size的关系（二）：平均场</a>- by sci_spaces - Sep 10, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/lincoln-laboratory-technologies-win-seven-rd-100-awards-0909">Lincoln Laboratory technologies win seven R&amp;D 100 Awards for 2025</a>- by MIT - Sep 9, 2025</li>
@@ -36,13 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-06">抗日</a>- by est - Sep 3, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-caroline-uhler-biology-medicine-data-revolution-0902">3 Questions: On biology and medicine’s “data revolution”</a>- by MIT - Sep 2, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-gift-expands-mental-illness-studies-poitras-center-psychiatric-disorders-research-0902">New gift expands mental illness studies at Poitras Center for Psychiatric Disorders Research</a>- by MIT - Sep 2, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-particle-detector-passes-standard-candle-test-0902">New particle detector passes the “standard candle” test</a>- by MIT - Sep 2, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/02/%e4%b8%ba%e4%bb%80%e4%b9%88%e8%b7%9f%e5%82%bb%e5%b1%84%e5%90%b5%e6%9e%b6%e5%90%b5%e4%b8%8d%e5%88%b0%e7%82%b9%e4%b8%8a/">为什么跟傻屄吵架吵不到点上</a>- by onojyun - Sep 2, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11267">为什么Adam的Update RMS是0.2？</a>- by sci_spaces - Sep 2, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/02/%e8%b0%a8%e8%a8%80%e6%85%8e%e8%a1%8c/">谨言慎行</a>- by onojyun - Sep 2, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11260">重新思考学习率与Batch Size的关系（一）：现状</a>- by sci_spaces - Sep 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/08/30/%e5%8a%9f%e5%88%a9%e4%b8%bb%e4%b9%89%e4%b8%8b%e7%9a%84%e6%9c%80%e5%a4%a7%e5%b9%b8%e7%a6%8f/">功利主义下的最大幸福</a>- by onojyun - Aug 30, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/advancing-career-academic-ambitions-mitx-micromasters-program-finance-0829">Advancing career and academic ambitions with MITx MicroMasters Program in Finance</a>- by MIT - Aug 29, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-particle-detector-passes-standard-candle-test-0902">New particle detector passes the “standard candle” test</a>- by MIT - Sep 2, 2025</li><!-- BLOG:END -->
 
 </details>
 
