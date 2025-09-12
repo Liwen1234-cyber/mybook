@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-365.html">科技爱好者周刊（第 365 期）：流量变现正在崩塌</a>- by ruanyifeng - Sep 12, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-rna-tool-advance-cancer-infectious-disease-research-treatment-0911">New RNA tool to advance cancer and infectious disease research and treatment</a>- by MIT - Sep 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/technology-originating-at-mit-approved-bladder-cancer-treatment-0911">Technology originating at MIT leads to approved bladder cancer treatment</a>- by MIT - Sep 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/better-understanding-debilitating-head-pain-tom-zeller-book-0911">A better understanding of debilitating head pain</a>- by MIT - Sep 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/11/%e5%ae%97%e6%95%99%e6%98%af%e5%ba%95%e5%b1%82%e9%80%bb%e8%be%91%e8%bf%98%e6%98%af%e8%a7%a3%e5%86%b3%e6%96%b9%e6%a1%88%ef%bc%9f/">宗教是底层逻辑还是解决方案？</a>- by onojyun - Sep 11, 2025</li>
@@ -40,9 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/comprehensive-cellular-resolution-map-brain-activity-0904">A comprehensive cellular-resolution map of brain activity</a>- by MIT - Sep 4, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/greener-way-3d-print-stronger-stuff-0904">A greener way to 3D print stronger stuff</a>- by MIT - Sep 4, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/generative-ai-approach-to-predicting-chemical-reactions-0903">A new generative AI approach to predicting chemical reactions</a>- by MIT - Sep 3, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-pros-cons-synthetic-data-ai-kalyan-veeramachaneni-0903">3 Questions: The pros and cons of synthetic data in AI</a>- by MIT - Sep 3, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/soft-materials-hold-past-memories-longer-previously-thought-0903">Soft materials hold onto “memories” of their past, for longer than previously thought</a>- by MIT - Sep 3, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-06">抗日</a>- by est - Sep 3, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-pros-cons-synthetic-data-ai-kalyan-veeramachaneni-0903">3 Questions: The pros and cons of synthetic data in AI</a>- by MIT - Sep 3, 2025</li><!-- BLOG:END -->
 
 </details>
 
