@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=kz2UiEMUxUQ"><img width="200px" src="http://img.youtube.com/vi/kz2UiEMUxUQ/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=kz2UiEMUxUQ">讨好施虐者，迎合小粉红——卑鄙者的“赢学”，看似聪明，实则是蠢！</a></td>
+<td>Sep 13, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=tVvOboyZvL8"><img width="200px" src="http://img.youtube.com/vi/tVvOboyZvL8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=tVvOboyZvL8">石家庄上演GTA,男子抢夺警车连撞数人。南昌男子大骂俄罗斯被警方带走。用完即弃！“中美对账”结束后，小红书被处罚。【雪花每日新闻】</a></td>
 <td>Sep 12, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Sep 3, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ML9KIVX2wr0"><img width="200px" src="http://img.youtube.com/vi/ML9KIVX2wr0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ML9KIVX2wr0">金正恩携女儿金主爱抵达北京。沈阳师范大学东校区发生集体中毒。《财经》杂志发出社评，呼吁散户为国买单【雪花每日新闻】</a></td>
-<td>Sep 3, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=TMoN7k3v2Ws"><img width="200px" src="http://img.youtube.com/vi/TMoN7k3v2Ws/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=TMoN7k3v2Ws">北京街头出现大字报，要求习近平下台。上合天津峰会召开，习近平再度大撒币。学习软件变监控软件？“学习强国”推出舆情监测平台。印度尼西亚抗议持续升级，印尼总统宣布取消参加九三阅兵【雪花每日新闻】</a></td>
-<td>Sep 2, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Sep 3, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
