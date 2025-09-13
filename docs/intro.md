@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=tVvOboyZvL8"><img width="200px" src="http://img.youtube.com/vi/tVvOboyZvL8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=tVvOboyZvL8">石家庄上演GTA,男子抢夺警车连撞数人。南昌男子大骂俄罗斯被警方带走。用完即弃！“中美对账”结束后，小红书被处罚。【雪花每日新闻】</a></td>
+<td>Sep 12, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=pWXLdcZeQa8"><img width="200px" src="http://img.youtube.com/vi/pWXLdcZeQa8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=pWXLdcZeQa8">尼泊尔爆发“Z世代”革命，不让上外网引发政府倒台总理辞职，官员被打，议会被烧，警察向人民投降【雪花每日新闻】</a></td>
 <td>Sep 11, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Sep 3, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=TMoN7k3v2Ws"><img width="200px" src="http://img.youtube.com/vi/TMoN7k3v2Ws/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=TMoN7k3v2Ws">北京街头出现大字报，要求习近平下台。上合天津峰会召开，习近平再度大撒币。学习软件变监控软件？“学习强国”推出舆情监测平台。印度尼西亚抗议持续升级，印尼总统宣布取消参加九三阅兵【雪花每日新闻】</a></td>
-<td>Sep 2, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=VSULBP0QIYM"><img width="200px" src="http://img.youtube.com/vi/VSULBP0QIYM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=VSULBP0QIYM">对话重庆投影事件当事人戚洪 ：“自由不是恩赐，要去夺回。”【特别节目】</a></td>
-<td>Sep 1, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Sep 2, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
