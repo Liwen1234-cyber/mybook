@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-08">xHTML5</a>- by est - Sep 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/14/%e5%a5%bd%e5%a5%bd%e5%90%83%e9%a5%ad%ef%bc%8c%e5%88%ab%e4%b8%9c%e7%9c%8b%e8%a5%bf%e7%9c%8b%ef%bc%81/">好好吃饭，别东看西看！</a>- by onojyun - Sep 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/lidar-helps-gas-industry-find-methane-leaks-avoid-costly-losses-0912">Lidar helps gas industry find methane leaks and avoid costly losses</a>- by MIT - Sep 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/day-of-design-to-bring-hands-on-learning-classrooms-0912">MIT launches Day of Design to bring hands-on learning to classrooms</a>- by MIT - Sep 12, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-finds-habitable-zone-planet-unlikely-have-venus-or-mars-like-atmosphere-0908">Study finds exoplanet TRAPPIST-1e is unlikely to have a Venus- or Mars-like atmosphere</a>- by MIT - Sep 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/08/%e9%9d%9e%e5%af%b9%e7%a7%b0%e4%bf%a1%e6%81%af%e5%b9%bb%e8%a7%89%e7%8e%87/">非对称信息幻觉率</a>- by onojyun - Sep 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ai-machine-learning-for-engineering-design-0907">AI and machine learning for engineering design</a>- by MIT - Sep 7, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/human-centered-approach-data-visualization-arvind-satyanarayan-0905">A human-centered approach to data visualization</a>- by MIT - Sep 5, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/j-wafs-welcomes-daniela-giardina-executive-director-0904">J-WAFS welcomes Daniela Giardina as new executive director</a>- by MIT - Sep 5, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/human-centered-approach-data-visualization-arvind-satyanarayan-0905">A human-centered approach to data visualization</a>- by MIT - Sep 5, 2025</li><!-- BLOG:END -->
 
 </details>
 
