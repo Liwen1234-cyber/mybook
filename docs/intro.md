@@ -58,6 +58,12 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=TigfpYPJk1s"><img width="200px" src="http://img.youtube.com/vi/TigfpYPJk1s/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=TigfpYPJk1s">【生成式人工智慧與機器學習導論2025】第１講：一堂課搞懂生成式人工智慧的原理</a></td>
+<td>Sep 15, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=VuQUF1VVX40"><img width="200px" src="http://img.youtube.com/vi/VuQUF1VVX40/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=VuQUF1VVX40">【生成式人工智慧與機器學習導論2025】第０講：開場與課程簡介</a></td>
+<td>Sep 15, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=kz2UiEMUxUQ"><img width="200px" src="http://img.youtube.com/vi/kz2UiEMUxUQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=kz2UiEMUxUQ">讨好施虐者，迎合小粉红——卑鄙者的“赢学”，看似聪明，实则是蠢！</a></td>
 <td>Sep 13, 2025</td></tr>
@@ -81,13 +87,7 @@ slug: /
 <td>Sep 6, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=VzVhFQXr8f8"><img width="200px" src="http://img.youtube.com/vi/VzVhFQXr8f8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=VzVhFQXr8f8">首长真能活到150岁吗？靠科技永生还要多久能实现？从传播学看《人类未来进化史》（Visions of Technological Transcendence, by James A. Herrick）</a></td>
-<td>Sep 6, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=Pb6CSyWuY9Q"><img width="200px" src="http://img.youtube.com/vi/Pb6CSyWuY9Q/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Pb6CSyWuY9Q">习近平与普京畅谈如何长生不老。中朝俄三轴心时隔七十年天安门聚首，军概股集体暴跌。广州发生无差别撞人事件【雪花每日新闻】</a></td>
-<td>Sep 3, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=ML9KIVX2wr0"><img width="200px" src="http://img.youtube.com/vi/ML9KIVX2wr0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=ML9KIVX2wr0">金正恩携女儿金主爱抵达北京。沈阳师范大学东校区发生集体中毒。《财经》杂志发出社评，呼吁散户为国买单【雪花每日新闻】</a></td>
-<td>Sep 3, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Sep 6, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
