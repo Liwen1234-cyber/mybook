@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=0LAYlzE9wDs"><img width="200px" src="http://img.youtube.com/vi/0LAYlzE9wDs/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=0LAYlzE9wDs">山东济宁发生大批学生食物中毒事件，当地警方介入维稳。西充中学学生抗议罢课争取双休，校方妥协但开始抓捕抗议学生。罗永浩炮轰预制菜，西贝强势回应却遭遇直播翻车。【雪花每日新闻】</a></td>
+<td>Sep 15, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=TigfpYPJk1s"><img width="200px" src="http://img.youtube.com/vi/TigfpYPJk1s/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=TigfpYPJk1s">【生成式人工智慧與機器學習導論2025】第１講：一堂課搞懂生成式人工智慧的原理</a></td>
 <td>Sep 15, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Sep 7, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=dCkxBefoLic"><img width="200px" src="http://img.youtube.com/vi/dCkxBefoLic/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=dCkxBefoLic">陕西教委下发文件：小学生也要对习近平思想“入脑入心入魂”。阅兵成为敏感话题，多人因在网络上嘲讽阅兵被抓捕。【雪花每日新闻】</a></td>
-<td>Sep 6, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=VzVhFQXr8f8"><img width="200px" src="http://img.youtube.com/vi/VzVhFQXr8f8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=VzVhFQXr8f8">首长真能活到150岁吗？靠科技永生还要多久能实现？从传播学看《人类未来进化史》（Visions of Technological Transcendence, by James A. Herrick）</a></td>
 <td>Sep 6, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
