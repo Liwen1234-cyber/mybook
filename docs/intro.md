@@ -13,7 +13,10 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/navigation/?utm_source=rss&utm_medium=rss&utm_campaign=navigation">导航栏</a>- by stephenleng - Sep 15, 2025</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11285">重新思考学习率与Batch Size的关系（三）：Muon</a>- by sci_spaces - Sep 15, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/climate-action-learning-lab-supports-state-local-leaders-0915">Climate Action Learning Lab helps state and local leaders identify and implement effective climate mitigation strategies</a>- by MIT - Sep 15, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/steel-research-group-leads-groundbreaking-national-materials-initiative-0915">How MIT’s Steel Research Group led to a groundbreaking national materials initiative</a>- by MIT - Sep 15, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/machine-learning-tool-gives-doctors-more-detailed-3d-picture-fetal-health-0915">Machine-learning tool gives doctors a more detailed 3D picture of fetal health</a>- by MIT - Sep 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/15/%e6%88%91%e6%98%af%e4%b8%80%e4%b8%aa%e5%94%af%e7%90%86%e6%80%a7%e4%b8%bb%e4%b9%89%e8%80%85%e5%90%97%ef%bc%9fi/">我是一个唯理性主义者吗？I</a>- by onojyun - Sep 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-humanizing-scientists-alan-lightman-book-0915">3 Questions: On humanizing scientists</a>- by MIT - Sep 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-08">xHTML5</a>- by est - Sep 14, 2025</li>
@@ -39,10 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-finds-cell-memory-can-be-more-like-dimmer-dial-0909">Study finds cell memory can be more like a dimmer dial than an on/off switch</a>- by MIT - Sep 9, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/bottlebrush-particles-deliver-big-chemotherapy-payloads-directly-cancer-cells-0909">“Bottlebrush” particles deliver big chemotherapy payloads directly to cancer cells</a>- by MIT - Sep 9, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/09/%e5%a5%b3%e6%80%a7%e4%b9%8b%e9%97%b4%e6%9c%89%e7%ba%af%e5%8f%8b%e8%b0%8a%e5%90%97%ef%bc%9f/">女性之间有纯友谊吗？</a>- by onojyun - Sep 9, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/remembering-david-baltimore-0908">Remembering David Baltimore, influential biologist and founding director of the Whitehead Institute</a>- by MIT - Sep 9, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/alzheimers-erodes-brain-cells-control-gene-expression-undermining-function-cognition-0908">Alzheimer’s erodes brain cells’ control of gene expression, undermining function, cognition</a>- by MIT - Sep 8, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/physicists-devise-idea-lasers-shoot-beams-neutrinos-0908">Physicists devise an idea for lasers that shoot beams of neutrinos</a>- by MIT - Sep 8, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-finds-habitable-zone-planet-unlikely-have-venus-or-mars-like-atmosphere-0908">Study finds exoplanet TRAPPIST-1e is unlikely to have a Venus- or Mars-like atmosphere</a>- by MIT - Sep 8, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/remembering-david-baltimore-0908">Remembering David Baltimore, influential biologist and founding director of the Whitehead Institute</a>- by MIT - Sep 9, 2025</li><!-- BLOG:END -->
 
 </details>
 
