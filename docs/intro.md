@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=U-hkWPa4ExM"><img width="200px" src="http://img.youtube.com/vi/U-hkWPa4ExM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=U-hkWPa4ExM">中国防火长城遭遇史上最大规模内部文件泄露，全国多省正在试验墙中墙。小红书网友网上曝光美的公司超时劳动被警方带走。【雪花每日新闻】</a></td>
+<td>Sep 16, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=0LAYlzE9wDs"><img width="200px" src="http://img.youtube.com/vi/0LAYlzE9wDs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=0LAYlzE9wDs">山东济宁发生大批学生食物中毒事件，当地警方介入维稳。西充中学学生抗议罢课争取双休，校方妥协但开始抓捕抗议学生。罗永浩炮轰预制菜，西贝强势回应却遭遇直播翻车。【雪花每日新闻】</a></td>
 <td>Sep 15, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Sep 9, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=FN4TmdioAOY"><img width="200px" src="http://img.youtube.com/vi/FN4TmdioAOY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=FN4TmdioAOY">钦州一学校通报了三起学生“翻墙”事件，打CS竟被通报批评。武汉大学开学典礼，椅子“酷似日本国旗”被批斗。国有银行要求全体员工不得前往“五眼联盟”国家【雪花每日新闻】</a></td>
-<td>Sep 7, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=dCkxBefoLic"><img width="200px" src="http://img.youtube.com/vi/dCkxBefoLic/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=dCkxBefoLic">陕西教委下发文件：小学生也要对习近平思想“入脑入心入魂”。阅兵成为敏感话题，多人因在网络上嘲讽阅兵被抓捕。【雪花每日新闻】</a></td>
-<td>Sep 6, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Sep 7, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
