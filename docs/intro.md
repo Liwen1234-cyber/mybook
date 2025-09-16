@@ -13,7 +13,10 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11285">重新思考学习率与Batch Size的关系（三）：Muon</a>- by sci_spaces - Sep 15, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/16/%e5%a4%aa%e8%81%aa%e6%98%8e%e6%89%80%e4%bb%a5%e4%b8%8d%e5%b9%b8%e7%a6%8f%ef%bc%9f/">太聪明所以不幸福？</a>- by onojyun - Sep 16, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-geologists-discover-where-energy-goes-during-earthquake-0916">MIT geologists discover where energy goes during an earthquake</a>- by MIT - Sep 16, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/getting-business-into-flow-nelson-repenning-donald-kieffer-book-0916">How to get your business into the flow</a>- by MIT - Sep 16, 2025</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11285">重新思考学习率与Batch Size（三）：Muon</a>- by sci_spaces - Sep 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/climate-action-learning-lab-supports-state-local-leaders-0915">Climate Action Learning Lab helps state and local leaders identify and implement effective climate mitigation strategies</a>- by MIT - Sep 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/steel-research-group-leads-groundbreaking-national-materials-initiative-0915">How MIT’s Steel Research Group led to a groundbreaking national materials initiative</a>- by MIT - Sep 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/machine-learning-tool-gives-doctors-more-detailed-3d-picture-fetal-health-0915">Machine-learning tool gives doctors a more detailed 3D picture of fetal health</a>- by MIT - Sep 15, 2025</li>
@@ -37,12 +40,9 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-explains-how-rare-gene-variant-contributes-alzheimers-disease-0910">Study explains how a rare gene variant contributes to Alzheimer’s disease</a>- by MIT - Sep 10, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-07">disqus已卸载，手搓了套blog评论系统 - req4cmt</a>- by est - Sep 10, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/10/%e7%bd%aa%e5%90%8d/">罪名</a>- by onojyun - Sep 10, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11280">重新思考学习率与Batch Size的关系（二）：平均场</a>- by sci_spaces - Sep 10, 2025</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11280">重新思考学习率与Batch Size（二）：平均场</a>- by sci_spaces - Sep 10, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/lincoln-laboratory-technologies-win-seven-rd-100-awards-0909">Lincoln Laboratory technologies win seven R&amp;D 100 Awards for 2025</a>- by MIT - Sep 9, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-finds-cell-memory-can-be-more-like-dimmer-dial-0909">Study finds cell memory can be more like a dimmer dial than an on/off switch</a>- by MIT - Sep 9, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/bottlebrush-particles-deliver-big-chemotherapy-payloads-directly-cancer-cells-0909">“Bottlebrush” particles deliver big chemotherapy payloads directly to cancer cells</a>- by MIT - Sep 9, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/09/%e5%a5%b3%e6%80%a7%e4%b9%8b%e9%97%b4%e6%9c%89%e7%ba%af%e5%8f%8b%e8%b0%8a%e5%90%97%ef%bc%9f/">女性之间有纯友谊吗？</a>- by onojyun - Sep 9, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/remembering-david-baltimore-0908">Remembering David Baltimore, influential biologist and founding director of the Whitehead Institute</a>- by MIT - Sep 9, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-finds-cell-memory-can-be-more-like-dimmer-dial-0909">Study finds cell memory can be more like a dimmer dial than an on/off switch</a>- by MIT - Sep 9, 2025</li><!-- BLOG:END -->
 
 </details>
 
