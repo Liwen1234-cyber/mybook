@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=R5ouU45IBUA"><img width="200px" src="http://img.youtube.com/vi/R5ouU45IBUA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=R5ouU45IBUA">重庆理工大学安排男留学生入住女生宿舍，引发网民愤怒。马云回归阿里巴巴，参与度达到了五年来最强。网友投稿揭露上海教育系统中的腐败乱象【雪花每日新闻】</a></td>
+<td>Sep 17, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=U-hkWPa4ExM"><img width="200px" src="http://img.youtube.com/vi/U-hkWPa4ExM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=U-hkWPa4ExM">中国防火长城遭遇史上最大规模内部文件泄露，全国多省正在试验墙中墙。小红书网友网上曝光美的公司超时劳动被警方带走。【雪花每日新闻】</a></td>
 <td>Sep 16, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Sep 10, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=-r1w8m8Azvs"><img width="200px" src="http://img.youtube.com/vi/-r1w8m8Azvs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=-r1w8m8Azvs">神秘文档揭露39名院士候选人学术腐败。小红书网友号召抵制非双休企业产品。7日凌晨，国内多所职业学校爆发抗议。中国农业银行下发通知，限制员工出国。【雪花每日新闻】</a></td>
-<td>Sep 9, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=FN4TmdioAOY"><img width="200px" src="http://img.youtube.com/vi/FN4TmdioAOY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=FN4TmdioAOY">钦州一学校通报了三起学生“翻墙”事件，打CS竟被通报批评。武汉大学开学典礼，椅子“酷似日本国旗”被批斗。国有银行要求全体员工不得前往“五眼联盟”国家【雪花每日新闻】</a></td>
-<td>Sep 7, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Sep 9, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
