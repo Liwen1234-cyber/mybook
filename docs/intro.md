@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/17/%e6%a9%a1%e7%9a%ae%e6%93%a6/">橡皮擦</a>- by onojyun - Sep 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/decoding-sounds-battery-formation-degradation-0916">Decoding the sounds of battery formation and degradation</a>- by MIT - Sep 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-community-computational-science-engineering-phd-program-0916">A new community for computational science and engineering</a>- by MIT - Sep 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-build-ai-scaling-laws-efficient-llm-training-budget-maximization-0916">How to build AI scaling laws for efficient LLM training and budget maximization</a>- by MIT - Sep 16, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-center-exascale-simulation-coupled-high-enthalpy-fluid-solid-interactions-0910">DOE selects MIT to establish a Center for the Exascale Simulation of Coupled High-Enthalpy Fluid–Solid Interactions</a>- by MIT - Sep 10, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ten-years-later-ligo-black-hole-hunting-machine-0910">Ten years later, LIGO is a black-hole hunting machine</a>- by MIT - Sep 10, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-explains-how-rare-gene-variant-contributes-alzheimers-disease-0910">Study explains how a rare gene variant contributes to Alzheimer’s disease</a>- by MIT - Sep 10, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-07">disqus已卸载，手搓了套blog评论系统 - req4cmt</a>- by est - Sep 10, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/10/%e7%bd%aa%e5%90%8d/">罪名</a>- by onojyun - Sep 10, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-07">disqus已卸载，手搓了套blog评论系统 - req4cmt</a>- by est - Sep 10, 2025</li><!-- BLOG:END -->
 
 </details>
 
