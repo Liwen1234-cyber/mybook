@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/could-primordial-black-holes-last-burst-explain-mysteriously-energetic-neutrino-0918">Could a primordial black hole’s last burst explain a mysteriously energetic neutrino?</a>- by MIT - Sep 18, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/18/%e5%bf%85%e9%a1%bb%e5%8d%b7%ef%bc%8c%e8%bf%98%e6%98%af%e5%8f%aa%e4%bc%9a%e5%8d%b7/">必须卷，还是只会卷</a>- by onojyun - Sep 18, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-3d-bioprinting-technique-may-improve-production-engineered-tissue-0917">New 3D bioprinting technique may improve production of engineered tissue</a>- by MIT - Sep 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/more-precise-way-edit-genome-0917">A more precise way to edit the genome</a>- by MIT - Sep 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/working-make-fusion-viable-energy-source-george-tynan-0917">Working to make fusion a viable energy source</a>- by MIT - Sep 17, 2025</li>
@@ -40,9 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/technology-originating-at-mit-approved-bladder-cancer-treatment-0911">Technology originating at MIT leads to approved bladder cancer treatment</a>- by MIT - Sep 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/better-understanding-debilitating-head-pain-tom-zeller-book-0911">A better understanding of debilitating head pain</a>- by MIT - Sep 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/11/%e5%ae%97%e6%95%99%e6%98%af%e5%ba%95%e5%b1%82%e9%80%bb%e8%be%91%e8%bf%98%e6%98%af%e8%a7%a3%e5%86%b3%e6%96%b9%e6%a1%88%ef%bc%9f/">宗教是底层逻辑还是解决方案？</a>- by onojyun - Sep 11, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/fabobscura-turns-everyday-objects-into-animated-displays-0910">MIT software tool turns everyday objects into animated, eye-catching displays</a>- by MIT - Sep 10, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/demo-day-features-hormone-tracking-sensors-desalination-systems-and-other-innovations-0910">Demo Day features hormone-tracking sensors, desalination systems, and other innovations</a>- by MIT - Sep 10, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-center-exascale-simulation-coupled-high-enthalpy-fluid-solid-interactions-0910">DOE selects MIT to establish a Center for the Exascale Simulation of Coupled High-Enthalpy Fluid–Solid Interactions</a>- by MIT - Sep 10, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/fabobscura-turns-everyday-objects-into-animated-displays-0910">MIT software tool turns everyday objects into animated, eye-catching displays</a>- by MIT - Sep 10, 2025</li><!-- BLOG:END -->
 
 </details>
 
