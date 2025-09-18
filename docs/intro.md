@@ -13,6 +13,10 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-3d-bioprinting-technique-may-improve-production-engineered-tissue-0917">New 3D bioprinting technique may improve production of engineered tissue</a>- by MIT - Sep 17, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/more-precise-way-edit-genome-0917">A more precise way to edit the genome</a>- by MIT - Sep 17, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/working-make-fusion-viable-energy-source-george-tynan-0917">Working to make fusion a viable energy source</a>- by MIT - Sep 17, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/qa-david-whelihan-challenges-operating-arctic-0917">Q&amp;A: David Whelihan on the challenges of operating in the Arctic</a>- by MIT - Sep 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/17/%e6%a9%a1%e7%9a%ae%e6%93%a6/">橡皮擦</a>- by onojyun - Sep 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/decoding-sounds-battery-formation-degradation-0916">Decoding the sounds of battery formation and degradation</a>- by MIT - Sep 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-community-computational-science-engineering-phd-program-0916">A new community for computational science and engineering</a>- by MIT - Sep 16, 2025</li>
@@ -23,7 +27,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11285">重新思考学习率与Batch Size（三）：Muon</a>- by sci_spaces - Sep 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/climate-action-learning-lab-supports-state-local-leaders-0915">Climate Action Learning Lab helps state and local leaders identify and implement effective climate mitigation strategies</a>- by MIT - Sep 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/steel-research-group-leads-groundbreaking-national-materials-initiative-0915">How MIT’s Steel Research Group led to a groundbreaking national materials initiative</a>- by MIT - Sep 15, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/machine-learning-tool-gives-doctors-more-detailed-3d-picture-fetal-health-0915">Machine-learning tool gives doctors a more detailed 3D picture of fetal health</a>- by MIT - Sep 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/15/%e6%88%91%e6%98%af%e4%b8%80%e4%b8%aa%e5%94%af%e7%90%86%e6%80%a7%e4%b8%bb%e4%b9%89%e8%80%85%e5%90%97%ef%bc%9fi/">我是一个唯理性主义者吗？I</a>- by onojyun - Sep 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-humanizing-scientists-alan-lightman-book-0915">3 Questions: On humanizing scientists</a>- by MIT - Sep 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-08">xHTML5</a>- by est - Sep 14, 2025</li>
@@ -39,10 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/11/%e5%ae%97%e6%95%99%e6%98%af%e5%ba%95%e5%b1%82%e9%80%bb%e8%be%91%e8%bf%98%e6%98%af%e8%a7%a3%e5%86%b3%e6%96%b9%e6%a1%88%ef%bc%9f/">宗教是底层逻辑还是解决方案？</a>- by onojyun - Sep 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/fabobscura-turns-everyday-objects-into-animated-displays-0910">MIT software tool turns everyday objects into animated, eye-catching displays</a>- by MIT - Sep 10, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/demo-day-features-hormone-tracking-sensors-desalination-systems-and-other-innovations-0910">Demo Day features hormone-tracking sensors, desalination systems, and other innovations</a>- by MIT - Sep 10, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-center-exascale-simulation-coupled-high-enthalpy-fluid-solid-interactions-0910">DOE selects MIT to establish a Center for the Exascale Simulation of Coupled High-Enthalpy Fluid–Solid Interactions</a>- by MIT - Sep 10, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ten-years-later-ligo-black-hole-hunting-machine-0910">Ten years later, LIGO is a black-hole hunting machine</a>- by MIT - Sep 10, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-explains-how-rare-gene-variant-contributes-alzheimers-disease-0910">Study explains how a rare gene variant contributes to Alzheimer’s disease</a>- by MIT - Sep 10, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-07">disqus已卸载，手搓了套blog评论系统 - req4cmt</a>- by est - Sep 10, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-center-exascale-simulation-coupled-high-enthalpy-fluid-solid-interactions-0910">DOE selects MIT to establish a Center for the Exascale Simulation of Coupled High-Enthalpy Fluid–Solid Interactions</a>- by MIT - Sep 10, 2025</li><!-- BLOG:END -->
 
 </details>
 
