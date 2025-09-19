@@ -13,12 +13,16 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-366.html">科技爱好者周刊（第 366 期）：旧金山疯狂的 AI 广告</a>- by ruanyifeng - Sep 19, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/tenured-professors-school-humanities-arts-social-sciences-0918">Meet the 2025 tenured professors in the School of Humanities, Arts, and Social Sciences</a>- by MIT - Sep 18, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/inflammation-jolts-sleeping-cancer-cells-awake-0918">Inflammation jolts “sleeping” cancer cells awake, enabling them to multiply again</a>- by MIT - Sep 18, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/biogen-groundbreaking-stirs-optimism-in-kendall-square-0918">Biogen groundbreaking stirs optimism in Kendall Square</a>- by MIT - Sep 18, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/could-primordial-black-holes-last-burst-explain-mysteriously-energetic-neutrino-0918">Could a primordial black hole’s last burst explain a mysteriously energetic neutrino?</a>- by MIT - Sep 18, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/18/%e5%bf%85%e9%a1%bb%e5%8d%b7%ef%bc%8c%e8%bf%98%e6%98%af%e5%8f%aa%e4%bc%9a%e5%8d%b7/">必须卷，还是只会卷</a>- by onojyun - Sep 18, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-3d-bioprinting-technique-may-improve-production-engineered-tissue-0917">New 3D bioprinting technique may improve production of engineered tissue</a>- by MIT - Sep 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/more-precise-way-edit-genome-0917">A more precise way to edit the genome</a>- by MIT - Sep 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/working-make-fusion-viable-energy-source-george-tynan-0917">Working to make fusion a viable energy source</a>- by MIT - Sep 17, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/qa-david-whelihan-challenges-operating-arctic-0917">Q&amp;A: David Whelihan on the challenges of operating in the Arctic</a>- by MIT - Sep 17, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/qa-david-whelihan-challenges-operating-arctic-0917">Q&amp;A: On the challenges of operating in the Arctic</a>- by MIT - Sep 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/17/%e6%a9%a1%e7%9a%ae%e6%93%a6/">橡皮擦</a>- by onojyun - Sep 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/decoding-sounds-battery-formation-degradation-0916">Decoding the sounds of battery formation and degradation</a>- by MIT - Sep 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-community-computational-science-engineering-phd-program-0916">A new community for computational science and engineering</a>- by MIT - Sep 16, 2025</li>
@@ -38,11 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-spinout-cache-dna-takes-biomolecule-storage-out-freezer-0912">This MIT spinout is taking biomolecule storage out of the freezer</a>- by MIT - Sep 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/12/%e5%9b%9e%e5%ba%94%e5%be%80%e4%ba%8b%e5%a6%82%e9%a3%8e%e7%9a%84%e8%af%84%e8%ae%ba%ef%bc%8c%e5%8f%8a%e5%86%8d%e8%b0%88%e5%86%99%e5%8d%9a%e5%ae%a2%e4%b8%ba%e4%ba%86%e8%87%aa%e5%b7%b1%e5%b0%b1%e5%88%ab/">回应往事如风的评论，及再谈写博客为了自己就别他妈发出来</a>- by onojyun - Sep 12, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-365.html">科技爱好者周刊（第 365 期）：流量变现正在崩塌</a>- by ruanyifeng - Sep 12, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-rna-tool-advance-cancer-infectious-disease-research-treatment-0911">New RNA tool to advance cancer and infectious disease research and treatment</a>- by MIT - Sep 11, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/technology-originating-at-mit-approved-bladder-cancer-treatment-0911">Technology originating at MIT leads to approved bladder cancer treatment</a>- by MIT - Sep 11, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/better-understanding-debilitating-head-pain-tom-zeller-book-0911">A better understanding of debilitating head pain</a>- by MIT - Sep 11, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/11/%e5%ae%97%e6%95%99%e6%98%af%e5%ba%95%e5%b1%82%e9%80%bb%e8%be%91%e8%bf%98%e6%98%af%e8%a7%a3%e5%86%b3%e6%96%b9%e6%a1%88%ef%bc%9f/">宗教是底层逻辑还是解决方案？</a>- by onojyun - Sep 11, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/fabobscura-turns-everyday-objects-into-animated-displays-0910">MIT software tool turns everyday objects into animated, eye-catching displays</a>- by MIT - Sep 10, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-rna-tool-advance-cancer-infectious-disease-research-treatment-0911">New RNA tool to advance cancer and infectious disease research and treatment</a>- by MIT - Sep 11, 2025</li><!-- BLOG:END -->
 
 </details>
 
