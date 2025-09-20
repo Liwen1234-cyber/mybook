@@ -58,6 +58,12 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=vhWxp2Dyets"><img width="200px" src="http://img.youtube.com/vi/vhWxp2Dyets/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=vhWxp2Dyets">“民运大佬”变中共间谍，或面临20年监禁。复旦大学教授公开炮轰新华社，质疑九一八事变四大谜团。黄泰岩不再担任武汉大学党委书记，朱孔 接任。 【雪花每日新闻】</a></td>
+<td>Sep 20, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=t1GhMsB8WVE"><img width="200px" src="http://img.youtube.com/vi/t1GhMsB8WVE/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=t1GhMsB8WVE">为什么中产那么容易返贫？辛苦积累的财富，总是一下就没了……《我们从未中产过》[以] 豪道斯·魏斯（We Have Never Been Middle Class, by Hadas Weiss）</a></td>
+<td>Sep 20, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=6Di29qK-E4c"><img width="200px" src="http://img.youtube.com/vi/6Di29qK-E4c/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=6Di29qK-E4c">《731》口碑爆炸，网友斥责电影“爱国绑架”。著名演员“嘎子哥”因穿警服直播，被河北警方拘留7天。联合国发布视频《民主的意义》，评论区网友抒发渴望【雪花每日新闻】</a></td>
 <td>Sep 19, 2025</td></tr>
@@ -81,13 +87,7 @@ slug: /
 <td>Sep 13, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=tVvOboyZvL8"><img width="200px" src="http://img.youtube.com/vi/tVvOboyZvL8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=tVvOboyZvL8">石家庄上演GTA,男子抢夺警车连撞数人。南昌男子大骂俄罗斯被警方带走。用完即弃！“中美对账”结束后，小红书被处罚。【雪花每日新闻】</a></td>
-<td>Sep 12, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=pWXLdcZeQa8"><img width="200px" src="http://img.youtube.com/vi/pWXLdcZeQa8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=pWXLdcZeQa8">尼泊尔爆发“Z世代”革命，不让上外网引发政府倒台总理辞职，官员被打，议会被烧，警察向人民投降【雪花每日新闻】</a></td>
-<td>Sep 11, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=m7gyJVc1QpY"><img width="200px" src="http://img.youtube.com/vi/m7gyJVc1QpY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=m7gyJVc1QpY">大批“躺平”博主遭遇全平台封禁。中国黑客冒充美国高级议员，在贸易战谈判期间刺探情报。七个省份存在违规发放养老金的情况，“死亡、服刑人员被发放养老金。【雪花每日新闻】</a></td>
-<td>Sep 10, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Sep 12, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
