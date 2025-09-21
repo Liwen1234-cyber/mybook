@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=oxsgRm546U8"><img width="200px" src="http://img.youtube.com/vi/oxsgRm546U8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=oxsgRm546U8">苹果思维不敌维稳思维，户晨风再次遭遇全平台封禁。“银河系没加盖”，中国发射第一代“卫星互联网防火墙”。网友爆料华西医院麻醉药已经全面换成国产仿制药【雪花每日新闻】</a></td>
+<td>Sep 20, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=vhWxp2Dyets"><img width="200px" src="http://img.youtube.com/vi/vhWxp2Dyets/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=vhWxp2Dyets">“民运大佬”变中共间谍，或面临20年监禁。复旦大学教授公开炮轰新华社，质疑九一八事变四大谜团。黄泰岩不再担任武汉大学党委书记，朱孔 接任。 【雪花每日新闻】</a></td>
 <td>Sep 20, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Sep 15, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=kz2UiEMUxUQ"><img width="200px" src="http://img.youtube.com/vi/kz2UiEMUxUQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=kz2UiEMUxUQ">讨好施虐者，迎合小粉红——卑鄙者的“赢学”，看似聪明，实则是蠢！</a></td>
-<td>Sep 13, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=tVvOboyZvL8"><img width="200px" src="http://img.youtube.com/vi/tVvOboyZvL8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=tVvOboyZvL8">石家庄上演GTA,男子抢夺警车连撞数人。南昌男子大骂俄罗斯被警方带走。用完即弃！“中美对账”结束后，小红书被处罚。【雪花每日新闻】</a></td>
-<td>Sep 12, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Sep 13, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
