@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=lVdajtNpaGI"><img width="200px" src="http://img.youtube.com/vi/lVdajtNpaGI/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=lVdajtNpaGI">【生成式人工智慧與機器學習導論2025】第 2 講：上下文工程 &lpar;Context Engineering&rpar; — AI Agent 背後的關鍵技術</a></td>
+<td>Sep 21, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=oxsgRm546U8"><img width="200px" src="http://img.youtube.com/vi/oxsgRm546U8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=oxsgRm546U8">苹果思维不敌维稳思维，户晨风再次遭遇全平台封禁。“银河系没加盖”，中国发射第一代“卫星互联网防火墙”。网友爆料华西医院麻醉药已经全面换成国产仿制药【雪花每日新闻】</a></td>
 <td>Sep 20, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Sep 15, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=VuQUF1VVX40"><img width="200px" src="http://img.youtube.com/vi/VuQUF1VVX40/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=VuQUF1VVX40">【生成式人工智慧與機器學習導論2025】第０講：開場與課程簡介</a></td>
-<td>Sep 15, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=kz2UiEMUxUQ"><img width="200px" src="http://img.youtube.com/vi/kz2UiEMUxUQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=kz2UiEMUxUQ">讨好施虐者，迎合小粉红——卑鄙者的“赢学”，看似聪明，实则是蠢！</a></td>
-<td>Sep 13, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Sep 15, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
