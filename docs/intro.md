@@ -13,6 +13,11 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-tool-makes-generative-ai-models-likely-create-breakthrough-materials-0922">New tool makes generative AI models more likely to create breakthrough materials</a>- by MIT - Sep 22, 2025</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11301">重新思考学习率与Batch Size（四）：EMA</a>- by sci_spaces - Sep 22, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-are-mit-entrepreneurs-using-ai-0922">How are MIT entrepreneurs using AI?</a>- by MIT - Sep 22, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/power-outage-exercises-strengthen-resilience-us-bases-0922">Power-outage exercises strengthen the resilience of US bases</a>- by MIT - Sep 22, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/22/%e5%91%bd%e4%bb%a4%e7%a5%88%e4%bd%bf%e5%8f%a5/">命令祈使句</a>- by onojyun - Sep 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/what-does-future-hold-generative-ai-0919">What does the future hold for generative AI?</a>- by MIT - Sep 19, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/19/%e6%88%b7%e6%99%a8%e9%a3%8e%e4%b8%8e%e9%a9%ac%e6%88%8f%e5%9b%a2/">户晨风与马戏团</a>- by onojyun - Sep 19, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-366.html">科技爱好者周刊（第 366 期）：旧金山疯狂的 AI 广告</a>- by ruanyifeng - Sep 19, 2025</li>
@@ -37,12 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/steel-research-group-leads-groundbreaking-national-materials-initiative-0915">How MIT’s Steel Research Group led to a groundbreaking national materials initiative</a>- by MIT - Sep 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/15/%e6%88%91%e6%98%af%e4%b8%80%e4%b8%aa%e5%94%af%e7%90%86%e6%80%a7%e4%b8%bb%e4%b9%89%e8%80%85%e5%90%97%ef%bc%9fi/">我是一个唯理性主义者吗？I</a>- by onojyun - Sep 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-humanizing-scientists-alan-lightman-book-0915">3 Questions: On humanizing scientists</a>- by MIT - Sep 15, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-08">xHTML5</a>- by est - Sep 14, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/14/%e5%a5%bd%e5%a5%bd%e5%90%83%e9%a5%ad%ef%bc%8c%e5%88%ab%e4%b8%9c%e7%9c%8b%e8%a5%bf%e7%9c%8b%ef%bc%81/">好好吃饭，别东看西看！</a>- by onojyun - Sep 14, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/lidar-helps-gas-industry-find-methane-leaks-avoid-costly-losses-0912">Lidar helps gas industry find methane leaks and avoid costly losses</a>- by MIT - Sep 12, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/day-of-design-to-bring-hands-on-learning-classrooms-0912">MIT launches Day of Design to bring hands-on learning to classrooms</a>- by MIT - Sep 12, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-spinout-cache-dna-takes-biomolecule-storage-out-freezer-0912">This MIT spinout is taking biomolecule storage out of the freezer</a>- by MIT - Sep 12, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/12/%e5%9b%9e%e5%ba%94%e5%be%80%e4%ba%8b%e5%a6%82%e9%a3%8e%e7%9a%84%e8%af%84%e8%ae%ba%ef%bc%8c%e5%8f%8a%e5%86%8d%e8%b0%88%e5%86%99%e5%8d%9a%e5%ae%a2%e4%b8%ba%e4%ba%86%e8%87%aa%e5%b7%b1%e5%b0%b1%e5%88%ab/">回应往事如风的评论，及再谈写博客为了自己就别他妈发出来</a>- by onojyun - Sep 12, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-08">xHTML5</a>- by est - Sep 14, 2025</li><!-- BLOG:END -->
 
 </details>
 
