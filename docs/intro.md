@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ai-for-math-grants-accelerate-mathematical-discovery-0922">MIT affiliates win AI for Math grants to accelerate mathematical discovery</a>- by MIT - Sep 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-tool-makes-generative-ai-models-likely-create-breakthrough-materials-0922">New tool makes generative AI models more likely to create breakthrough materials</a>- by MIT - Sep 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11301">重新思考学习率与Batch Size（四）：EMA</a>- by sci_spaces - Sep 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-are-mit-entrepreneurs-using-ai-0922">How are MIT entrepreneurs using AI?</a>- by MIT - Sep 22, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/climate-action-learning-lab-supports-state-local-leaders-0915">Climate Action Learning Lab helps state and local leaders identify and implement effective climate mitigation strategies</a>- by MIT - Sep 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/steel-research-group-leads-groundbreaking-national-materials-initiative-0915">How MIT’s Steel Research Group led to a groundbreaking national materials initiative</a>- by MIT - Sep 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/15/%e6%88%91%e6%98%af%e4%b8%80%e4%b8%aa%e5%94%af%e7%90%86%e6%80%a7%e4%b8%bb%e4%b9%89%e8%80%85%e5%90%97%ef%bc%9fi/">我是一个唯理性主义者吗？I</a>- by onojyun - Sep 15, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-humanizing-scientists-alan-lightman-book-0915">3 Questions: On humanizing scientists</a>- by MIT - Sep 15, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-08">xHTML5</a>- by est - Sep 14, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-humanizing-scientists-alan-lightman-book-0915">3 Questions: On humanizing scientists</a>- by MIT - Sep 15, 2025</li><!-- BLOG:END -->
 
 </details>
 
