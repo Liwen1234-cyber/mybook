@@ -13,6 +13,9 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-engineers-develop-magnetic-transistor-more-energy-efficient-electronics-0923">MIT engineers develop a magnetic transistor for more energy-efficient electronics</a>- by MIT - Sep 23, 3035</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/nasa-selects-adam-fuhrmann-astronaut-training-0923">NASA selects Adam Fuhrmann ’11 for astronaut training</a>- by MIT - Sep 23, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-work-with-idaho-national-laboratory-advances-america-nuclear-industry-0923">MIT’s work with Idaho National Laboratory advances America’s nuclear industry</a>- by MIT - Sep 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-named-no-2-university-us-news-2025-26-0923">MIT named No. 2 university by U.S. News for 2025-26</a>- by MIT - Sep 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/23/%e9%93%85%e7%ac%94%e7%9b%92%e9%87%8c%e6%9c%89%e4%bb%80%e4%b9%88%ef%bc%9f/">铅笔盒里有什么？</a>- by onojyun - Sep 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ai-for-math-grants-accelerate-mathematical-discovery-0922">MIT affiliates win AI for Math grants to accelerate mathematical discovery</a>- by MIT - Sep 22, 2025</li>
@@ -39,10 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-build-ai-scaling-laws-efficient-llm-training-budget-maximization-0916">How to build AI scaling laws for efficient LLM training and budget maximization</a>- by MIT - Sep 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/16/%e5%a4%aa%e8%81%aa%e6%98%8e%e6%89%80%e4%bb%a5%e4%b8%8d%e5%b9%b8%e7%a6%8f%ef%bc%9f/">太聪明所以不幸福？</a>- by onojyun - Sep 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-geologists-discover-where-energy-goes-during-earthquake-0916">MIT geologists discover where energy goes during an earthquake</a>- by MIT - Sep 16, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/getting-business-into-flow-nelson-repenning-donald-kieffer-book-0916">How to get your business into the flow</a>- by MIT - Sep 16, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11285">重新思考学习率与Batch Size（三）：Muon</a>- by sci_spaces - Sep 15, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/climate-action-learning-lab-supports-state-local-leaders-0915">Climate Action Learning Lab helps state and local leaders identify and implement effective climate mitigation strategies</a>- by MIT - Sep 15, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/steel-research-group-leads-groundbreaking-national-materials-initiative-0915">How MIT’s Steel Research Group led to a groundbreaking national materials initiative</a>- by MIT - Sep 15, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/getting-business-into-flow-nelson-repenning-donald-kieffer-book-0916">How to get your business into the flow</a>- by MIT - Sep 16, 2025</li><!-- BLOG:END -->
 
 </details>
 
