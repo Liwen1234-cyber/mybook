@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=sRC_EtK4xqE"><img width="200px" src="http://img.youtube.com/vi/sRC_EtK4xqE/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=sRC_EtK4xqE">“塔西佗陷进”下的无奈之举：网信办再度开展网络整治，各大平台接受约谈。广州一医院发生一起严重伤医事件。福建一名高三女生因在食堂用免费例汤泡饭，被校长当场拍照并辱骂“臭要饭的”【雪花每日新闻】</a></td>
+<td>Sep 24, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=iEL6ijIA7sc"><img width="200px" src="http://img.youtube.com/vi/iEL6ijIA7sc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=iEL6ijIA7sc">新片台词涉及辱华，全智贤遭遇粉红抵制。始祖鸟蔡国强喜马拉雅山创作烟花，引发网友批评。贵州习水爆发上百名儿童食物中毒事件【雪花每日新闻】</a></td>
 <td>Sep 22, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Sep 16, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=0LAYlzE9wDs"><img width="200px" src="http://img.youtube.com/vi/0LAYlzE9wDs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=0LAYlzE9wDs">山东济宁发生大批学生食物中毒事件，当地警方介入维稳。西充中学学生抗议罢课争取双休，校方妥协但开始抓捕抗议学生。罗永浩炮轰预制菜，西贝强势回应却遭遇直播翻车。【雪花每日新闻】</a></td>
-<td>Sep 15, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=TigfpYPJk1s"><img width="200px" src="http://img.youtube.com/vi/TigfpYPJk1s/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=TigfpYPJk1s">【生成式人工智慧與機器學習導論2025】第１講：一堂課搞懂生成式人工智慧的原理</a></td>
 <td>Sep 15, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
