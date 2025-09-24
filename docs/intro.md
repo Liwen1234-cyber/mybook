@@ -14,6 +14,9 @@ slug: /
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-engineers-develop-magnetic-transistor-more-energy-efficient-electronics-0923">MIT engineers develop a magnetic transistor for more energy-efficient electronics</a>- by MIT - Sep 23, 3035</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/24/%e7%8e%b0%e4%bb%a3%e5%ad%99%e5%ad%90%e5%85%b5%e6%b3%95/">现代孙子兵法</a>- by onojyun - Sep 24, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/improving-workplace-future-whitney-zhang-0924">Improving the workplace of the future</a>- by MIT - Sep 24, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/24/%e4%bd%a0%e6%9c%80%e5%a5%bd%e5%88%ab%e7%90%86%e8%a7%a3%e6%88%91%e7%9a%84%e6%84%9f%e5%8f%97/">你最好别理解我的感受</a>- by onojyun - Sep 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/nasa-selects-adam-fuhrmann-astronaut-training-0923">NASA selects Adam Fuhrmann ’11 for astronaut training</a>- by MIT - Sep 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-work-with-idaho-national-laboratory-advances-america-nuclear-industry-0923">MIT’s work with Idaho National Laboratory advances America’s nuclear industry</a>- by MIT - Sep 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-named-no-2-university-us-news-2025-26-0923">MIT named No. 2 university by U.S. News for 2025-26</a>- by MIT - Sep 23, 2025</li>
@@ -39,10 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/17/%e6%a9%a1%e7%9a%ae%e6%93%a6/">橡皮擦</a>- by onojyun - Sep 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/decoding-sounds-battery-formation-degradation-0916">Decoding the sounds of battery formation and degradation</a>- by MIT - Sep 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-community-computational-science-engineering-phd-program-0916">A new community for computational science and engineering</a>- by MIT - Sep 16, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-build-ai-scaling-laws-efficient-llm-training-budget-maximization-0916">How to build AI scaling laws for efficient LLM training and budget maximization</a>- by MIT - Sep 16, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/16/%e5%a4%aa%e8%81%aa%e6%98%8e%e6%89%80%e4%bb%a5%e4%b8%8d%e5%b9%b8%e7%a6%8f%ef%bc%9f/">太聪明所以不幸福？</a>- by onojyun - Sep 16, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-geologists-discover-where-energy-goes-during-earthquake-0916">MIT geologists discover where energy goes during an earthquake</a>- by MIT - Sep 16, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/getting-business-into-flow-nelson-repenning-donald-kieffer-book-0916">How to get your business into the flow</a>- by MIT - Sep 16, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-build-ai-scaling-laws-efficient-llm-training-budget-maximization-0916">How to build AI scaling laws for efficient LLM training and budget maximization</a>- by MIT - Sep 16, 2025</li><!-- BLOG:END -->
 
 </details>
 
