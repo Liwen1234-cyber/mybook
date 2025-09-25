@@ -14,6 +14,10 @@ slug: /
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-engineers-develop-magnetic-transistor-more-energy-efficient-electronics-0923">MIT engineers develop a magnetic transistor for more energy-efficient electronics</a>- by MIT - Sep 23, 3035</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-shows-mucus-contains-molecules-that-block-salmonella-infection-0925">Study shows mucus contains molecules that block Salmonella infection</a>- by MIT - Sep 25, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-ai-system-could-accelerate-clinical-research-0925">New AI system could accelerate clinical research</a>- by MIT - Sep 25, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/technique-makes-complex-3d-printed-parts-more-reliable-0925">Technique makes complex 3D printed parts more reliable</a>- by MIT - Sep 25, 2025</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-08">大集团，小组织和原子个体</a>- by est - Sep 25, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/signposts-way-new-territory-0924">Signposts on the way to new territory</a>- by MIT - Sep 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/attracting-worlds-sharpest-talent-mit-helps-keep-us-step-ahead-0924">By attracting the world’s sharpest talent, MIT helps keep the US a step ahead</a>- by MIT - Sep 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/24/%e7%8e%b0%e4%bb%a3%e5%ad%99%e5%ad%90%e5%85%b5%e6%b3%95/">现代孙子兵法</a>- by onojyun - Sep 24, 2025</li>
@@ -25,7 +29,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/23/%e9%93%85%e7%ac%94%e7%9b%92%e9%87%8c%e6%9c%89%e4%bb%80%e4%b9%88%ef%bc%9f/">铅笔盒里有什么？</a>- by onojyun - Sep 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ai-for-math-grants-accelerate-mathematical-discovery-0922">MIT affiliates win AI for Math grants to accelerate mathematical discovery</a>- by MIT - Sep 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-tool-makes-generative-ai-models-likely-create-breakthrough-materials-0922">New tool makes generative AI models more likely to create breakthrough materials</a>- by MIT - Sep 22, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11301">重新思考学习率与Batch Size（四）：EMA</a>- by sci_spaces - Sep 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-are-mit-entrepreneurs-using-ai-0922">How are MIT entrepreneurs using AI?</a>- by MIT - Sep 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/power-outage-exercises-strengthen-resilience-us-bases-0922">Power-outage exercises strengthen the resilience of US bases</a>- by MIT - Sep 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/22/%e5%91%bd%e4%bb%a4%e7%a5%88%e4%bd%bf%e5%8f%a5/">命令祈使句</a>- by onojyun - Sep 22, 2025</li>
@@ -33,16 +36,13 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/19/%e6%88%b7%e6%99%a8%e9%a3%8e%e4%b8%8e%e9%a9%ac%e6%88%8f%e5%9b%a2/">户晨风与马戏团</a>- by onojyun - Sep 19, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-366.html">科技爱好者周刊（第 366 期）：旧金山疯狂的 AI 广告</a>- by ruanyifeng - Sep 19, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/tenured-professors-school-humanities-arts-social-sciences-0918">Meet the 2025 tenured professors in the School of Humanities, Arts, and Social Sciences</a>- by MIT - Sep 18, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/inflammation-jolts-sleeping-cancer-cells-awake-0918">Inflammation jolts “sleeping” cancer cells awake, enabling them to multiply again</a>- by MIT - Sep 18, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/biogen-groundbreaking-stirs-optimism-in-kendall-square-0918">Biogen groundbreaking stirs optimism in Kendall Square</a>- by MIT - Sep 18, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/could-primordial-black-holes-last-burst-explain-mysteriously-energetic-neutrino-0918">Could a primordial black hole’s last burst explain a mysteriously energetic neutrino?</a>- by MIT - Sep 18, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/18/%e5%bf%85%e9%a1%bb%e5%8d%b7%ef%bc%8c%e8%bf%98%e6%98%af%e5%8f%aa%e4%bc%9a%e5%8d%b7/">必须卷，还是只会卷</a>- by onojyun - Sep 18, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-3d-bioprinting-technique-may-improve-production-engineered-tissue-0917">New 3D bioprinting technique may improve production of engineered tissue</a>- by MIT - Sep 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/more-precise-way-edit-genome-0917">A more precise way to edit the genome</a>- by MIT - Sep 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/working-make-fusion-viable-energy-source-george-tynan-0917">Working to make fusion a viable energy source</a>- by MIT - Sep 17, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/qa-david-whelihan-challenges-operating-arctic-0917">Q&amp;A: On the challenges of operating in the Arctic</a>- by MIT - Sep 17, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/17/%e6%a9%a1%e7%9a%ae%e6%93%a6/">橡皮擦</a>- by onojyun - Sep 17, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/decoding-sounds-battery-formation-degradation-0916">Decoding the sounds of battery formation and degradation</a>- by MIT - Sep 16, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/qa-david-whelihan-challenges-operating-arctic-0917">Q&amp;A: On the challenges of operating in the Arctic</a>- by MIT - Sep 17, 2025</li><!-- BLOG:END -->
 
 </details>
 
