@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=BLJlaBOc15M"><img width="200px" src="http://img.youtube.com/vi/BLJlaBOc15M/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=BLJlaBOc15M">张雪峰，蓝战非突遭全平台主“禁止关注”，言论管制进一步升级。亩产万斤再度回归，CCTV报50亩水稻能收 75 万斤。台风“桦加沙”逼近深圳，华为坚持加班引发员工不满投稿【雪花每日新闻】</a></td>
+<td>Sep 26, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=sRC_EtK4xqE"><img width="200px" src="http://img.youtube.com/vi/sRC_EtK4xqE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=sRC_EtK4xqE">“塔西佗陷进”下的无奈之举：网信办再度开展网络整治，各大平台接受约谈。广州一医院发生一起严重伤医事件。福建一名高三女生因在食堂用免费例汤泡饭，被校长当场拍照并辱骂“臭要饭的”【雪花每日新闻】</a></td>
 <td>Sep 24, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Sep 17, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=U-hkWPa4ExM"><img width="200px" src="http://img.youtube.com/vi/U-hkWPa4ExM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=U-hkWPa4ExM">中国防火长城遭遇史上最大规模内部文件泄露，全国多省正在试验墙中墙。小红书网友网上曝光美的公司超时劳动被警方带走。【雪花每日新闻】</a></td>
-<td>Sep 16, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=0LAYlzE9wDs"><img width="200px" src="http://img.youtube.com/vi/0LAYlzE9wDs/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=0LAYlzE9wDs">山东济宁发生大批学生食物中毒事件，当地警方介入维稳。西充中学学生抗议罢课争取双休，校方妥协但开始抓捕抗议学生。罗永浩炮轰预制菜，西贝强势回应却遭遇直播翻车。【雪花每日新闻】</a></td>
-<td>Sep 15, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Sep 16, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
