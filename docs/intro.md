@@ -58,6 +58,12 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=dlZM9yvw2QU"><img width="200px" src="http://img.youtube.com/vi/dlZM9yvw2QU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=dlZM9yvw2QU">“且听龙吟？中国航母试验电磁弹射成功，国防部宣布“大家期待的那一天不会太远”引发外界猜测。微信公众号发布文章《为什么跨性别更应该学习党史》【雪花每日新闻】</a></td>
+<td>Sep 27, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=yzDyT4sBLjY"><img width="200px" src="http://img.youtube.com/vi/yzDyT4sBLjY/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=yzDyT4sBLjY">宇宙被解释得越来越清楚，也越来越冷漠。我们还有什么必要活着？《这个宇宙和我有什么关系》[德] 哈拉尔德·莱施</a></td>
+<td>Sep 27, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=BLJlaBOc15M"><img width="200px" src="http://img.youtube.com/vi/BLJlaBOc15M/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=BLJlaBOc15M">张雪峰，蓝战非突遭全平台主“禁止关注”，言论管制进一步升级。亩产万斤再度回归，CCTV报50亩水稻能收 75 万斤。台风“桦加沙”逼近深圳，华为坚持加班引发员工不满投稿【雪花每日新闻】</a></td>
 <td>Sep 26, 2025</td></tr>
@@ -81,13 +87,7 @@ slug: /
 <td>Sep 20, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=6Di29qK-E4c"><img width="200px" src="http://img.youtube.com/vi/6Di29qK-E4c/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=6Di29qK-E4c">《731》口碑爆炸，网友斥责电影“爱国绑架”。著名演员“嘎子哥”因穿警服直播，被河北警方拘留7天。联合国发布视频《民主的意义》，评论区网友抒发渴望【雪花每日新闻】</a></td>
-<td>Sep 19, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=R5ouU45IBUA"><img width="200px" src="http://img.youtube.com/vi/R5ouU45IBUA/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=R5ouU45IBUA">重庆理工大学安排男留学生入住女生宿舍，引发网民愤怒。马云回归阿里巴巴，参与度达到了五年来最强。网友投稿揭露上海教育系统中的腐败乱象【雪花每日新闻】</a></td>
-<td>Sep 17, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=U-hkWPa4ExM"><img width="200px" src="http://img.youtube.com/vi/U-hkWPa4ExM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=U-hkWPa4ExM">中国防火长城遭遇史上最大规模内部文件泄露，全国多省正在试验墙中墙。小红书网友网上曝光美的公司超时劳动被警方带走。【雪花每日新闻】</a></td>
-<td>Sep 16, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Sep 19, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
