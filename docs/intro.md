@@ -14,6 +14,7 @@ slug: /
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-engineers-develop-magnetic-transistor-more-energy-efficient-electronics-0923">MIT engineers develop a magnetic transistor for more energy-efficient electronics</a>- by MIT - Sep 23, 3035</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-09">CBOR 和 MsgPack 是一回事</a>- by est - Sep 27, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/hu-chenfeng-and-common-sense-based-knowledge/">户晨风与基于common sense的知识</a>- by stephenleng - Sep 27, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-brain-splits-vision-without-you-even-noticing-0926">How the brain splits up vision without you even noticing</a>- by MIT - Sep 26, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/adaptable-evaluation-justice-and-interest-groups-bruno-perreau-book-0926">An adaptable evaluation of justice and interest groups</a>- by MIT - Sep 26, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-are-mit-entrepreneurs-using-ai-0922">How are MIT entrepreneurs using AI?</a>- by MIT - Sep 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/power-outage-exercises-strengthen-resilience-us-bases-0922">Power-outage exercises strengthen the resilience of US bases</a>- by MIT - Sep 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/22/%e5%91%bd%e4%bb%a4%e7%a5%88%e4%bd%bf%e5%8f%a5/">命令祈使句</a>- by onojyun - Sep 22, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/what-does-future-hold-generative-ai-0919">What does the future hold for generative AI?</a>- by MIT - Sep 19, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/19/%e6%88%b7%e6%99%a8%e9%a3%8e%e4%b8%8e%e9%a9%ac%e6%88%8f%e5%9b%a2/">户晨风与马戏团</a>- by onojyun - Sep 19, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/what-does-future-hold-generative-ai-0919">What does the future hold for generative AI?</a>- by MIT - Sep 19, 2025</li><!-- BLOG:END -->
 
 </details>
 
