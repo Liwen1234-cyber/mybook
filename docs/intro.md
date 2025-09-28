@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=LZ2FOjl0WaU"><img width="200px" src="http://img.youtube.com/vi/LZ2FOjl0WaU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=LZ2FOjl0WaU">临近十一，大批网友被集体无差别禁言封号。多地学校再次爆发学生抗议，要求恢复双休。上海海事大学军训彩排多人中暑，校方威胁不准视频照片外传【雪花每日新闻】</a></td>
+<td>Sep 28, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=dlZM9yvw2QU"><img width="200px" src="http://img.youtube.com/vi/dlZM9yvw2QU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=dlZM9yvw2QU">“且听龙吟？中国航母试验电磁弹射成功，国防部宣布“大家期待的那一天不会太远”引发外界猜测。微信公众号发布文章《为什么跨性别更应该学习党史》【雪花每日新闻】</a></td>
 <td>Sep 27, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Sep 20, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=t1GhMsB8WVE"><img width="200px" src="http://img.youtube.com/vi/t1GhMsB8WVE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=t1GhMsB8WVE">为什么中产那么容易返贫？辛苦积累的财富，总是一下就没了……《我们从未中产过》[以] 豪道斯·魏斯（We Have Never Been Middle Class, by Hadas Weiss）</a></td>
-<td>Sep 20, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=6Di29qK-E4c"><img width="200px" src="http://img.youtube.com/vi/6Di29qK-E4c/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=6Di29qK-E4c">《731》口碑爆炸，网友斥责电影“爱国绑架”。著名演员“嘎子哥”因穿警服直播，被河北警方拘留7天。联合国发布视频《民主的意义》，评论区网友抒发渴望【雪花每日新闻】</a></td>
-<td>Sep 19, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Sep 20, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
