@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=8iFvM7WUUs8"><img width="200px" src="http://img.youtube.com/vi/8iFvM7WUUs8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=8iFvM7WUUs8">【生成式人工智慧與機器學習導論2025】第3講：解剖大型語言模型</a></td>
+<td>Sep 28, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=LZ2FOjl0WaU"><img width="200px" src="http://img.youtube.com/vi/LZ2FOjl0WaU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=LZ2FOjl0WaU">临近十一，大批网友被集体无差别禁言封号。多地学校再次爆发学生抗议，要求恢复双休。上海海事大学军训彩排多人中暑，校方威胁不准视频照片外传【雪花每日新闻】</a></td>
 <td>Sep 28, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Sep 20, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=vhWxp2Dyets"><img width="200px" src="http://img.youtube.com/vi/vhWxp2Dyets/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=vhWxp2Dyets">“民运大佬”变中共间谍，或面临20年监禁。复旦大学教授公开炮轰新华社，质疑九一八事变四大谜团。黄泰岩不再担任武汉大学党委书记，朱孔 接任。 【雪花每日新闻】</a></td>
-<td>Sep 20, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=t1GhMsB8WVE"><img width="200px" src="http://img.youtube.com/vi/t1GhMsB8WVE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=t1GhMsB8WVE">为什么中产那么容易返贫？辛苦积累的财富，总是一下就没了……《我们从未中产过》[以] 豪道斯·魏斯（We Have Never Been Middle Class, by Hadas Weiss）</a></td>
 <td>Sep 20, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
