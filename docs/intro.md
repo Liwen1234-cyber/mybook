@@ -13,6 +13,12 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-mihaela-papa-addressing-world-challenges-0930">3 Questions: Addressing the world’s most pressing challenges</a>- by MIT - Sep 30, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/saab-340-becomes-permanent-flight-test-asset-lincoln-laboratory-0930">Saab 340 becomes permanent flight-test asset at Lincoln Laboratory</a>- by MIT - Sep 30, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-new-mission-to-uranus-0930">3 Questions: How a new mission to Uranus could be just around the corner</a>- by MIT - Sep 30, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-joins-constructing-giant-magellan-telescope-0930">MIT joins in constructing the Giant Magellan Telescope</a>- by MIT - Sep 30, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/responding-to-generative-ai-climate-impact-0930">Responding to the climate impact of generative AI</a>- by MIT - Sep 30, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/30/%e8%ae%a4%e7%9f%a5%e9%99%8d%e7%bb%b4%e7%9a%84%e7%8e%8b%e7%89%8c%ef%bc%9a%e5%8f%97%e5%ae%b3%e8%80%85%e6%9c%89%e7%bd%aa%e8%ae%ba/">低认知的认知上限：受害者有罪论</a>- by onojyun - Sep 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/beacon-of-light-geolectric-lantern-0929">A beacon of light</a>- by MIT - Sep 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/first-animals-earth-may-have-been-sea-sponges-study-suggests-0929">The first animals on Earth may have been sea sponges, study suggests</a>- by MIT - Sep 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/29/%e6%89%93%e4%b8%8d%e8%b4%a5%e7%9a%84%e7%b1%b3%e5%bc%8f%e8%83%9c%e5%88%a9%e6%b3%95/">打不败的米式胜利法</a>- by onojyun - Sep 29, 2025</li>
@@ -36,13 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/nasa-selects-adam-fuhrmann-astronaut-training-0923">NASA selects Adam Fuhrmann ’11 for astronaut training</a>- by MIT - Sep 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-engineers-develop-magnetic-transistor-more-energy-efficient-electronics-0923">MIT engineers develop a magnetic transistor for more energy-efficient electronics</a>- by MIT - Sep 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-work-with-idaho-national-laboratory-advances-america-nuclear-industry-0923">MIT’s work with Idaho National Laboratory advances America’s nuclear industry</a>- by MIT - Sep 23, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-named-no-2-university-us-news-2025-26-0923">MIT named No. 2 university by U.S. News for 2025-26</a>- by MIT - Sep 23, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/23/%e9%93%85%e7%ac%94%e7%9b%92%e9%87%8c%e6%9c%89%e4%bb%80%e4%b9%88%ef%bc%9f/">铅笔盒里有什么？</a>- by onojyun - Sep 23, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ai-for-math-grants-accelerate-mathematical-discovery-0922">MIT affiliates win AI for Math grants to accelerate mathematical discovery</a>- by MIT - Sep 22, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-tool-makes-generative-ai-models-likely-create-breakthrough-materials-0922">New tool makes generative AI models more likely to create breakthrough materials</a>- by MIT - Sep 22, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11301">重新思考学习率与Batch Size（四）：EMA</a>- by sci_spaces - Sep 22, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-are-mit-entrepreneurs-using-ai-0922">How are MIT entrepreneurs using AI?</a>- by MIT - Sep 22, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/power-outage-exercises-strengthen-resilience-us-bases-0922">Power-outage exercises strengthen the resilience of US bases</a>- by MIT - Sep 22, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-named-no-2-university-us-news-2025-26-0923">MIT named No. 2 university by U.S. News for 2025-26</a>- by MIT - Sep 23, 2025</li><!-- BLOG:END -->
 
 </details>
 
