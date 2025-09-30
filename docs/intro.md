@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=70HB3Toys0Y"><img width="200px" src="http://img.youtube.com/vi/70HB3Toys0Y/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=70HB3Toys0Y">湖南一信访局干部因帮助访民上访被双开。华南理工大学教师校内撞人，学生悼念献花被阻止。李强出席纽约联合国大会，中共气氛组现场领钱【雪花每日新闻】</a></td>
+<td>Sep 30, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=8iFvM7WUUs8"><img width="200px" src="http://img.youtube.com/vi/8iFvM7WUUs8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=8iFvM7WUUs8">【生成式人工智慧與機器學習導論2025】第3講：解剖大型語言模型</a></td>
 <td>Sep 28, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Sep 21, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=oxsgRm546U8"><img width="200px" src="http://img.youtube.com/vi/oxsgRm546U8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=oxsgRm546U8">苹果思维不敌维稳思维，户晨风再次遭遇全平台封禁。“银河系没加盖”，中国发射第一代“卫星互联网防火墙”。网友爆料华西医院麻醉药已经全面换成国产仿制药【雪花每日新闻】</a></td>
-<td>Sep 20, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=vhWxp2Dyets"><img width="200px" src="http://img.youtube.com/vi/vhWxp2Dyets/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=vhWxp2Dyets">“民运大佬”变中共间谍，或面临20年监禁。复旦大学教授公开炮轰新华社，质疑九一八事变四大谜团。黄泰岩不再担任武汉大学党委书记，朱孔 接任。 【雪花每日新闻】</a></td>
 <td>Sep 20, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
