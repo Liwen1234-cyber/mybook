@@ -13,7 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-engineers-develop-magnetic-transistor-more-energy-efficient-electronics-0923">MIT engineers develop a magnetic transistor for more energy-efficient electronics</a>- by MIT - Sep 23, 3035</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/beacon-of-light-geolectric-lantern-0929">A beacon of light</a>- by MIT - Sep 29, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/first-animals-earth-may-have-been-sea-sponges-study-suggests-0929">The first animals on Earth may have been sea sponges, study suggests</a>- by MIT - Sep 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/29/%e6%89%93%e4%b8%8d%e8%b4%a5%e7%9a%84%e7%b1%b3%e5%bc%8f%e8%83%9c%e5%88%a9%e6%b3%95/">打不败的米式胜利法</a>- by onojyun - Sep 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-09">CBOR 和 MsgPack 是一回事</a>- by est - Sep 27, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/hu-chenfeng-and-common-sense-based-knowledge/">户晨风与基于common sense的知识</a>- by stephenleng - Sep 27, 2025</li>
@@ -31,9 +32,9 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/signposts-way-new-territory-0924">Signposts on the way to new territory</a>- by MIT - Sep 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/attracting-worlds-sharpest-talent-mit-helps-keep-us-step-ahead-0924">By attracting the world’s sharpest talent, MIT helps keep the US a step ahead</a>- by MIT - Sep 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/24/%e7%8e%b0%e4%bb%a3%e5%ad%99%e5%ad%90%e5%85%b5%e6%b3%95/">现代孙子兵法</a>- by onojyun - Sep 24, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/improving-workplace-future-whitney-zhang-0924">Improving the workplace of the future</a>- by MIT - Sep 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/24/%e4%bd%a0%e6%9c%80%e5%a5%bd%e5%88%ab%e7%90%86%e8%a7%a3%e6%88%91%e7%9a%84%e6%84%9f%e5%8f%97/">你最好别理解我的感受</a>- by onojyun - Sep 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/nasa-selects-adam-fuhrmann-astronaut-training-0923">NASA selects Adam Fuhrmann ’11 for astronaut training</a>- by MIT - Sep 23, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-engineers-develop-magnetic-transistor-more-energy-efficient-electronics-0923">MIT engineers develop a magnetic transistor for more energy-efficient electronics</a>- by MIT - Sep 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-work-with-idaho-national-laboratory-advances-america-nuclear-industry-0923">MIT’s work with Idaho National Laboratory advances America’s nuclear industry</a>- by MIT - Sep 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-named-no-2-university-us-news-2025-26-0923">MIT named No. 2 university by U.S. News for 2025-26</a>- by MIT - Sep 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/23/%e9%93%85%e7%ac%94%e7%9b%92%e9%87%8c%e6%9c%89%e4%bb%80%e4%b9%88%ef%bc%9f/">铅笔盒里有什么？</a>- by onojyun - Sep 23, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-tool-makes-generative-ai-models-likely-create-breakthrough-materials-0922">New tool makes generative AI models more likely to create breakthrough materials</a>- by MIT - Sep 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11301">重新思考学习率与Batch Size（四）：EMA</a>- by sci_spaces - Sep 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-are-mit-entrepreneurs-using-ai-0922">How are MIT entrepreneurs using AI?</a>- by MIT - Sep 22, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/power-outage-exercises-strengthen-resilience-us-bases-0922">Power-outage exercises strengthen the resilience of US bases</a>- by MIT - Sep 22, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/22/%e5%91%bd%e4%bb%a4%e7%a5%88%e4%bd%bf%e5%8f%a5/">命令祈使句</a>- by onojyun - Sep 22, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/power-outage-exercises-strengthen-resilience-us-bases-0922">Power-outage exercises strengthen the resilience of US bases</a>- by MIT - Sep 22, 2025</li><!-- BLOG:END -->
 
 </details>
 
