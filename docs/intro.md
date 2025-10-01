@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=se-gOcy_mtA"><img width="200px" src="http://img.youtube.com/vi/se-gOcy_mtA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=se-gOcy_mtA">K签证引发全民抵制，粉红大V集体跳反，网友号召上街游行。“这是好事”：账号注销，切片被禁，户晨风“罪名公布”，峰哥“亡命天涯”【雪花每日新闻】</a></td>
+<td>Oct 1, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=70HB3Toys0Y"><img width="200px" src="http://img.youtube.com/vi/70HB3Toys0Y/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=70HB3Toys0Y">湖南一信访局干部因帮助访民上访被双开。华南理工大学教师校内撞人，学生悼念献花被阻止。李强出席纽约联合国大会，中共气氛组现场领钱【雪花每日新闻】</a></td>
 <td>Sep 30, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Sep 22, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=lVdajtNpaGI"><img width="200px" src="http://img.youtube.com/vi/lVdajtNpaGI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=lVdajtNpaGI">【生成式人工智慧與機器學習導論2025】第 2 講：上下文工程 &lpar;Context Engineering&rpar; — AI Agent 背後的關鍵技術</a></td>
-<td>Sep 21, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=oxsgRm546U8"><img width="200px" src="http://img.youtube.com/vi/oxsgRm546U8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=oxsgRm546U8">苹果思维不敌维稳思维，户晨风再次遭遇全平台封禁。“银河系没加盖”，中国发射第一代“卫星互联网防火墙”。网友爆料华西医院麻醉药已经全面换成国产仿制药【雪花每日新闻】</a></td>
-<td>Sep 20, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Sep 21, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
