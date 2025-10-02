@@ -13,6 +13,11 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-opencourseware-living-testament-nobility-open-unbounded-learning-1001">MIT OpenCourseWare is “a living testament to the nobility of open, unbounded learning”</a>- by MIT - Oct 1, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/concrete-battery-now-packs-ten-times-power-1001">Concrete “battery” developed at MIT now packs 10 times the power</a>- by MIT - Oct 1, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/palladium-filters-could-enable-cheaper-more-efficient-generation-hydrogen-fuel-1001">Palladium filters could enable cheaper, more efficient generation of hydrogen fuel</a>- by MIT - Oct 1, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/cysteine-rich-diet-may-promote-intestinal-lining-regeneration-study-suggests-1001">A cysteine-rich diet may promote regeneration of the intestinal lining, study suggests</a>- by MIT - Oct 1, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/system-lets-people-personalize-online-social-spaces-while-staying-connected-1001">System lets people personalize online social spaces while staying connected with others</a>- by MIT - Oct 1, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/glm-4.6.html">一天之内，智谱和 Anthropic 都发了最强编程模型</a>- by ruanyifeng - Oct 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11307">AdamW的Weight RMS的渐近估计</a>- by sci_spaces - Oct 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-cognitive-scientists-reveal-why-some-sentences-stand-out-1001">MIT cognitive scientists reveal why some sentences stand out from others</a>- by MIT - Oct 1, 2025</li>
@@ -37,12 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-shows-mucus-contains-molecules-that-block-salmonella-infection-0925">Study shows mucus contains molecules that block Salmonella infection</a>- by MIT - Sep 25, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-ai-system-could-accelerate-clinical-research-0925">New AI system could accelerate clinical research</a>- by MIT - Sep 25, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/technique-makes-complex-3d-printed-parts-more-reliable-0925">Technique makes complex 3D printed parts more reliable</a>- by MIT - Sep 25, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-08">大集团，小组织和原子个体</a>- by est - Sep 25, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/signposts-way-new-territory-0924">Signposts on the way to new territory</a>- by MIT - Sep 24, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/attracting-worlds-sharpest-talent-mit-helps-keep-us-step-ahead-0924">By attracting the world’s sharpest talent, MIT helps keep the US a step ahead</a>- by MIT - Sep 24, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/24/%e7%8e%b0%e4%bb%a3%e5%ad%99%e5%ad%90%e5%85%b5%e6%b3%95/">现代孙子兵法</a>- by onojyun - Sep 24, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/24/%e4%bd%a0%e6%9c%80%e5%a5%bd%e5%88%ab%e7%90%86%e8%a7%a3%e6%88%91%e7%9a%84%e6%84%9f%e5%8f%97/">你最好别理解我的感受</a>- by onojyun - Sep 24, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/nasa-selects-adam-fuhrmann-astronaut-training-0923">NASA selects Adam Fuhrmann ’11 for astronaut training</a>- by MIT - Sep 23, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-08">大集团，小组织和原子个体</a>- by est - Sep 25, 2025</li><!-- BLOG:END -->
 
 </details>
 
