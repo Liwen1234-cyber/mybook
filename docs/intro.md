@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/accounting-uncertainty-help-engineers-design-complex-systems-1002">Accounting for uncertainty to help engineers design complex systems</a>- by MIT - Oct 2, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-opencourseware-living-testament-nobility-open-unbounded-learning-1001">MIT OpenCourseWare is “a living testament to the nobility of open, unbounded learning”</a>- by MIT - Oct 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/concrete-battery-now-packs-ten-times-power-1001">Concrete “battery” developed at MIT now packs 10 times the power</a>- by MIT - Oct 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/palladium-filters-could-enable-cheaper-more-efficient-generation-hydrogen-fuel-1001">Palladium filters could enable cheaper, more efficient generation of hydrogen fuel</a>- by MIT - Oct 1, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ai-system-learns-many-types-scientific-information-and-runs-experiments-discovering-new-materials-0925">AI system learns from many types of scientific information and runs experiments to discover new materials</a>- by MIT - Sep 25, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-shows-mucus-contains-molecules-that-block-salmonella-infection-0925">Study shows mucus contains molecules that block Salmonella infection</a>- by MIT - Sep 25, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-ai-system-could-accelerate-clinical-research-0925">New AI system could accelerate clinical research</a>- by MIT - Sep 25, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/technique-makes-complex-3d-printed-parts-more-reliable-0925">Technique makes complex 3D printed parts more reliable</a>- by MIT - Sep 25, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-08">大集团，小组织和原子个体</a>- by est - Sep 25, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/technique-makes-complex-3d-printed-parts-more-reliable-0925">Technique makes complex 3D printed parts more reliable</a>- by MIT - Sep 25, 2025</li><!-- BLOG:END -->
 
 </details>
 
