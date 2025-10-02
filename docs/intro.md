@@ -13,36 +13,36 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/decoding-sounds-battery-formation-degradation-0916">Decoding the sounds of battery formation and degradation</a>- by MIT - Sep 16, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-community-computational-science-engineering-phd-program-0916">A new community for computational science and engineering</a>- by MIT - Sep 16, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-build-ai-scaling-laws-efficient-llm-training-budget-maximization-0916">How to build AI scaling laws for efficient LLM training and budget maximization</a>- by MIT - Sep 16, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/16/%e5%a4%aa%e8%81%aa%e6%98%8e%e6%89%80%e4%bb%a5%e4%b8%8d%e5%b9%b8%e7%a6%8f%ef%bc%9f/">太聪明所以不幸福？</a>- by onojyun - Sep 16, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-geologists-discover-where-energy-goes-during-earthquake-0916">MIT geologists discover where energy goes during an earthquake</a>- by MIT - Sep 16, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/getting-business-into-flow-nelson-repenning-donald-kieffer-book-0916">How to get your business into the flow</a>- by MIT - Sep 16, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11285">重新思考学习率与Batch Size（三）：Muon</a>- by sci_spaces - Sep 15, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/climate-action-learning-lab-supports-state-local-leaders-0915">Climate Action Learning Lab helps state and local leaders identify and implement effective climate mitigation strategies</a>- by MIT - Sep 15, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/steel-research-group-leads-groundbreaking-national-materials-initiative-0915">How MIT’s Steel Research Group led to a groundbreaking national materials initiative</a>- by MIT - Sep 15, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/machine-learning-tool-gives-doctors-more-detailed-3d-picture-fetal-health-0915">Machine-learning tool gives doctors a more detailed 3D picture of fetal health</a>- by MIT - Sep 15, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/15/%e6%88%91%e6%98%af%e4%b8%80%e4%b8%aa%e5%94%af%e7%90%86%e6%80%a7%e4%b8%bb%e4%b9%89%e8%80%85%e5%90%97%ef%bc%9fi/">我是一个唯理性主义者吗？I</a>- by onojyun - Sep 15, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-humanizing-scientists-alan-lightman-book-0915">3 Questions: On humanizing scientists</a>- by MIT - Sep 15, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-08">xHTML5</a>- by est - Sep 14, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/14/%e5%a5%bd%e5%a5%bd%e5%90%83%e9%a5%ad%ef%bc%8c%e5%88%ab%e4%b8%9c%e7%9c%8b%e8%a5%bf%e7%9c%8b%ef%bc%81/">好好吃饭，别东看西看！</a>- by onojyun - Sep 14, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/lidar-helps-gas-industry-find-methane-leaks-avoid-costly-losses-0912">Lidar helps gas industry find methane leaks and avoid costly losses</a>- by MIT - Sep 12, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/day-of-design-to-bring-hands-on-learning-classrooms-0912">MIT launches Day of Design to bring hands-on learning to classrooms</a>- by MIT - Sep 12, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-spinout-cache-dna-takes-biomolecule-storage-out-freezer-0912">This MIT spinout is taking biomolecule storage out of the freezer</a>- by MIT - Sep 12, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/12/%e5%9b%9e%e5%ba%94%e5%be%80%e4%ba%8b%e5%a6%82%e9%a3%8e%e7%9a%84%e8%af%84%e8%ae%ba%ef%bc%8c%e5%8f%8a%e5%86%8d%e8%b0%88%e5%86%99%e5%8d%9a%e5%ae%a2%e4%b8%ba%e4%ba%86%e8%87%aa%e5%b7%b1%e5%b0%b1%e5%88%ab/">回应往事如风的评论，及再谈写博客为了自己就别他妈发出来</a>- by onojyun - Sep 12, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-365.html">科技爱好者周刊（第 365 期）：流量变现正在崩塌</a>- by ruanyifeng - Sep 12, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-rna-tool-advance-cancer-infectious-disease-research-treatment-0911">New RNA tool to advance cancer and infectious disease research and treatment</a>- by MIT - Sep 11, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/technology-originating-at-mit-approved-bladder-cancer-treatment-0911">Technology originating at MIT leads to approved bladder cancer treatment</a>- by MIT - Sep 11, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/better-understanding-debilitating-head-pain-tom-zeller-book-0911">A better understanding of debilitating head pain</a>- by MIT - Sep 11, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/11/%e5%ae%97%e6%95%99%e6%98%af%e5%ba%95%e5%b1%82%e9%80%bb%e8%be%91%e8%bf%98%e6%98%af%e8%a7%a3%e5%86%b3%e6%96%b9%e6%a1%88%ef%bc%9f/">宗教是底层逻辑还是解决方案？</a>- by onojyun - Sep 11, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/fabobscura-turns-everyday-objects-into-animated-displays-0910">MIT software tool turns everyday objects into animated, eye-catching displays</a>- by MIT - Sep 10, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/demo-day-features-hormone-tracking-sensors-desalination-systems-and-other-innovations-0910">Demo Day features hormone-tracking sensors, desalination systems, and other innovations</a>- by MIT - Sep 10, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-center-exascale-simulation-coupled-high-enthalpy-fluid-solid-interactions-0910">DOE selects MIT to establish a Center for the Exascale Simulation of Coupled High-Enthalpy Fluid–Solid Interactions</a>- by MIT - Sep 10, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ten-years-later-ligo-black-hole-hunting-machine-0910">Ten years later, LIGO is a black-hole hunting machine</a>- by MIT - Sep 10, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-explains-how-rare-gene-variant-contributes-alzheimers-disease-0910">Study explains how a rare gene variant contributes to Alzheimer’s disease</a>- by MIT - Sep 10, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-07">disqus已卸载，手搓了套blog评论系统 - req4cmt</a>- by est - Sep 10, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/10/%e7%bd%aa%e5%90%8d/">罪名</a>- by onojyun - Sep 10, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/accounting-uncertainty-help-engineers-design-complex-systems-1002">Accounting for uncertainty to help engineers design complex systems</a>- by MIT - Oct 2, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-opencourseware-living-testament-nobility-open-unbounded-learning-1001">MIT OpenCourseWare is “a living testament to the nobility of open, unbounded learning”</a>- by MIT - Oct 1, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/concrete-battery-now-packs-ten-times-power-1001">Concrete “battery” developed at MIT now packs 10 times the power</a>- by MIT - Oct 1, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/palladium-filters-could-enable-cheaper-more-efficient-generation-hydrogen-fuel-1001">Palladium filters could enable cheaper, more efficient generation of hydrogen fuel</a>- by MIT - Oct 1, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/cysteine-rich-diet-may-promote-intestinal-lining-regeneration-study-suggests-1001">A cysteine-rich diet may promote regeneration of the intestinal lining, study suggests</a>- by MIT - Oct 1, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/system-lets-people-personalize-online-social-spaces-while-staying-connected-1001">System lets people personalize online social spaces while staying connected with others</a>- by MIT - Oct 1, 2025</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/glm-4.6.html">一天之内，智谱和 Anthropic 都发了最强编程模型</a>- by ruanyifeng - Oct 1, 2025</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11307">AdamW的Weight RMS的渐近估计</a>- by sci_spaces - Oct 1, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-cognitive-scientists-reveal-why-some-sentences-stand-out-1001">MIT cognitive scientists reveal why some sentences stand out from others</a>- by MIT - Oct 1, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-mihaela-papa-addressing-world-challenges-0930">3 Questions: Addressing the world’s most pressing challenges</a>- by MIT - Sep 30, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/saab-340-becomes-permanent-flight-test-asset-lincoln-laboratory-0930">Saab 340 becomes permanent flight-test asset at Lincoln Laboratory</a>- by MIT - Sep 30, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-new-mission-to-uranus-0930">3 Questions: How a new mission to Uranus could be just around the corner</a>- by MIT - Sep 30, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-joins-constructing-giant-magellan-telescope-0930">MIT joins in constructing the Giant Magellan Telescope</a>- by MIT - Sep 30, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/responding-to-generative-ai-climate-impact-0930">Responding to the climate impact of generative AI</a>- by MIT - Sep 30, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/30/%e8%ae%a4%e7%9f%a5%e9%99%8d%e7%bb%b4%e7%9a%84%e7%8e%8b%e7%89%8c%ef%bc%9a%e5%8f%97%e5%ae%b3%e8%80%85%e6%9c%89%e7%bd%aa%e8%ae%ba/">低认知的认知上限：受害者有罪论</a>- by onojyun - Sep 30, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/beacon-of-light-geolectric-lantern-0929">A beacon of light</a>- by MIT - Sep 29, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/first-animals-earth-may-have-been-sea-sponges-study-suggests-0929">The first animals on Earth may have been sea sponges, study suggests</a>- by MIT - Sep 29, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/29/%e6%89%93%e4%b8%8d%e8%b4%a5%e7%9a%84%e7%b1%b3%e5%bc%8f%e8%83%9c%e5%88%a9%e6%b3%95/">打不败的米式胜利法</a>- by onojyun - Sep 29, 2025</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-09">CBOR 和 MsgPack 是一回事</a>- by est - Sep 27, 2025</li>
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/hu-chenfeng-and-common-sense-based-knowledge/">户晨风与基于common sense的知识</a>- by stephenleng - Sep 27, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-brain-splits-vision-without-you-even-noticing-0926">How the brain splits up vision without you even noticing</a>- by MIT - Sep 26, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/adaptable-evaluation-justice-and-interest-groups-bruno-perreau-book-0926">An adaptable evaluation of justice and interest groups</a>- by MIT - Sep 26, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/26/%e5%a6%93%e5%a5%b3%e7%88%b1%e4%b8%8a%e5%ab%96%e5%ae%a2%e7%9a%84%e6%9e%84%e6%88%90%e8%a6%81%e4%bb%b6/">妓女爱上嫖客的构成要件</a>- by onojyun - Sep 26, 2025</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-367.html">科技爱好者周刊（第 367 期）：Nano Banana 的几个妙用</a>- by ruanyifeng - Sep 26, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/teamwork-in-motion-0925">Teamwork in motion</a>- by MIT - Sep 25, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-federal-research-support-has-helped-create-life-changing-medicines-0925">How federal research support has helped create life-changing medicines</a>- by MIT - Sep 25, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ai-system-learns-many-types-scientific-information-and-runs-experiments-discovering-new-materials-0925">AI system learns from many types of scientific information and runs experiments to discover new materials</a>- by MIT - Sep 25, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-shows-mucus-contains-molecules-that-block-salmonella-infection-0925">Study shows mucus contains molecules that block Salmonella infection</a>- by MIT - Sep 25, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-ai-system-could-accelerate-clinical-research-0925">New AI system could accelerate clinical research</a>- by MIT - Sep 25, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/technique-makes-complex-3d-printed-parts-more-reliable-0925">Technique makes complex 3D printed parts more reliable</a>- by MIT - Sep 25, 2025</li><!-- BLOG:END -->
 
 </details>
 
@@ -58,42 +58,68 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
-<tr><td><a href="https://www.youtube.com/watch?v=U-hkWPa4ExM"><img width="200px" src="http://img.youtube.com/vi/U-hkWPa4ExM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=U-hkWPa4ExM">中国防火长城遭遇史上最大规模内部文件泄露，全国多省正在试验墙中墙。小红书网友网上曝光美的公司超时劳动被警方带走。【雪花每日新闻】</a></td>
-<td>Sep 16, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=0LAYlzE9wDs"><img width="200px" src="http://img.youtube.com/vi/0LAYlzE9wDs/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=0LAYlzE9wDs">山东济宁发生大批学生食物中毒事件，当地警方介入维稳。西充中学学生抗议罢课争取双休，校方妥协但开始抓捕抗议学生。罗永浩炮轰预制菜，西贝强势回应却遭遇直播翻车。【雪花每日新闻】</a></td>
-<td>Sep 15, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=TigfpYPJk1s"><img width="200px" src="http://img.youtube.com/vi/TigfpYPJk1s/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=TigfpYPJk1s">【生成式人工智慧與機器學習導論2025】第１講：一堂課搞懂生成式人工智慧的原理</a></td>
-<td>Sep 15, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=VuQUF1VVX40"><img width="200px" src="http://img.youtube.com/vi/VuQUF1VVX40/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=VuQUF1VVX40">【生成式人工智慧與機器學習導論2025】第０講：開場與課程簡介</a></td>
-<td>Sep 15, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=kz2UiEMUxUQ"><img width="200px" src="http://img.youtube.com/vi/kz2UiEMUxUQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=kz2UiEMUxUQ">讨好施虐者，迎合小粉红——卑鄙者的“赢学”，看似聪明，实则是蠢！</a></td>
-<td>Sep 13, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=tVvOboyZvL8"><img width="200px" src="http://img.youtube.com/vi/tVvOboyZvL8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=tVvOboyZvL8">石家庄上演GTA,男子抢夺警车连撞数人。南昌男子大骂俄罗斯被警方带走。用完即弃！“中美对账”结束后，小红书被处罚。【雪花每日新闻】</a></td>
-<td>Sep 12, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=pWXLdcZeQa8"><img width="200px" src="http://img.youtube.com/vi/pWXLdcZeQa8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=pWXLdcZeQa8">尼泊尔爆发“Z世代”革命，不让上外网引发政府倒台总理辞职，官员被打，议会被烧，警察向人民投降【雪花每日新闻】</a></td>
-<td>Sep 11, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=m7gyJVc1QpY"><img width="200px" src="http://img.youtube.com/vi/m7gyJVc1QpY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=m7gyJVc1QpY">大批“躺平”博主遭遇全平台封禁。中国黑客冒充美国高级议员，在贸易战谈判期间刺探情报。七个省份存在违规发放养老金的情况，“死亡、服刑人员被发放养老金。【雪花每日新闻】</a></td>
-<td>Sep 10, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=-r1w8m8Azvs"><img width="200px" src="http://img.youtube.com/vi/-r1w8m8Azvs/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=-r1w8m8Azvs">神秘文档揭露39名院士候选人学术腐败。小红书网友号召抵制非双休企业产品。7日凌晨，国内多所职业学校爆发抗议。中国农业银行下发通知，限制员工出国。【雪花每日新闻】</a></td>
-<td>Sep 9, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=FN4TmdioAOY"><img width="200px" src="http://img.youtube.com/vi/FN4TmdioAOY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=FN4TmdioAOY">钦州一学校通报了三起学生“翻墙”事件，打CS竟被通报批评。武汉大学开学典礼，椅子“酷似日本国旗”被批斗。国有银行要求全体员工不得前往“五眼联盟”国家【雪花每日新闻】</a></td>
-<td>Sep 7, 2025</td></tr><!-- YOUTUBE:END -->
+<tr><td><a href="https://www.youtube.com/watch?v=se-gOcy_mtA"><img width="200px" src="http://img.youtube.com/vi/se-gOcy_mtA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=se-gOcy_mtA">K签证引发全民抵制，粉红大V集体跳反，网友号召上街游行。“这是好事”：账号注销，切片被禁，户晨风“罪名公布”，峰哥“亡命天涯”【雪花每日新闻】</a></td>
+<td>Oct 1, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=70HB3Toys0Y"><img width="200px" src="http://img.youtube.com/vi/70HB3Toys0Y/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=70HB3Toys0Y">湖南一信访局干部因帮助访民上访被双开。华南理工大学教师校内撞人，学生悼念献花被阻止。李强出席纽约联合国大会，中共气氛组现场领钱【雪花每日新闻】</a></td>
+<td>Sep 30, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=8iFvM7WUUs8"><img width="200px" src="http://img.youtube.com/vi/8iFvM7WUUs8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=8iFvM7WUUs8">【生成式人工智慧與機器學習導論2025】第3講：解剖大型語言模型</a></td>
+<td>Sep 28, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=LZ2FOjl0WaU"><img width="200px" src="http://img.youtube.com/vi/LZ2FOjl0WaU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=LZ2FOjl0WaU">临近十一，大批网友被集体无差别禁言封号。多地学校再次爆发学生抗议，要求恢复双休。上海海事大学军训彩排多人中暑，校方威胁不准视频照片外传【雪花每日新闻】</a></td>
+<td>Sep 28, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=dlZM9yvw2QU"><img width="200px" src="http://img.youtube.com/vi/dlZM9yvw2QU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=dlZM9yvw2QU">“且听龙吟？中国航母试验电磁弹射成功，国防部宣布“大家期待的那一天不会太远”引发外界猜测。微信公众号发布文章《为什么跨性别更应该学习党史》【雪花每日新闻】</a></td>
+<td>Sep 27, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=yzDyT4sBLjY"><img width="200px" src="http://img.youtube.com/vi/yzDyT4sBLjY/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=yzDyT4sBLjY">宇宙被解释得越来越清楚，也越来越冷漠。我们还有什么必要活着？《这个宇宙和我有什么关系》[德] 哈拉尔德·莱施</a></td>
+<td>Sep 27, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=BLJlaBOc15M"><img width="200px" src="http://img.youtube.com/vi/BLJlaBOc15M/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=BLJlaBOc15M">张雪峰，蓝战非突遭全平台主“禁止关注”，言论管制进一步升级。亩产万斤再度回归，CCTV报50亩水稻能收 75 万斤。台风“桦加沙”逼近深圳，华为坚持加班引发员工不满投稿【雪花每日新闻】</a></td>
+<td>Sep 26, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=sRC_EtK4xqE"><img width="200px" src="http://img.youtube.com/vi/sRC_EtK4xqE/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=sRC_EtK4xqE">“塔西佗陷进”下的无奈之举：网信办再度开展网络整治，各大平台接受约谈。广州一医院发生一起严重伤医事件。福建一名高三女生因在食堂用免费例汤泡饭，被校长当场拍照并辱骂“臭要饭的”【雪花每日新闻】</a></td>
+<td>Sep 24, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=iEL6ijIA7sc"><img width="200px" src="http://img.youtube.com/vi/iEL6ijIA7sc/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=iEL6ijIA7sc">新片台词涉及辱华，全智贤遭遇粉红抵制。始祖鸟蔡国强喜马拉雅山创作烟花，引发网友批评。贵州习水爆发上百名儿童食物中毒事件【雪花每日新闻】</a></td>
+<td>Sep 22, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=lVdajtNpaGI"><img width="200px" src="http://img.youtube.com/vi/lVdajtNpaGI/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=lVdajtNpaGI">【生成式人工智慧與機器學習導論2025】第 2 講：上下文工程 &lpar;Context Engineering&rpar; — AI Agent 背後的關鍵技術</a></td>
+<td>Sep 21, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
 ## GitHub Trending
 ### All language
 
+* 【2025-10-01】[PHPMailer / PHPMailer](https://github.com/PHPMailer/PHPMailer) - The classic email sending library for PHP
+* 【2025-10-01】[YILING0013 / AI_NovelGenerator](https://github.com/YILING0013/AI_NovelGenerator) - 使用ai生成多章节的长篇小说，自动衔接上下文、伏笔
+* 【2025-09-30】[anthropics / claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) - 
+* 【2025-09-30】[cjpais / Handy](https://github.com/cjpais/Handy) - A free, open source, and extensible speech-to-text application that works completely offline.
+* 【2025-09-29】[Done-0 / fuck-u-code](https://github.com/Done-0/fuck-u-code) - Legacy-Mess Detector – assess the “legacy-mess level” of your code and output a beautiful report | 屎山代码检测器，评估代码的“屎山等级”并输出美观的报告
+* 【2025-09-28】[rapid7 / metasploit-framework](https://github.com/rapid7/metasploit-framework) - Metasploit Framework
+* 【2025-09-27】[modelcontextprotocol / typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) - The official TypeScript SDK for Model Context Protocol servers and clients
+* 【2025-09-27】[imputnet / helium](https://github.com/imputnet/helium) - Private, fast, and honest web browser
+* 【2025-09-27】[ai-dynamo / dynamo](https://github.com/ai-dynamo/dynamo) - A Datacenter Scale Distributed Inference Serving Framework
+* 【2025-09-26】[ericciarla / trendFinder](https://github.com/ericciarla/trendFinder) - Stay on top of trending topics on social media and the web with AI
+* 【2025-09-26】[google-gemini / gemini-cli](https://github.com/google-gemini/gemini-cli) - An open-source AI agent that brings the power of Gemini directly into your terminal.
+* 【2025-09-25】[coinbase / x402](https://github.com/coinbase/x402) - A payments protocol for the internet. Built on HTTP.
+* 【2025-09-24】[cloudflare / capnweb](https://github.com/cloudflare/capnweb) - JavaScript/TypeScript-native, low-boilerplate, object-capability RPC system
+* 【2025-09-24】[HKUDS / RAG-Anything](https://github.com/HKUDS/RAG-Anything) - "RAG-Anything: All-in-One RAG Framework"
+* 【2025-09-24】[bytedance / Dolphin](https://github.com/bytedance/Dolphin) - The official repo for “Dolphin: Document Image Parsing via Heterogeneous Anchor Prompting”, ACL, 2025.
+* 【2025-09-23】[foundry-rs / foundry](https://github.com/foundry-rs/foundry) - Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.
+* 【2025-09-23】[Kludex / uvicorn](https://github.com/Kludex/uvicorn) - An ASGI web server, for Python. 🦄
+* 【2025-09-20】[winfunc / opcode](https://github.com/winfunc/opcode) - A powerful GUI app and Toolkit for Claude Code - Create custom agents, manage interactive Claude Code sessions, run secure background agents, and more.
+* 【2025-09-20】[OpenMind / OM1](https://github.com/OpenMind/OM1) - Modular AI runtime for robots
+* 【2025-09-20】[OvidijusParsiunas / deep-chat](https://github.com/OvidijusParsiunas/deep-chat) - Fully customizable AI chatbot component for your website
+* 【2025-09-19】[basecamp / omarchy](https://github.com/basecamp/omarchy) - Opinionated Arch/Hyprland Setup
+* 【2025-09-19】[bitnami / charts](https://github.com/bitnami/charts) - Bitnami Helm Charts
+* 【2025-09-17】[category-labs / monad](https://github.com/category-labs/monad) - 
+* 【2025-09-17】[category-labs / monad-bft](https://github.com/category-labs/monad-bft) - 
+* 【2025-09-17】[Alibaba-NLP / DeepResearch](https://github.com/Alibaba-NLP/DeepResearch) - Tongyi DeepResearch, the Leading Open-source DeepResearch Agent
+* 【2025-09-17】[nanobrowser / nanobrowser](https://github.com/nanobrowser/nanobrowser) - Open-Source Chrome extension for AI-powered web automation. Run multi-agent workflows using your own LLM API key. Alternative to OpenAI Operator.
 * 【2025-09-16】[Plachtaa / seed-vc](https://github.com/Plachtaa/seed-vc) - zero-shot voice conversion & singing voice conversion, with real-time support
 * 【2025-09-16】[ArthurBrussee / brush](https://github.com/ArthurBrussee/brush) - 3D Reconstruction for all
 * 【2025-09-15】[mnh-jansson / open-battery-information](https://github.com/mnh-jansson/open-battery-information) - 
@@ -163,6 +189,10 @@ slug: /
 
 ### Java
 
+* 【2025-09-30】[jabrena / cursor-rules-java](https://github.com/jabrena/cursor-rules-java) - A collection of System prompts for Java that help software engineers in their daily programming work & data pipelines. 👉 Your feedback is important to evolve this project. Participate in the following questionnaire: 👈 https://forms.gle/TpNXENjmu45wuXoi6
+* 【2025-09-27】[apache / fesod](https://github.com/apache/fesod) - Fast. Easy. Done. Processing Excels without worrying about large files causing OOM.
+* 【2025-09-26】[apache / sedona](https://github.com/apache/sedona) - A cluster computing framework for processing large-scale geospatial data
+* 【2025-09-23】[Jigsaw-Code / Intra](https://github.com/Jigsaw-Code/Intra) - An experimental tool that allows you to test new DNS-over-HTTPS services on Android
 * 【2025-09-08】[GoogleCloudPlatform / bank-of-anthos](https://github.com/GoogleCloudPlatform/bank-of-anthos) - Retail banking sample application showcasing Kubernetes and Google Cloud
 * 【2025-09-07】[Mentra-Community / MentraOS](https://github.com/Mentra-Community/MentraOS) - Smart glasses OS, with dozens of built-in apps. Users get AI assistant, notifications, translation, screen mirror, captions, and more. Devs get to write 1 app that runs on any pair of smart glases.
 * 【2025-09-07】[TimefoldAI / timefold-quickstarts](https://github.com/TimefoldAI/timefold-quickstarts) - Get started with Timefold quickstarts here. Optimize the vehicle routing problem, employee rostering, task assignment, maintenance scheduling and other planning problems.
@@ -189,6 +219,20 @@ slug: /
 
 ### Python
 
+* 【2025-10-01】[google-deepmind / mujoco_warp](https://github.com/google-deepmind/mujoco_warp) - GPU-optimized version of the MuJoCo physics simulator, designed for NVIDIA hardware.
+* 【2025-09-30】[Oros42 / IMSI-catcher](https://github.com/Oros42/IMSI-catcher) - This program show you IMSI numbers of cellphones around you.
+* 【2025-09-29】[THUDM / slime](https://github.com/THUDM/slime) - slime is an LLM post-training framework for RL Scaling.
+* 【2025-09-28】[elliottech / lighter-python](https://github.com/elliottech/lighter-python) - Public Python SDK for Lighter
+* 【2025-09-27】[Tencent-Hunyuan / Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1) - From Images to High-Fidelity 3D Assets with Production-Ready PBR Material
+* 【2025-09-26】[Wirasm / PRPs-agentic-eng](https://github.com/Wirasm/PRPs-agentic-eng) - Prompts, workflows and more for agentic engineering
+* 【2025-09-25】[StanfordVL / BEHAVIOR-1K](https://github.com/StanfordVL/BEHAVIOR-1K) - BEHAVIOR-1K: a platform for accelerating Embodied AI research. Join our Discord for support: https://discord.gg/bccR5vGFEx
+* 【2025-09-24】[Klavis-AI / klavis](https://github.com/Klavis-AI/klavis) - Klavis AI (YC X25): MCP integration layers that let AI agents use thousands of tools reliably.
+* 【2025-09-23】[Olow304 / memvid](https://github.com/Olow304/memvid) - Video-based AI memory library. Store millions of text chunks in MP4 files with lightning-fast semantic search. No database needed.
+* 【2025-09-22】[kaixxx / noScribe](https://github.com/kaixxx/noScribe) - Cutting edge AI technology for automated audio transcription. A nice GUI for OpenAIs Whisper and pyannote (speaker identification)
+* 【2025-09-20】[google-agentic-commerce / a2a-x402](https://github.com/google-agentic-commerce/a2a-x402) - The A2A x402 Extension brings cryptocurrency payments to the Agent-to-Agent (A2A) protocol, enabling agents to monetize their services through on-chain payments. This extension revives the spirit of HTTP 402 "Payment Required" for the decentralized agent ecosystem.
+* 【2025-09-20】[anthropics / claude-code-sdk-python](https://github.com/anthropics/claude-code-sdk-python) - 
+* 【2025-09-19】[WECENG / ticket-purchase](https://github.com/WECENG/ticket-purchase) - 大麦自动抢票，支持人员、城市、日期场次、价格选择
+* 【2025-09-19】[knownsec / aipyapp](https://github.com/knownsec/aipyapp) - AI-Powered Python & Python-Powered AI (Python-Use)
 * 【2025-09-16】[ciromattia / kcc](https://github.com/ciromattia/kcc) - KCC (a.k.a. Kindle Comic Converter) is a comic and manga converter for ebook readers.
 * 【2025-09-13】[Dao-AILab / quack](https://github.com/Dao-AILab/quack) - A Quirky Assortment of CuTe Kernels
 * 【2025-09-13】[skyzh / tiny-llm](https://github.com/skyzh/tiny-llm) - A course of learning LLM inference serving on Apple Silicon for systems engineers: build a tiny vLLM + Qwen.
@@ -272,6 +316,10 @@ slug: /
 
 ### Jupyter-notebook
 
+* 【2025-09-28】[lyogavin / airllm](https://github.com/lyogavin/airllm) - AirLLM 70B inference with single 4GB GPU
+* 【2025-09-28】[virgili0 / Virgilio](https://github.com/virgili0/Virgilio) - Your new Mentor for Data Science E-Learning.
+* 【2025-09-24】[QwenLM / Qwen3-VL](https://github.com/QwenLM/Qwen3-VL) - Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Cloud.
+* 【2025-09-23】[anthropics / claude-cookbooks](https://github.com/anthropics/claude-cookbooks) - A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.
 * 【2025-09-14】[snakers4 / silero-models](https://github.com/snakers4/silero-models) - Silero Models: pre-trained speech-to-text, text-to-speech and text-enhancement models made embarrassingly simple
 * 【2025-09-13】[peculab / PythonAI4Beginners](https://github.com/peculab/PythonAI4Beginners) - Python AI 實作入門課程：從生活議題到實戰應用
 * 【2025-09-13】[mfrdixon / ML_Finance_Codes](https://github.com/mfrdixon/ML_Finance_Codes) - Machine Learning in Finance: From Theory to Practice Book
@@ -297,6 +345,12 @@ slug: /
 
 ### Javascript
 
+* 【2025-09-30】[gkjohnson / three-mesh-bvh](https://github.com/gkjohnson/three-mesh-bvh) - A BVH implementation to speed up raycasting and enable spatial queries against three.js meshes.
+* 【2025-09-30】[ruvnet / claude-flow](https://github.com/ruvnet/claude-flow) - 🌊 The leading agent orchestration platform for Claude. Deploy intelligent multi-agent swarms, coordinate autonomous workflows, and build conversational AI systems. Features enterprise-grade architecture, distributed swarm intelligence, RAG integration, and native Claude Code support via MCP protocol. Ranked #1 in agent-based frameworks.
+* 【2025-09-27】[perplexityai / modelcontextprotocol](https://github.com/perplexityai/modelcontextprotocol) - A Model Context Protocol Server connector for Perplexity API, to enable web search without leaving the MCP ecosystem.
+* 【2025-09-24】[asterdex / api-docs](https://github.com/asterdex/api-docs) - 
+* 【2025-09-22】[andrepimenta / claude-code-chat](https://github.com/andrepimenta/claude-code-chat) - Beautiful Claude Code Chat Interface for VS Code
+* 【2025-09-17】[httptoolkit / frida-interception-and-unpinning](https://github.com/httptoolkit/frida-interception-and-unpinning) - Frida scripts to directly MitM all HTTPS traffic from a target mobile application
 * 【2025-09-15】[bloodorca / hollow](https://github.com/bloodorca/hollow) - Online Hollow Knight save file editor .
 * 【2025-09-14】[home-sweet-gnome / dash-to-panel](https://github.com/home-sweet-gnome/dash-to-panel) - An icon taskbar for the Gnome Shell. This extension moves the dash into the gnome main panel so that the application launchers and system tray are combined into a single panel, similar to that found in KDE Plasma and Windows 7+. A separate dock is no longer needed for easy access to running and favorited applications.
 * 【2025-09-11】[github / awesome-copilot](https://github.com/github/awesome-copilot) - Community-contributed instructions, prompts, and configurations to help you make the most of GitHub Copilot.
@@ -336,6 +390,11 @@ slug: /
 
 ### C
 
+* 【2025-10-01】[rfjakob / earlyoom](https://github.com/rfjakob/earlyoom) - earlyoom - Early OOM Daemon for Linux
+* 【2025-09-28】[lovyan03 / LovyanGFX](https://github.com/lovyan03/LovyanGFX) - SPI LCD graphics library for ESP32 (ESP-IDF/ArduinoESP32) / ESP8266 (ArduinoESP8266) / SAMD51(Seeed ArduinoSAMD51)
+* 【2025-09-23】[zserge / jsmn](https://github.com/zserge/jsmn) - Jsmn is a world fastest JSON parser/tokenizer. This is the official repo replacing the old one at Bitbucket
+* 【2025-09-20】[espressif / esp-drone](https://github.com/espressif/esp-drone) - Mini Drone/Quadcopter Firmware for ESP32 and ESP32-S Series SoCs.
+* 【2025-09-18】[MidnightCommander / mc](https://github.com/MidnightCommander/mc) - Midnight Commander's repository
 * 【2025-09-12】[VirtualBox / virtualbox](https://github.com/VirtualBox/virtualbox) - Source code for Oracle VirtualBox
 * 【2025-09-09】[izzyreal / vmpc-juce](https://github.com/izzyreal/vmpc-juce) - JUCE implementation of VMPC2000XL
 * 【2025-09-04】[FalkorDB / FalkorDB](https://github.com/FalkorDB/FalkorDB) - A super fast Graph Database uses GraphBLAS under the hood for its sparse adjacency matrix graph representation. Our goal is to provide the best Knowledge Graph for LLM (GraphRAG).
@@ -362,6 +421,8 @@ slug: /
 
 ### Css
 
+* 【2025-09-28】[bahamas10 / ysap](https://github.com/bahamas10/ysap) - You Suck at Programming - Dave Eddy
+* 【2025-09-25】[hydralauncher / hydra-themes](https://github.com/hydralauncher/hydra-themes) - Community Custom Themes for Hydra Launcher
 * 【2025-09-16】[aaaaalexis / obsidian-cupertino](https://github.com/aaaaalexis/obsidian-cupertino) - A native look and feel Obsidian theme designed for a clean, focused, and mobile-friendly writing experience.
 * 【2025-09-15】[kayozxo / GNOME-macOS-Tahoe](https://github.com/kayozxo/GNOME-macOS-Tahoe) - MacOS Tahoe inspired theme for GNOME
 * 【2025-09-12】[scholtz / wallet](https://github.com/scholtz/wallet) - Open source algorand wallet and algorand web tools - governors tools, payment gateway, ..
@@ -377,6 +438,12 @@ slug: /
 
 ### Unknown
 
+* 【2025-09-28】[rohitg00 / DevOpsCommunity](https://github.com/rohitg00/DevOpsCommunity) - DevOps/SRE community is for those folks who are trying to learn or explore DevOps with the help of experienced professionals. Opportunities are open to share.
+* 【2025-09-25】[TsinghuaC3I / Awesome-RL-for-LRMs](https://github.com/TsinghuaC3I/Awesome-RL-for-LRMs) - A Survey of Reinforcement Learning for Large Reasoning Models
+* 【2025-09-25】[Iamrushabhshahh / AWS-Certified-Solutions-Architect-Associate-SAA-C03-Exam-Dump-With-Solution](https://github.com/Iamrushabhshahh/AWS-Certified-Solutions-Architect-Associate-SAA-C03-Exam-Dump-With-Solution) - Comprehensive collection of study materials, practice exams Question, and Personally Solved Mcq to help you prepare for the AWS Certified Solutions Architect – Associate (SAA-C03) exam.
+* 【2025-09-20】[guoyue2010 / lxmusic-](https://github.com/guoyue2010/lxmusic-) - lxmusic(洛雪音乐)全网最新最全音源
+* 【2025-09-19】[google-labs-code / jules-awesome-list](https://github.com/google-labs-code/jules-awesome-list) - Some awesome prompts for Jules Agent
+* 【2025-09-17】[SpotCompiled / SpotC-Plus-Plus](https://github.com/SpotCompiled/SpotC-Plus-Plus) - Compiled EeveeSpotify + QOL Enhancements IPA's, the ultimate compilement.
 * 【2025-09-16】[snarktank / ai-dev-tasks](https://github.com/snarktank/ai-dev-tasks) - A simple task management system for managing AI dev agents
 * 【2025-09-13】[Azure / AI-Landing-Zones](https://github.com/Azure/AI-Landing-Zones) - The AI Landing Zone is a secure, resilient and scalable reference architecture and reference implementation in the form of bicep, terraform and portal
 * 【2025-09-12】[iam-veeramalla / Kubernetes-Zero-to-Hero](https://github.com/iam-veeramalla/Kubernetes-Zero-to-Hero) - Creating this repo with an intent to make Kubernetes easy for begineers. This is a work-in-progress repo.
@@ -398,6 +465,11 @@ slug: /
 
 ### Go
 
+* 【2025-10-01】[charlie0129 / batt](https://github.com/charlie0129/batt) - Control and limit battery charging on Apple Silicon MacBooks.
+* 【2025-09-30】[dbos-inc / dbos-transact-golang](https://github.com/dbos-inc/dbos-transact-golang) - Durable Workflow Orchestration with Golang and Postgres
+* 【2025-09-29】[eduardolat / pgbackweb](https://github.com/eduardolat/pgbackweb) - 🐘 Effortless PostgreSQL backups with a user-friendly web interface! 🌐💾
+* 【2025-09-28】[marcopiovanello / yt-dlp-web-ui](https://github.com/marcopiovanello/yt-dlp-web-ui) - A terrible web ui and RPC server for yt-dlp. Designed to be self-hosted.
+* 【2025-09-24】[base / node](https://github.com/base/node) - Everything required to run your own Base node
 * 【2025-09-15】[tbphp / gpt-load](https://github.com/tbphp/gpt-load) - Multi-channel AI proxy with intelligent key rotation. 智能密钥轮询的多渠道 AI 代理。
 * 【2025-09-14】[docker / mcp-registry](https://github.com/docker/mcp-registry) - Official Docker MCP registry
 * 【2025-09-10】[sjzar / chatlog](https://github.com/sjzar/chatlog) - chat log tool, easily use your own chat data. 聊天记录工具，轻松使用自己的聊天数据
@@ -425,6 +497,9 @@ slug: /
 
 ### C++
 
+* 【2025-09-29】[mhogomchungu / media-downloader](https://github.com/mhogomchungu/media-downloader) - Media Downloader is a Qt/C++ front end to yt-dlp, youtube-dl, gallery-dl, lux, you-get, svtplay-dl, aria2c, wget and safari books..
+* 【2025-09-28】[luanti-org / luanti](https://github.com/luanti-org/luanti) - Luanti (formerly Minetest) is an open source voxel game-creation platform with easy modding and game creation
+* 【2025-09-24】[Byrom90 / XeUnshackle](https://github.com/Byrom90/XeUnshackle) - Custom Xbox 360 app designed to be used with the Xbox360BadUpdate exploit. Applies a set of HV/Kernel patches & loads the Dashlaunch system module (launch.xex).
 * 【2025-09-16】[unitreerobotics / unitree_mujoco](https://github.com/unitreerobotics/unitree_mujoco) - 
 * 【2025-09-15】[skift-org / skift](https://github.com/skift-org/skift) - 🥑 A modern delightful operating system
 * 【2025-09-12】[argotorg / solidity](https://github.com/argotorg/solidity) - Solidity, the Smart Contract Programming Language
@@ -448,6 +523,14 @@ slug: /
 
 ### Html
 
+* 【2025-10-01】[bnb-chain / bnb-chain.github.io](https://github.com/bnb-chain/bnb-chain.github.io) - The official documentation for BNB Chain.
+* 【2025-09-27】[dsc-jssstu / CamPhish](https://github.com/dsc-jssstu/CamPhish) - 
+* 【2025-09-26】[owickstrom / the-monospace-web](https://github.com/owickstrom/the-monospace-web) - A minimalist design exploration
+* 【2025-09-26】[dinguschan-owo / Helios](https://github.com/dinguschan-owo/Helios) - Helios is an COMPLETELY UNBLOCKABLE proxy with tabs that can be static hosted, can be run locally, and is html css js only! This is (as far as i've found) the only true UNBLOCKABLE only HTML proxy that works with any blocking software! Plus its open sauce so you can take this code and build your own proxy! (⭐ PLEASE star if you fork! ⭐)
+* 【2025-09-25】[PhoenixPE / PhoenixPE](https://github.com/PhoenixPE/PhoenixPE) - PhoenixPE allows you to create a customized Rescue/Recovery Environment based on Win10/Win11.
+* 【2025-09-24】[harvesthq / chosen](https://github.com/harvesthq/chosen) - Deprecated - Chosen is a library for making long, unwieldy select boxes more friendly.
+* 【2025-09-23】[aave / aave-protocol](https://github.com/aave/aave-protocol) - Aave Protocol Version 1.0 - Decentralized Lending Pools
+* 【2025-09-17】[whatwg / fetch](https://github.com/whatwg/fetch) - Fetch Standard
 * 【2025-09-16】[FlowFuse / node-red-dashboard](https://github.com/FlowFuse/node-red-dashboard) - 
 * 【2025-09-14】[DigitalPlatDev / FreeDomain](https://github.com/DigitalPlatDev/FreeDomain) - DigitalPlat FreeDomain: Free Domain For Everyone
 * 【2025-09-01】[ArjanCodes / examples](https://github.com/ArjanCodes/examples) - All the code examples I use in my videos
