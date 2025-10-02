@@ -133,14 +133,6 @@ vectorization的意义在于创建vector索引来表示document语义信息，�
 
 Query routing是由 LLM 驱动的决策步骤，在给定用户query的情况下，来决策下一步操作，通常是总结、数据索引、其它routing等等，也可以用于选择索引或者数据存储等，e.g. 将query分发到vector数据库还是relational数据库更或者是graph数据库进行检索。routing选择通常是通过调用LLM来执行的，它以预定义的格式返回结果，用于将query routing到给定的索引。如果采用了agent的方式，则将query路由到子链甚至其他agent。
 
-
-
-
-
-
-
-
-
 ---
 
 ### 3.8 Agent

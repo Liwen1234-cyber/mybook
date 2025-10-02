@@ -3458,7 +3458,6 @@ public Result createVoucherOrder(Long voucherId) {
             }
         }
     }while (StrUtil.isBlank(s));
-    
 
     //获取用户
     Long userId = UserHolder.getUser().getId();
@@ -3536,7 +3535,7 @@ VoucherOrderServiceImpl
              }
         }
     }
-   
+
 	private BlockingQueue<VoucherOrder> orderTasks =new  ArrayBlockingQueue<>(1024 * 1024);
 
     @Override
@@ -3569,7 +3568,7 @@ VoucherOrderServiceImpl
         //4.返回订单id
         return Result.ok(orderId);
     }
-     
+
 	@Transactional
     public  void createVoucherOrder(VoucherOrder voucherOrder) {
         Long userId = voucherOrder.getUserId();
@@ -3593,7 +3592,7 @@ VoucherOrderServiceImpl
             return ;
         }
         save(voucherOrder);
- 
+
     }
 
 ```
@@ -3604,37 +3603,37 @@ VoucherOrderServiceImpl
 @Service
 @Slf4j
 public class VoucherOrderServiceImpl extends ServiceImpl<VoucherOrderMapper, VoucherOrder> implements IVoucherOrderService {
-    
+
     @Resource
     private ISeckillVoucherService seckillVoucherService;
-    
+
     @Resource
     private RedisIdWorker redisIdWorker;
-    
+
     @Resource
     private StringRedisTemplate stringRedisTemplate;
-    
+
     @Resource
     private RedissonClient redissonClient;
-    
+
     public static final DefaultRedisScript<Long> SECKILL_SCRIPT;
     static {
         SECKILL_SCRIPT = new DefaultRedisScript<>();
         SECKILL_SCRIPT.setLocation(new ClassPathResource("seckill.lua"));
         SECKILL_SCRIPT.setResultType(Long.class);
     }
-    
+
     private BlockingQueue<VoucherOrder> orderTasks = new ArrayBlockingQueue<>(1024 * 1024);
     //异步处理线程池
     public static final ExecutorService SECKILL_ORDER_EXECUTOR = Executors.newSingleThreadExecutor();
     private IVoucherOrderService proxy;
-    
+
     //在类初始化之后执行，因为当这个类初始化好了之后，随时都是有可能要执行的
     @PostConstruct
     private void init(){
         SECKILL_ORDER_EXECUTOR.submit(new VoucherOrderHandler());
     }
-    
+
     // 用于线程池处理的任务
     // 当初始化完毕后，就会去从对列中去拿信息
     private class VoucherOrderHandler implements Runnable {
@@ -3652,7 +3651,7 @@ public class VoucherOrderServiceImpl extends ServiceImpl<VoucherOrderMapper, Vou
             }
         }
     }
-    
+
     @Transactional
     public void handleVoucherOrder(VoucherOrder voucherOrder) {
         //判断是否已经下过订单（起始lua脚本中已经判断过一遍了）
@@ -3674,7 +3673,6 @@ public class VoucherOrderServiceImpl extends ServiceImpl<VoucherOrderMapper, Vou
         //下单
         this.save(voucherOrder);
     }
-
 
     @Override
     public Result secKillVoucher(Long voucherId) {
@@ -3722,7 +3720,6 @@ public class VoucherOrderServiceImpl extends ServiceImpl<VoucherOrderMapper, Vou
             }
         }while (StrUtil.isBlank(s));
 
-
         //获取用户
         Long userId = UserHolder.getUser().getId();
         long orderId = redisIdWorker.nextId("order");
@@ -3738,7 +3735,7 @@ public class VoucherOrderServiceImpl extends ServiceImpl<VoucherOrderMapper, Vou
             // 2.1.不为0 ，代表没有购买资格
             return Result.fail(r == 1 ? "库存不足" : "不能重复下单");
         }
-        
+
         //TODO 保存阻塞队列
         VoucherOrder voucherOrder = new VoucherOrder();
         // 2.3.订单id
@@ -3751,7 +3748,7 @@ public class VoucherOrderServiceImpl extends ServiceImpl<VoucherOrderMapper, Vou
         proxy =  (IVoucherOrderService)AopContext.currentProxy();
         // 2.6.放入阻塞队列
         orderTasks.add(voucherOrder);
-        
+
         // 3.返回订单id
         return Result.ok(orderId);
     }
@@ -3878,8 +3875,6 @@ class VoucherOrderControllerTest {
 3. 如果抢购成功，将优惠券id和用户id封装后存入阻塞队列
 4. 开启线程任务，不断从阻塞队列中获取信息，实现异步下单功能
 
-
-
 秒杀业务的优化思路是什么？
 
 * 先利用Redis完成库存余量、一人一单判断，完成抢单业务
@@ -3889,8 +3884,6 @@ class VoucherOrderControllerTest {
   * 数据安全问题：宕机后业务丢失
 
 > 所以秒杀继续优化： 将阻塞队列换为消息队列
-
-
 
 # 7、Redis消息队列
 
@@ -3909,8 +3902,6 @@ class VoucherOrderControllerTest {
 这种场景在我们秒杀中就变成了：我们下单之后，利用redis去进行校验下单条件，再通过队列把消息发送出去，然后再启动一个线程去消费这个消息，完成解耦，同时也加快我们的响应速度。
 
 这里我们可以使用一些现成的mq，比如kafka，rabbitmq等等，但是呢，如果没有安装mq，我们也可以直接使用redis提供的mq方案，降低我们的部署和学习成本。
-
-
 
 ## 7.2 Redis消息队列-基于List实现消息队列
 
@@ -3935,8 +3926,6 @@ class VoucherOrderControllerTest {
 * 无法避免消息丢失
 * 只支持单消费者
 
-
-
 ## 7.3 Redis消息队列-基于PubSub的消息队列
 
 PubSub（发布订阅）是Redis2.0版本引入的消息传递模型。顾名思义，消费者可以订阅一个或多个channel，生产者向对应channel发送消息后，所有订阅者都能收到相关消息。
@@ -3957,8 +3946,6 @@ PubSub（发布订阅）是Redis2.0版本引入的消息传递模型。顾名思
 * 不支持数据持久化
 * 无法避免消息丢失
 * 消息堆积有上限，超出时数据丢失
-
-
 
 ## 7.4 Redis消息队列-基于Stream的消息队列
 
@@ -3996,8 +3983,6 @@ STREAM类型消息队列的XREAD命令特点：
 * 一个消息可以被多个消费者读取
 * 可以阻塞读取
 * 有消息漏读的风险
-
-
 
 ## 7.5 Redis消息队列-基于Stream的消息队列-消费者组
 
@@ -4070,8 +4055,6 @@ XREADGROUP GROUP group consumer [COUNT count] [BLOCK milliseconds] [NOACK] STREA
 * 修改之前的秒杀下单Lua脚本，在认定有抢购资格后，直接向stream.orders中添加消息，内容包含voucherId、userId、orderId
 * 项目启动时，开启一个线程任务，尝试获取stream.orders中的消息，完成下单\
 
-
-
 先手动添加消息队列和消费者组
 
 ```
@@ -4083,7 +4066,6 @@ redis> XGROUP create stream.orders g1 0 mkstream
 ```lua
 -- 1.3.订单id
 local orderId = ARGV[3]
-
 
 -- 3.6.发送消息到队列中， XADD stream.orders * k1 v1 k2 v2 ...
 redis.call('xadd', 'stream.orders', '*', 'userId', userId, 'voucherId', voucherId, 'id', orderId)
@@ -4299,7 +4281,7 @@ public Result queryBlogById(Long id) {
     }
     // 2.查询blog有关的用户
     queryBlogUser(blog);
-  
+
     return Result.ok(blog);
 }
 
@@ -4482,7 +4464,6 @@ BlogServiceImpl
         }
         return Result.ok();
     }
-
 
     private void isBlogLiked(Blog blog) {
         // 1.获取登录用户
@@ -4725,8 +4706,6 @@ public Result followCommons(Long id) {
 
 ![1653808641260](./images/1653808641260.png)
 
-
-
 对于新型的Feed流的的效果：不需要我们用户再去推送信息，而是系统分析用户到底想要什么，然后直接把内容推送给用户，从而使用户能够更加的节约时间，不用主动去寻找。
 
 ![1653808993693](./images/1653808993693.png)
@@ -4760,8 +4739,6 @@ Timeline：不做内容筛选，简单的按照内容发布时间排序，常用
 缺点：**比较延迟**，当用户读取数据时才去关注的人里边去读取数据，假设用户关注了大量的用户，那么此时就会拉取海量的内容，对服务器压力巨大。
 
 ![1653809450816](./images/1653809450816.png)
-
-
 
 **推模式**：也叫做写扩散。
 
