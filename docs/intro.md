@@ -13,6 +13,10 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-affiliated-physicists-win-mcmillan-award-discovery-exotic-electronic-state-1002">MIT-affiliated physicists win McMillan Award for discovery of exotic electronic state</a>- by MIT - Oct 2, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/martin-trust-center-mit-entrepreneurship-ana-bakshi-executive-director-1002">Martin Trust Center for MIT Entrepreneurship welcomes Ana Bakshi as new executive director</a>- by MIT - Oct 2, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/lincoln-lab-unveils-most-powerful-ai-supercomputer-at-any-us-university-1002">Lincoln Lab unveils the most powerful AI supercomputer at any US university</a>- by MIT - Oct 2, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/simple-formula-could-guide-design-faster-charging-longer-lasting-batteries-1002">A simple formula could guide the design of faster-charging, longer-lasting batteries</a>- by MIT - Oct 2, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/accounting-uncertainty-help-engineers-design-complex-systems-1002">Accounting for uncertainty to help engineers design complex systems</a>- by MIT - Oct 2, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-opencourseware-living-testament-nobility-open-unbounded-learning-1001">MIT OpenCourseWare is “a living testament to the nobility of open, unbounded learning”</a>- by MIT - Oct 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/concrete-battery-now-packs-ten-times-power-1001">Concrete “battery” developed at MIT now packs 10 times the power</a>- by MIT - Oct 1, 2025</li>
@@ -38,11 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/26/%e5%a6%93%e5%a5%b3%e7%88%b1%e4%b8%8a%e5%ab%96%e5%ae%a2%e7%9a%84%e6%9e%84%e6%88%90%e8%a6%81%e4%bb%b6/">妓女爱上嫖客的构成要件</a>- by onojyun - Sep 26, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-367.html">科技爱好者周刊（第 367 期）：Nano Banana 的几个妙用</a>- by ruanyifeng - Sep 26, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/teamwork-in-motion-0925">Teamwork in motion</a>- by MIT - Sep 25, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-federal-research-support-has-helped-create-life-changing-medicines-0925">How federal research support has helped create life-changing medicines</a>- by MIT - Sep 25, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ai-system-learns-many-types-scientific-information-and-runs-experiments-discovering-new-materials-0925">AI system learns from many types of scientific information and runs experiments to discover new materials</a>- by MIT - Sep 25, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-shows-mucus-contains-molecules-that-block-salmonella-infection-0925">Study shows mucus contains molecules that block Salmonella infection</a>- by MIT - Sep 25, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-ai-system-could-accelerate-clinical-research-0925">New AI system could accelerate clinical research</a>- by MIT - Sep 25, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/technique-makes-complex-3d-printed-parts-more-reliable-0925">Technique makes complex 3D printed parts more reliable</a>- by MIT - Sep 25, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-federal-research-support-has-helped-create-life-changing-medicines-0925">How federal research support has helped create life-changing medicines</a>- by MIT - Sep 25, 2025</li><!-- BLOG:END -->
 
 </details>
 
