@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=KQKb2R-4c6k"><img width="200px" src="http://img.youtube.com/vi/KQKb2R-4c6k/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=KQKb2R-4c6k">红三代悉尼街头袒露心声：“我姥爷是将军”“国家管你老百姓什么事？”三亚一中爆发学生抗议，学生集体大喊“罢课”。 【雪花每日新闻】</a></td>
+<td>Oct 2, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=se-gOcy_mtA"><img width="200px" src="http://img.youtube.com/vi/se-gOcy_mtA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=se-gOcy_mtA">K签证引发全民抵制，粉红大V集体跳反，网友号召上街游行。“这是好事”：账号注销，切片被禁，户晨风“罪名公布”，峰哥“亡命天涯”【雪花每日新闻】</a></td>
 <td>Oct 1, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Sep 24, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=iEL6ijIA7sc"><img width="200px" src="http://img.youtube.com/vi/iEL6ijIA7sc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=iEL6ijIA7sc">新片台词涉及辱华，全智贤遭遇粉红抵制。始祖鸟蔡国强喜马拉雅山创作烟花，引发网友批评。贵州习水爆发上百名儿童食物中毒事件【雪花每日新闻】</a></td>
-<td>Sep 22, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=lVdajtNpaGI"><img width="200px" src="http://img.youtube.com/vi/lVdajtNpaGI/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=lVdajtNpaGI">【生成式人工智慧與機器學習導論2025】第 2 講：上下文工程 &lpar;Context Engineering&rpar; — AI Agent 背後的關鍵技術</a></td>
-<td>Sep 21, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Sep 22, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
