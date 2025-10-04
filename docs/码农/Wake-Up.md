@@ -23,7 +23,9 @@
 - [推荐系统](./推荐系统/推荐系统学习笔记.md)
 
 ## 李沐
+
 - [ResNet、Transformer、GAN、BERT](./李沐/ResNet、Transformer、GAN、BERT.md)
+- [Vision Transformer、MAE、Swin-Transformer](./李沐/ViT.md)
 
 ## 🌌[Java面试指北](./Java面试指北/index.md)
 
@@ -33,7 +35,6 @@
 
 - [编码实践](./计算机基础/编码实践.md)
 - [Linux常用命令行](Linux常用命令行.md)
-
 - [小抄](./CheatSheets-for-Developers/index.md)
 
 ## 学习收藏
