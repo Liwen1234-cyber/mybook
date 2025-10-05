@@ -59,7 +59,7 @@ slug: /
 
 <!-- YOUTUBE:START -->
 <tr><td><a href="https://www.youtube.com/watch?v=xIXINavJrTk"><img width="200px" src="http://img.youtube.com/vi/xIXINavJrTk/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=xIXINavJrTk">【本期节目已经被人恶意举报！随时可能下架！请大家抓紧看！】《光明共和国》[西] 安德烈斯·巴尔瓦（República luminosa, by Andrés Barba）</a></td>
+<td><a href="https://www.youtube.com/watch?v=xIXINavJrTk">西方国家真的被“入侵”了吗？让我们聊点政治敏感话题……《光明共和国》[西] 安德烈斯·巴尔瓦（República luminosa, by Andrés Barba）</a></td>
 <td>Oct 4, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=KQKb2R-4c6k"><img width="200px" src="http://img.youtube.com/vi/KQKb2R-4c6k/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=KQKb2R-4c6k">红三代悉尼街头袒露心声：“我姥爷是将军”“国家管你老百姓什么事？”三亚一中爆发学生抗议，学生集体大喊“罢课”。 【雪花每日新闻】</a></td>
