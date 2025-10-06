@@ -674,6 +674,7 @@ Broader impacts：**MAE是个生成模型**，可以生成不存在的内容，�
 ##### 3.3.1 模型结构
 
 原论文中给出的关于Swin Transformer（Swin-T）网络的架构图如下：  
+
 ![在这里插入图片描述](./images/d9e7f639805a69f503327f3b9d9cbd18.png)
 
 1.  Patch Partition层：类似`ViT`一样将图片分割成一个个4\*4大小的patch（`[224,224,3]—>[56,56,48]`）
@@ -704,6 +705,7 @@ Broader impacts：**MAE是个生成模型**，可以生成不存在的内容，�
 ![在这里插入图片描述](./images/2b724fe222fe7298742b8277e9ad0f5e.png)
 
 上面讲了，在每个Stage中首先要通过一个`Patch Merging`层进行下采样（Stage1除外）。  
+
 如上图所示，假设输入的是一个**4x4大小的单通道特征图**（feature map），分割窗口大小为2×2，`Patch Merging`操作如下：
 
 1.  **分割**：Patch Merging会将每个2x2的相邻像素划分为一个patch，然后将每个patch中相同位置（同一颜色）像素给拼在一起，得到了4个feature map。
@@ -718,7 +720,9 @@ Broader impacts：**MAE是个生成模型**，可以生成不存在的内容，�
 W-MSA全称是`window Multi-heads Self-attention`。普通的Multi-heads Self-attention会对`feature map`中的每个像素（或称作token）都要计算`Self-Attention`。而W-MSA模块，首先将feature map按照MxM大小划分成一个个Windows，然后单独对每个Windows内部进行Self-Attention。
 
 目的：减少计算量（下图可以看出两种方式分别是多少计算量）  
+
 缺点：窗口之间无法进行信息交互，等于减少了感受野，无法看到全局信息  
+
 ![在这里插入图片描述](./images/5841f46958b2a2123f6569ae86590c47.png)
 
 > 具体的计算过程可以参考：太阳花的小绿豆帖子[《Swin-Transformer网络结构详解》](https://blog.csdn.net/qq_37541097/article/details/121119988)第三章
@@ -726,12 +730,14 @@ W-MSA全称是`window Multi-heads Self-attention`。普通的Multi-heads Self-at
 ##### 3.3.4 SW-MSA（Shifted Windows Multi-Head Self-Attention）
 
 与W-MSA不同的地方在于这个模块存在窗口滑动，所以叫做shifted window。滑动距离是window_size//2，方向是向右和向下。  
+
 **滑动窗口是为了解决W-MSA计算attention时，窗口与窗口之间无法进行信息传递的问题**。如下图所示，左侧是网络第L层使用的W-MSA模块，右侧是第L+1层使用SW-MSA模块。对比可以发现，窗口（Windows）发生了偏移。
 
 > 比如在L+1层特征图上，对于第一行第2列的2x4的窗口，它能够使第L层的第一排的两个窗口信息进行交流。再比如，第二行第二列的4x4的窗口，他能够使第L层的四个窗口信息进行交流，其他同理。
 
 ![在这里插入图片描述](./images/651d40b67d6369bb1824eb4a824c5ffb.png)  
-但是这样也有一个问题：偏移后，窗口数由原来的4个变成了9个，后面又要对每个窗口内部进行MSA，非常麻烦。为此，作者又提出了一种更加高效的计算方法——`masked MSA`（后面会讲）。
+
+但是这样也有一个问题：偏移后，窗口数由原来的4个变成了9个，后面又要对每个窗口内部进行MSA，非常麻烦。为此，作者又提出了一种更加高效的计算方法——`masked MSA`（后面会讲)。
 
 ##### 3.3.5 Masked MSA（技术细节，选看）
 
@@ -757,6 +763,7 @@ W-MSA全称是`window Multi-heads Self-attention`。普通的Multi-heads Self-at
     **注意：在计算完后还要把数据给挪回到原来的位置上（例如上述的A，B，C区域)**
 
 `Efficient batch computation for shifted configuration`简单说，就是通过移动合并，将9个窗口还是变为原来的4个窗口，再进行Masked MSA计算。计算量和普通的MSA一样，只是多了个mask。  
+
 Masked MSA是为了解决合并窗口中各个窗口应该单独计算的问题。使用Masked MSA，将不同窗口元素计算的attention score-100，等价于屏蔽掉不同窗口元素的attention结果。最终达到了4个窗口同时进行MSA计算，又保证得到只在在窗口内进行计算的效果。
 
 #### 3.4 实验
@@ -794,20 +801,20 @@ Masked MSA是为了解决合并窗口中各个窗口应该单独计算的问题�
 > 下面具体讲解什么是`Relative Position Bias`（假设特征图大小为2×2）  
 > ![在这里插入图片描述](./images/43e5869948120efe5666787d0a5422bb.png)
 >
->   1.  **计算相对位置索引**：比如蓝色像素，在蓝色像素使用q与所有像素k进行匹配过程中，是以蓝色像素为参考点。然后用蓝色像素的绝对位置索引与其他位置索引进行相减，就得到其他位置相对蓝色像素的相对位置索引，同理可以得到其他位置相对蓝色像素的相对位置索引矩阵（第一排四个位置矩阵）。
->   2.  **展平拼接**：将每个相对位置索引矩阵按行展平，并拼接在一起可以得到第二排的这个4x4矩阵。
->   3.  **索引转换为一维**：在源码中作者为了方便把二维索引给转成了一维索引。  
+>   1. **计算相对位置索引**：比如蓝色像素，在蓝色像素使用q与所有像素k进行匹配过程中，是以蓝色像素为参考点。然后用蓝色像素的绝对位置索引与其他位置索引进行相减，就得到其他位置相对蓝色像素的相对位置索引，同理可以得到其他位置相对蓝色像素的相对位置索引矩阵（第一排四个位置矩阵）。
+>   2. **展平拼接**：将每个相对位置索引矩阵按行展平，并拼接在一起可以得到第二排的这个4x4矩阵。
+>   3. **索引转换为一维**：在源码中作者为了方便把二维索引给转成了一维索引。  
 >   
 >   - 首先在原始的相对位置索引上加上M-1(M为窗口的大小，在本示例中M=2)，加上之后索引中就不会有负数了。  
 >
 >   - 接着将所有的行标都乘上2M-1  
 >   - 最后将行标和列标进行相加。这样即保证了相对位置关系，而且不会出现直接相加后位置重叠的问题。（0±1和-1+0结果都一样，但其实其位置不一样）  
 >               ![在这里插入图片描述](./images/1a0eef73ca163da2ae229b1f6002d0ff.png)  
->               ![在这里插入图片描述](./images/27d1a7a7bf68cf78c1245b9db0810ff1.png)  
->               ![在这里插入图片描述](./images/ff9651b75c5071bf58b82a5416b28c59.png)
+>                                                           ![在这里插入图片描述](./images/27d1a7a7bf68cf78c1245b9db0810ff1.png)  
+>                                                           ![在这里插入图片描述](./images/ff9651b75c5071bf58b82a5416b28c59.png)
 >   4.  **取出相对位置偏置参数**。真正使用到的可训练参数B 是保存在relative position bias table表里的，其长度是等于 $ (2M-1) \times (2M-1)$。相对位置偏置参数B，是根据相对位置索引来查relative position bias table表得到的，如下图所示。  
 >       ![在这里插入图片描述](./images/38fa029a28aaae988c7ef26c51ca2d76.png)  
->   为啥表长是 $ (2M-1) \times (2M-1)$？考虑两个极端位置，(0,0)能取到的相对位置极值为(-1,-1)，(-1,-1)能取到的极值是（1，1），即行和列都能取到（2M-1）个数。考虑到所有的排列组合，表的长度就是 $ (2M-1) \times (2M-1)$
+>   为啥表长是 $ (2M-1) \times (2M-1)$？考虑两个极端位置，(0,0)能取到的相对位置极值为(-1,-1)，(-1,-1)能取到的极值是(1,1)，即行和列都能取到（2M-1）个数。考虑到所有的排列组合，表的长度就是 $ (2M-1) \times (2M-1)$
 
 ##### 3.4.5 模型详细配置参数
 
@@ -831,3 +838,6 @@ Masked MSA是为了解决合并窗口中各个窗口应该单独计算的问题�
 
 > * 太阳花的小绿豆：[代码地址](https://github.com/WZMIAOMIAO/deep-learning-for-image-processing/tree/master/pytorch_classification/vision_transformer)、[代码讲解视频](https://www.bilibili.com/video/BV1yg411K7Yc/?spm_id_from=333.788&vd_source=21011151235423b801d3f3ae98b91e94)
 > * [《Swin Transformer 论文详解及程序解读》](https://zhuanlan.zhihu.com/p/401661320)
+
+
+
