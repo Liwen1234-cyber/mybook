@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/chinese-men-should-rebuild-their-faith-in-romantic-love/">中国男人应该重建对浪漫爱情的信念</a>- by stephenleng - Oct 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11320">为什么线性注意力要加Short Conv？</a>- by sci_spaces - Oct 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/04/%e8%bd%a6%e7%a5%b8-vii/">车祸 VII</a>- by onojyun - Oct 4, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ai-maps-how-new-antibiotic-targets-gut-bacteria-1003">AI maps how a new antibiotic targets gut bacteria</a>- by MIT - Oct 3, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/29/%e6%89%93%e4%b8%8d%e8%b4%a5%e7%9a%84%e7%b1%b3%e5%bc%8f%e8%83%9c%e5%88%a9%e6%b3%95/">打不败的米式胜利法</a>- by onojyun - Sep 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-09">CBOR 和 MsgPack 是一回事</a>- by est - Sep 27, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/hu-chenfeng-and-common-sense-based-knowledge/">户晨风与基于common sense的知识</a>- by stephenleng - Sep 27, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-brain-splits-vision-without-you-even-noticing-0926">How the brain splits up vision without you even noticing</a>- by MIT - Sep 26, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/adaptable-evaluation-justice-and-interest-groups-bruno-perreau-book-0926">An adaptable evaluation of justice and interest groups</a>- by MIT - Sep 26, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-brain-splits-vision-without-you-even-noticing-0926">How the brain splits up vision without you even noticing</a>- by MIT - Sep 26, 2025</li><!-- BLOG:END -->
 
 </details>
 
