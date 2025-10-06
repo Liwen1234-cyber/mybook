@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=BIClGkll2ss"><img width="200px" src="http://img.youtube.com/vi/BIClGkll2ss/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=BIClGkll2ss">成都动漫节《我的英雄学院》Coser遭千人霸凌。英国“中国间谍案”开庭前被高层撤销，情报被指直达蔡奇。陕西旬阳一男子结婚当天因彩礼问题跳河，警方辟谣【雪花每日新闻】</a></td>
+<td>Oct 5, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=xIXINavJrTk"><img width="200px" src="http://img.youtube.com/vi/xIXINavJrTk/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=xIXINavJrTk">西方国家真的被“入侵”了吗？让我们聊点政治敏感话题……《光明共和国》[西] 安德烈斯·巴尔瓦（República luminosa, by Andrés Barba）</a></td>
 <td>Oct 4, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Sep 27, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=BLJlaBOc15M"><img width="200px" src="http://img.youtube.com/vi/BLJlaBOc15M/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=BLJlaBOc15M">张雪峰，蓝战非突遭全平台主“禁止关注”，言论管制进一步升级。亩产万斤再度回归，CCTV报50亩水稻能收 75 万斤。台风“桦加沙”逼近深圳，华为坚持加班引发员工不满投稿【雪花每日新闻】</a></td>
-<td>Sep 26, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=sRC_EtK4xqE"><img width="200px" src="http://img.youtube.com/vi/sRC_EtK4xqE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=sRC_EtK4xqE">“塔西佗陷进”下的无奈之举：网信办再度开展网络整治，各大平台接受约谈。广州一医院发生一起严重伤医事件。福建一名高三女生因在食堂用免费例汤泡饭，被校长当场拍照并辱骂“臭要饭的”【雪花每日新闻】</a></td>
-<td>Sep 24, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Sep 26, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
