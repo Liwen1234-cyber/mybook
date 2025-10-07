@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-prediction-model-could-improve-reliability-fusion-power-plants-1007">New prediction model could improve the reliability of fusion power plants</a>- by MIT - Oct 7, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/printable-aluminum-alloy-sets-strength-records-may-enable-lighter-aircraft-parts-1007">Printable aluminum alloy sets strength records, may enable lighter aircraft parts</a>- by MIT - Oct 7, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-sheds-light-musicians-enhanced-attention-1006">Study sheds light on musicians’ enhanced attention</a>- by MIT - Oct 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/matthew-shoulders-named-head-department-chemistry-1006">Matthew Shoulders named head of the Department of Chemistry</a>- by MIT - Oct 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/report-sustainability-supply-chains-still-firm-level-priority-1006">Report: Sustainability in supply chains is still a firm-level priority</a>- by MIT - Oct 6, 2025</li>
@@ -40,9 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/saab-340-becomes-permanent-flight-test-asset-lincoln-laboratory-0930">Saab 340 becomes permanent flight-test asset at Lincoln Laboratory</a>- by MIT - Sep 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-new-mission-to-uranus-0930">3 Questions: How a new mission to Uranus could be just around the corner</a>- by MIT - Sep 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-joins-constructing-giant-magellan-telescope-0930">MIT joins in constructing the Giant Magellan Telescope</a>- by MIT - Sep 30, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/responding-to-generative-ai-climate-impact-0930">Responding to the climate impact of generative AI</a>- by MIT - Sep 30, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/30/%e8%ae%a4%e7%9f%a5%e9%99%8d%e7%bb%b4%e7%9a%84%e7%8e%8b%e7%89%8c%ef%bc%9a%e5%8f%97%e5%ae%b3%e8%80%85%e6%9c%89%e7%bd%aa%e8%ae%ba/">低认知的认知上限：受害者有罪论</a>- by onojyun - Sep 30, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/beacon-of-light-geolectric-lantern-0929">A beacon of light</a>- by MIT - Sep 29, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/responding-to-generative-ai-climate-impact-0930">Responding to the climate impact of generative AI</a>- by MIT - Sep 30, 2025</li><!-- BLOG:END -->
 
 </details>
 
