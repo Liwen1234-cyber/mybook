@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=dsz2pNNJzkU"><img width="200px" src="http://img.youtube.com/vi/dsz2pNNJzkU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=dsz2pNNJzkU">人民日报连续六天强调中国经济：“《不能因部分经济主体感受不好否定整体经济形式》”。柬埔寨“中国城”爆发大规模暴力事件。台风“博罗依”入侵广西百色，多地停水停电。【雪花每日新闻】</a></td>
+<td>Oct 7, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=BIClGkll2ss"><img width="200px" src="http://img.youtube.com/vi/BIClGkll2ss/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=BIClGkll2ss">成都动漫节《我的英雄学院》Coser遭千人霸凌。英国“中国间谍案”开庭前被高层撤销，情报被指直达蔡奇。陕西旬阳一男子结婚当天因彩礼问题跳河，警方辟谣【雪花每日新闻】</a></td>
 <td>Oct 5, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Sep 27, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=yzDyT4sBLjY"><img width="200px" src="http://img.youtube.com/vi/yzDyT4sBLjY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=yzDyT4sBLjY">宇宙被解释得越来越清楚，也越来越冷漠。我们还有什么必要活着？《这个宇宙和我有什么关系》[德] 哈拉尔德·莱施</a></td>
-<td>Sep 27, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=BLJlaBOc15M"><img width="200px" src="http://img.youtube.com/vi/BLJlaBOc15M/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=BLJlaBOc15M">张雪峰，蓝战非突遭全平台主“禁止关注”，言论管制进一步升级。亩产万斤再度回归，CCTV报50亩水稻能收 75 万斤。台风“桦加沙”逼近深圳，华为坚持加班引发员工不满投稿【雪花每日新闻】</a></td>
-<td>Sep 26, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Sep 27, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
