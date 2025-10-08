@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/laurent-demanet-co-director-center-computational-science-engineering-1007">Laurent Demanet appointed co-director of MIT Center for Computational Science and Engineering</a>- by MIT - Oct 7, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/fighting-health-planet-ai-priya-donti-1007">Fighting for the health of the planet with AI</a>- by MIT - Oct 7, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-prediction-model-could-improve-reliability-fusion-power-plants-1007">New prediction model could improve the reliability of fusion power plants</a>- by MIT - Oct 7, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/printable-aluminum-alloy-sets-strength-records-may-enable-lighter-aircraft-parts-1007">Printable aluminum alloy sets strength records, may enable lighter aircraft parts</a>- by MIT - Oct 7, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-sheds-light-musicians-enhanced-attention-1006">Study sheds light on musicians’ enhanced attention</a>- by MIT - Oct 6, 2025</li>
@@ -40,9 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-cognitive-scientists-reveal-why-some-sentences-stand-out-1001">MIT cognitive scientists reveal why some sentences stand out from others</a>- by MIT - Oct 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-mihaela-papa-addressing-world-challenges-0930">3 Questions: Addressing the world’s most pressing challenges</a>- by MIT - Sep 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/saab-340-becomes-permanent-flight-test-asset-lincoln-laboratory-0930">Saab 340 becomes permanent flight-test asset at Lincoln Laboratory</a>- by MIT - Sep 30, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-new-mission-to-uranus-0930">3 Questions: How a new mission to Uranus could be just around the corner</a>- by MIT - Sep 30, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-joins-constructing-giant-magellan-telescope-0930">MIT joins in constructing the Giant Magellan Telescope</a>- by MIT - Sep 30, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/responding-to-generative-ai-climate-impact-0930">Responding to the climate impact of generative AI</a>- by MIT - Sep 30, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-new-mission-to-uranus-0930">3 Questions: How a new mission to Uranus could be just around the corner</a>- by MIT - Sep 30, 2025</li><!-- BLOG:END -->
 
 </details>
 
