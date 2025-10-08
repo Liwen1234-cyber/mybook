@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/uncovering-new-physics-metals-manufacturing-1008">Uncovering new physics in metals manufacturing</a>- by MIT - Oct 8, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/engineered-natural-killer-cells-could-help-fight-cancer-1008">Engineered “natural killer” cells could help fight cancer</a>- by MIT - Oct 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/laurent-demanet-co-director-center-computational-science-engineering-1007">Laurent Demanet appointed co-director of MIT Center for Computational Science and Engineering</a>- by MIT - Oct 7, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/fighting-health-planet-ai-priya-donti-1007">Fighting for the health of the planet with AI</a>- by MIT - Oct 7, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-prediction-model-could-improve-reliability-fusion-power-plants-1007">New prediction model could improve the reliability of fusion power plants</a>- by MIT - Oct 7, 2025</li>
@@ -40,9 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/glm-4.6.html">一天之内，智谱和 Anthropic 都发了最强编程模型</a>- by ruanyifeng - Oct 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11307">AdamW的Weight RMS的渐近估计</a>- by sci_spaces - Oct 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-cognitive-scientists-reveal-why-some-sentences-stand-out-1001">MIT cognitive scientists reveal why some sentences stand out from others</a>- by MIT - Oct 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-mihaela-papa-addressing-world-challenges-0930">3 Questions: Addressing the world’s most pressing challenges</a>- by MIT - Sep 30, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/saab-340-becomes-permanent-flight-test-asset-lincoln-laboratory-0930">Saab 340 becomes permanent flight-test asset at Lincoln Laboratory</a>- by MIT - Sep 30, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-new-mission-to-uranus-0930">3 Questions: How a new mission to Uranus could be just around the corner</a>- by MIT - Sep 30, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-mihaela-papa-addressing-world-challenges-0930">3 Questions: Addressing the world’s most pressing challenges</a>- by MIT - Sep 30, 2025</li><!-- BLOG:END -->
 
 </details>
 
