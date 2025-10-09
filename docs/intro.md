@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=Q8Rbu5O0EKM"><img width="200px" src="http://img.youtube.com/vi/Q8Rbu5O0EKM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Q8Rbu5O0EKM">北京切断英国大使馆供水，施压伦敦批准中国“超级大使馆”。秋后算账，印尼要求TikTok提供抗议者数据。华尔街日报揭露中国绕过制裁暗中支付伊朗石油款【雪花每日新闻】</a></td>
+<td>Oct 9, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=dsz2pNNJzkU"><img width="200px" src="http://img.youtube.com/vi/dsz2pNNJzkU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=dsz2pNNJzkU">人民日报连续六天强调中国经济：“《不能因部分经济主体感受不好否定整体经济形式》”。柬埔寨“中国城”爆发大规模暴力事件。台风“博罗依”入侵广西百色，多地停水停电。【雪花每日新闻】</a></td>
 <td>Oct 7, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Sep 28, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=dlZM9yvw2QU"><img width="200px" src="http://img.youtube.com/vi/dlZM9yvw2QU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=dlZM9yvw2QU">“且听龙吟？中国航母试验电磁弹射成功，国防部宣布“大家期待的那一天不会太远”引发外界猜测。微信公众号发布文章《为什么跨性别更应该学习党史》【雪花每日新闻】</a></td>
-<td>Sep 27, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=yzDyT4sBLjY"><img width="200px" src="http://img.youtube.com/vi/yzDyT4sBLjY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=yzDyT4sBLjY">宇宙被解释得越来越清楚，也越来越冷漠。我们还有什么必要活着？《这个宇宙和我有什么关系》[德] 哈拉尔德·莱施</a></td>
 <td>Sep 27, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
