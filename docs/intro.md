@@ -13,6 +13,9 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-05">OKR 🔪 了 Google Reader</a>- by est - Oct 9, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/09/%e6%88%91%e4%b8%ba%e4%bb%80%e4%b9%88%e5%8e%8c%e6%81%b6-sora%ef%bc%9f/">我为什么厌恶 Sora？</a>- by onojyun - Oct 9, 2025</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-09">Fix WestData SN550/SN570 SSD slow read problem</a>- by est - Oct 9, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/immune-informed-brain-aging-research-offers-new-treatment-possibilities-1008">Immune-informed brain aging research offers new treatment possibilities, speakers say</a>- by MIT - Oct 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-schwarzman-college-computing-mbzuai-launch-collaboration-shape-future-ai-1008">MIT Schwarzman College of Computing and MBZUAI launch international collaboration to shape the future of AI</a>- by MIT - Oct 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/riccardo-comin-mit-alumni-named-moore-experimental-physics-investigators-1008">Riccardo Comin, two MIT alumni named 2025 Moore Experimental Physics Investigators</a>- by MIT - Oct 8, 2025</li>
@@ -39,10 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-affiliated-physicists-win-mcmillan-award-discovery-exotic-electronic-state-1002">MIT-affiliated physicists win McMillan Award for discovery of exotic electronic state</a>- by MIT - Oct 2, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/martin-trust-center-mit-entrepreneurship-ana-bakshi-executive-director-1002">Martin Trust Center for MIT Entrepreneurship welcomes Ana Bakshi as new executive director</a>- by MIT - Oct 2, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/lincoln-lab-unveils-most-powerful-ai-supercomputer-at-any-us-university-1002">Lincoln Lab unveils the most powerful AI supercomputer at any US university</a>- by MIT - Oct 2, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/simple-formula-could-guide-design-faster-charging-longer-lasting-batteries-1002">A simple formula could guide the design of faster-charging, longer-lasting batteries</a>- by MIT - Oct 2, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/accounting-uncertainty-help-engineers-design-complex-systems-1002">Accounting for uncertainty to help engineers design complex systems</a>- by MIT - Oct 2, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-opencourseware-living-testament-nobility-open-unbounded-learning-1001">MIT OpenCourseWare is “a living testament to the nobility of open, unbounded learning”</a>- by MIT - Oct 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/palladium-filters-could-enable-cheaper-more-efficient-generation-hydrogen-fuel-1001">Palladium filters could enable cheaper, more efficient generation of hydrogen fuel</a>- by MIT - Oct 1, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/simple-formula-could-guide-design-faster-charging-longer-lasting-batteries-1002">A simple formula could guide the design of faster-charging, longer-lasting batteries</a>- by MIT - Oct 2, 2025</li><!-- BLOG:END -->
 
 </details>
 
