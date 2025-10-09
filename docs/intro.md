@@ -13,6 +13,13 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/immune-informed-brain-aging-research-offers-new-treatment-possibilities-1008">Immune-informed brain aging research offers new treatment possibilities, speakers say</a>- by MIT - Oct 8, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-schwarzman-college-computing-mbzuai-launch-collaboration-shape-future-ai-1008">MIT Schwarzman College of Computing and MBZUAI launch international collaboration to shape the future of AI</a>- by MIT - Oct 8, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/riccardo-comin-mit-alumni-named-moore-experimental-physics-investigators-1008">Riccardo Comin, two MIT alumni named 2025 Moore Experimental Physics Investigators</a>- by MIT - Oct 8, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-reduce-greenhouse-gas-emissions-ammonia-production-1008">How to reduce greenhouse gas emissions from ammonia production</a>- by MIT - Oct 8, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/using-generative-ai-diversify-virtual-training-grounds-robots-1008">Using generative AI to diversify virtual training grounds for robots</a>- by MIT - Oct 8, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-physicists-improve-atomic-clocks-precision-1008">MIT physicists improve the precision of atomic clocks</a>- by MIT - Oct 8, 2025</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11328">DiVeQ：一种非常简洁的VQ训练方案</a>- by sci_spaces - Oct 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/uncovering-new-physics-metals-manufacturing-1008">Uncovering new physics in metals manufacturing</a>- by MIT - Oct 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/engineered-natural-killer-cells-could-help-fight-cancer-1008">Engineered “natural killer” cells could help fight cancer</a>- by MIT - Oct 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/laurent-demanet-co-director-center-computational-science-engineering-1007">Laurent Demanet appointed co-director of MIT Center for Computational Science and Engineering</a>- by MIT - Oct 7, 2025</li>
@@ -35,14 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/simple-formula-could-guide-design-faster-charging-longer-lasting-batteries-1002">A simple formula could guide the design of faster-charging, longer-lasting batteries</a>- by MIT - Oct 2, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/accounting-uncertainty-help-engineers-design-complex-systems-1002">Accounting for uncertainty to help engineers design complex systems</a>- by MIT - Oct 2, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-opencourseware-living-testament-nobility-open-unbounded-learning-1001">MIT OpenCourseWare is “a living testament to the nobility of open, unbounded learning”</a>- by MIT - Oct 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/concrete-battery-now-packs-ten-times-power-1001">Concrete “battery” developed at MIT now packs 10 times the power</a>- by MIT - Oct 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/palladium-filters-could-enable-cheaper-more-efficient-generation-hydrogen-fuel-1001">Palladium filters could enable cheaper, more efficient generation of hydrogen fuel</a>- by MIT - Oct 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/cysteine-rich-diet-may-promote-intestinal-lining-regeneration-study-suggests-1001">A cysteine-rich diet may promote regeneration of the intestinal lining, study suggests</a>- by MIT - Oct 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/system-lets-people-personalize-online-social-spaces-while-staying-connected-1001">System lets people personalize online social spaces while staying connected with others</a>- by MIT - Oct 1, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/glm-4.6.html">一天之内，智谱和 Anthropic 都发了最强编程模型</a>- by ruanyifeng - Oct 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11307">AdamW的Weight RMS的渐近估计</a>- by sci_spaces - Oct 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-cognitive-scientists-reveal-why-some-sentences-stand-out-1001">MIT cognitive scientists reveal why some sentences stand out from others</a>- by MIT - Oct 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-mihaela-papa-addressing-world-challenges-0930">3 Questions: Addressing the world’s most pressing challenges</a>- by MIT - Sep 30, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/palladium-filters-could-enable-cheaper-more-efficient-generation-hydrogen-fuel-1001">Palladium filters could enable cheaper, more efficient generation of hydrogen fuel</a>- by MIT - Oct 1, 2025</li><!-- BLOG:END -->
 
 </details>
 
