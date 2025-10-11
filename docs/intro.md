@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-releases-financials-and-endowment-figures-1010">MIT releases financials and endowment figures for 2025</a>- by MIT - Oct 10, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ray-kurzwei-reinforces-his-optimism-tech-progress-1010">Ray Kurzweil ’70 reinforces his optimism in tech progress</a>- by MIT - Oct 10, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/10/%e5%b0%8f%e5%ad%97%e8%90%a5%e9%94%80%e4%b8%8e%e5%9b%bd%e8%b4%a7%e9%9b%b6%e5%92%8c%e6%b8%b8%e6%88%8f/">小字营销与国货零和游戏</a>- by onojyun - Oct 10, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-368.html">科技爱好者周刊（第 368 期）：不要这样管理软件团队</a>- by ruanyifeng - Oct 10, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/chinese-men-should-rebuild-their-faith-in-romantic-love/">中国男人应该重建对浪漫爱情的信念</a>- by stephenleng - Oct 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11320">为什么线性注意力要加Short Conv？</a>- by sci_spaces - Oct 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/04/%e8%bd%a6%e7%a5%b8-vii/">车祸 VII</a>- by onojyun - Oct 4, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ai-maps-how-new-antibiotic-targets-gut-bacteria-1003">AI maps how a new antibiotic targets gut bacteria</a>- by MIT - Oct 3, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/secretary-energy-chris-wright-visits-mit-1003">Secretary of Energy Chris Wright ’85 visits MIT</a>- by MIT - Oct 3, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ai-maps-how-new-antibiotic-targets-gut-bacteria-1003">AI maps how a new antibiotic targets gut bacteria</a>- by MIT - Oct 3, 2025</li><!-- BLOG:END -->
 
 </details>
 
