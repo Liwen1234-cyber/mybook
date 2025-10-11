@@ -58,6 +58,12 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=FOcuofk8Ul8"><img width="200px" src="http://img.youtube.com/vi/FOcuofk8Ul8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=FOcuofk8Ul8">中国公务员大量使用ChatGPT处理中共内部文件。江西社科院发表最新结论：《易经》是马克思生态思想的理论来源。安徽一教师因传播“躺平”“摆烂”等负能量错误观点被处理【雪花每日新闻】</a></td>
+<td>Oct 11, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=4mfbfedgL08"><img width="200px" src="http://img.youtube.com/vi/4mfbfedgL08/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=4mfbfedgL08">现在的中国，就是30年前的日本？从“家里蹲”到“大逃杀”，年轻人都经历了什么？《00年代的想象力》[日]宇野常宽</a></td>
+<td>Oct 11, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Q8Rbu5O0EKM"><img width="200px" src="http://img.youtube.com/vi/Q8Rbu5O0EKM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Q8Rbu5O0EKM">北京切断英国大使馆供水，施压伦敦批准中国“超级大使馆”。秋后算账，印尼要求TikTok提供抗议者数据。华尔街日报揭露中国绕过制裁暗中支付伊朗石油款【雪花每日新闻】</a></td>
 <td>Oct 9, 2025</td></tr>
@@ -81,13 +87,7 @@ slug: /
 <td>Sep 30, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=8iFvM7WUUs8"><img width="200px" src="http://img.youtube.com/vi/8iFvM7WUUs8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=8iFvM7WUUs8">【生成式人工智慧與機器學習導論2025】第3講：解剖大型語言模型</a></td>
-<td>Sep 28, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=LZ2FOjl0WaU"><img width="200px" src="http://img.youtube.com/vi/LZ2FOjl0WaU/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=LZ2FOjl0WaU">临近十一，大批网友被集体无差别禁言封号。多地学校再次爆发学生抗议，要求恢复双休。上海海事大学军训彩排多人中暑，校方威胁不准视频照片外传【雪花每日新闻】</a></td>
-<td>Sep 28, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=dlZM9yvw2QU"><img width="200px" src="http://img.youtube.com/vi/dlZM9yvw2QU/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=dlZM9yvw2QU">“且听龙吟？中国航母试验电磁弹射成功，国防部宣布“大家期待的那一天不会太远”引发外界猜测。微信公众号发布文章《为什么跨性别更应该学习党史》【雪花每日新闻】</a></td>
-<td>Sep 27, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Sep 28, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
