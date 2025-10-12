@@ -13,36 +13,36 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-10">gzip 炸弹检测</a>- by est - Oct 11, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/11/%e6%88%91%e4%b8%ba%e4%bb%80%e4%b9%88%e5%8e%8c%e6%81%b6-sora%ef%bc%9fii/">我为什么厌恶 Sora？II</a>- by onojyun - Oct 11, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-releases-financials-and-endowment-figures-1010">MIT releases financials and endowment figures for 2025</a>- by MIT - Oct 10, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ray-kurzwei-reinforces-his-optimism-tech-progress-1010">Ray Kurzweil ’70 reinforces his optimism in tech progress</a>- by MIT - Oct 10, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/10/%e5%b0%8f%e5%ad%97%e8%90%a5%e9%94%80%e4%b8%8e%e5%9b%bd%e8%b4%a7%e9%9b%b6%e5%92%8c%e6%b8%b8%e6%88%8f/">小字营销与国货零和游戏</a>- by onojyun - Oct 10, 2025</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-368.html">科技爱好者周刊（第 368 期）：不要这样管理软件团队</a>- by ruanyifeng - Oct 10, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/gene-wei-li-named-associate-head-department-biology-1009">Gene-Wei Li named associate head of the Department of Biology</a>- by MIT - Oct 9, 2025</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-05">OKR 🔪 了 Google Reader</a>- by est - Oct 9, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/09/%e6%88%91%e4%b8%ba%e4%bb%80%e4%b9%88%e5%8e%8c%e6%81%b6-sora%ef%bc%9f/">我为什么厌恶 Sora？</a>- by onojyun - Oct 9, 2025</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-09">Fix WestData SN550/SN570 SSD slow read problem</a>- by est - Oct 9, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/immune-informed-brain-aging-research-offers-new-treatment-possibilities-1008">Immune-informed brain aging research offers new treatment possibilities, speakers say</a>- by MIT - Oct 8, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-schwarzman-college-computing-mbzuai-launch-collaboration-shape-future-ai-1008">MIT Schwarzman College of Computing and MBZUAI launch international collaboration to shape the future of AI</a>- by MIT - Oct 8, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/riccardo-comin-mit-alumni-named-moore-experimental-physics-investigators-1008">Riccardo Comin, two MIT alumni named 2025 Moore Experimental Physics Investigators</a>- by MIT - Oct 8, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-reduce-greenhouse-gas-emissions-ammonia-production-1008">How to reduce greenhouse gas emissions from ammonia production</a>- by MIT - Oct 8, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/using-generative-ai-diversify-virtual-training-grounds-robots-1008">Using generative AI to diversify virtual training grounds for robots</a>- by MIT - Oct 8, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-physicists-improve-atomic-clocks-precision-1008">MIT physicists improve the precision of atomic clocks</a>- by MIT - Oct 8, 2025</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11328">DiVeQ：一种非常简洁的VQ训练方案</a>- by sci_spaces - Oct 8, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/uncovering-new-physics-metals-manufacturing-1008">Uncovering new physics in metals manufacturing</a>- by MIT - Oct 8, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/engineered-natural-killer-cells-could-help-fight-cancer-1008">Engineered “natural killer” cells could help fight cancer</a>- by MIT - Oct 8, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/laurent-demanet-co-director-center-computational-science-engineering-1007">Laurent Demanet appointed co-director of MIT Center for Computational Science and Engineering</a>- by MIT - Oct 7, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/fighting-health-planet-ai-priya-donti-1007">Fighting for the health of the planet with AI</a>- by MIT - Oct 7, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-prediction-model-could-improve-reliability-fusion-power-plants-1007">New prediction model could improve the reliability of fusion power plants</a>- by MIT - Oct 7, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/printable-aluminum-alloy-sets-strength-records-may-enable-lighter-aircraft-parts-1007">Printable aluminum alloy sets strength records, may enable lighter aircraft parts</a>- by MIT - Oct 7, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-sheds-light-musicians-enhanced-attention-1006">Study sheds light on musicians’ enhanced attention</a>- by MIT - Oct 6, 2025</li>
+<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/matthew-shoulders-named-head-department-chemistry-1006">Matthew Shoulders named head of the Department of Chemistry</a>- by MIT - Oct 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/report-sustainability-supply-chains-still-firm-level-priority-1006">Report: Sustainability in supply chains is still a firm-level priority</a>- by MIT - Oct 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/chemists-create-red-fluorescent-dyes-may-enable-clearer-biomedical-imaging-1006">Chemists create red fluorescent dyes that may enable clearer biomedical imaging</a>- by MIT - Oct 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/06/%e6%83%85%e7%bb%aa%e5%8c%96%e6%8e%a8%e7%90%86/">情绪化推理</a>- by onojyun - Oct 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/chinese-men-should-rebuild-their-faith-in-romantic-love/">中国男人应该重建对浪漫爱情的信念</a>- by stephenleng - Oct 5, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11320">为什么线性注意力要加Short Conv？</a>- by sci_spaces - Oct 5, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/04/%e8%bd%a6%e7%a5%b8-vii/">车祸 VII</a>- by onojyun - Oct 4, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ai-maps-how-new-antibiotic-targets-gut-bacteria-1003">AI maps how a new antibiotic targets gut bacteria</a>- by MIT - Oct 3, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/secretary-energy-chris-wright-visits-mit-1003">Secretary of Energy Chris Wright ’85 visits MIT</a>- by MIT - Oct 3, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-affiliated-physicists-win-mcmillan-award-discovery-exotic-electronic-state-1002">MIT-affiliated physicists win McMillan Award for discovery of exotic electronic state</a>- by MIT - Oct 2, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/martin-trust-center-mit-entrepreneurship-ana-bakshi-executive-director-1002">Martin Trust Center for MIT Entrepreneurship welcomes Ana Bakshi as new executive director</a>- by MIT - Oct 2, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/lincoln-lab-unveils-most-powerful-ai-supercomputer-at-any-us-university-1002">Lincoln Lab unveils the most powerful AI supercomputer at any US university</a>- by MIT - Oct 2, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/simple-formula-could-guide-design-faster-charging-longer-lasting-batteries-1002">A simple formula could guide the design of faster-charging, longer-lasting batteries</a>- by MIT - Oct 2, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/accounting-uncertainty-help-engineers-design-complex-systems-1002">Accounting for uncertainty to help engineers design complex systems</a>- by MIT - Oct 2, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-opencourseware-living-testament-nobility-open-unbounded-learning-1001">MIT OpenCourseWare is “a living testament to the nobility of open, unbounded learning”</a>- by MIT - Oct 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/concrete-battery-now-packs-ten-times-power-1001">Concrete “battery” developed at MIT now packs 10 times the power</a>- by MIT - Oct 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/palladium-filters-could-enable-cheaper-more-efficient-generation-hydrogen-fuel-1001">Palladium filters could enable cheaper, more efficient generation of hydrogen fuel</a>- by MIT - Oct 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/cysteine-rich-diet-may-promote-intestinal-lining-regeneration-study-suggests-1001">A cysteine-rich diet may promote regeneration of the intestinal lining, study suggests</a>- by MIT - Oct 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/system-lets-people-personalize-online-social-spaces-while-staying-connected-1001">System lets people personalize online social spaces while staying connected with others</a>- by MIT - Oct 1, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/glm-4.6.html">一天之内，智谱和 Anthropic 都发了最强编程模型</a>- by ruanyifeng - Oct 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11307">AdamW的Weight RMS的渐近估计</a>- by sci_spaces - Oct 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-cognitive-scientists-reveal-why-some-sentences-stand-out-1001">MIT cognitive scientists reveal why some sentences stand out from others</a>- by MIT - Oct 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-mihaela-papa-addressing-world-challenges-0930">3 Questions: Addressing the world’s most pressing challenges</a>- by MIT - Sep 30, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/saab-340-becomes-permanent-flight-test-asset-lincoln-laboratory-0930">Saab 340 becomes permanent flight-test asset at Lincoln Laboratory</a>- by MIT - Sep 30, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/3-questions-new-mission-to-uranus-0930">3 Questions: How a new mission to Uranus could be just around the corner</a>- by MIT - Sep 30, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-joins-constructing-giant-magellan-telescope-0930">MIT joins in constructing the Giant Magellan Telescope</a>- by MIT - Sep 30, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/responding-to-generative-ai-climate-impact-0930">Responding to the climate impact of generative AI</a>- by MIT - Sep 30, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/30/%e8%ae%a4%e7%9f%a5%e9%99%8d%e7%bb%b4%e7%9a%84%e7%8e%8b%e7%89%8c%ef%bc%9a%e5%8f%97%e5%ae%b3%e8%80%85%e6%9c%89%e7%bd%aa%e8%ae%ba/">低认知的认知上限：受害者有罪论</a>- by onojyun - Sep 30, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/beacon-of-light-geolectric-lantern-0929">A beacon of light</a>- by MIT - Sep 29, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/first-animals-earth-may-have-been-sea-sponges-study-suggests-0929">The first animals on Earth may have been sea sponges, study suggests</a>- by MIT - Sep 29, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/29/%e6%89%93%e4%b8%8d%e8%b4%a5%e7%9a%84%e7%b1%b3%e5%bc%8f%e8%83%9c%e5%88%a9%e6%b3%95/">打不败的米式胜利法</a>- by onojyun - Sep 29, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11320">为什么线性注意力要加Short Conv？</a>- by sci_spaces - Oct 5, 2025</li><!-- BLOG:END -->
 
 </details>
 
@@ -58,6 +58,18 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=FOcuofk8Ul8"><img width="200px" src="http://img.youtube.com/vi/FOcuofk8Ul8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=FOcuofk8Ul8">中国公务员大量使用ChatGPT处理中共内部文件。江西社科院发表最新结论：《易经》是马克思生态思想的理论来源。安徽一教师因传播“躺平”“摆烂”等负能量错误观点被处理【雪花每日新闻】</a></td>
+<td>Oct 11, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=4mfbfedgL08"><img width="200px" src="http://img.youtube.com/vi/4mfbfedgL08/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=4mfbfedgL08">现在的中国，就是30年前的日本？从“家里蹲”到“大逃杀”，年轻人都经历了什么？《00年代的想象力》[日]宇野常宽</a></td>
+<td>Oct 11, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=Q8Rbu5O0EKM"><img width="200px" src="http://img.youtube.com/vi/Q8Rbu5O0EKM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Q8Rbu5O0EKM">北京切断英国大使馆供水，施压伦敦批准中国“超级大使馆”。秋后算账，印尼要求TikTok提供抗议者数据。华尔街日报揭露中国绕过制裁暗中支付伊朗石油款【雪花每日新闻】</a></td>
+<td>Oct 9, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=dsz2pNNJzkU"><img width="200px" src="http://img.youtube.com/vi/dsz2pNNJzkU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=dsz2pNNJzkU">人民日报连续六天强调中国经济：“《不能因部分经济主体感受不好否定整体经济形式》”。柬埔寨“中国城”爆发大规模暴力事件。台风“博罗依”入侵广西百色，多地停水停电。【雪花每日新闻】</a></td>
+<td>Oct 7, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=BIClGkll2ss"><img width="200px" src="http://img.youtube.com/vi/BIClGkll2ss/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=BIClGkll2ss">成都动漫节《我的英雄学院》Coser遭千人霸凌。英国“中国间谍案”开庭前被高层撤销，情报被指直达蔡奇。陕西旬阳一男子结婚当天因彩礼问题跳河，警方辟谣【雪花每日新闻】</a></td>
 <td>Oct 5, 2025</td></tr>
@@ -75,25 +87,22 @@ slug: /
 <td>Sep 30, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=8iFvM7WUUs8"><img width="200px" src="http://img.youtube.com/vi/8iFvM7WUUs8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=8iFvM7WUUs8">【生成式人工智慧與機器學習導論2025】第3講：解剖大型語言模型</a></td>
-<td>Sep 28, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=LZ2FOjl0WaU"><img width="200px" src="http://img.youtube.com/vi/LZ2FOjl0WaU/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=LZ2FOjl0WaU">临近十一，大批网友被集体无差别禁言封号。多地学校再次爆发学生抗议，要求恢复双休。上海海事大学军训彩排多人中暑，校方威胁不准视频照片外传【雪花每日新闻】</a></td>
-<td>Sep 28, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=dlZM9yvw2QU"><img width="200px" src="http://img.youtube.com/vi/dlZM9yvw2QU/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=dlZM9yvw2QU">“且听龙吟？中国航母试验电磁弹射成功，国防部宣布“大家期待的那一天不会太远”引发外界猜测。微信公众号发布文章《为什么跨性别更应该学习党史》【雪花每日新闻】</a></td>
-<td>Sep 27, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=yzDyT4sBLjY"><img width="200px" src="http://img.youtube.com/vi/yzDyT4sBLjY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=yzDyT4sBLjY">宇宙被解释得越来越清楚，也越来越冷漠。我们还有什么必要活着？《这个宇宙和我有什么关系》[德] 哈拉尔德·莱施</a></td>
-<td>Sep 27, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=BLJlaBOc15M"><img width="200px" src="http://img.youtube.com/vi/BLJlaBOc15M/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=BLJlaBOc15M">张雪峰，蓝战非突遭全平台主“禁止关注”，言论管制进一步升级。亩产万斤再度回归，CCTV报50亩水稻能收 75 万斤。台风“桦加沙”逼近深圳，华为坚持加班引发员工不满投稿【雪花每日新闻】</a></td>
-<td>Sep 26, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Sep 28, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
 ## GitHub Trending
 ### All language
 
+* 【2025-10-10】[supermemoryai / supermemory](https://github.com/supermemoryai/supermemory) - Memory engine and app that is extremely fast, scalable. The Memory API for the AI era.
+* 【2025-10-10】[coze-dev / coze-studio](https://github.com/coze-dev/coze-studio) - An AI agent development platform with all-in-one visual tools, simplifying agent creation, debugging, and deployment like never before. Coze your way to AI Agent creation.
+* 【2025-10-09】[google / computer-use-preview](https://github.com/google/computer-use-preview) - 
+* 【2025-10-09】[TibixDev / winboat](https://github.com/TibixDev/winboat) - Run Windows apps on 🐧 Linux with ✨ seamless integration
+* 【2025-10-09】[timelinize / timelinize](https://github.com/timelinize/timelinize) - Store your data from all your accounts and devices in a single cohesive timeline on your own computer
+* 【2025-10-09】[rust-lang / rustfmt](https://github.com/rust-lang/rustfmt) - Format Rust code
+* 【2025-10-09】[PixelGuys / Cubyz](https://github.com/PixelGuys/Cubyz) - Voxel sandbox game with a large render distance, procedurally generated content and some cool graphical effects.
+* 【2025-10-06】[BeehiveInnovations / zen-mcp-server](https://github.com/BeehiveInnovations/zen-mcp-server) - The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Custom Model / All Of The Above] working as one.
+* 【2025-10-06】[openemr / openemr](https://github.com/openemr/openemr) - The most popular open source electronic health records and medical practice management solution.
 * 【2025-10-05】[aandrew-me / ytDownloader](https://github.com/aandrew-me/ytDownloader) - Desktop App for downloading Videos and Audios from hundreds of sites
 * 【2025-10-04】[paaatrick / playball](https://github.com/paaatrick/playball) - Watch MLB games from the comfort of your own terminal
 * 【2025-10-04】[simular-ai / Agent-S](https://github.com/simular-ai/Agent-S) - Agent S: an open agentic framework that uses computers like a human
@@ -109,11 +118,22 @@ slug: /
 
 ### Java
 
+* 【2025-10-08】[timestored / qstudio](https://github.com/timestored/qstudio) - qStudio - Free SQL Analysis Tool
+* 【2025-10-07】[jenkinsci / configuration-as-code-plugin](https://github.com/jenkinsci/configuration-as-code-plugin) - Jenkins Configuration as Code Plugin
 * 【2025-10-04】[DhanushNehru / Hacktoberfest2025](https://github.com/DhanushNehru/Hacktoberfest2025) - Hacktoberfest 2025 OPEN FIRST Pull Request - SUPPORT OPEN SOURCE - Don't forget to spread love and if you like give us a ⭐️
 * 【2025-10-03】[adityatandon15 / LLD](https://github.com/adityatandon15/LLD) - All Code of LLD Playlist
 * 【2025-10-02】[DSpace / DSpace](https://github.com/DSpace/DSpace) - (Official) The DSpace digital asset management system that powers your Institutional Repository
 ### Python
 
+* 【2025-10-11】[Ksuriuri / index-tts-vllm](https://github.com/Ksuriuri/index-tts-vllm) - Added vLLM support to IndexTTS for faster inference.
+* 【2025-10-11】[OpenRLHF / OpenRLHF](https://github.com/OpenRLHF/OpenRLHF) - An Easy-to-use, Scalable and High-performance RLHF Framework based on Ray (PPO & GRPO & REINFORCE++ & vLLM & Ray & Dynamic Sampling & Async Agentic RL)
+* 【2025-10-10】[intruder-io / autoswagger](https://github.com/intruder-io/autoswagger) - Autoswagger by Intruder - detect API auth weaknesses
+* 【2025-10-09】[google / langextract](https://github.com/google/langextract) - A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.
+* 【2025-10-09】[sapientinc / HRM](https://github.com/sapientinc/HRM) - Hierarchical Reasoning Model Official Release
+* 【2025-10-09】[aws / bedrock-agentcore-sdk-python](https://github.com/aws/bedrock-agentcore-sdk-python) - Python SDK for transforming any AI agent into a production-ready application. Framework-agnostic primitives for runtime, memory, authentication, and tools with AWS-managed infrastructure.
+* 【2025-10-08】[giantpinkrobots / varia](https://github.com/giantpinkrobots/varia) - Download manager that supports regular downloads, torrents and videos
+* 【2025-10-07】[Fannovel16 / comfyui_controlnet_aux](https://github.com/Fannovel16/comfyui_controlnet_aux) - ComfyUI's ControlNet Auxiliary Preprocessors
+* 【2025-10-06】[ScrapeGraphAI / Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai) - Python scraper based on AI
 * 【2025-10-05】[jiji262 / douyin-downloader](https://github.com/jiji262/douyin-downloader) - 抖音批量下载工具，去水印，支持视频、图集、合集、音乐(原声)。免费！免费！免费！
 * 【2025-10-03】[yichuan-w / LEANN](https://github.com/yichuan-w/LEANN) - RAG on Everything with LEANN. Enjoy 97% storage savings while running a fast, accurate, and 100% private RAG application on your personal device.
 * 【2025-10-02】[Mr-Homeless / waldo](https://github.com/Mr-Homeless/waldo) - Waldo Vision | Cheat detection
@@ -121,21 +141,32 @@ slug: /
 
 ### Matlab
 
+* 【2025-10-07】[KULeuvenNeuromechanics / PredSim](https://github.com/KULeuvenNeuromechanics/PredSim) - Generate predictive simulations of human locomotion
 * 【2025-10-03】[UniprJRC / DSconMATLAB](https://github.com/UniprJRC/DSconMATLAB) - Il sito che contiene materiale aggiuntivo e tutti i files di codice MATLAB degli esercizi e delle figure del libro.
 ### Markdown
 
+* 【2025-10-10】[gbdev / pandocs](https://github.com/gbdev/pandocs) - The single, most comprehensive Game Boy technical reference.
 ### Jupyter-notebook
 
+* 【2025-10-07】[fineanmol / Hacktoberfest2025](https://github.com/fineanmol/Hacktoberfest2025) - Make your first Pull Request on Hacktoberfest 2025. Don't forget to spread love and if you like give us a ⭐️
+* 【2025-10-07】[WhisperSpeech / WhisperSpeech](https://github.com/WhisperSpeech/WhisperSpeech) - An Open Source text-to-speech system built by inverting Whisper.
 * 【2025-10-04】[DHEERAJHARODE / Hacktoberfest2025-Open-source-](https://github.com/DHEERAJHARODE/Hacktoberfest2025-Open-source-) - Send your valuable codes here
 * 【2025-10-03】[awslabs / amazon-bedrock-agentcore-samples](https://github.com/awslabs/amazon-bedrock-agentcore-samples) - Amazon Bedrock Agentcore accelerates AI agents into production with the scale, reliability, and security, critical to real-world deployment.
 * 【2025-10-02】[yesiamrajeev / Hacktoberfest2025](https://github.com/yesiamrajeev/Hacktoberfest2025) - Star ˗ˏˋ ★ ˎˊ˗ this repo now to contribute in this repository and gain experience. Happy-Hacking. Contribute to this Repo as well :- https://github.com/yesiamrajeev/Hacktoberfest2025-Portfolio
 ### Javascript
 
+* 【2025-10-10】[davila7 / claude-code-templates](https://github.com/davila7/claude-code-templates) - CLI tool for configuring and monitoring Claude Code
+* 【2025-10-10】[kairi003 / Get-cookies.txt-LOCALLY](https://github.com/kairi003/Get-cookies.txt-LOCALLY) - Get cookies.txt, NEVER send information outside.
+* 【2025-10-08】[ServiceNowDevProgram / code-snippets](https://github.com/ServiceNowDevProgram/code-snippets) - ServiceNow's Code Snippets community repository, managed by the Developer Program and the sndevs community.
+* 【2025-10-07】[basecamp / lexxy](https://github.com/basecamp/lexxy) - 
+* 【2025-10-06】[Moustachauve / cookie-editor](https://github.com/Moustachauve/cookie-editor) - A powerful browser extension to create, edit and delete cookies
 * 【2025-10-05】[paperwm / PaperWM](https://github.com/paperwm/PaperWM) - Tiled scrollable window management for GNOME Shell
 * 【2025-10-04】[yep-yogesh / Guessync](https://github.com/yep-yogesh/Guessync) - A full-stack, real-time multiplayer music guessing game built with React, Firebase Auth, Socket.IO, MongoDB, and Vite. Integrated with Spotify, YouTube, and GeminiAI to enable AI-powered hints, audio playback and fuzzy-matched answers.
 * 【2025-10-02】[Coding-Solo / godot-mcp](https://github.com/Coding-Solo/godot-mcp) - MCP server for interfacing with Godot game engine. Provides tools for launching the editor, running projects, and capturing debug output.
 ### C
 
+* 【2025-10-07】[landley / toybox](https://github.com/landley/toybox) - toybox
+* 【2025-10-06】[Cairo-Dock / cairo-dock-core](https://github.com/Cairo-Dock/cairo-dock-core) - Core part of Cairo-Dock project.
 * 【2025-10-04】[DanielSant0s / AthenaEnv](https://github.com/DanielSant0s/AthenaEnv) - A complete Javascript environment for creating homebrew applications and games on PlayStation 2.
 * 【2025-10-03】[tvlabs / edge264](https://github.com/tvlabs/edge264) - Simple H.264 decoder
 * 【2025-10-03】[jkuhlmann / cgltf](https://github.com/jkuhlmann/cgltf) - 💠 Single-file glTF 2.0 loader and writer written in C99
@@ -144,11 +175,15 @@ slug: /
 
 ### Css
 
+* 【2025-10-09】[avinash201199 / stopwatch](https://github.com/avinash201199/stopwatch) - Stop watch using javascript
 * 【2025-10-05】[Gonzalo-D-Sales / obsidian-velocity](https://github.com/Gonzalo-D-Sales/obsidian-velocity) - A radically modern theme for Obsidian.
 * 【2025-10-03】[supabase / supabase-js](https://github.com/supabase/supabase-js) - An isomorphic Javascript client for Supabase. Query your Supabase database, subscribe to realtime events, upload and download files, browse typescript examples, invoke postgres functions via rpc, invoke supabase edge functions, query pgvector.
 * 【2025-10-03】[neeraj542 / Personal-Finance-Tracker](https://github.com/neeraj542/Personal-Finance-Tracker) - The Personal Finance Tracker is a web application designed to help individuals manage their finances effectively. It provides a user-friendly interface for tracking income and expenses, setting financial goals, and monitoring budget limits.
 ### Unknown
 
+* 【2025-10-10】[kirodotdev / Kiro](https://github.com/kirodotdev/Kiro) - Kiro is an agentic IDE that works alongside you from prototype to production.
+* 【2025-10-09】[filipecalegario / awesome-vibe-coding](https://github.com/filipecalegario/awesome-vibe-coding) - A curated list of vibe coding references, collaborating with AI to write code.
+* 【2025-10-06】[hyprland-community / awesome-hyprland](https://github.com/hyprland-community/awesome-hyprland) - Awesome list for Hyprland [maintainer=@yavko]
 * 【2025-10-03】[doggy8088 / github-copilot-configs](https://github.com/doggy8088/github-copilot-configs) - Will 保哥整理的最佳 GitHub Copilot 設定
 ### Go
 
@@ -156,10 +191,12 @@ slug: /
 
 ### C++
 
+* 【2025-10-06】[google-ai-edge / LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) - 
 * 【2025-10-03】[frankarobotics / franka_ros2](https://github.com/frankarobotics/franka_ros2) - ROS 2 integration for Franka research robots
 * 【2025-10-02】[tile-ai / tilelang](https://github.com/tile-ai/tilelang) - Domain-specific language designed to streamline the development of high-performance GPU/CPU/Accelerators kernels
 ### Html
 
+* 【2025-10-10】[xeefei / X-Panel](https://github.com/xeefei/X-Panel) - 〔X-Panel 面板〕，Xray panel supporting multi-protocol multi-user expire day & traffic & Device restrictions (Vless & XTLS & Reality & XHTTP & Vision Seed & Switch)，集成【一键配置】生成功能。
 * 【2025-10-03】[zaproxy / zap-extensions](https://github.com/zaproxy/zap-extensions) - ZAP Add-ons
 * 【2025-10-02】[bobbyiliev / 101-linux-commands](https://github.com/bobbyiliev/101-linux-commands) - 101 Linux commands Open-source eBook and CLI tool
 * 【2025-10-02】[cisco / cisco-mibs](https://github.com/cisco/cisco-mibs) - Various SNMP MIBs from Cisco
