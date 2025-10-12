@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=KRbYPB8NkdA"><img width="200px" src="http://img.youtube.com/vi/KRbYPB8NkdA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=KRbYPB8NkdA">特朗普宣布第三场中美贸易战开打，币股闪崩中共开启家庭教会大抓捕，多名牧师被捕厦门公安局征集台湾网军18名核心骨干犯罪线索【雪花每日新闻】</a></td>
+<td>Oct 12, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=FOcuofk8Ul8"><img width="200px" src="http://img.youtube.com/vi/FOcuofk8Ul8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=FOcuofk8Ul8">中国公务员大量使用ChatGPT处理中共内部文件。江西社科院发表最新结论：《易经》是马克思生态思想的理论来源。安徽一教师因传播“躺平”“摆烂”等负能量错误观点被处理【雪花每日新闻】</a></td>
 <td>Oct 11, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Oct 1, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=70HB3Toys0Y"><img width="200px" src="http://img.youtube.com/vi/70HB3Toys0Y/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=70HB3Toys0Y">湖南一信访局干部因帮助访民上访被双开。华南理工大学教师校内撞人，学生悼念献花被阻止。李强出席纽约联合国大会，中共气氛组现场领钱【雪花每日新闻】</a></td>
-<td>Sep 30, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=8iFvM7WUUs8"><img width="200px" src="http://img.youtube.com/vi/8iFvM7WUUs8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=8iFvM7WUUs8">【生成式人工智慧與機器學習導論2025】第3講：解剖大型語言模型</a></td>
-<td>Sep 28, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Sep 30, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
