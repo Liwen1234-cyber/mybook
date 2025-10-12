@@ -15,34 +15,34 @@ slug: /
 <!-- BLOG:START -->
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-10">gzip 炸弹检测</a>- by est - Oct 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/11/%e6%88%91%e4%b8%ba%e4%bb%80%e4%b9%88%e5%8e%8c%e6%81%b6-sora%ef%bc%9fii/">我为什么厌恶 Sora？II</a>- by onojyun - Oct 11, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-releases-financials-and-endowment-figures-1010">MIT releases financials and endowment figures for 2025</a>- by MIT - Oct 10, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/ray-kurzwei-reinforces-his-optimism-tech-progress-1010">Ray Kurzweil ’70 reinforces his optimism in tech progress</a>- by MIT - Oct 10, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/10/%e5%b0%8f%e5%ad%97%e8%90%a5%e9%94%80%e4%b8%8e%e5%9b%bd%e8%b4%a7%e9%9b%b6%e5%92%8c%e6%b8%b8%e6%88%8f/">小字营销与国货零和游戏</a>- by onojyun - Oct 10, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-368.html">科技爱好者周刊（第 368 期）：不要这样管理软件团队</a>- by ruanyifeng - Oct 10, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/gene-wei-li-named-associate-head-department-biology-1009">Gene-Wei Li named associate head of the Department of Biology</a>- by MIT - Oct 9, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-05">OKR 🔪 了 Google Reader</a>- by est - Oct 9, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/09/%e6%88%91%e4%b8%ba%e4%bb%80%e4%b9%88%e5%8e%8c%e6%81%b6-sora%ef%bc%9f/">我为什么厌恶 Sora？</a>- by onojyun - Oct 9, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-09">Fix WestData SN550/SN570 SSD slow read problem</a>- by est - Oct 9, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/immune-informed-brain-aging-research-offers-new-treatment-possibilities-1008">Immune-informed brain aging research offers new treatment possibilities, speakers say</a>- by MIT - Oct 8, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-schwarzman-college-computing-mbzuai-launch-collaboration-shape-future-ai-1008">MIT Schwarzman College of Computing and MBZUAI launch international collaboration to shape the future of AI</a>- by MIT - Oct 8, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/riccardo-comin-mit-alumni-named-moore-experimental-physics-investigators-1008">Riccardo Comin, two MIT alumni named 2025 Moore Experimental Physics Investigators</a>- by MIT - Oct 8, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/how-reduce-greenhouse-gas-emissions-ammonia-production-1008">How to reduce greenhouse gas emissions from ammonia production</a>- by MIT - Oct 8, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/using-generative-ai-diversify-virtual-training-grounds-robots-1008">Using generative AI to diversify virtual training grounds for robots</a>- by MIT - Oct 8, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/mit-physicists-improve-atomic-clocks-precision-1008">MIT physicists improve the precision of atomic clocks</a>- by MIT - Oct 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11328">DiVeQ：一种非常简洁的VQ训练方案</a>- by sci_spaces - Oct 8, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/uncovering-new-physics-metals-manufacturing-1008">Uncovering new physics in metals manufacturing</a>- by MIT - Oct 8, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/engineered-natural-killer-cells-could-help-fight-cancer-1008">Engineered “natural killer” cells could help fight cancer</a>- by MIT - Oct 8, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/laurent-demanet-co-director-center-computational-science-engineering-1007">Laurent Demanet appointed co-director of MIT Center for Computational Science and Engineering</a>- by MIT - Oct 7, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/fighting-health-planet-ai-priya-donti-1007">Fighting for the health of the planet with AI</a>- by MIT - Oct 7, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/new-prediction-model-could-improve-reliability-fusion-power-plants-1007">New prediction model could improve the reliability of fusion power plants</a>- by MIT - Oct 7, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/printable-aluminum-alloy-sets-strength-records-may-enable-lighter-aircraft-parts-1007">Printable aluminum alloy sets strength records, may enable lighter aircraft parts</a>- by MIT - Oct 7, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/study-sheds-light-musicians-enhanced-attention-1006">Study sheds light on musicians’ enhanced attention</a>- by MIT - Oct 6, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/matthew-shoulders-named-head-department-chemistry-1006">Matthew Shoulders named head of the Department of Chemistry</a>- by MIT - Oct 6, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/report-sustainability-supply-chains-still-firm-level-priority-1006">Report: Sustainability in supply chains is still a firm-level priority</a>- by MIT - Oct 6, 2025</li>
-<li style="padding-left: 20px;"><a href="https://news.mit.edu/2025/chemists-create-red-fluorescent-dyes-may-enable-clearer-biomedical-imaging-1006">Chemists create red fluorescent dyes that may enable clearer biomedical imaging</a>- by MIT - Oct 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/06/%e6%83%85%e7%bb%aa%e5%8c%96%e6%8e%a8%e7%90%86/">情绪化推理</a>- by onojyun - Oct 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/chinese-men-should-rebuild-their-faith-in-romantic-love/">中国男人应该重建对浪漫爱情的信念</a>- by stephenleng - Oct 5, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11320">为什么线性注意力要加Short Conv？</a>- by sci_spaces - Oct 5, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11320">为什么线性注意力要加Short Conv？</a>- by sci_spaces - Oct 5, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/04/%e8%bd%a6%e7%a5%b8-vii/">车祸 VII</a>- by onojyun - Oct 4, 2025</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/glm-4.6.html">一天之内，智谱和 Anthropic 都发了最强编程模型</a>- by ruanyifeng - Oct 1, 2025</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11307">AdamW的Weight RMS的渐近估计</a>- by sci_spaces - Oct 1, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/30/%e8%ae%a4%e7%9f%a5%e9%99%8d%e7%bb%b4%e7%9a%84%e7%8e%8b%e7%89%8c%ef%bc%9a%e5%8f%97%e5%ae%b3%e8%80%85%e6%9c%89%e7%bd%aa%e8%ae%ba/">低认知的认知上限：受害者有罪论</a>- by onojyun - Sep 30, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/29/%e6%89%93%e4%b8%8d%e8%b4%a5%e7%9a%84%e7%b1%b3%e5%bc%8f%e8%83%9c%e5%88%a9%e6%b3%95/">打不败的米式胜利法</a>- by onojyun - Sep 29, 2025</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-09">CBOR 和 MsgPack 是一回事</a>- by est - Sep 27, 2025</li>
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/hu-chenfeng-and-common-sense-based-knowledge/">户晨风与基于common sense的知识</a>- by stephenleng - Sep 27, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/26/%e5%a6%93%e5%a5%b3%e7%88%b1%e4%b8%8a%e5%ab%96%e5%ae%a2%e7%9a%84%e6%9e%84%e6%88%90%e8%a6%81%e4%bb%b6/">妓女爱上嫖客的构成要件</a>- by onojyun - Sep 26, 2025</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-367.html">科技爱好者周刊（第 367 期）：Nano Banana 的几个妙用</a>- by ruanyifeng - Sep 26, 2025</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-08">大集团，小组织和原子个体</a>- by est - Sep 25, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/24/%e7%8e%b0%e4%bb%a3%e5%ad%99%e5%ad%90%e5%85%b5%e6%b3%95/">现代孙子兵法</a>- by onojyun - Sep 24, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/24/%e4%bd%a0%e6%9c%80%e5%a5%bd%e5%88%ab%e7%90%86%e8%a7%a3%e6%88%91%e7%9a%84%e6%84%9f%e5%8f%97/">你最好别理解我的感受</a>- by onojyun - Sep 24, 2025</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11301">重新思考学习率与Batch Size（四）：EMA</a>- by sci_spaces - Sep 22, 2025</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-366.html">科技爱好者周刊（第 366 期）：旧金山疯狂的 AI 广告</a>- by ruanyifeng - Sep 19, 2025</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11285">重新思考学习率与Batch Size（三）：Muon</a>- by sci_spaces - Sep 15, 2025</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-08">xHTML5</a>- by est - Sep 14, 2025</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-365.html">科技爱好者周刊（第 365 期）：流量变现正在崩塌</a>- by ruanyifeng - Sep 12, 2025</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-07">disqus已卸载，手搓了套blog评论系统 - req4cmt</a>- by est - Sep 10, 2025</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11280">重新思考学习率与Batch Size（二）：平均场</a>- by sci_spaces - Sep 10, 2025</li><!-- BLOG:END -->
 
 </details>
 
