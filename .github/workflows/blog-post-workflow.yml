@@ -17,8 +17,8 @@ jobs:
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
           comment_tag_name: "BLOG"
-          feed_list: "https://onojyun.com/feed/,http://feeds.feedburner.com/ruanyifeng/,https://stephenleng.com/cn/feed/,https://lozhu.happy365.day/atom.xml,https://feeds.feedburner.com/initiative,https://news.mit.edu/rss/feed,https://spaces.ac.cn/feed"
-          feed_names: "onojyun,ruanyifeng,stephenleng,lozhu,est,MIT,sci_spaces"
+          feed_list: "https://onojyun.com/feed/,http://feeds.feedburner.com/ruanyifeng/,https://stephenleng.com/cn/feed/,https://lozhu.happy365.day/atom.xml,https://feeds.feedburner.com/initiative,https://spaces.ac.cn/feed"
+          feed_names: "onojyun,ruanyifeng,stephenleng,lozhu,est,sci_spaces"
           date_format: 'mmm d, yyyy'
           readme_path: "./docs/intro.md"
           max_post_count: 30
