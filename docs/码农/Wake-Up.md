@@ -27,6 +27,10 @@
 - [ResNet、Transformer、GAN、BERT](./李沐/ResNet、Transformer、GAN、BERT.md)
 - [Vision Transformer、MAE、Swin-Transformer](./李沐/ViT.md)
 
+## 多模态
+
+- [CLIP](./多模态/CLIP.md)
+
 ## 🌌[Java面试指北](./Java面试指北/index.md)
 
 ## 🌈[后端参考笔记](./JavaNote/index.md)
