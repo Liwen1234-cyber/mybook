@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11335">随机矩阵的谱范数的快速估计</a>- by sci_spaces - Oct 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-10">gzip 炸弹检测</a>- by est - Oct 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/11/%e6%88%91%e4%b8%ba%e4%bb%80%e4%b9%88%e5%8e%8c%e6%81%b6-sora%ef%bc%9fii/">我为什么厌恶 Sora？II</a>- by onojyun - Oct 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/10/%e5%b0%8f%e5%ad%97%e8%90%a5%e9%94%80%e4%b8%8e%e5%9b%bd%e8%b4%a7%e9%9b%b6%e5%92%8c%e6%b8%b8%e6%88%8f/">小字营销与国货零和游戏</a>- by onojyun - Oct 10, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11285">重新思考学习率与Batch Size（三）：Muon</a>- by sci_spaces - Sep 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-08">xHTML5</a>- by est - Sep 14, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-365.html">科技爱好者周刊（第 365 期）：流量变现正在崩塌</a>- by ruanyifeng - Sep 12, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-07">disqus已卸载，手搓了套blog评论系统 - req4cmt</a>- by est - Sep 10, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11280">重新思考学习率与Batch Size（二）：平均场</a>- by sci_spaces - Sep 10, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-07">disqus已卸载，手搓了套blog评论系统 - req4cmt</a>- by est - Sep 10, 2025</li><!-- BLOG:END -->
 
 </details>
 
