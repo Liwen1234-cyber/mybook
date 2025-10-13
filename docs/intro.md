@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/13/%e5%96%9c%e5%89%a7%e6%98%af%e7%94%a8%e6%9d%a5%e7%9c%8b%e6%87%82%e7%9a%84%ef%bc%9f/">喜剧是用来看懂的？</a>- by onojyun - Oct 13, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11335">随机矩阵的谱范数的快速估计</a>- by sci_spaces - Oct 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-10">gzip 炸弹检测</a>- by est - Oct 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/11/%e6%88%91%e4%b8%ba%e4%bb%80%e4%b9%88%e5%8e%8c%e6%81%b6-sora%ef%bc%9fii/">我为什么厌恶 Sora？II</a>- by onojyun - Oct 11, 2025</li>
@@ -36,7 +37,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-367.html">科技爱好者周刊（第 367 期）：Nano Banana 的几个妙用</a>- by ruanyifeng - Sep 26, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-08">大集团，小组织和原子个体</a>- by est - Sep 25, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/24/%e7%8e%b0%e4%bb%a3%e5%ad%99%e5%ad%90%e5%85%b5%e6%b3%95/">现代孙子兵法</a>- by onojyun - Sep 24, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/24/%e4%bd%a0%e6%9c%80%e5%a5%bd%e5%88%ab%e7%90%86%e8%a7%a3%e6%88%91%e7%9a%84%e6%84%9f%e5%8f%97/">你最好别理解我的感受</a>- by onojyun - Sep 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11301">重新思考学习率与Batch Size（四）：EMA</a>- by sci_spaces - Sep 22, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-366.html">科技爱好者周刊（第 366 期）：旧金山疯狂的 AI 广告</a>- by ruanyifeng - Sep 19, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11285">重新思考学习率与Batch Size（三）：Muon</a>- by sci_spaces - Sep 15, 2025</li>
