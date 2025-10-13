@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=Fczq_BmJl0A"><img width="200px" src="http://img.youtube.com/vi/Fczq_BmJl0A/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Fczq_BmJl0A">万科集团董事长辛杰被曝失联。深度报道揭露东南亚诈骗产业链：从“民间救援”到跨国资本网络。辽宁徐大堡核电站工人投稿，曝光内部管理混乱【雪花每日新闻】</a></td>
+<td>Oct 13, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=KRbYPB8NkdA"><img width="200px" src="http://img.youtube.com/vi/KRbYPB8NkdA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=KRbYPB8NkdA">特朗普宣布第三场中美贸易战开打，币股闪崩中共开启家庭教会大抓捕，多名牧师被捕厦门公安局征集台湾网军18名核心骨干犯罪线索【雪花每日新闻】</a></td>
 <td>Oct 12, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Oct 2, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=se-gOcy_mtA"><img width="200px" src="http://img.youtube.com/vi/se-gOcy_mtA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=se-gOcy_mtA">K签证引发全民抵制，粉红大V集体跳反，网友号召上街游行。“这是好事”：账号注销，切片被禁，户晨风“罪名公布”，峰哥“亡命天涯”【雪花每日新闻】</a></td>
-<td>Oct 1, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=70HB3Toys0Y"><img width="200px" src="http://img.youtube.com/vi/70HB3Toys0Y/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=70HB3Toys0Y">湖南一信访局干部因帮助访民上访被双开。华南理工大学教师校内撞人，学生悼念献花被阻止。李强出席纽约联合国大会，中共气氛组现场领钱【雪花每日新闻】</a></td>
-<td>Sep 30, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Oct 1, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
