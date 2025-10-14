@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/14/viii/">车祸 VIII</a>- by onojyun - Oct 14, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/14/%e4%b8%ba%e4%bd%95%e8%bf%b7%e8%8c%ab%e6%b2%a1%e6%9c%89%e8%a7%a3%e5%86%b3%e6%96%b9%e6%a1%88%ef%bc%9f/">为何迷茫没有解决方案？</a>- by onojyun - Oct 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/13/%e5%96%9c%e5%89%a7%e6%98%af%e7%94%a8%e6%9d%a5%e7%9c%8b%e6%87%82%e7%9a%84%ef%bc%9f/">喜剧是用来看懂的？</a>- by onojyun - Oct 13, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11335">随机矩阵的谱范数的快速估计</a>- by sci_spaces - Oct 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-10">gzip 炸弹检测</a>- by est - Oct 11, 2025</li>
@@ -33,10 +35,8 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/29/%e6%89%93%e4%b8%8d%e8%b4%a5%e7%9a%84%e7%b1%b3%e5%bc%8f%e8%83%9c%e5%88%a9%e6%b3%95/">打不败的米式胜利法</a>- by onojyun - Sep 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-09">CBOR 和 MsgPack 是一回事</a>- by est - Sep 27, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/hu-chenfeng-and-common-sense-based-knowledge/">户晨风与基于common sense的知识</a>- by stephenleng - Sep 27, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/26/%e5%a6%93%e5%a5%b3%e7%88%b1%e4%b8%8a%e5%ab%96%e5%ae%a2%e7%9a%84%e6%9e%84%e6%88%90%e8%a6%81%e4%bb%b6/">妓女爱上嫖客的构成要件</a>- by onojyun - Sep 26, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-367.html">科技爱好者周刊（第 367 期）：Nano Banana 的几个妙用</a>- by ruanyifeng - Sep 26, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-08">大集团，小组织和原子个体</a>- by est - Sep 25, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/24/%e7%8e%b0%e4%bb%a3%e5%ad%99%e5%ad%90%e5%85%b5%e6%b3%95/">现代孙子兵法</a>- by onojyun - Sep 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11301">重新思考学习率与Batch Size（四）：EMA</a>- by sci_spaces - Sep 22, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-366.html">科技爱好者周刊（第 366 期）：旧金山疯狂的 AI 广告</a>- by ruanyifeng - Sep 19, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11285">重新思考学习率与Batch Size（三）：Muon</a>- by sci_spaces - Sep 15, 2025</li>
