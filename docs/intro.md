@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/15/%e6%b8%b8%e6%88%8f%e4%ba%ba%e7%94%9f/">游戏人生</a>- by onojyun - Oct 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/14/viii/">车祸 VIII</a>- by onojyun - Oct 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/14/%e4%b8%ba%e4%bd%95%e8%bf%b7%e8%8c%ab%e6%b2%a1%e6%9c%89%e8%a7%a3%e5%86%b3%e6%96%b9%e6%a1%88%ef%bc%9f/">为何迷茫没有解决方案？</a>- by onojyun - Oct 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/13/%e5%96%9c%e5%89%a7%e6%98%af%e7%94%a8%e6%9d%a5%e7%9c%8b%e6%87%82%e7%9a%84%ef%bc%9f/">喜剧是用来看懂的？</a>- by onojyun - Oct 13, 2025</li>
@@ -32,7 +33,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/glm-4.6.html">一天之内，智谱和 Anthropic 都发了最强编程模型</a>- by ruanyifeng - Oct 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11307">AdamW的Weight RMS的渐近估计</a>- by sci_spaces - Oct 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/30/%e8%ae%a4%e7%9f%a5%e9%99%8d%e7%bb%b4%e7%9a%84%e7%8e%8b%e7%89%8c%ef%bc%9a%e5%8f%97%e5%ae%b3%e8%80%85%e6%9c%89%e7%bd%aa%e8%ae%ba/">低认知的认知上限：受害者有罪论</a>- by onojyun - Sep 30, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/29/%e6%89%93%e4%b8%8d%e8%b4%a5%e7%9a%84%e7%b1%b3%e5%bc%8f%e8%83%9c%e5%88%a9%e6%b3%95/">打不败的米式胜利法</a>- by onojyun - Sep 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-09">CBOR 和 MsgPack 是一回事</a>- by est - Sep 27, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/hu-chenfeng-and-common-sense-based-knowledge/">户晨风与基于common sense的知识</a>- by stephenleng - Sep 27, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-367.html">科技爱好者周刊（第 367 期）：Nano Banana 的几个妙用</a>- by ruanyifeng - Sep 26, 2025</li>
