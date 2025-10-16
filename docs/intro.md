@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/16/chatgpt-%e7%bf%bb%e8%bd%a6%e5%ae%9e%e5%bd%95/">ChatGPT 翻车实录</a>- by onojyun - Oct 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-10">Hinton 一句话总结了教育的本质</a>- by est - Oct 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/15/%e6%b8%b8%e6%88%8f%e4%ba%ba%e7%94%9f/">游戏人生</a>- by onojyun - Oct 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/14/viii/">车祸 VIII</a>- by onojyun - Oct 14, 2025</li>
@@ -33,7 +34,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/04/%e8%bd%a6%e7%a5%b8-vii/">车祸 VII</a>- by onojyun - Oct 4, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/glm-4.6.html">一天之内，智谱和 Anthropic 都发了最强编程模型</a>- by ruanyifeng - Oct 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11307">AdamW的Weight RMS的渐近估计</a>- by sci_spaces - Oct 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/09/30/%e8%ae%a4%e7%9f%a5%e9%99%8d%e7%bb%b4%e7%9a%84%e7%8e%8b%e7%89%8c%ef%bc%9a%e5%8f%97%e5%ae%b3%e8%80%85%e6%9c%89%e7%bd%aa%e8%ae%ba/">低认知的认知上限：受害者有罪论</a>- by onojyun - Sep 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-09">CBOR 和 MsgPack 是一回事</a>- by est - Sep 27, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/hu-chenfeng-and-common-sense-based-knowledge/">户晨风与基于common sense的知识</a>- by stephenleng - Sep 27, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-367.html">科技爱好者周刊（第 367 期）：Nano Banana 的几个妙用</a>- by ruanyifeng - Sep 26, 2025</li>
