@@ -152,6 +152,8 @@ LLaMA这个工作的贡献之一就是证明了只用开源数据也能训练出
 > [BERT和transformer的区别](https://ai.stackexchange.com/questions/23221/how-is-bert-different-from-the-original-transformer-architecture)
 >
 > [为什么transformer模型是这个形态](https://zhuanlan.zhihu.com/p/360144789)
+>
+> [Transformer 之逐层介绍](https://zhuanlan.zhihu.com/p/604450283)
 
 **transformer架构可以说是一切llm的根源**
 
