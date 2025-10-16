@@ -144,9 +144,9 @@ Transformer Encoder其实就是重复堆叠Encoder Block `L`次，主要由以�
 
 ![在这里插入图片描述](./images/db334d112a4e7dce4b4fa51715a4b25c.png)
 
-* X p X_p Xp​表示图像块的patch，一共有n个patch，所以有 X p 1 X_{p}^{1} Xp1​到 X p N X_{p}^{N} XpN​，E表示线性投影的全连接层，得到一些patch embedding。
-* 第一层transformer endoder的输入是 z 0 z_0 z0​；MSA表示多头自注意力（Multi head self attention）。
-* z L 0 z_{L}^{0} zL0​表示经过L层transformer endoder后输出的第一个位置的token（CLS）的结果
+* X p X_p Xp​表示图像块的patch，一共有n个patch，所以有 $X_p^1$​到 $X_p^N$，E表示线性投影的全连接层，得到一些patch embedding。
+* 第一层transformer endoder的输入是 $z_0$；MSA表示多头自注意力（Multi head self attention）。
+* $z_L^0$表示经过L层transformer endoder后输出的第一个位置的token（CLS）的结果
 
 ##### 1.3.5 归纳偏置
 
@@ -810,11 +810,11 @@ Masked MSA是为了解决合并窗口中各个窗口应该单独计算的问题�
 >   - 接着将所有的行标都乘上2M-1  
 >   - 最后将行标和列标进行相加。这样即保证了相对位置关系，而且不会出现直接相加后位置重叠的问题。（0±1和-1+0结果都一样，但其实其位置不一样）  
 >               ![在这里插入图片描述](./images/1a0eef73ca163da2ae229b1f6002d0ff.png)  
->                                                           ![在这里插入图片描述](./images/27d1a7a7bf68cf78c1245b9db0810ff1.png)  
->                                                           ![在这里插入图片描述](./images/ff9651b75c5071bf58b82a5416b28c59.png)
+>                                                                       ![在这里插入图片描述](./images/27d1a7a7bf68cf78c1245b9db0810ff1.png)  
+>                                                                       ![在这里插入图片描述](./images/ff9651b75c5071bf58b82a5416b28c59.png)
 >   4.  **取出相对位置偏置参数**。真正使用到的可训练参数B 是保存在relative position bias table表里的，其长度是等于 $ (2M-1) \times (2M-1)$。相对位置偏置参数B，是根据相对位置索引来查relative position bias table表得到的，如下图所示。  
 >       ![在这里插入图片描述](./images/38fa029a28aaae988c7ef26c51ca2d76.png)  
->   为啥表长是 $ (2M-1) \times (2M-1)$？考虑两个极端位置，(0,0)能取到的相对位置极值为(-1,-1)，(-1,-1)能取到的极值是(1,1)，即行和列都能取到（2M-1）个数。考虑到所有的排列组合，表的长度就是 $ (2M-1) \times (2M-1)$
+>     为啥表长是 $ (2M-1) \times (2M-1)$？考虑两个极端位置，(0,0)能取到的相对位置极值为(-1,-1)，(-1,-1)能取到的极值是(1,1)，即行和列都能取到（2M-1）个数。考虑到所有的排列组合，表的长度就是 $ (2M-1) \times (2M-1)$
 
 ##### 3.4.5 模型详细配置参数
 
