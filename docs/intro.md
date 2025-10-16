@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=m7DkU5Sglos"><img width="200px" src="http://img.youtube.com/vi/m7DkU5Sglos/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=m7DkU5Sglos">央视官方推广反共游戏，厦门公安对全国民众喊“共匪”。北京日报发表长文，呼吁《光复台湾》。湖北神农架被爆出数十名残障人士被非法控制多年【雪花每日新闻】</a></td>
+<td>Oct 16, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=aV-9diqqiUs"><img width="200px" src="http://img.youtube.com/vi/aV-9diqqiUs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=aV-9diqqiUs">四通公司创始人,民运领袖万润南逝世。四通桥事件三周年，彭载舟现状引发外界关注【雪花每日新闻】</a></td>
 <td>Oct 14, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Oct 5, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=xIXINavJrTk"><img width="200px" src="http://img.youtube.com/vi/xIXINavJrTk/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=xIXINavJrTk">西方国家真的被“入侵”了吗？让我们聊点政治敏感话题……《光明共和国》[西] 安德烈斯·巴尔瓦（República luminosa, by Andrés Barba）</a></td>
-<td>Oct 4, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=KQKb2R-4c6k"><img width="200px" src="http://img.youtube.com/vi/KQKb2R-4c6k/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=KQKb2R-4c6k">红三代悉尼街头袒露心声：“我姥爷是将军”“国家管你老百姓什么事？”三亚一中爆发学生抗议，学生集体大喊“罢课”。 【雪花每日新闻】</a></td>
-<td>Oct 2, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Oct 4, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
