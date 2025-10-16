@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-10">Hinton 一句话总结了教育的本质</a>- by est - Oct 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/15/%e6%b8%b8%e6%88%8f%e4%ba%ba%e7%94%9f/">游戏人生</a>- by onojyun - Oct 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/14/viii/">车祸 VIII</a>- by onojyun - Oct 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/14/%e4%b8%ba%e4%bd%95%e8%bf%b7%e8%8c%ab%e6%b2%a1%e6%9c%89%e8%a7%a3%e5%86%b3%e6%96%b9%e6%a1%88%ef%bc%9f/">为何迷茫没有解决方案？</a>- by onojyun - Oct 14, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-366.html">科技爱好者周刊（第 366 期）：旧金山疯狂的 AI 广告</a>- by ruanyifeng - Sep 19, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11285">重新思考学习率与Batch Size（三）：Muon</a>- by sci_spaces - Sep 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-08">xHTML5</a>- by est - Sep 14, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-365.html">科技爱好者周刊（第 365 期）：流量变现正在崩塌</a>- by ruanyifeng - Sep 12, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-07">disqus已卸载，手搓了套blog评论系统 - req4cmt</a>- by est - Sep 10, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-365.html">科技爱好者周刊（第 365 期）：流量变现正在崩塌</a>- by ruanyifeng - Sep 12, 2025</li><!-- BLOG:END -->
 
 </details>
 
