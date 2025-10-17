@@ -59,7 +59,7 @@ slug: /
 
 <!-- YOUTUBE:START -->
 <tr><td><a href="https://www.youtube.com/watch?v=m7DkU5Sglos"><img width="200px" src="http://img.youtube.com/vi/m7DkU5Sglos/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=m7DkU5Sglos">央视官方推广反共游戏，厦门公安对全国民众喊“共匪”。北京日报发表长文，呼吁《光复台湾》。湖北神农架被爆出数十名残障人士被非法控制多年【雪花每日新闻】</a></td>
+<td><a href="https://www.youtube.com/watch?v=m7DkU5Sglos">央视官方推广反共游戏，厦门公安大喊“共匪”。北京日报发表长文，呼吁《光复台湾》。湖北神农架被爆出数十名残障人士被非法控制多年【雪花每日新闻】</a></td>
 <td>Oct 16, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=aV-9diqqiUs"><img width="200px" src="http://img.youtube.com/vi/aV-9diqqiUs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=aV-9diqqiUs">四通公司创始人,民运领袖万润南逝世。四通桥事件三周年，彭载舟现状引发外界关注【雪花每日新闻】</a></td>
