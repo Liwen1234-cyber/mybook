@@ -43,8 +43,3 @@
 - [Linux常用命令行](Linux常用命令行.md)
 - [小抄](./CheatSheets-for-Developers/index.md)
 
-## 学习收藏
-
-[OpenManus教程](https://blog.csdn.net/LuChangQiu/article/details/146250506)
-
-[Transformer中Masked Self-Attention的原理](https://zhuanlan.zhihu.com/p/419748171)
