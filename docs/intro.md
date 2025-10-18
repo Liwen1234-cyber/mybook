@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=ZwXKjB8J5yQ"><img width="200px" src="http://img.youtube.com/vi/ZwXKjB8J5yQ/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=ZwXKjB8J5yQ">“举报文化”盛行，皆因“阶级斗争”思维早已入脑、入心、入魂！粉红眼里，万物皆分“敌我”……</a></td>
+<td>Oct 18, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=m7DkU5Sglos"><img width="200px" src="http://img.youtube.com/vi/m7DkU5Sglos/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=m7DkU5Sglos">央视官方推广反共游戏，厦门公安大喊“共匪”。北京日报发表长文，呼吁《光复台湾》。湖北神农架被爆出数十名残障人士被非法控制多年【雪花每日新闻】</a></td>
 <td>Oct 16, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Oct 7, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=BIClGkll2ss"><img width="200px" src="http://img.youtube.com/vi/BIClGkll2ss/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=BIClGkll2ss">成都动漫节《我的英雄学院》Coser遭千人霸凌。英国“中国间谍案”开庭前被高层撤销，情报被指直达蔡奇。陕西旬阳一男子结婚当天因彩礼问题跳河，警方辟谣【雪花每日新闻】</a></td>
-<td>Oct 5, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=xIXINavJrTk"><img width="200px" src="http://img.youtube.com/vi/xIXINavJrTk/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=xIXINavJrTk">西方国家真的被“入侵”了吗？让我们聊点政治敏感话题……《光明共和国》[西] 安德烈斯·巴尔瓦（República luminosa, by Andrés Barba）</a></td>
-<td>Oct 4, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Oct 5, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
