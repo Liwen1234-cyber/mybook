@@ -14,8 +14,6 @@
 
 [20250915](20250915.md)
 
-[OpenAI Whisper](OpenAI_Whisper.md)
-
 [Ecank小屋的周报](https://ecankk.github.io/Summaries/)
 
 **读论文的过程**：

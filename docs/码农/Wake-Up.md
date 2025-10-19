@@ -25,6 +25,7 @@
 ## 李沐
 
 - [ResNet、Transformer、GAN、BERT](./李沐/ResNet、Transformer、GAN、BERT.md)
+- [OpenAI Whisper](./李沐/OpenAI_Whisper.md)
 - [Vision Transformer、MAE、Swin-Transformer](./李沐/ViT.md)
 - [CLIP和改进工作](./李沐/CLIP和改进工作.md)
 - [DALL-E2](./李沐/DALL-E2.md)
