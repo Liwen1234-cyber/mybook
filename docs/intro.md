@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=WOpIeioorPo"><img width="200px" src="http://img.youtube.com/vi/WOpIeioorPo/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=WOpIeioorPo">砍树撬门打狗，江门上演极端防疫。美国财长痛批商务部副部长李成刚“失了智”。云南昭通出现“亮证哥”，男子别停另一辆车后，向对方出示“警察证”【雪花每日新闻】</a></td>
+<td>Oct 19, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=P7YlmqqZ9Hg"><img width="200px" src="http://img.youtube.com/vi/P7YlmqqZ9Hg/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=P7YlmqqZ9Hg">习家军大清洗，何卫东苗华等九名大将落马。《北京日报》发表评论：拿洋奖不是定义中国发展水平的指标【雪花每日新闻】</a></td>
 <td>Oct 18, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Oct 11, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Q8Rbu5O0EKM"><img width="200px" src="http://img.youtube.com/vi/Q8Rbu5O0EKM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Q8Rbu5O0EKM">北京切断英国大使馆供水，施压伦敦批准中国“超级大使馆”。秋后算账，印尼要求TikTok提供抗议者数据。华尔街日报揭露中国绕过制裁暗中支付伊朗石油款【雪花每日新闻】</a></td>
-<td>Oct 9, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=dsz2pNNJzkU"><img width="200px" src="http://img.youtube.com/vi/dsz2pNNJzkU/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=dsz2pNNJzkU">人民日报连续六天强调中国经济：“《不能因部分经济主体感受不好否定整体经济形式》”。柬埔寨“中国城”爆发大规模暴力事件。台风“博罗依”入侵广西百色，多地停水停电。【雪花每日新闻】</a></td>
-<td>Oct 7, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Oct 9, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
