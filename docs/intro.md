@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=P7YlmqqZ9Hg"><img width="200px" src="http://img.youtube.com/vi/P7YlmqqZ9Hg/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=P7YlmqqZ9Hg">习家军大清洗，何卫东苗华等九名大将落马。《北京日报》发表评论：拿洋奖不是定义中国发展水平的指标【雪花每日新闻】</a></td>
+<td>Oct 18, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ZwXKjB8J5yQ"><img width="200px" src="http://img.youtube.com/vi/ZwXKjB8J5yQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ZwXKjB8J5yQ">“举报文化”盛行，皆因“阶级斗争”思维早已入脑、入心、入魂！粉红眼里，万物皆分“敌我”……</a></td>
 <td>Oct 18, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Oct 9, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=dsz2pNNJzkU"><img width="200px" src="http://img.youtube.com/vi/dsz2pNNJzkU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=dsz2pNNJzkU">人民日报连续六天强调中国经济：“《不能因部分经济主体感受不好否定整体经济形式》”。柬埔寨“中国城”爆发大规模暴力事件。台风“博罗依”入侵广西百色，多地停水停电。【雪花每日新闻】</a></td>
-<td>Oct 7, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=BIClGkll2ss"><img width="200px" src="http://img.youtube.com/vi/BIClGkll2ss/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=BIClGkll2ss">成都动漫节《我的英雄学院》Coser遭千人霸凌。英国“中国间谍案”开庭前被高层撤销，情报被指直达蔡奇。陕西旬阳一男子结婚当天因彩礼问题跳河，警方辟谣【雪花每日新闻】</a></td>
-<td>Oct 5, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Oct 7, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
