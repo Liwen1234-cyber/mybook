@@ -163,9 +163,11 @@ slug: /
 * 【2025-10-03】[UniprJRC / DSconMATLAB](https://github.com/UniprJRC/DSconMATLAB) - Il sito che contiene materiale aggiuntivo e tutti i files di codice MATLAB degli esercizi e delle figure del libro.
 ### Markdown
 
+* 【2025-10-19】[tiekoettercom / searx-instances-uptime](https://github.com/tiekoettercom/searx-instances-uptime) - 📈 Uptime monitor and status page for SearXNG and SearX instances
 * 【2025-10-10】[gbdev / pandocs](https://github.com/gbdev/pandocs) - The single, most comprehensive Game Boy technical reference.
 ### Jupyter-notebook
 
+* 【2025-10-19】[amaiya / onprem](https://github.com/amaiya/onprem) - A toolkit for applying LLMs to sensitive, non-public data in offline or restricted environments
 * 【2025-10-17】[langchain-ai / deep_research_from_scratch](https://github.com/langchain-ai/deep_research_from_scratch) - 
 * 【2025-10-15】[SalesforceAIResearch / uni2ts](https://github.com/SalesforceAIResearch/uni2ts) - Unified Training of Universal Time Series Forecasting Transformers
 * 【2025-10-07】[fineanmol / Hacktoberfest2025](https://github.com/fineanmol/Hacktoberfest2025) - Make your first Pull Request on Hacktoberfest 2025. Don't forget to spread love and if you like give us a ⭐️
@@ -237,6 +239,7 @@ slug: /
 
 ### C++
 
+* 【2025-10-19】[kcat / openal-soft](https://github.com/kcat/openal-soft) - OpenAL Soft is a software implementation of the OpenAL 3D audio API.
 * 【2025-10-13】[ByteWelder / Tactility](https://github.com/ByteWelder/Tactility) - An operating system for ESP32 devices.
 * 【2025-10-13】[relativty / Relativty](https://github.com/relativty/Relativty) - An open source VR headset with SteamVR supports for $200
 * 【2025-10-12】[ayoubfaouzi / al-khaser](https://github.com/ayoubfaouzi/al-khaser) - Public malware techniques used in the wild: Virtual Machine, Emulation, Debuggers, Sandbox detection.
