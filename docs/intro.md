@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=JqTW2su6aRI"><img width="200px" src="http://img.youtube.com/vi/JqTW2su6aRI/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=JqTW2su6aRI">内蒙古锡林浩特警方集中采集男性DNA：从技术治理到身体政治，DNA数据库正重塑权力边界。诺贝尔物理学奖得主杨振宁逝世【雪花每日新闻】</a></td>
+<td>Oct 19, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=WOpIeioorPo"><img width="200px" src="http://img.youtube.com/vi/WOpIeioorPo/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=WOpIeioorPo">砍树撬门打狗，江门上演极端防疫。美国财长痛批商务部副部长李成刚“失了智”。云南昭通出现“亮证哥”，男子别停另一辆车后，向对方出示“警察证”【雪花每日新闻】</a></td>
 <td>Oct 19, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Oct 11, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=4mfbfedgL08"><img width="200px" src="http://img.youtube.com/vi/4mfbfedgL08/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=4mfbfedgL08">现在的中国，就是30年前的日本？从“家里蹲”到“大逃杀”，年轻人都经历了什么？《00年代的想象力》[日]宇野常宽</a></td>
-<td>Oct 11, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=Q8Rbu5O0EKM"><img width="200px" src="http://img.youtube.com/vi/Q8Rbu5O0EKM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Q8Rbu5O0EKM">北京切断英国大使馆供水，施压伦敦批准中国“超级大使馆”。秋后算账，印尼要求TikTok提供抗议者数据。华尔街日报揭露中国绕过制裁暗中支付伊朗石油款【雪花每日新闻】</a></td>
-<td>Oct 9, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Oct 11, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
