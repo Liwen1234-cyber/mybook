@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=dWQVY_h0YXU"><img width="200px" src="http://img.youtube.com/vi/dWQVY_h0YXU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=dWQVY_h0YXU">【生成式人工智慧與機器學習導論2025】第 4 講：評估生成式人工智慧能力時可能遇到的各種坑</a></td>
+<td>Oct 20, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=JqTW2su6aRI"><img width="200px" src="http://img.youtube.com/vi/JqTW2su6aRI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=JqTW2su6aRI">内蒙古锡林浩特警方集中采集男性DNA：从技术治理到身体政治，DNA数据库正重塑权力边界。诺贝尔物理学奖得主杨振宁逝世【雪花每日新闻】</a></td>
 <td>Oct 19, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Oct 12, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=FOcuofk8Ul8"><img width="200px" src="http://img.youtube.com/vi/FOcuofk8Ul8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=FOcuofk8Ul8">中国公务员大量使用ChatGPT处理中共内部文件。江西社科院发表最新结论：《易经》是马克思生态思想的理论来源。安徽一教师因传播“躺平”“摆烂”等负能量错误观点被处理【雪花每日新闻】</a></td>
-<td>Oct 11, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=4mfbfedgL08"><img width="200px" src="http://img.youtube.com/vi/4mfbfedgL08/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=4mfbfedgL08">现在的中国，就是30年前的日本？从“家里蹲”到“大逃杀”，年轻人都经历了什么？《00年代的想象力》[日]宇野常宽</a></td>
 <td>Oct 11, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
