@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/22/%e7%83%82%e5%a4%a7%e8%a1%97%e7%9a%84%e4%ba%98%e5%8f%a4%e5%91%bd%e9%a2%98/">烂大街的亘古命题</a>- by onojyun - Oct 22, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/exception.html">错误处理：异常好于状态码</a>- by ruanyifeng - Oct 21, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11340">MuP之上：1. 好模型的三个特征</a>- by sci_spaces - Oct 21, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-12">搓了个在线词典（半成品）</a>- by est - Oct 18, 2025</li>
@@ -36,7 +37,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/06/%e6%83%85%e7%bb%aa%e5%8c%96%e6%8e%a8%e7%90%86/">情绪化推理</a>- by onojyun - Oct 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/chinese-men-should-rebuild-their-faith-in-romantic-love/">中国男人应该重建对浪漫爱情的信念</a>- by stephenleng - Oct 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11320">为什么线性注意力要加Short Conv？</a>- by sci_spaces - Oct 5, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/04/%e8%bd%a6%e7%a5%b8-vii/">车祸 VII</a>- by onojyun - Oct 4, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/glm-4.6.html">一天之内，智谱和 Anthropic 都发了最强编程模型</a>- by ruanyifeng - Oct 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11307">AdamW的Weight RMS的渐近估计</a>- by sci_spaces - Oct 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-09">CBOR 和 MsgPack 是一回事</a>- by est - Sep 27, 2025</li>
