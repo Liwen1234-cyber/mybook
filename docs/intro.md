@@ -13,8 +13,9 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-12">搓了个在线词典（半成品）</a>- by est - Nov 18, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11340">MuP之上：1. 好模型的自我修养</a>- by sci_spaces - Oct 21, 2025</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/exception.html">错误处理：异常好于状态码</a>- by ruanyifeng - Oct 21, 2025</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11340">MuP之上：1. 好模型的三个特征</a>- by sci_spaces - Oct 21, 2025</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-12">搓了个在线词典（半成品）</a>- by est - Oct 18, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-11">再也不愁 favicon 了，直接 inline SVG</a>- by est - Oct 18, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-369.html">科技爱好者周刊（第 369 期）：Tim 与罗永浩的对谈</a>- by ruanyifeng - Oct 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/16/chatgpt-%e7%bf%bb%e8%bd%a6%e5%ae%9e%e5%bd%95/">ChatGPT 翻车实录</a>- by onojyun - Oct 16, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-09">CBOR 和 MsgPack 是一回事</a>- by est - Sep 27, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/hu-chenfeng-and-common-sense-based-knowledge/">户晨风与基于common sense的知识</a>- by stephenleng - Sep 27, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-367.html">科技爱好者周刊（第 367 期）：Nano Banana 的几个妙用</a>- by ruanyifeng - Sep 26, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-08">大集团，小组织和原子个体</a>- by est - Sep 25, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11301">重新思考学习率与Batch Size（四）：EMA</a>- by sci_spaces - Sep 22, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-08">大集团，小组织和原子个体</a>- by est - Sep 25, 2025</li><!-- BLOG:END -->
 
 </details>
 
