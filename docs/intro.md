@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=ac3r5ihweNE"><img width="200px" src="http://img.youtube.com/vi/ac3r5ihweNE/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=ac3r5ihweNE">失业潮下，打工人大喊想“为人民服务”。江门防疫进入白热化，暴力执法宛如“731”。哈尔滨街头现神秘诗人，公交站牌写满中国社会现实【雪花每日新闻】</a></td>
+<td>Oct 21, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=dWQVY_h0YXU"><img width="200px" src="http://img.youtube.com/vi/dWQVY_h0YXU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=dWQVY_h0YXU">【生成式人工智慧與機器學習導論2025】第 4 講：評估生成式人工智慧能力時可能遇到的各種坑</a></td>
 <td>Oct 20, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Oct 13, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=KRbYPB8NkdA"><img width="200px" src="http://img.youtube.com/vi/KRbYPB8NkdA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=KRbYPB8NkdA">特朗普宣布第三场中美贸易战开打，币股闪崩中共开启家庭教会大抓捕，多名牧师被捕厦门公安局征集台湾网军18名核心骨干犯罪线索【雪花每日新闻】</a></td>
-<td>Oct 12, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=FOcuofk8Ul8"><img width="200px" src="http://img.youtube.com/vi/FOcuofk8Ul8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=FOcuofk8Ul8">中国公务员大量使用ChatGPT处理中共内部文件。江西社科院发表最新结论：《易经》是马克思生态思想的理论来源。安徽一教师因传播“躺平”“摆烂”等负能量错误观点被处理【雪花每日新闻】</a></td>
-<td>Oct 11, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Oct 12, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
