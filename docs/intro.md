@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=cg6_dxO0dHk"><img width="200px" src="http://img.youtube.com/vi/cg6_dxO0dHk/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=cg6_dxO0dHk">高市早苗当选，成为日本历史上首位女性首相。川普表示，习近平不会入侵台湾。极权之下无岁静，大量原研药退出中国市场，引发网友集体哀嚎【雪花每日新闻】</a></td>
+<td>Oct 23, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ac3r5ihweNE"><img width="200px" src="http://img.youtube.com/vi/ac3r5ihweNE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ac3r5ihweNE">失业潮下，打工人大喊想“为人民服务”。江门防疫进入白热化，暴力执法宛如“731”。哈尔滨街头现神秘诗人，公交站牌写满中国社会现实【雪花每日新闻】</a></td>
 <td>Oct 21, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Oct 14, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Fczq_BmJl0A"><img width="200px" src="http://img.youtube.com/vi/Fczq_BmJl0A/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Fczq_BmJl0A">万科集团董事长辛杰被曝失联。深度报道揭露东南亚诈骗产业链：从“民间救援”到跨国资本网络。辽宁徐大堡核电站工人投稿，曝光内部管理混乱【雪花每日新闻】</a></td>
-<td>Oct 13, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=KRbYPB8NkdA"><img width="200px" src="http://img.youtube.com/vi/KRbYPB8NkdA/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=KRbYPB8NkdA">特朗普宣布第三场中美贸易战开打，币股闪崩中共开启家庭教会大抓捕，多名牧师被捕厦门公安局征集台湾网军18名核心骨干犯罪线索【雪花每日新闻】</a></td>
-<td>Oct 12, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Oct 13, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
