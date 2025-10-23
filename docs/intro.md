@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/a-survival-guide-to-life-in-a-prison-camp/">战俘营生存指南</a>- by stephenleng - Oct 22, 2025</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-13">SPA+SSR 前后端混合渲染的 “Hydration” 问题</a>- by est - Oct 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/22/%e7%83%82%e5%a4%a7%e8%a1%97%e7%9a%84%e4%ba%98%e5%8f%a4%e5%91%bd%e9%a2%98/">烂大街的亘古命题</a>- by onojyun - Oct 22, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/exception.html">错误处理：异常好于状态码</a>- by ruanyifeng - Oct 21, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11340">MuP之上：1. 好模型的三个特征</a>- by sci_spaces - Oct 21, 2025</li>
@@ -40,9 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/glm-4.6.html">一天之内，智谱和 Anthropic 都发了最强编程模型</a>- by ruanyifeng - Oct 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11307">AdamW的Weight RMS的渐近估计</a>- by sci_spaces - Oct 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-09">CBOR 和 MsgPack 是一回事</a>- by est - Sep 27, 2025</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/hu-chenfeng-and-common-sense-based-knowledge/">户晨风与基于common sense的知识</a>- by stephenleng - Sep 27, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/09/weekly-issue-367.html">科技爱好者周刊（第 367 期）：Nano Banana 的几个妙用</a>- by ruanyifeng - Sep 26, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-08">大集团，小组织和原子个体</a>- by est - Sep 25, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/hu-chenfeng-and-common-sense-based-knowledge/">户晨风与基于common sense的知识</a>- by stephenleng - Sep 27, 2025</li><!-- BLOG:END -->
 
 </details>
 
