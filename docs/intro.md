@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/23/%e4%b8%93%e5%88%a9%e6%8a%80%e6%9c%af/">专利技术</a>- by onojyun - Oct 23, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/23/%e4%b8%ba%e4%bb%80%e4%b9%88%e5%9c%a8%e9%9b%86%e4%bd%93%e4%b8%bb%e4%b9%89%e9%87%8c%e8%a7%a3%e5%86%b3%e6%8f%90%e5%87%ba%e9%97%ae%e9%a2%98%e7%9a%84%e4%ba%ba%e6%9b%b4%e6%9c%89%e6%95%88%ef%bc%9f/">为什么在集体主义里解决提出问题的人更有效？</a>- by onojyun - Oct 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/a-survival-guide-to-life-in-a-prison-camp/">战俘营生存指南</a>- by stephenleng - Oct 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-13">SPA+SSR 前后端混合渲染的 “Hydration” 问题</a>- by est - Oct 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/22/%e7%83%82%e5%a4%a7%e8%a1%97%e7%9a%84%e4%ba%98%e5%8f%a4%e5%91%bd%e9%a2%98/">烂大街的亘古命题</a>- by onojyun - Oct 22, 2025</li>
@@ -33,10 +35,8 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/10/%e5%b0%8f%e5%ad%97%e8%90%a5%e9%94%80%e4%b8%8e%e5%9b%bd%e8%b4%a7%e9%9b%b6%e5%92%8c%e6%b8%b8%e6%88%8f/">小字营销与国货零和游戏</a>- by onojyun - Oct 10, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-368.html">科技爱好者周刊（第 368 期）：不要这样管理软件团队</a>- by ruanyifeng - Oct 10, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-05">OKR 🔪 了 Google Reader</a>- by est - Oct 9, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/09/%e6%88%91%e4%b8%ba%e4%bb%80%e4%b9%88%e5%8e%8c%e6%81%b6-sora%ef%bc%9f/">我为什么厌恶 Sora？</a>- by onojyun - Oct 9, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-09">Fix WestData SN550/SN570 SSD slow read problem</a>- by est - Oct 9, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11328">DiVeQ：一种非常简洁的VQ训练方案</a>- by sci_spaces - Oct 8, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/06/%e6%83%85%e7%bb%aa%e5%8c%96%e6%8e%a8%e7%90%86/">情绪化推理</a>- by onojyun - Oct 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/chinese-men-should-rebuild-their-faith-in-romantic-love/">中国男人应该重建对浪漫爱情的信念</a>- by stephenleng - Oct 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11320">为什么线性注意力要加Short Conv？</a>- by sci_spaces - Oct 5, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/glm-4.6.html">一天之内，智谱和 Anthropic 都发了最强编程模型</a>- by ruanyifeng - Oct 1, 2025</li>
