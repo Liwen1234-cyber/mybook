@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-07">特立独行的中文</a>- by est - Oct 24, 2025</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-06">汉字 和 汉语 的先进性</a>- by est - Oct 24, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-370.html">科技爱好者周刊（第 370 期）：正确的代码高亮</a>- by ruanyifeng - Oct 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-14">做了个英语词典，分析了一通无聊的数据</a>- by est - Oct 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/23/%e4%b8%93%e5%88%a9%e6%8a%80%e6%9c%af/">专利技术</a>- by onojyun - Oct 23, 2025</li>
@@ -40,9 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-09">Fix WestData SN550/SN570 SSD slow read problem</a>- by est - Oct 9, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11328">DiVeQ：一种非常简洁的VQ训练方案</a>- by sci_spaces - Oct 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/chinese-men-should-rebuild-their-faith-in-romantic-love/">中国男人应该重建对浪漫爱情的信念</a>- by stephenleng - Oct 5, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11320">为什么线性注意力要加Short Conv？</a>- by sci_spaces - Oct 5, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/glm-4.6.html">一天之内，智谱和 Anthropic 都发了最强编程模型</a>- by ruanyifeng - Oct 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11307">AdamW的Weight RMS的渐近估计</a>- by sci_spaces - Oct 1, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11320">为什么线性注意力要加Short Conv？</a>- by sci_spaces - Oct 5, 2025</li><!-- BLOG:END -->
 
 </details>
 
