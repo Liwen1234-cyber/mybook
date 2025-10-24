@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-370.html">科技爱好者周刊（第 370 期）：正确的代码高亮</a>- by ruanyifeng - Oct 24, 2025</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-14">做了个英语词典，分析了一通无聊的数据</a>- by est - Oct 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/23/%e4%b8%93%e5%88%a9%e6%8a%80%e6%9c%af/">专利技术</a>- by onojyun - Oct 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/23/%e4%b8%ba%e4%bb%80%e4%b9%88%e5%9c%a8%e9%9b%86%e4%bd%93%e4%b8%bb%e4%b9%89%e9%87%8c%e8%a7%a3%e5%86%b3%e6%8f%90%e5%87%ba%e9%97%ae%e9%a2%98%e7%9a%84%e4%ba%ba%e6%9b%b4%e6%9c%89%e6%95%88%ef%bc%9f/">为什么在集体主义里解决提出问题的人更有效？</a>- by onojyun - Oct 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/a-survival-guide-to-life-in-a-prison-camp/">战俘营生存指南</a>- by stephenleng - Oct 22, 2025</li>
@@ -40,9 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/chinese-men-should-rebuild-their-faith-in-romantic-love/">中国男人应该重建对浪漫爱情的信念</a>- by stephenleng - Oct 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11320">为什么线性注意力要加Short Conv？</a>- by sci_spaces - Oct 5, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/glm-4.6.html">一天之内，智谱和 Anthropic 都发了最强编程模型</a>- by ruanyifeng - Oct 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11307">AdamW的Weight RMS的渐近估计</a>- by sci_spaces - Oct 1, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-09">CBOR 和 MsgPack 是一回事</a>- by est - Sep 27, 2025</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/hu-chenfeng-and-common-sense-based-knowledge/">户晨风与基于common sense的知识</a>- by stephenleng - Sep 27, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11307">AdamW的Weight RMS的渐近估计</a>- by sci_spaces - Oct 1, 2025</li><!-- BLOG:END -->
 
 </details>
 
