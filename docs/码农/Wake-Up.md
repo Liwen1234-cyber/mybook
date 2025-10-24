@@ -34,6 +34,10 @@
 
 - [CLIP](./多模态/CLIP.md)
 
+## 生成式推荐系统
+
+- [TIGER](./生成式推荐系统/TIGER.md)
+
 ## 🌌[Java面试指北](./Java面试指北/index.md)
 
 ## 🌈[后端参考笔记](./JavaNote/index.md)
