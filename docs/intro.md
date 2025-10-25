@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=xG6YniZh4KU"><img width="200px" src="http://img.youtube.com/vi/xG6YniZh4KU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=xG6YniZh4KU">这些都是社会即将崩溃的迹象！洞悉国家寿命的万能公式……《复杂社会的崩溃》 约瑟夫·泰恩特（The Collapse of Complex Societies, by Joseph Tainter）</a></td>
+<td>Oct 25, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=j3Ko3F4Dqes"><img width="200px" src="http://img.youtube.com/vi/j3Ko3F4Dqes/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=j3Ko3F4Dqes">湖北十堰市民自发悼念被撞小学生。烂尾楼夫妇亮亮丽君宣布败诉，被有关部门警告。泽连斯基称中国正在帮助俄罗斯【雪花每日新闻】</a></td>
 <td>Oct 24, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Oct 18, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ZwXKjB8J5yQ"><img width="200px" src="http://img.youtube.com/vi/ZwXKjB8J5yQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ZwXKjB8J5yQ">“举报文化”盛行，皆因“阶级斗争”思维早已入脑、入心、入魂！粉红眼里，万物皆分“敌我”……</a></td>
-<td>Oct 18, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=m7DkU5Sglos"><img width="200px" src="http://img.youtube.com/vi/m7DkU5Sglos/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=m7DkU5Sglos">央视官方推广反共游戏，厦门公安大喊“共匪”。北京日报发表长文，呼吁《光复台湾》。湖北神农架被爆出数十名残障人士被非法控制多年【雪花每日新闻】</a></td>
-<td>Oct 16, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Oct 18, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
