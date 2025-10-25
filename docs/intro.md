@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/10/24/99677b39ea2d/">KMP算法</a>- by lozhu - Oct 24, 2025</li>
+<li style="padding-left: 20px;"><a href="https://lozhu.happy365.day/2025/10/24/ad37b84c4d4b/">Excel中隔N行取一行</a>- by lozhu - Oct 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-07">特立独行的中文</a>- by est - Oct 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-06">汉字 和 汉语 的先进性</a>- by est - Oct 24, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-370.html">科技爱好者周刊（第 370 期）：正确的代码高亮</a>- by ruanyifeng - Oct 24, 2025</li>
@@ -40,9 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-368.html">科技爱好者周刊（第 368 期）：不要这样管理软件团队</a>- by ruanyifeng - Oct 10, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-05">OKR 🔪 了 Google Reader</a>- by est - Oct 9, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-09">Fix WestData SN550/SN570 SSD slow read problem</a>- by est - Oct 9, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11328">DiVeQ：一种非常简洁的VQ训练方案</a>- by sci_spaces - Oct 8, 2025</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/chinese-men-should-rebuild-their-faith-in-romantic-love/">中国男人应该重建对浪漫爱情的信念</a>- by stephenleng - Oct 5, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11320">为什么线性注意力要加Short Conv？</a>- by sci_spaces - Oct 5, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11328">DiVeQ：一种非常简洁的VQ训练方案</a>- by sci_spaces - Oct 8, 2025</li><!-- BLOG:END -->
 
 </details>
 
