@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=j3Ko3F4Dqes"><img width="200px" src="http://img.youtube.com/vi/j3Ko3F4Dqes/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=j3Ko3F4Dqes">湖北十堰市民自发悼念被撞小学生。烂尾楼夫妇亮亮丽君宣布败诉，被有关部门警告。泽连斯基称中国正在帮助俄罗斯【雪花每日新闻】</a></td>
+<td>Oct 24, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=TTQFekjku-4"><img width="200px" src="http://img.youtube.com/vi/TTQFekjku-4/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=TTQFekjku-4">四中全会，习近平开启中央委员“大清洗”，引发舆论猜测。房产税试点来袭？河南登封宣布征收房产税。湖北十堰一小学一轿车冲入人群，多人受伤【雪花每日新闻】</a></td>
 <td>Oct 24, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Oct 18, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=m7DkU5Sglos"><img width="200px" src="http://img.youtube.com/vi/m7DkU5Sglos/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=m7DkU5Sglos">央视官方推广反共游戏，厦门公安大喊“共匪”。北京日报发表长文，呼吁《光复台湾》。湖北神农架被爆出数十名残障人士被非法控制多年【雪花每日新闻】</a></td>
-<td>Oct 16, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=aV-9diqqiUs"><img width="200px" src="http://img.youtube.com/vi/aV-9diqqiUs/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=aV-9diqqiUs">四通公司创始人,民运领袖万润南逝世。四通桥事件三周年，彭载舟现状引发外界关注【雪花每日新闻】</a></td>
-<td>Oct 14, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Oct 16, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
