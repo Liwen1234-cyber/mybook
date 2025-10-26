@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=ELoZPhcO6ik"><img width="200px" src="http://img.youtube.com/vi/ELoZPhcO6ik/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=ELoZPhcO6ik">北京再现“三里屯勇士”，挂出反共横幅，呼吁自由组党。中共将10月25日设立为台湾光复纪念日。特朗普或禁止中国用正版美软件【雪花每日新闻】</a></td>
+<td>Oct 26, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=xG6YniZh4KU"><img width="200px" src="http://img.youtube.com/vi/xG6YniZh4KU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=xG6YniZh4KU">这些都是社会即将崩溃的迹象！洞悉国家寿命的万能公式……《复杂社会的崩溃》 约瑟夫·泰恩特（The Collapse of Complex Societies, by Joseph Tainter）</a></td>
 <td>Oct 25, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Oct 19, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=P7YlmqqZ9Hg"><img width="200px" src="http://img.youtube.com/vi/P7YlmqqZ9Hg/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=P7YlmqqZ9Hg">习家军大清洗，何卫东苗华等九名大将落马。《北京日报》发表评论：拿洋奖不是定义中国发展水平的指标【雪花每日新闻】</a></td>
-<td>Oct 18, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=ZwXKjB8J5yQ"><img width="200px" src="http://img.youtube.com/vi/ZwXKjB8J5yQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=ZwXKjB8J5yQ">“举报文化”盛行，皆因“阶级斗争”思维早已入脑、入心、入魂！粉红眼里，万物皆分“敌我”……</a></td>
 <td>Oct 18, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
