@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/27/%e5%9c%a8%e6%b8%b8%e6%88%8f%e9%87%8c%e6%8a%b5%e5%88%b6%e3%80%8c%e6%95%8c%e6%84%8f%e5%bb%ba%e7%ad%91%e3%80%8d%e5%af%b9%e7%8e%b0%e5%ae%9e%e4%b8%96%e7%95%8c%e7%9c%9f%e7%9a%84%e6%9c%89%e5%b8%ae%e5%8a%a9/">在游戏里抵制「敌意建筑」对现实世界真的有帮助吗？</a>- by onojyun - Oct 27, 2025</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11371">低精度Attention可能存在有偏的舍入误差</a>- by sci_spaces - Oct 27, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/employment-oriented-education-and-the-suppression-of-individual-inclinations/">就业导向、父母意志与被打压的个人倾向</a>- by stephenleng - Oct 26, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-07">特立独行的中文</a>- by est - Oct 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-06">汉字 和 汉语 的先进性</a>- by est - Oct 24, 2025</li>
@@ -37,12 +39,10 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11335">随机矩阵的谱范数的快速估计</a>- by sci_spaces - Oct 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-10">gzip 炸弹检测</a>- by est - Oct 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/11/%e6%88%91%e4%b8%ba%e4%bb%80%e4%b9%88%e5%8e%8c%e6%81%b6-sora%ef%bc%9fii/">我为什么厌恶 Sora？II</a>- by onojyun - Oct 11, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/10/%e5%b0%8f%e5%ad%97%e8%90%a5%e9%94%80%e4%b8%8e%e5%9b%bd%e8%b4%a7%e9%9b%b6%e5%92%8c%e6%b8%b8%e6%88%8f/">小字营销与国货零和游戏</a>- by onojyun - Oct 10, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-368.html">科技爱好者周刊（第 368 期）：不要这样管理软件团队</a>- by ruanyifeng - Oct 10, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-05">OKR 🔪 了 Google Reader</a>- by est - Oct 9, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-09">Fix WestData SN550/SN570 SSD slow read problem</a>- by est - Oct 9, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11328">DiVeQ：一种非常简洁的VQ训练方案</a>- by sci_spaces - Oct 8, 2025</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/chinese-men-should-rebuild-their-faith-in-romantic-love/">中国男人应该重建对浪漫爱情的信念</a>- by stephenleng - Oct 5, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11328">DiVeQ：一种非常简洁的VQ训练方案</a>- by sci_spaces - Oct 8, 2025</li><!-- BLOG:END -->
 
 </details>
 
