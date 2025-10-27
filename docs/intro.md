@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=Taj1eHmZyWw"><img width="200px" src="http://img.youtube.com/vi/Taj1eHmZyWw/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Taj1eHmZyWw">【生成式人工智慧與機器學習導論2025】第 5 講：一堂課搞懂機器學習與深度學習的基本原理 &lpar;案例：老師什麼時候要下課&rpar;</a></td>
+<td>Oct 26, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ELoZPhcO6ik"><img width="200px" src="http://img.youtube.com/vi/ELoZPhcO6ik/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ELoZPhcO6ik">北京再现“三里屯勇士”，挂出反共横幅，呼吁自由组党。中共将10月25日设立为台湾光复纪念日。特朗普或禁止中国用正版美软件【雪花每日新闻】</a></td>
 <td>Oct 26, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Oct 19, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=WOpIeioorPo"><img width="200px" src="http://img.youtube.com/vi/WOpIeioorPo/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=WOpIeioorPo">砍树撬门打狗，江门上演极端防疫。美国财长痛批商务部副部长李成刚“失了智”。云南昭通出现“亮证哥”，男子别停另一辆车后，向对方出示“警察证”【雪花每日新闻】</a></td>
-<td>Oct 19, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=P7YlmqqZ9Hg"><img width="200px" src="http://img.youtube.com/vi/P7YlmqqZ9Hg/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=P7YlmqqZ9Hg">习家军大清洗，何卫东苗华等九名大将落马。《北京日报》发表评论：拿洋奖不是定义中国发展水平的指标【雪花每日新闻】</a></td>
-<td>Oct 18, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Oct 19, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
