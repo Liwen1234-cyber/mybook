@@ -37,6 +37,8 @@
 ## 生成式推荐系统
 
 - [TIGER](./生成式推荐系统/TIGER.md)
+- [HSTU](./生成式推荐系统/GRs.md)
+- [综述](./生成式推荐系统/Gen_RecSys.md)
 
 ## 🌌[Java面试指北](./Java面试指北/index.md)
 
