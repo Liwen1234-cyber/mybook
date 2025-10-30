@@ -13,6 +13,9 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/30/%e7%94%9f%e8%82%b2/">生育</a>- by onojyun - Oct 30, 2025</li>
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/womens-attitudes-and-voices-are-key-in-bride-price-negotiations/">女性的态度和声音在彩礼谈判中是关键性的</a>- by stephenleng - Oct 30, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/30/%e9%83%91%e6%99%ba%e5%8c%96%e4%b8%8e%e6%94%bf%e6%b2%bb%e5%8c%96/">郑智化与政治化</a>- by onojyun - Oct 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/29/%e7%90%86%e6%83%b3%e5%9b%bd%e5%b4%a9%e5%a1%8c%e6%a8%a1%e5%9e%8b-%e7%a7%91%e6%8a%80%e7%81%ad%e4%ba%a1%e8%ae%ba/">理想国崩塌模型——科技灭亡论</a>- by onojyun - Oct 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/28/%e5%b7%b4%e7%94%ab%e6%b4%9b%e5%a4%ab%e7%8b%97%e5%8f%ab%e4%bb%80%e4%b9%88%ef%bc%9f/">巴甫洛夫狗叫什么？</a>- by onojyun - Oct 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/27/%e5%9c%a8%e6%b8%b8%e6%88%8f%e9%87%8c%e6%8a%b5%e5%88%b6%e3%80%8c%e6%95%8c%e6%84%8f%e5%bb%ba%e7%ad%91%e3%80%8d%e5%af%b9%e7%8e%b0%e5%ae%9e%e4%b8%96%e7%95%8c%e7%9c%9f%e7%9a%84%e6%9c%89%e5%b8%ae%e5%8a%a9/">在游戏里抵制「敌意建筑」对现实世界真的有帮助吗？</a>- by onojyun - Oct 27, 2025</li>
@@ -35,14 +38,11 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/16/chatgpt-%e7%bf%bb%e8%bd%a6%e5%ae%9e%e5%bd%95/">ChatGPT 翻车实录</a>- by onojyun - Oct 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-10">Hinton 一句话总结了教育的本质</a>- by est - Oct 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/15/%e6%b8%b8%e6%88%8f%e4%ba%ba%e7%94%9f/">游戏人生</a>- by onojyun - Oct 15, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/14/viii/">车祸 VIII</a>- by onojyun - Oct 14, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/14/%e4%b8%ba%e4%bd%95%e8%bf%b7%e8%8c%ab%e6%b2%a1%e6%9c%89%e8%a7%a3%e5%86%b3%e6%96%b9%e6%a1%88%ef%bc%9f/">为何迷茫没有解决方案？</a>- by onojyun - Oct 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11335">随机矩阵的谱范数的快速估计</a>- by sci_spaces - Oct 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-10">gzip 炸弹检测</a>- by est - Oct 11, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-368.html">科技爱好者周刊（第 368 期）：不要这样管理软件团队</a>- by ruanyifeng - Oct 10, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-05">OKR 🔪 了 Google Reader</a>- by est - Oct 9, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-09">Fix WestData SN550/SN570 SSD slow read problem</a>- by est - Oct 9, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11328">DiVeQ：一种非常简洁的VQ训练方案</a>- by sci_spaces - Oct 8, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-09">Fix WestData SN550/SN570 SSD slow read problem</a>- by est - Oct 9, 2025</li><!-- BLOG:END -->
 
 </details>
 
