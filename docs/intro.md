@@ -148,6 +148,9 @@ slug: /
 * 【2025-10-02】[DSpace / DSpace](https://github.com/DSpace/DSpace) - (Official) The DSpace digital asset management system that powers your Institutional Repository
 ### Python
 
+* 【2025-10-30】[Kludex / starlette](https://github.com/Kludex/starlette) - The little ASGI framework that shines. 🌟
+* 【2025-10-30】[HKUDS / ViMax](https://github.com/HKUDS/ViMax) - "ViMax: Agentic Video Generation (Director, Screenwriter, Producer, and Video Generator All-in-One)"
+* 【2025-10-30】[astral-sh / ty](https://github.com/astral-sh/ty) - An extremely fast Python type checker and language server, written in Rust.
 * 【2025-10-29】[666ghj / BettaFish](https://github.com/666ghj/BettaFish) - 微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。
 * 【2025-10-29】[thinking-machines-lab / tinker-cookbook](https://github.com/thinking-machines-lab/tinker-cookbook) - Post-training with Tinker
 * 【2025-10-29】[PrimeIntellect-ai / verifiers](https://github.com/PrimeIntellect-ai/verifiers) - Environments for LLM Reinforcement Learning
@@ -179,6 +182,7 @@ slug: /
 
 ### Matlab
 
+* 【2025-10-30】[fastalgorithms / chunkie](https://github.com/fastalgorithms/chunkie) - chunkie: A MATLAB integral equation toolbox
 * 【2025-10-07】[KULeuvenNeuromechanics / PredSim](https://github.com/KULeuvenNeuromechanics/PredSim) - Generate predictive simulations of human locomotion
 * 【2025-10-03】[UniprJRC / DSconMATLAB](https://github.com/UniprJRC/DSconMATLAB) - Il sito che contiene materiale aggiuntivo e tutti i files di codice MATLAB degli esercizi e delle figure del libro.
 ### Markdown
@@ -301,6 +305,7 @@ slug: /
 * 【2025-10-02】[tile-ai / tilelang](https://github.com/tile-ai/tilelang) - Domain-specific language designed to streamline the development of high-performance GPU/CPU/Accelerators kernels
 ### Html
 
+* 【2025-10-30】[ClickHouse / ClickBench](https://github.com/ClickHouse/ClickBench) - ClickBench: a Benchmark For Analytical Databases
 * 【2025-10-29】[OCA / helpdesk](https://github.com/OCA/helpdesk) - Odoo modules for managing a HelpDesk system
 * 【2025-10-28】[IBM / AssetOpsBench](https://github.com/IBM/AssetOpsBench) - AssetOpsBench - Industry 4.0
 * 【2025-10-28】[skindhu / Build-A-Large-Language-Model-CN](https://github.com/skindhu/Build-A-Large-Language-Model-CN) - 《Build a Large Language Model (From Scratch)》是一本深入探讨大语言模型原理与实现的电子书，适合希望深入了解 GPT 等大模型架构、训练过程及应用开发的学习者。为了让更多中文读者能够接触到这本极具价值的教材，我决定将其翻译成中文，并通过 GitHub 进行开源共享。
