@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=W9ZszX2pFUU"><img width="200px" src="http://img.youtube.com/vi/W9ZszX2pFUU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=W9ZszX2pFUU">川普习近平时隔六年再聚首，中美敲定多项贸易协定。央媒连续多天密集刊发和平统一台湾相关文宣。特朗普与高市早苗举行会晤，双方达成多项协议，对应中国威胁【雪花每日新闻】</a></td>
+<td>Oct 30, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=iNV9i5ZbAVs"><img width="200px" src="http://img.youtube.com/vi/iNV9i5ZbAVs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=iNV9i5ZbAVs">李克强逝世两周年，安徽多地高度维稳，红星路遍地便衣美军两架飞机半小时内在南海接连坠毁【雪花每日新闻】</a></td>
 <td>Oct 28, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Oct 21, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=dWQVY_h0YXU"><img width="200px" src="http://img.youtube.com/vi/dWQVY_h0YXU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=dWQVY_h0YXU">【生成式人工智慧與機器學習導論2025】第 4 講：評估生成式人工智慧能力時可能遇到的各種坑</a></td>
-<td>Oct 20, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=JqTW2su6aRI"><img width="200px" src="http://img.youtube.com/vi/JqTW2su6aRI/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=JqTW2su6aRI">内蒙古锡林浩特警方集中采集男性DNA：从技术治理到身体政治，DNA数据库正重塑权力边界。诺贝尔物理学奖得主杨振宁逝世【雪花每日新闻】</a></td>
-<td>Oct 19, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Oct 20, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
