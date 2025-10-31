@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-371.html">科技爱好者周刊（第 371 期）：一个乐观主义者的专访</a>- by ruanyifeng - Oct 31, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/30/%e7%94%9f%e8%82%b2/">生育</a>- by onojyun - Oct 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/womens-attitudes-and-voices-are-key-in-bride-price-negotiations/">女性的态度和声音在彩礼谈判中是关键性的</a>- by stephenleng - Oct 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/30/%e9%83%91%e6%99%ba%e5%8c%96%e4%b8%8e%e6%94%bf%e6%b2%bb%e5%8c%96/">郑智化与政治化</a>- by onojyun - Oct 30, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11335">随机矩阵的谱范数的快速估计</a>- by sci_spaces - Oct 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-10">gzip 炸弹检测</a>- by est - Oct 11, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-368.html">科技爱好者周刊（第 368 期）：不要这样管理软件团队</a>- by ruanyifeng - Oct 10, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-05">OKR 🔪 了 Google Reader</a>- by est - Oct 9, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-09">Fix WestData SN550/SN570 SSD slow read problem</a>- by est - Oct 9, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-05">OKR 🔪 了 Google Reader</a>- by est - Oct 9, 2025</li><!-- BLOG:END -->
 
 </details>
 
