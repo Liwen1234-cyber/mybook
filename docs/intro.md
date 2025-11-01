@@ -58,6 +58,12 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=hvaRmVZLKmw"><img width="200px" src="http://img.youtube.com/vi/hvaRmVZLKmw/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=hvaRmVZLKmw">万圣节狂欢夜，全国警察再次如临大敌。习近平在韩国庆州出席APEC峰会期间会见高市早苗【雪花每日新闻】</a></td>
+<td>Nov 1, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=tcz32fNo1CU"><img width="200px" src="http://img.youtube.com/vi/tcz32fNo1CU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=tcz32fNo1CU">掌权者真的比普通人聪明吗？一盘大棋，或许只是一坨大便！《战争的底层逻辑》[英]李德·哈特（Why Don’t We Learn from History? By B. H. Liddell Hart）</a></td>
+<td>Nov 1, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=W9ZszX2pFUU"><img width="200px" src="http://img.youtube.com/vi/W9ZszX2pFUU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=W9ZszX2pFUU">川普习近平时隔六年再聚首，中美敲定多项贸易协定。央媒连续多天密集刊发和平统一台湾相关文宣。特朗普与高市早苗举行会晤，双方达成多项协议，对应中国威胁【雪花每日新闻】</a></td>
 <td>Oct 30, 2025</td></tr>
@@ -81,13 +87,7 @@ slug: /
 <td>Oct 24, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=cg6_dxO0dHk"><img width="200px" src="http://img.youtube.com/vi/cg6_dxO0dHk/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=cg6_dxO0dHk">高市早苗当选，成为日本历史上首位女性首相。川普表示，习近平不会入侵台湾。极权之下无岁静，大量原研药退出中国市场，引发网友集体哀嚎【雪花每日新闻】</a></td>
-<td>Oct 23, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=ac3r5ihweNE"><img width="200px" src="http://img.youtube.com/vi/ac3r5ihweNE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=ac3r5ihweNE">失业潮下，打工人大喊想“为人民服务”。江门防疫进入白热化，暴力执法宛如“731”。哈尔滨街头现神秘诗人，公交站牌写满中国社会现实【雪花每日新闻】</a></td>
-<td>Oct 21, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=dWQVY_h0YXU"><img width="200px" src="http://img.youtube.com/vi/dWQVY_h0YXU/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=dWQVY_h0YXU">【生成式人工智慧與機器學習導論2025】第 4 講：評估生成式人工智慧能力時可能遇到的各種坑</a></td>
-<td>Oct 20, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Oct 23, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
