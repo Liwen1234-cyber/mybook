@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/01/%e4%b8%87%e5%9c%a3%e8%8a%82/">万圣节</a>- by onojyun - Nov 1, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-371.html">科技爱好者周刊（第 371 期）：一个乐观主义者的专访</a>- by ruanyifeng - Oct 31, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/30/%e7%94%9f%e8%82%b2/">生育</a>- by onojyun - Oct 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/womens-attitudes-and-voices-are-key-in-bride-price-negotiations/">女性的态度和声音在彩礼谈判中是关键性的</a>- by stephenleng - Oct 30, 2025</li>
@@ -38,7 +39,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-369.html">科技爱好者周刊（第 369 期）：Tim 与罗永浩的对谈</a>- by ruanyifeng - Oct 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/16/chatgpt-%e7%bf%bb%e8%bd%a6%e5%ae%9e%e5%bd%95/">ChatGPT 翻车实录</a>- by onojyun - Oct 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-10">Hinton 一句话总结了教育的本质</a>- by est - Oct 15, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/15/%e6%b8%b8%e6%88%8f%e4%ba%ba%e7%94%9f/">游戏人生</a>- by onojyun - Oct 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11335">随机矩阵的谱范数的快速估计</a>- by sci_spaces - Oct 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-10">gzip 炸弹检测</a>- by est - Oct 11, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-368.html">科技爱好者周刊（第 368 期）：不要这样管理软件团队</a>- by ruanyifeng - Oct 10, 2025</li>
