@@ -94,6 +94,9 @@ slug: /
 ## GitHub Trending
 ### All language
 
+* 【2025-11-01】[get-convex / chef](https://github.com/get-convex/chef) - The only AI app builder that knows backend
+* 【2025-11-01】[suitenumerique / docs](https://github.com/suitenumerique/docs) - A collaborative note taking, wiki and documentation platform that scales. Built with Django and React.
+* 【2025-11-01】[lingodotdev / lingo.dev](https://github.com/lingodotdev/lingo.dev) - ⚡ Lingo.dev - open-source, AI-powered i18n toolkit for instant localization with LLMs. Bring your own LLM or use Lingo.dev Localization Engine. Join discord:
 * 【2025-10-29】[Beingpax / VoiceInk](https://github.com/Beingpax/VoiceInk) - Voice-to-text app for macOS to transcribe what you say to text almost instantly
 * 【2025-10-28】[spipm / Depixelization_poc](https://github.com/spipm/Depixelization_poc) - Depix is a PoC for a technique to recover plaintext from pixelized screenshots.
 * 【2025-10-26】[microsoft / agent-lightning](https://github.com/microsoft/agent-lightning) - The absolute trainer to light up AI agents.
@@ -149,6 +152,7 @@ slug: /
 * 【2025-10-02】[DSpace / DSpace](https://github.com/DSpace/DSpace) - (Official) The DSpace digital asset management system that powers your Institutional Repository
 ### Python
 
+* 【2025-11-01】[unitreerobotics / unitree_rl_lab](https://github.com/unitreerobotics/unitree_rl_lab) - This is a repository for reinforcement learning implementation for Unitree robots, based on IsaacLab.
 * 【2025-10-31】[langchain-ai / deepagents](https://github.com/langchain-ai/deepagents) - 
 * 【2025-10-31】[google-agentic-commerce / AP2](https://github.com/google-agentic-commerce/AP2) - Building a Secure and Interoperable Future for AI-Driven Payments.
 * 【2025-10-30】[Kludex / starlette](https://github.com/Kludex/starlette) - The little ASGI framework that shines. 🌟
@@ -196,6 +200,8 @@ slug: /
 * 【2025-10-10】[gbdev / pandocs](https://github.com/gbdev/pandocs) - The single, most comprehensive Game Boy technical reference.
 ### Jupyter-notebook
 
+* 【2025-11-01】[gonka-ai / gonka](https://github.com/gonka-ai/gonka) - Gonka AI Compute
+* 【2025-11-01】[intro-stat-learning / ISLP_labs](https://github.com/intro-stat-learning/ISLP_labs) - Up-to-date version of labs for ISLP
 * 【2025-10-26】[NirDiamant / agents-towards-production](https://github.com/NirDiamant/agents-towards-production) - This repository delivers end-to-end, code-first tutorials covering every layer of production-grade GenAI agents, guiding you from spark to scale with proven patterns and reusable blueprints for real-world launches.
 * 【2025-10-24】[ghostmkg / programming-language](https://github.com/ghostmkg/programming-language) - You write code in any programming language you want. And push the code.
 * 【2025-10-19】[amaiya / onprem](https://github.com/amaiya/onprem) - A toolkit for applying LLMs to sensitive, non-public data in offline or restricted environments
@@ -237,6 +243,7 @@ slug: /
 * 【2025-10-02】[Coding-Solo / godot-mcp](https://github.com/Coding-Solo/godot-mcp) - MCP server for interfacing with Godot game engine. Provides tools for launching the editor, running projects, and capturing debug output.
 ### C
 
+* 【2025-11-01】[drh / lcc](https://github.com/drh/lcc) - The lcc retargetable ANSI C compiler
 * 【2025-10-20】[johnfanv2 / LenovoLegionLinux](https://github.com/johnfanv2/LenovoLegionLinux) - Driver and tools for controlling Lenovo Legion laptops in Linux including fan control and power mode.
 * 【2025-10-18】[DreamMaoMao / mangowc](https://github.com/DreamMaoMao/mangowc) - wayland compositor base wlroots and scenefx(dwl but no suckless)
 * 【2025-10-17】[duixcom / Duix-Avatar](https://github.com/duixcom/Duix-Avatar) - 🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.
@@ -268,6 +275,7 @@ slug: /
 * 【2025-10-03】[neeraj542 / Personal-Finance-Tracker](https://github.com/neeraj542/Personal-Finance-Tracker) - The Personal Finance Tracker is a web application designed to help individuals manage their finances effectively. It provides a user-friendly interface for tracking income and expenses, setting financial goals, and monitoring budget limits.
 ### Unknown
 
+* 【2025-11-01】[seapear / AffinityOnLinux](https://github.com/seapear/AffinityOnLinux) - A repository that helps users get affinity software working on GNU/Linux 🐧
 * 【2025-10-31】[PCJones / usenet-guide](https://github.com/PCJones/usenet-guide) - Ein deutscher Einsteiger-Guide für das Usenet
 * 【2025-10-24】[wea-f / ByePassHub](https://github.com/wea-f/ByePassHub) - 3500+ UNRESTRICTED unblockers, games, exploits, bookmarklets, and AI
 * 【2025-10-23】[MicrosoftDocs / mcp](https://github.com/MicrosoftDocs/mcp) - Official Microsoft Learn MCP Server – powering LLMs and AI agents with real-time, trusted Microsoft docs & code samples.
