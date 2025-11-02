@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=8Va8D9OK4uo"><img width="200px" src="http://img.youtube.com/vi/8Va8D9OK4uo/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=8Va8D9OK4uo">海胶加钗事件 1031海南村民抗争全记录</a></td>
+<td>Nov 2, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=hvaRmVZLKmw"><img width="200px" src="http://img.youtube.com/vi/hvaRmVZLKmw/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=hvaRmVZLKmw">万圣节狂欢夜，全国警察再次如临大敌。习近平在韩国庆州出席APEC峰会期间会见高市早苗【雪花每日新闻】</a></td>
 <td>Nov 1, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Oct 24, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=TTQFekjku-4"><img width="200px" src="http://img.youtube.com/vi/TTQFekjku-4/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=TTQFekjku-4">四中全会，习近平开启中央委员“大清洗”，引发舆论猜测。房产税试点来袭？河南登封宣布征收房产税。湖北十堰一小学一轿车冲入人群，多人受伤【雪花每日新闻】</a></td>
-<td>Oct 24, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=cg6_dxO0dHk"><img width="200px" src="http://img.youtube.com/vi/cg6_dxO0dHk/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=cg6_dxO0dHk">高市早苗当选，成为日本历史上首位女性首相。川普表示，习近平不会入侵台湾。极权之下无岁静，大量原研药退出中国市场，引发网友集体哀嚎【雪花每日新闻】</a></td>
-<td>Oct 23, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Oct 24, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
