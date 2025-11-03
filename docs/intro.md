@@ -70,9 +70,6 @@ slug: /
 <tr><td><a href="https://www.youtube.com/watch?v=tcz32fNo1CU"><img width="200px" src="http://img.youtube.com/vi/tcz32fNo1CU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=tcz32fNo1CU">掌权者真的比普通人聪明吗？一盘大棋，或许只是一坨大便！《战争的底层逻辑》[英]李德·哈特（Why Don’t We Learn from History? By B. H. Liddell Hart）</a></td>
 <td>Nov 1, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=W9ZszX2pFUU"><img width="200px" src="http://img.youtube.com/vi/W9ZszX2pFUU/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=W9ZszX2pFUU">川普习近平时隔六年再聚首，中美敲定多项贸易协定。央媒连续多天密集刊发和平统一台湾相关文宣。特朗普与高市早苗举行会晤，双方达成多项协议，对应中国威胁【雪花每日新闻】</a></td>
-<td>Oct 30, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=iNV9i5ZbAVs"><img width="200px" src="http://img.youtube.com/vi/iNV9i5ZbAVs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=iNV9i5ZbAVs">李克强逝世两周年，安徽多地高度维稳，红星路遍地便衣美军两架飞机半小时内在南海接连坠毁【雪花每日新闻】</a></td>
 <td>Oct 28, 2025</td></tr>
@@ -87,6 +84,9 @@ slug: /
 <td>Oct 25, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=j3Ko3F4Dqes"><img width="200px" src="http://img.youtube.com/vi/j3Ko3F4Dqes/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=j3Ko3F4Dqes">湖北十堰市民自发悼念被撞小学生。烂尾楼夫妇亮亮丽君宣布败诉，被有关部门警告。泽连斯基称中国正在帮助俄罗斯【雪花每日新闻】</a></td>
+<td>Oct 24, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=TTQFekjku-4"><img width="200px" src="http://img.youtube.com/vi/TTQFekjku-4/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=TTQFekjku-4">四中全会，习近平开启中央委员“大清洗”，引发舆论猜测。房产税试点来袭？河南登封宣布征收房产税。湖北十堰一小学一轿车冲入人群，多人受伤【雪花每日新闻】</a></td>
 <td>Oct 24, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
