@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/minimax-m2.html">大模型比拼：MiniMax M2 vs GLM 4.6 vs Claude Sonnet 4.5</a>- by ruanyifeng - Nov 4, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/03/%e5%a6%82%e4%bd%95%e5%81%9a%e5%a5%bd%e4%b8%80%e4%b8%aa%e8%af%88%e9%aa%97%e7%8a%af%ef%bc%9f/">如何做好一个诈骗犯？</a>- by onojyun - Nov 3, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11388">流形上的最速下降：5. 对偶梯度下降</a>- by sci_spaces - Nov 3, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/02/%e5%b0%8f%e5%8c%ba%e6%88%bf%e4%bb%b7%e7%bb%a7%e7%bb%ad%e8%b5%b0%e4%bd%8e%e6%88%91%e6%9c%89%e4%b8%80%e5%ae%9a%e8%b4%a3%e4%bb%bb/">小区房价继续走低我有一定责任</a>- by onojyun - Nov 2, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-369.html">科技爱好者周刊（第 369 期）：Tim 与罗永浩的对谈</a>- by ruanyifeng - Oct 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-10">Hinton 一句话总结了教育的本质</a>- by est - Oct 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11335">随机矩阵的谱范数的快速估计</a>- by sci_spaces - Oct 12, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-10">gzip 炸弹检测</a>- by est - Oct 11, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-368.html">科技爱好者周刊（第 368 期）：不要这样管理软件团队</a>- by ruanyifeng - Oct 10, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-10">gzip 炸弹检测</a>- by est - Oct 11, 2025</li><!-- BLOG:END -->
 
 </details>
 
