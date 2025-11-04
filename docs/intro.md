@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=VhM04Jd6fAo"><img width="200px" src="http://img.youtube.com/vi/VhM04Jd6fAo/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=VhM04Jd6fAo">打拐博主揭露“小红书”地下婴儿买卖链条。全国二手房10月下跌7%，三个月“断供者”已达187万人。大同四中保安抢夺女生钥匙，引发学生集体声援【雪花每日新闻】</a></td>
+<td>Nov 4, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=mPWvAN4hzzY"><img width="200px" src="http://img.youtube.com/vi/mPWvAN4hzzY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=mPWvAN4hzzY">【生成式人工智慧與機器學習導論2025】第 6 講：一堂課搞懂訓練類神經網路的各種訣竅</a></td>
 <td>Nov 2, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Oct 25, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=j3Ko3F4Dqes"><img width="200px" src="http://img.youtube.com/vi/j3Ko3F4Dqes/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=j3Ko3F4Dqes">湖北十堰市民自发悼念被撞小学生。烂尾楼夫妇亮亮丽君宣布败诉，被有关部门警告。泽连斯基称中国正在帮助俄罗斯【雪花每日新闻】</a></td>
-<td>Oct 24, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=TTQFekjku-4"><img width="200px" src="http://img.youtube.com/vi/TTQFekjku-4/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=TTQFekjku-4">四中全会，习近平开启中央委员“大清洗”，引发舆论猜测。房产税试点来袭？河南登封宣布征收房产税。湖北十堰一小学一轿车冲入人群，多人受伤【雪花每日新闻】</a></td>
 <td>Oct 24, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
