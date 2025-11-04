@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/04/%e5%a4%a9%e4%b8%8b%e8%8b%a6%e9%98%bf%e9%87%8c%e4%b9%85%e7%9f%a3/">天下苦阿里久矣</a>- by onojyun - Nov 4, 2025</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-15">gRPC Python, AsyncIO and multiprocess</a>- by est - Nov 4, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/minimax-m2.html">大模型比拼：MiniMax M2 vs GLM 4.6 vs Claude Sonnet 4.5</a>- by ruanyifeng - Nov 4, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/03/%e5%a6%82%e4%bd%95%e5%81%9a%e5%a5%bd%e4%b8%80%e4%b8%aa%e8%af%88%e9%aa%97%e7%8a%af%ef%bc%9f/">如何做好一个诈骗犯？</a>- by onojyun - Nov 3, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11388">流形上的最速下降：5. 对偶梯度下降</a>- by sci_spaces - Nov 3, 2025</li>
@@ -32,7 +34,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-370.html">科技爱好者周刊（第 370 期）：正确的代码高亮</a>- by ruanyifeng - Oct 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-14">做了个英语词典，分析了一通无聊的数据</a>- by est - Oct 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/23/%e4%b8%93%e5%88%a9%e6%8a%80%e6%9c%af/">专利技术</a>- by onojyun - Oct 23, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/23/%e4%b8%ba%e4%bb%80%e4%b9%88%e5%9c%a8%e9%9b%86%e4%bd%93%e4%b8%bb%e4%b9%89%e9%87%8c%e8%a7%a3%e5%86%b3%e6%8f%90%e5%87%ba%e9%97%ae%e9%a2%98%e7%9a%84%e4%ba%ba%e6%9b%b4%e6%9c%89%e6%95%88%ef%bc%9f/">为什么在集体主义里解决提出问题的人更有效？</a>- by onojyun - Oct 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/a-survival-guide-to-life-in-a-prison-camp/">战俘营生存指南</a>- by stephenleng - Oct 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-13">SPA+SSR 前后端混合渲染的 “Hydration” 问题</a>- by est - Oct 22, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/exception.html">错误处理：异常好于状态码</a>- by ruanyifeng - Oct 21, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-11">再也不愁 favicon 了，直接 inline SVG</a>- by est - Oct 18, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-369.html">科技爱好者周刊（第 369 期）：Tim 与罗永浩的对谈</a>- by ruanyifeng - Oct 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-10">Hinton 一句话总结了教育的本质</a>- by est - Oct 15, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11335">随机矩阵的谱范数的快速估计</a>- by sci_spaces - Oct 12, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-10">gzip 炸弹检测</a>- by est - Oct 11, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11335">随机矩阵的谱范数的快速估计</a>- by sci_spaces - Oct 12, 2025</li><!-- BLOG:END -->
 
 </details>
 
