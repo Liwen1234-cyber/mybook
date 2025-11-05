@@ -194,6 +194,7 @@ slug: /
 
 ### Matlab
 
+* 【2025-11-05】[csrc-sdsu / mole](https://github.com/csrc-sdsu/mole) - The Mimetic Operators Library Enhanced
 
 
 
@@ -205,6 +206,7 @@ slug: /
 
 ### Jupyter-notebook
 
+* 【2025-11-05】[bowang-lab / scGPT](https://github.com/bowang-lab/scGPT) - 
 * 【2025-11-04】[ed-donner / production](https://github.com/ed-donner/production) - Repo for my course on Generative AI and Agentic AI in Production
 * 【2025-11-04】[zju3dv / GVHMR](https://github.com/zju3dv/GVHMR) - Code for "GVHMR: World-Grounded Human Motion Recovery via Gravity-View Coordinates", Siggraph Asia 2024
 * 【2025-11-02】[algorithmica-org / algorithmica](https://github.com/algorithmica-org/algorithmica) - A computer science textbook
@@ -222,6 +224,7 @@ slug: /
 
 ### Javascript
 
+* 【2025-11-05】[meodai / color-names](https://github.com/meodai/color-names) - Large list of handpicked color names 🌈
 * 【2025-11-02】[reisxd / TizenTube](https://github.com/reisxd/TizenTube) - A TizenBrew module to remove ads and add support for SponsorBlock for your Tizen TV.
 
 
@@ -285,6 +288,7 @@ slug: /
 
 ### Unknown
 
+* 【2025-11-05】[kakoni / awesome-healthcare](https://github.com/kakoni/awesome-healthcare) - Curated list of awesome open source healthcare software, libraries, tools and resources.
 * 【2025-11-01】[seapear / AffinityOnLinux](https://github.com/seapear/AffinityOnLinux) - A repository that helps users get affinity software working on GNU/Linux 🐧
 
 
@@ -334,6 +338,7 @@ slug: /
 
 ### Html
 
+* 【2025-11-05】[LangbaseInc / langui](https://github.com/LangbaseInc/langui) - UI for your AI. Open Source Tailwind components tailored for your GPT, generative AI, and LLM projects.
 * 【2025-11-04】[hillelkingqt / GeminiDesk](https://github.com/hillelkingqt/GeminiDesk) - An unofficial Electron-based Gemini Desktop App for Google Gemini – clean, fast, and always accessible.
 * 【2025-11-02】[github / personal-website](https://github.com/github/personal-website) - Code that'll help you kickstart a personal website that showcases your work as a software developer.
 
