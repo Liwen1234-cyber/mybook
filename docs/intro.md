@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=vuxavzf8HyI"><img width="200px" src="http://img.youtube.com/vi/vuxavzf8HyI/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=vuxavzf8HyI">央视点名户晨风“恶意挑动群体极端对立”。疑受北京施压，英国大学暂停中国人权研究。郑州一少女自曝遭父亲偷窥。官方通报称系误会引发大众不满【雪花每日新闻】</a></td>
+<td>Nov 6, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=VhM04Jd6fAo"><img width="200px" src="http://img.youtube.com/vi/VhM04Jd6fAo/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=VhM04Jd6fAo">打拐博主揭露“小红书”地下婴儿买卖链条。全国二手房10月下跌7%，三个月“断供者”已达187万人。大同四中保安抢夺女生钥匙，引发学生集体声援【雪花每日新闻】</a></td>
 <td>Nov 4, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Oct 26, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=xG6YniZh4KU"><img width="200px" src="http://img.youtube.com/vi/xG6YniZh4KU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=xG6YniZh4KU">这些都是社会即将崩溃的迹象！洞悉国家寿命的万能公式……《复杂社会的崩溃》 约瑟夫·泰恩特（The Collapse of Complex Societies, by Joseph Tainter）</a></td>
-<td>Oct 25, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=j3Ko3F4Dqes"><img width="200px" src="http://img.youtube.com/vi/j3Ko3F4Dqes/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=j3Ko3F4Dqes">湖北十堰市民自发悼念被撞小学生。烂尾楼夫妇亮亮丽君宣布败诉，被有关部门警告。泽连斯基称中国正在帮助俄罗斯【雪花每日新闻】</a></td>
-<td>Oct 24, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Oct 25, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
