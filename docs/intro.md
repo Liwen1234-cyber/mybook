@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/is-idealization-in-romantic-love-an-illusion/">浪漫爱情中的理想化是一种错觉吗？</a>- by stephenleng - Nov 7, 2025</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-08">学习的方法论</a>- by est - Nov 7, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-372.html">科技爱好者周刊（第 372 期）：软件界面如何设计</a>- by ruanyifeng - Nov 7, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11390">n个正态随机数的最大值的渐近估计</a>- by sci_spaces - Nov 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-11">一个叛逆大爷的童年</a>- by est - Nov 6, 2025</li>
@@ -40,9 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/a-survival-guide-to-life-in-a-prison-camp/">战俘营生存指南</a>- by stephenleng - Oct 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-13">SPA+SSR 前后端混合渲染的 “Hydration” 问题</a>- by est - Oct 22, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/exception.html">错误处理：异常好于状态码</a>- by ruanyifeng - Oct 21, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11340">MuP之上：1. 好模型的三个特征</a>- by sci_spaces - Oct 21, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-12">搓了个在线词典（半成品）</a>- by est - Oct 18, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-11">再也不愁 favicon 了，直接 inline SVG</a>- by est - Oct 18, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11340">MuP之上：1. 好模型的三个特征</a>- by sci_spaces - Oct 21, 2025</li><!-- BLOG:END -->
 
 </details>
 
