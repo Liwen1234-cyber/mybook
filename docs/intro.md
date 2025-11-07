@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-372.html">科技爱好者周刊（第 372 期）：软件界面如何设计</a>- by ruanyifeng - Nov 7, 2025</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11390">n个正态随机数的最大值的渐近估计</a>- by sci_spaces - Nov 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-11">一个叛逆大爷的童年</a>- by est - Nov 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/06/%e6%9b%bf%e7%bd%aa%e7%be%8a%e7%9a%84%e6%a0%b9%e6%9c%ac%e4%b8%8d%e6%98%af%e6%89%be%e5%88%b0%e9%82%a3%e5%a4%b4%e3%80%8c%e7%be%8a%e3%80%8d/">替罪羊的根本不是找到那头「羊」</a>- by onojyun - Nov 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/05/%e8%ae%a4%e6%b8%85%e8%87%aa%e5%b7%b1%ef%bc%8c%e5%92%8c%e6%87%92%e5%be%97%e7%b3%8a%e6%b6%82%e5%90%8c%e6%a0%b7%e9%83%bd%e6%98%af%e6%b4%bb%e7%9d%80/">认清自己，和懒得糊涂同样都是活着</a>- by onojyun - Nov 5, 2025</li>
@@ -40,9 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/exception.html">错误处理：异常好于状态码</a>- by ruanyifeng - Oct 21, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11340">MuP之上：1. 好模型的三个特征</a>- by sci_spaces - Oct 21, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-12">搓了个在线词典（半成品）</a>- by est - Oct 18, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-11">再也不愁 favicon 了，直接 inline SVG</a>- by est - Oct 18, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-369.html">科技爱好者周刊（第 369 期）：Tim 与罗永浩的对谈</a>- by ruanyifeng - Oct 17, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-10">Hinton 一句话总结了教育的本质</a>- by est - Oct 15, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-11">再也不愁 favicon 了，直接 inline SVG</a>- by est - Oct 18, 2025</li><!-- BLOG:END -->
 
 </details>
 
