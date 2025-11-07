@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=7HuViHOUoU0"><img width="200px" src="http://img.youtube.com/vi/7HuViHOUoU0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=7HuViHOUoU0">河南高校重申禁令，“夜骑开封”一周年再度引发关注。挡不住的欧洲电商潮：SHEIN在巴黎首家实体店遭抗议【雪花每日新闻】</a></td>
+<td>Nov 7, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=vuxavzf8HyI"><img width="200px" src="http://img.youtube.com/vi/vuxavzf8HyI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=vuxavzf8HyI">央视点名户晨风“恶意挑动群体极端对立”。疑受北京施压，英国大学暂停中国人权研究。郑州一少女自曝遭父亲偷窥。官方通报称系误会引发大众不满【雪花每日新闻】</a></td>
 <td>Nov 6, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Oct 26, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ELoZPhcO6ik"><img width="200px" src="http://img.youtube.com/vi/ELoZPhcO6ik/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ELoZPhcO6ik">北京再现“三里屯勇士”，挂出反共横幅，呼吁自由组党。中共将10月25日设立为台湾光复纪念日。特朗普或禁止中国用正版美软件【雪花每日新闻】</a></td>
-<td>Oct 26, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=xG6YniZh4KU"><img width="200px" src="http://img.youtube.com/vi/xG6YniZh4KU/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=xG6YniZh4KU">这些都是社会即将崩溃的迹象！洞悉国家寿命的万能公式……《复杂社会的崩溃》 约瑟夫·泰恩特（The Collapse of Complex Societies, by Joseph Tainter）</a></td>
-<td>Oct 25, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Oct 26, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
