@@ -58,6 +58,12 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=fqrPblP749w"><img width="200px" src="http://img.youtube.com/vi/fqrPblP749w/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=fqrPblP749w">大批访民给国家机关点外卖述冤情，导致北京地区外卖备注功能下架。特朗普爆料习近平周边官员噤若寒蝉【雪花每日新闻】</a></td>
+<td>Nov 8, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=hdmhrzBRlbo"><img width="200px" src="http://img.youtube.com/vi/hdmhrzBRlbo/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=hdmhrzBRlbo">一不小心成了读书博主……是时候深入谈谈这件事了！</a></td>
+<td>Nov 8, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=7HuViHOUoU0"><img width="200px" src="http://img.youtube.com/vi/7HuViHOUoU0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=7HuViHOUoU0">河南高校重申禁令，“夜骑开封”一周年再度引发关注。挡不住的欧洲电商潮：SHEIN在巴黎首家实体店遭抗议【雪花每日新闻】</a></td>
 <td>Nov 7, 2025</td></tr>
@@ -81,13 +87,7 @@ slug: /
 <td>Nov 1, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=iNV9i5ZbAVs"><img width="200px" src="http://img.youtube.com/vi/iNV9i5ZbAVs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=iNV9i5ZbAVs">李克强逝世两周年，安徽多地高度维稳，红星路遍地便衣美军两架飞机半小时内在南海接连坠毁【雪花每日新闻】</a></td>
-<td>Oct 28, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=Taj1eHmZyWw"><img width="200px" src="http://img.youtube.com/vi/Taj1eHmZyWw/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Taj1eHmZyWw">【生成式人工智慧與機器學習導論2025】第 5 講：一堂課搞懂機器學習與深度學習的基本原理 &lpar;案例：老師什麼時候要下課&rpar;</a></td>
-<td>Oct 26, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=ELoZPhcO6ik"><img width="200px" src="http://img.youtube.com/vi/ELoZPhcO6ik/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=ELoZPhcO6ik">北京再现“三里屯勇士”，挂出反共横幅，呼吁自由组党。中共将10月25日设立为台湾光复纪念日。特朗普或禁止中国用正版美软件【雪花每日新闻】</a></td>
-<td>Oct 26, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Oct 28, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
