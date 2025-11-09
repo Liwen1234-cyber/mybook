@@ -414,3 +414,8 @@ logits, bboxes = detr(inputs)
 * Scalability：模型越大越好，数据集越多越好
 * 使用masked vision-language modeling，即图像部分也做掩码重建（完形填空）。后续[VL-BEiT](https://paperswithcode.com/paper/vl-beit-generative-vision-language)做到了这一点。
 * 数据增强：消融试验中数据增强的提升是最大的，作者希望可以优化这一块。
+
+
+
+
+
