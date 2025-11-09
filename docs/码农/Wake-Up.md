@@ -29,6 +29,8 @@
 - [Vision Transformer、MAE、Swin-Transformer](./李沐/ViT.md)
 - [CLIP和改进工作](./李沐/CLIP和改进工作.md)
 - [DALL-E2](./李沐/DALL-E2.md)
+- [DETR](./李沐/DETR.md)
+- [Two_Stream](./李沐/Two_Stream.md)
 
 ## 多模态
 
@@ -39,6 +41,10 @@
 - [TIGER](./生成式推荐系统/TIGER.md)
 - [HSTU](./生成式推荐系统/GRs.md)
 - [综述](./生成式推荐系统/Gen_RecSys.md)
+
+## RL
+
+- [Delethink](./RL/Delethink.md)
 
 ## 🌌[Java面试指北](./Java面试指北/index.md)
 
