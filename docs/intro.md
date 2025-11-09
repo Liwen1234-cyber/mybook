@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=aZpP-qnR-pQ"><img width="200px" src="http://img.youtube.com/vi/aZpP-qnR-pQ/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=aZpP-qnR-pQ">王家卫批评共产党录音遭曝光，骂“共产党只会割韭菜”。袁立谈及“为何不移民”，表示“我觉得我的祖国更需要我”【雪花每日新闻】</a></td>
+<td>Nov 9, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=fqrPblP749w"><img width="200px" src="http://img.youtube.com/vi/fqrPblP749w/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=fqrPblP749w">大批访民给国家机关点外卖述冤情，导致北京地区外卖备注功能下架。特朗普爆料习近平周边官员噤若寒蝉【雪花每日新闻】</a></td>
 <td>Nov 8, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Nov 1, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=tcz32fNo1CU"><img width="200px" src="http://img.youtube.com/vi/tcz32fNo1CU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=tcz32fNo1CU">掌权者真的比普通人聪明吗？一盘大棋，或许只是一坨大便！《战争的底层逻辑》[英]李德·哈特（Why Don’t We Learn from History? By B. H. Liddell Hart）</a></td>
-<td>Nov 1, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=iNV9i5ZbAVs"><img width="200px" src="http://img.youtube.com/vi/iNV9i5ZbAVs/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=iNV9i5ZbAVs">李克强逝世两周年，安徽多地高度维稳，红星路遍地便衣美军两架飞机半小时内在南海接连坠毁【雪花每日新闻】</a></td>
-<td>Oct 28, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Nov 1, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
