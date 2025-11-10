@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/is-love-at-first-sight-a-hallucination/">一见钟情是幻觉吗？</a>- by stephenleng - Nov 9, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/09/%e4%b8%ad%e5%9b%bd%e4%ba%ba%e6%b2%a1%e6%9c%89%e5%a5%91%e7%ba%a6%e7%b2%be%e7%a5%9e%ef%bc%9f/">中国人没有契约精神？</a>- by onojyun - Nov 9, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/is-idealization-in-romantic-love-an-illusion/">浪漫爱情中的理想化是一种错觉吗？</a>- by stephenleng - Nov 7, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-08">学习的方法论</a>- by est - Nov 7, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-14">做了个英语词典，分析了一通无聊的数据</a>- by est - Oct 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/a-survival-guide-to-life-in-a-prison-camp/">战俘营生存指南</a>- by stephenleng - Oct 22, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-13">SPA+SSR 前后端混合渲染的 “Hydration” 问题</a>- by est - Oct 22, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/exception.html">错误处理：异常好于状态码</a>- by ruanyifeng - Oct 21, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11340">MuP之上：1. 好模型的三个特征</a>- by sci_spaces - Oct 21, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/exception.html">错误处理：异常好于状态码</a>- by ruanyifeng - Oct 21, 2025</li><!-- BLOG:END -->
 
 </details>
 
