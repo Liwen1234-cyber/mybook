@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/10/%e8%a2%ab%e8%ae%a8%e5%8e%8c%e7%9a%84%e5%8b%87%e6%b0%94%e4%b9%9f%e5%80%bc%e5%be%97%e8%a2%ab%e8%ae%a8%e5%8e%8c/">被讨厌的勇气也值得被讨厌</a>- by onojyun - Nov 10, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/is-love-at-first-sight-a-hallucination/">一见钟情是幻觉吗？</a>- by stephenleng - Nov 9, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/09/%e4%b8%ad%e5%9b%bd%e4%ba%ba%e6%b2%a1%e6%9c%89%e5%a5%91%e7%ba%a6%e7%b2%be%e7%a5%9e%ef%bc%9f/">中国人没有契约精神？</a>- by onojyun - Nov 9, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/is-idealization-in-romantic-love-an-illusion/">浪漫爱情中的理想化是一种错觉吗？</a>- by stephenleng - Nov 7, 2025</li>
@@ -33,7 +34,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/30/%e7%94%9f%e8%82%b2/">生育</a>- by onojyun - Oct 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/womens-attitudes-and-voices-are-key-in-bride-price-negotiations/">女性的态度和声音在彩礼谈判中是关键性的</a>- by stephenleng - Oct 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/30/%e9%83%91%e6%99%ba%e5%8c%96%e4%b8%8e%e6%94%bf%e6%b2%bb%e5%8c%96/">郑智化与政治化</a>- by onojyun - Oct 30, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/29/%e7%90%86%e6%83%b3%e5%9b%bd%e5%b4%a9%e5%a1%8c%e6%a8%a1%e5%9e%8b-%e7%a7%91%e6%8a%80%e7%81%ad%e4%ba%a1%e8%ae%ba/">理想国崩塌模型——科技灭亡论</a>- by onojyun - Oct 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11371">低精度Attention可能存在有偏的舍入误差</a>- by sci_spaces - Oct 27, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/employment-oriented-education-and-the-suppression-of-individual-inclinations/">就业导向、父母意志与被打压的个人倾向</a>- by stephenleng - Oct 26, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-07">特立独行的中文</a>- by est - Oct 24, 2025</li>
