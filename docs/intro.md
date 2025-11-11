@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=OS73DbwYgP8"><img width="200px" src="http://img.youtube.com/vi/OS73DbwYgP8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=OS73DbwYgP8">因宣布“台湾有事就是日本有事”中国驻日领事扬言“斩首”高市早苗，引发日本舆论哗然央视播“沈伯洋”七分钟专题节目，遭沈伯洋贴脸开大“做习近平的节目未必能做满7分钟”【雪花每日新闻】</a></td>
+<td>Nov 11, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=aZpP-qnR-pQ"><img width="200px" src="http://img.youtube.com/vi/aZpP-qnR-pQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=aZpP-qnR-pQ">王家卫批评共产党录音遭曝光，骂“共产党只会割韭菜”。袁立谈及“为何不移民”，表示“我觉得我的祖国更需要我”【雪花每日新闻】</a></td>
 <td>Nov 9, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Nov 2, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=hvaRmVZLKmw"><img width="200px" src="http://img.youtube.com/vi/hvaRmVZLKmw/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=hvaRmVZLKmw">万圣节狂欢夜，全国警察再次如临大敌。习近平在韩国庆州出席APEC峰会期间会见高市早苗【雪花每日新闻】</a></td>
-<td>Nov 1, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=tcz32fNo1CU"><img width="200px" src="http://img.youtube.com/vi/tcz32fNo1CU/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=tcz32fNo1CU">掌权者真的比普通人聪明吗？一盘大棋，或许只是一坨大便！《战争的底层逻辑》[英]李德·哈特（Why Don’t We Learn from History? By B. H. Liddell Hart）</a></td>
 <td>Nov 1, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
