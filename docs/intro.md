@@ -13,6 +13,9 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-16">套 Cloudflare Warp 解决IP送中</a>- by est - Nov 12, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/12/%e7%bb%99%e4%bb%96%e4%bb%ac%e5%90%a7/">给他们吧</a>- by onojyun - Nov 12, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/12/%e8%a0%a2%e4%ba%ba%e7%9a%84%e7%81%b5%e6%9c%ba%e4%b8%80%e5%8a%a8/">蠢人的灵机一动</a>- by onojyun - Nov 12, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/doubao-seed-code.html">国产大模型接入 Claude Code 教程：以 Doubao-Seed-Code 为例</a>- by ruanyifeng - Nov 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/11/%e5%a5%b9%e7%bb%8f%e6%b5%8e/">她经济</a>- by onojyun - Nov 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/10/%e8%a2%ab%e8%ae%a8%e5%8e%8c%e7%9a%84%e5%8b%87%e6%b0%94%e4%b9%9f%e5%80%bc%e5%be%97%e8%a2%ab%e8%ae%a8%e5%8e%8c/">被讨厌的勇气也值得被讨厌</a>- by onojyun - Nov 10, 2025</li>
@@ -31,9 +34,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/03/%e5%a6%82%e4%bd%95%e5%81%9a%e5%a5%bd%e4%b8%80%e4%b8%aa%e8%af%88%e9%aa%97%e7%8a%af%ef%bc%9f/">如何做好一个诈骗犯？</a>- by onojyun - Nov 3, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11388">流形上的最速下降：5. 对偶梯度下降</a>- by sci_spaces - Nov 3, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/02/%e5%b0%8f%e5%8c%ba%e6%88%bf%e4%bb%b7%e7%bb%a7%e7%bb%ad%e8%b5%b0%e4%bd%8e%e6%88%91%e6%9c%89%e4%b8%80%e5%ae%9a%e8%b4%a3%e4%bb%bb/">小区房价继续走低我有一定责任</a>- by onojyun - Nov 2, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/01/%e4%b8%87%e5%9c%a3%e8%8a%82/">万圣节</a>- by onojyun - Nov 1, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-371.html">科技爱好者周刊（第 371 期）：一个乐观主义者的专访</a>- by ruanyifeng - Oct 31, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/10/30/%e7%94%9f%e8%82%b2/">生育</a>- by onojyun - Oct 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/womens-attitudes-and-voices-are-key-in-bride-price-negotiations/">女性的态度和声音在彩礼谈判中是关键性的</a>- by stephenleng - Oct 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11371">低精度Attention可能存在有偏的舍入误差</a>- by sci_spaces - Oct 27, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/employment-oriented-education-and-the-suppression-of-individual-inclinations/">就业导向、父母意志与被打压的个人倾向</a>- by stephenleng - Oct 26, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-06">汉字 和 汉语 的先进性</a>- by est - Oct 24, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-370.html">科技爱好者周刊（第 370 期）：正确的代码高亮</a>- by ruanyifeng - Oct 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-14">做了个英语词典，分析了一通无聊的数据</a>- by est - Oct 23, 2025</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/a-survival-guide-to-life-in-a-prison-camp/">战俘营生存指南</a>- by stephenleng - Oct 22, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-13">SPA+SSR 前后端混合渲染的 “Hydration” 问题</a>- by est - Oct 22, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/a-survival-guide-to-life-in-a-prison-camp/">战俘营生存指南</a>- by stephenleng - Oct 22, 2025</li><!-- BLOG:END -->
 
 </details>
 
