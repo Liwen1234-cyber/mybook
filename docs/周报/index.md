@@ -16,6 +16,8 @@
 
 [Ecank小屋的周报](https://ecankk.github.io/Summaries/)
 
+[实习笔记](./实习笔记/note.md)
+
 **读论文的过程**：
 
 1 **标题、摘要、结论：读首尾** 是否感兴趣、是否适合
