@@ -6,7 +6,7 @@
 
 ## 第一步：配置与启动 (The Setup)
 
-当您运行一个训练脚本时，例如 `examples/reproduce_rl_training/longcot_24k.sh`（尽管我们已经修改了它，但原理适用于原始版本），它最终会调用 `verl/trainer/main_policy_iteration.py`。
+当运行一个训练脚本时，例如 `examples/reproduce_rl_training/longcot_24k.sh`，它最终会调用 `verl/trainer/main_policy_iteration.py`。
 
 1. **加载配置**: `main_policy_iteration.py` 的核心作用是使用 Hydra 加载指定的配置文件。对于 Long-CoT，它会加载类似 `verl/trainer/config/r1d-1.5b_deepscaler.yaml` 这样的父配置文件。
 2. **启动训练器**: 它会实例化并运行一个训练器。根据配置，这个训练器通常是 `verl/trainer/ppo/ray_trainer.py` 中的 `RayPPOTrainer`。注意，Delethink 有一个专门的子类 `RayTreetunePPOTrainer`，但 Long-CoT 使用的是更基础的 PPO 训练器。
@@ -128,8 +128,6 @@ Delethink 提出：为什么状态一定要包含所有历史记录？一个真�
 它是如何做到的呢？通过**分块生成 (Chunked Generation)** 和**上下文重置 (Context Reset)**。
 
 ## Delethink RL 在代码层面的实现
-
-我们同样按照"生成-评估-学习"的流程来分析，并重点关注它与 Long-CoT 的不同之处。
 
 ### 第一步：配置差异 (The Delethink Switch)
 
