@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=Xi1Y50ymW1o"><img width="200px" src="http://img.youtube.com/vi/Xi1Y50ymW1o/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Xi1Y50ymW1o">“叶公好龙”美国著名左派网红哈桑·皮克尔在天安门遭遇警察盘查。“双十一”格外冷清，引发商家快递员买家齐感叹。苹果在中国下架两款热门同志交友软件。【雪花每日新闻】</a></td>
+<td>Nov 13, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=OS73DbwYgP8"><img width="200px" src="http://img.youtube.com/vi/OS73DbwYgP8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=OS73DbwYgP8">因宣布“台湾有事就是日本有事”中国驻日领事扬言“斩首”高市早苗，引发日本舆论哗然央视播“沈伯洋”七分钟专题节目，遭沈伯洋贴脸开大“做习近平的节目未必能做满7分钟”【雪花每日新闻】</a></td>
 <td>Nov 11, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Nov 2, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=8Va8D9OK4uo"><img width="200px" src="http://img.youtube.com/vi/8Va8D9OK4uo/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=8Va8D9OK4uo">海胶加钗事件 1031海南村民抗争全记录</a></td>
-<td>Nov 2, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=hvaRmVZLKmw"><img width="200px" src="http://img.youtube.com/vi/hvaRmVZLKmw/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=hvaRmVZLKmw">万圣节狂欢夜，全国警察再次如临大敌。习近平在韩国庆州出席APEC峰会期间会见高市早苗【雪花每日新闻】</a></td>
-<td>Nov 1, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Nov 2, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
