@@ -110,7 +110,6 @@ module.exports = {
         '学习/我的八股',
         '学习/AI/LLM',
         '学习/AI/一站式LLM入门',
-        '学习/AI/从零开始LLM',
         '学习/AI/verl',
         '学习/AI/DeepSpeed',
         '学习/AI/强化学习',
