@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=ekwmNbcuDrA"><img width="200px" src="http://img.youtube.com/vi/ekwmNbcuDrA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=ekwmNbcuDrA">全国多地出现医生大幅降薪，有医生兼职跑滴滴、送外卖。厅级干部4100元，失业人员185元，山东取暖补贴标准引发强烈争议。南宁地铁惊现“大便哥”，引发市民打卡。【雪花每日新闻】</a></td>
+<td>Nov 14, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Xi1Y50ymW1o"><img width="200px" src="http://img.youtube.com/vi/Xi1Y50ymW1o/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Xi1Y50ymW1o">“叶公好龙”美国著名左派网红哈桑·皮克尔在天安门遭遇警察盘查。“双十一”格外冷清，引发商家快递员买家齐感叹。苹果在中国下架两款热门同志交友软件。【雪花每日新闻】</a></td>
 <td>Nov 13, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Nov 4, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=mPWvAN4hzzY"><img width="200px" src="http://img.youtube.com/vi/mPWvAN4hzzY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=mPWvAN4hzzY">【生成式人工智慧與機器學習導論2025】第 6 講：一堂課搞懂訓練類神經網路的各種訣竅</a></td>
-<td>Nov 2, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=8Va8D9OK4uo"><img width="200px" src="http://img.youtube.com/vi/8Va8D9OK4uo/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=8Va8D9OK4uo">海胶加钗事件 1031海南村民抗争全记录</a></td>
 <td>Nov 2, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
