@@ -13,6 +13,9 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/14/%e8%8b%8d%e8%9d%87/">苍蝇</a>- by onojyun - Nov 14, 2025</li>
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/newlyweds-should-start-from-scratch-not-rely-on-parental-gifts/">新婚伴侣应该白手起家，而不是接受父母赠予</a>- by stephenleng - Nov 14, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/14/%e6%84%9f%e6%83%85%e9%87%8c%e7%9a%84%e5%8f%97%e5%ae%b3%e8%80%85/">感情里的受害者</a>- by onojyun - Nov 14, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-373.html">科技爱好者周刊（第 373 期）：数据模型是新产品的核心</a>- by ruanyifeng - Nov 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-16">套 Cloudflare Warp 解决IP送中</a>- by est - Nov 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/12/%e7%bb%99%e4%bb%96%e4%bb%ac%e5%90%a7/">给他们吧</a>- by onojyun - Nov 12, 2025</li>
@@ -32,17 +35,14 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/04/%e5%a4%a9%e4%b8%8b%e8%8b%a6%e9%98%bf%e9%87%8c%e4%b9%85%e7%9f%a3/">天下苦阿里久矣</a>- by onojyun - Nov 4, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-15">gRPC Python, AsyncIO and multiprocess</a>- by est - Nov 4, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/minimax-m2.html">大模型比拼：MiniMax M2 vs GLM 4.6 vs Claude Sonnet 4.5</a>- by ruanyifeng - Nov 4, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/03/%e5%a6%82%e4%bd%95%e5%81%9a%e5%a5%bd%e4%b8%80%e4%b8%aa%e8%af%88%e9%aa%97%e7%8a%af%ef%bc%9f/">如何做好一个诈骗犯？</a>- by onojyun - Nov 3, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11388">流形上的最速下降：5. 对偶梯度下降</a>- by sci_spaces - Nov 3, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/02/%e5%b0%8f%e5%8c%ba%e6%88%bf%e4%bb%b7%e7%bb%a7%e7%bb%ad%e8%b5%b0%e4%bd%8e%e6%88%91%e6%9c%89%e4%b8%80%e5%ae%9a%e8%b4%a3%e4%bb%bb/">小区房价继续走低我有一定责任</a>- by onojyun - Nov 2, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-371.html">科技爱好者周刊（第 371 期）：一个乐观主义者的专访</a>- by ruanyifeng - Oct 31, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/womens-attitudes-and-voices-are-key-in-bride-price-negotiations/">女性的态度和声音在彩礼谈判中是关键性的</a>- by stephenleng - Oct 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11371">低精度Attention可能存在有偏的舍入误差</a>- by sci_spaces - Oct 27, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/employment-oriented-education-and-the-suppression-of-individual-inclinations/">就业导向、父母意志与被打压的个人倾向</a>- by stephenleng - Oct 26, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-07">特立独行的中文</a>- by est - Oct 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-06">汉字 和 汉语 的先进性</a>- by est - Oct 24, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-370.html">科技爱好者周刊（第 370 期）：正确的代码高亮</a>- by ruanyifeng - Oct 24, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-14">做了个英语词典，分析了一通无聊的数据</a>- by est - Oct 23, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-370.html">科技爱好者周刊（第 370 期）：正确的代码高亮</a>- by ruanyifeng - Oct 24, 2025</li><!-- BLOG:END -->
 
 </details>
 
