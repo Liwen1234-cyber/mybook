@@ -58,6 +58,12 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=T0q71RbfWjQ"><img width="200px" src="http://img.youtube.com/vi/T0q71RbfWjQ/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=T0q71RbfWjQ">中日外交冲突大升级，中国官方齐发力，斥责高市早苗台湾言论。纽约时报发表深度文章：中国看似强盛，民众生活却另有一番景象【雪花每日新闻】</a></td>
+<td>Nov 15, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=3hOTBKZpu0E"><img width="200px" src="http://img.youtube.com/vi/3hOTBKZpu0E/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=3hOTBKZpu0E">“小粉红”为什么那么憎恨“殖人”？普通人为何甘当暴政的同谋？《同流者》[意]莫拉维亚（Il conformista, by Alberto Moravia）</a></td>
+<td>Nov 15, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ekwmNbcuDrA"><img width="200px" src="http://img.youtube.com/vi/ekwmNbcuDrA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ekwmNbcuDrA">全国多地出现医生大幅降薪，有医生兼职跑滴滴、送外卖。厅级干部4100元，失业人员185元，山东取暖补贴标准引发强烈争议。南宁地铁惊现“大便哥”，引发市民打卡。【雪花每日新闻】</a></td>
 <td>Nov 14, 2025</td></tr>
@@ -81,13 +87,7 @@ slug: /
 <td>Nov 7, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=vuxavzf8HyI"><img width="200px" src="http://img.youtube.com/vi/vuxavzf8HyI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=vuxavzf8HyI">央视点名户晨风“恶意挑动群体极端对立”。疑受北京施压，英国大学暂停中国人权研究。郑州一少女自曝遭父亲偷窥。官方通报称系误会引发大众不满【雪花每日新闻】</a></td>
-<td>Nov 6, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=VhM04Jd6fAo"><img width="200px" src="http://img.youtube.com/vi/VhM04Jd6fAo/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=VhM04Jd6fAo">打拐博主揭露“小红书”地下婴儿买卖链条。全国二手房10月下跌7%，三个月“断供者”已达187万人。大同四中保安抢夺女生钥匙，引发学生集体声援【雪花每日新闻】</a></td>
-<td>Nov 4, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=mPWvAN4hzzY"><img width="200px" src="http://img.youtube.com/vi/mPWvAN4hzzY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=mPWvAN4hzzY">【生成式人工智慧與機器學習導論2025】第 6 講：一堂課搞懂訓練類神經網路的各種訣竅</a></td>
-<td>Nov 2, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Nov 6, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
