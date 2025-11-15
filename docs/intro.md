@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-10">影视飓风和小米</a>- by est - Nov 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/14/%e8%8b%8d%e8%9d%87/">苍蝇</a>- by onojyun - Nov 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/newlyweds-should-start-from-scratch-not-rely-on-parental-gifts/">新婚伴侣应该白手起家，而不是接受父母赠予</a>- by stephenleng - Nov 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/14/%e6%84%9f%e6%83%85%e9%87%8c%e7%9a%84%e5%8f%97%e5%ae%b3%e8%80%85/">感情里的受害者</a>- by onojyun - Nov 14, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11371">低精度Attention可能存在有偏的舍入误差</a>- by sci_spaces - Oct 27, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/employment-oriented-education-and-the-suppression-of-individual-inclinations/">就业导向、父母意志与被打压的个人倾向</a>- by stephenleng - Oct 26, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-07">特立独行的中文</a>- by est - Oct 24, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-06">汉字 和 汉语 的先进性</a>- by est - Oct 24, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-370.html">科技爱好者周刊（第 370 期）：正确的代码高亮</a>- by ruanyifeng - Oct 24, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-06">汉字 和 汉语 的先进性</a>- by est - Oct 24, 2025</li><!-- BLOG:END -->
 
 </details>
 
