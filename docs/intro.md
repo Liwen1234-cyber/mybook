@@ -59,7 +59,7 @@ slug: /
 
 <!-- YOUTUBE:START -->
 <tr><td><a href="https://www.youtube.com/watch?v=-pDSvbDBTcY"><img width="200px" src="http://img.youtube.com/vi/-pDSvbDBTcY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=-pDSvbDBTcY">中日矛盾再升级 解放军宣布黄海实弹射击驻日使馆提醒中国民众近期避免前往日本教育部发布通知谨慎前往日本留学【雪花每日新闻】</a></td>
+<td><a href="https://www.youtube.com/watch?v=-pDSvbDBTcY">中日矛盾再升级 解放军宣布黄海实弹演习，驻日使馆提醒中国民众近期避免前往日本。教育部发布通知谨慎前往日本留学【雪花每日新闻】</a></td>
 <td>Nov 16, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=T0q71RbfWjQ"><img width="200px" src="http://img.youtube.com/vi/T0q71RbfWjQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=T0q71RbfWjQ">中日外交冲突大升级，中国官方齐发力，斥责高市早苗台湾言论。纽约时报发表深度文章：中国看似强盛，民众生活却另有一番景象【雪花每日新闻】</a></td>
