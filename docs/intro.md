@@ -13,6 +13,9 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11404">AdamW的Weight RMS的渐近估计（下）</a>- by sci_spaces - Nov 17, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/17/%e9%81%b5%e5%ae%88%e6%b3%95%e5%be%8b/">遵守法律</a>- by onojyun - Nov 17, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/17/%e5%ae%a1%e7%be%8e%e6%98%af%e4%b8%80%e7%a7%8d%e5%ae%b6%e6%95%99%ef%bc%9f/">审美是一种家教？</a>- by onojyun - Nov 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-12">美，创意，有趣，好奇，艺术，音乐和笑话</a>- by est - Nov 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/16/%e5%9d%8f%e4%ba%ba%e7%9a%84%e7%bb%9e%e5%b0%bd%e8%84%91%e6%b1%81-2-0/">坏人的绞尽脑汁 2.0</a>- by onojyun - Nov 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-10">影视飓风和小米</a>- by est - Nov 15, 2025</li>
@@ -33,16 +36,13 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-372.html">科技爱好者周刊（第 372 期）：软件界面如何设计</a>- by ruanyifeng - Nov 7, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11390">n个正态随机数的最大值的渐近估计</a>- by sci_spaces - Nov 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-11">一个叛逆大爷的童年</a>- by est - Nov 6, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/06/%e6%9b%bf%e7%bd%aa%e7%be%8a%e7%9a%84%e6%a0%b9%e6%9c%ac%e4%b8%8d%e6%98%af%e6%89%be%e5%88%b0%e9%82%a3%e5%a4%b4%e3%80%8c%e7%be%8a%e3%80%8d/">替罪羊的根本不是找到那头「羊」</a>- by onojyun - Nov 6, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/05/%e8%ae%a4%e6%b8%85%e8%87%aa%e5%b7%b1%ef%bc%8c%e5%92%8c%e6%87%92%e5%be%97%e7%b3%8a%e6%b6%82%e5%90%8c%e6%a0%b7%e9%83%bd%e6%98%af%e6%b4%bb%e7%9d%80/">认清自己，和懒得糊涂同样都是活着</a>- by onojyun - Nov 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-15">gRPC Python, AsyncIO and multiprocess</a>- by est - Nov 4, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/minimax-m2.html">大模型比拼：MiniMax M2 vs GLM 4.6 vs Claude Sonnet 4.5</a>- by ruanyifeng - Nov 4, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11388">流形上的最速下降：5. 对偶梯度下降</a>- by sci_spaces - Nov 3, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-371.html">科技爱好者周刊（第 371 期）：一个乐观主义者的专访</a>- by ruanyifeng - Oct 31, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/womens-attitudes-and-voices-are-key-in-bride-price-negotiations/">女性的态度和声音在彩礼谈判中是关键性的</a>- by stephenleng - Oct 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11371">低精度Attention可能存在有偏的舍入误差</a>- by sci_spaces - Oct 27, 2025</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/employment-oriented-education-and-the-suppression-of-individual-inclinations/">就业导向、父母意志与被打压的个人倾向</a>- by stephenleng - Oct 26, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-07">特立独行的中文</a>- by est - Oct 24, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/employment-oriented-education-and-the-suppression-of-individual-inclinations/">就业导向、父母意志与被打压的个人倾向</a>- by stephenleng - Oct 26, 2025</li><!-- BLOG:END -->
 
 </details>
 
