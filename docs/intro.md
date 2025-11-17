@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=YJoegm7kiUM"><img width="200px" src="http://img.youtube.com/vi/YJoegm7kiUM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=YJoegm7kiUM">【生成式人工智慧與機器學習導論2025】第 7 講：大型語言模型的學習歷程</a></td>
+<td>Nov 17, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=-pDSvbDBTcY"><img width="200px" src="http://img.youtube.com/vi/-pDSvbDBTcY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=-pDSvbDBTcY">中日矛盾再升级 解放军宣布黄海实弹演习，驻日使馆提醒中国民众近期避免前往日本。教育部发布通知谨慎前往日本留学【雪花每日新闻】</a></td>
 <td>Nov 16, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Nov 8, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=hdmhrzBRlbo"><img width="200px" src="http://img.youtube.com/vi/hdmhrzBRlbo/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=hdmhrzBRlbo">一不小心成了读书博主……是时候深入谈谈这件事了！</a></td>
-<td>Nov 8, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=7HuViHOUoU0"><img width="200px" src="http://img.youtube.com/vi/7HuViHOUoU0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=7HuViHOUoU0">河南高校重申禁令，“夜骑开封”一周年再度引发关注。挡不住的欧洲电商潮：SHEIN在巴黎首家实体店遭抗议【雪花每日新闻】</a></td>
-<td>Nov 7, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Nov 8, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
