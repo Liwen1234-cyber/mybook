@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=UOMb9dYdaNE"><img width="200px" src="http://img.youtube.com/vi/UOMb9dYdaNE/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=UOMb9dYdaNE">中国再次打出舆论战组合拳，各国发声站队。因Cos日本角色，北京大学一学生遭老师尾随堵门。网友揭露戒网瘾机构伪装绑架未成年人【雪花每日新闻】</a></td>
+<td>Nov 17, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=YJoegm7kiUM"><img width="200px" src="http://img.youtube.com/vi/YJoegm7kiUM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=YJoegm7kiUM">【生成式人工智慧與機器學習導論2025】第 7 講：大型語言模型的學習歷程</a></td>
 <td>Nov 17, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Nov 9, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=fqrPblP749w"><img width="200px" src="http://img.youtube.com/vi/fqrPblP749w/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=fqrPblP749w">大批访民给国家机关点外卖述冤情，导致北京地区外卖备注功能下架。特朗普爆料习近平周边官员噤若寒蝉【雪花每日新闻】</a></td>
-<td>Nov 8, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=hdmhrzBRlbo"><img width="200px" src="http://img.youtube.com/vi/hdmhrzBRlbo/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=hdmhrzBRlbo">一不小心成了读书博主……是时候深入谈谈这件事了！</a></td>
 <td>Nov 8, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
