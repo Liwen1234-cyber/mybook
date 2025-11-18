@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/18/%e6%88%91%e5%9c%a8%e5%8d%97%e6%9e%81%e5%be%88%e6%83%b3%e4%bd%a0/">我在南极很想你</a>- by onojyun - Nov 18, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11404">AdamW的Weight RMS的渐近估计（下）</a>- by sci_spaces - Nov 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/17/%e9%81%b5%e5%ae%88%e6%b3%95%e5%be%8b/">遵守法律</a>- by onojyun - Nov 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/17/%e5%ae%a1%e7%be%8e%e6%98%af%e4%b8%80%e7%a7%8d%e5%ae%b6%e6%95%99%ef%bc%9f/">审美是一种家教？</a>- by onojyun - Nov 17, 2025</li>
@@ -30,7 +31,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/11/%e5%a5%b9%e7%bb%8f%e6%b5%8e/">她经济</a>- by onojyun - Nov 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/10/%e8%a2%ab%e8%ae%a8%e5%8e%8c%e7%9a%84%e5%8b%87%e6%b0%94%e4%b9%9f%e5%80%bc%e5%be%97%e8%a2%ab%e8%ae%a8%e5%8e%8c/">被讨厌的勇气也值得被讨厌</a>- by onojyun - Nov 10, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/is-love-at-first-sight-a-hallucination/">一见钟情是幻觉吗？</a>- by stephenleng - Nov 9, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/09/%e4%b8%ad%e5%9b%bd%e4%ba%ba%e6%b2%a1%e6%9c%89%e5%a5%91%e7%ba%a6%e7%b2%be%e7%a5%9e%ef%bc%9f/">中国人没有契约精神？</a>- by onojyun - Nov 9, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/is-idealization-in-romantic-love-an-illusion/">浪漫爱情中的理想化是一种错觉吗？</a>- by stephenleng - Nov 7, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-08">学习的方法论</a>- by est - Nov 7, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-372.html">科技爱好者周刊（第 372 期）：软件界面如何设计</a>- by ruanyifeng - Nov 7, 2025</li>
