@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=a61e3lcvwZI"><img width="200px" src="http://img.youtube.com/vi/a61e3lcvwZI/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=a61e3lcvwZI">中日冲突再升级，刘劲松“训斥”日本官员引发网友群嘲。解放军集体发声警告日本，山东医院开展批量伤员大型综合演练。广东珠海再发生随机捅人事件【雪花每日新闻】</a></td>
+<td>Nov 20, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=UOMb9dYdaNE"><img width="200px" src="http://img.youtube.com/vi/UOMb9dYdaNE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=UOMb9dYdaNE">中国再次打出舆论战组合拳，各国发声站队。因Cos日本角色，北京大学一学生遭老师尾随堵门。网友揭露戒网瘾机构伪装绑架未成年人【雪花每日新闻】</a></td>
 <td>Nov 17, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Nov 11, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=aZpP-qnR-pQ"><img width="200px" src="http://img.youtube.com/vi/aZpP-qnR-pQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=aZpP-qnR-pQ">王家卫批评共产党录音遭曝光，骂“共产党只会割韭菜”。袁立谈及“为何不移民”，表示“我觉得我的祖国更需要我”【雪花每日新闻】</a></td>
-<td>Nov 9, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=fqrPblP749w"><img width="200px" src="http://img.youtube.com/vi/fqrPblP749w/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=fqrPblP749w">大批访民给国家机关点外卖述冤情，导致北京地区外卖备注功能下架。特朗普爆料习近平周边官员噤若寒蝉【雪花每日新闻】</a></td>
-<td>Nov 8, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Nov 9, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
