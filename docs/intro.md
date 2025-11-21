@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/21/%e7%ab%a5%e5%b9%b4%e9%9d%9e%e6%97%a5%e8%ae%b0-i/">童年非日记 I</a>- by onojyun - Nov 21, 2025</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-374.html">科技爱好者周刊（第 374 期）：6GHz 的问题</a>- by ruanyifeng - Nov 21, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11416">Muon优化器指南：快速上手与关键细节</a>- by sci_spaces - Nov 19, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-13">《藏在罐子里的爱》未删减版</a>- by est - Nov 19, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/vs-code-minimax-m2.html">VS Code 使用国产大模型 MiniMax M2 教程</a>- by ruanyifeng - Nov 19, 2025</li>
@@ -32,7 +34,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/12/%e8%a0%a2%e4%ba%ba%e7%9a%84%e7%81%b5%e6%9c%ba%e4%b8%80%e5%8a%a8/">蠢人的灵机一动</a>- by onojyun - Nov 12, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/doubao-seed-code.html">国产大模型接入 Claude Code 教程：以 Doubao-Seed-Code 为例</a>- by ruanyifeng - Nov 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/11/%e5%a5%b9%e7%bb%8f%e6%b5%8e/">她经济</a>- by onojyun - Nov 11, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/10/%e8%a2%ab%e8%ae%a8%e5%8e%8c%e7%9a%84%e5%8b%87%e6%b0%94%e4%b9%9f%e5%80%bc%e5%be%97%e8%a2%ab%e8%ae%a8%e5%8e%8c/">被讨厌的勇气也值得被讨厌</a>- by onojyun - Nov 10, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/is-love-at-first-sight-a-hallucination/">一见钟情是幻觉吗？</a>- by stephenleng - Nov 9, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/is-idealization-in-romantic-love-an-illusion/">浪漫爱情中的理想化是一种错觉吗？</a>- by stephenleng - Nov 7, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-08">学习的方法论</a>- by est - Nov 7, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-11">一个叛逆大爷的童年</a>- by est - Nov 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-15">gRPC Python, AsyncIO and multiprocess</a>- by est - Nov 4, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/minimax-m2.html">大模型比拼：MiniMax M2 vs GLM 4.6 vs Claude Sonnet 4.5</a>- by ruanyifeng - Nov 4, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11388">流形上的最速下降：5. 对偶梯度下降</a>- by sci_spaces - Nov 3, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/10/weekly-issue-371.html">科技爱好者周刊（第 371 期）：一个乐观主义者的专访</a>- by ruanyifeng - Oct 31, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11388">流形上的最速下降：5. 对偶梯度下降</a>- by sci_spaces - Nov 3, 2025</li><!-- BLOG:END -->
 
 </details>
 
