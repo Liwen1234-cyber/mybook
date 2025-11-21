@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=sHh3xg8o7LQ"><img width="200px" src="http://img.youtube.com/vi/sHh3xg8o7LQ/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=sHh3xg8o7LQ">新疆警方发布视频，呼吁民众不要前往日本。“双向奔赴”，赴日游客退票50万张，俄罗斯宣布对中国免签。【雪花每日新闻】</a></td>
+<td>Nov 21, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=a61e3lcvwZI"><img width="200px" src="http://img.youtube.com/vi/a61e3lcvwZI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=a61e3lcvwZI">中日冲突再升级，刘劲松“训斥”日本官员引发网友群嘲。解放军集体发声警告日本，山东医院开展批量伤员大型综合演练。广东珠海再发生随机捅人事件【雪花每日新闻】</a></td>
 <td>Nov 20, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Nov 13, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=OS73DbwYgP8"><img width="200px" src="http://img.youtube.com/vi/OS73DbwYgP8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=OS73DbwYgP8">因宣布“台湾有事就是日本有事”中国驻日领事扬言“斩首”高市早苗，引发日本舆论哗然央视播“沈伯洋”七分钟专题节目，遭沈伯洋贴脸开大“做习近平的节目未必能做满7分钟”【雪花每日新闻】</a></td>
-<td>Nov 11, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=aZpP-qnR-pQ"><img width="200px" src="http://img.youtube.com/vi/aZpP-qnR-pQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=aZpP-qnR-pQ">王家卫批评共产党录音遭曝光，骂“共产党只会割韭菜”。袁立谈及“为何不移民”，表示“我觉得我的祖国更需要我”【雪花每日新闻】</a></td>
-<td>Nov 9, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Nov 11, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
