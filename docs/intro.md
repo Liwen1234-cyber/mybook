@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=3DMH3LV75xU"><img width="200px" src="http://img.youtube.com/vi/3DMH3LV75xU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=3DMH3LV75xU">活在“墙内”的感觉，你真的了解吗？恐惧，孤独，潜在的暴力，一眼望到尽头的生活……《隐墙》[奥地利]玛尔伦·豪斯霍费尔（The Wall, by Marlen Haushofer）</a></td>
+<td>Nov 22, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=iBijIqbxGVE"><img width="200px" src="http://img.youtube.com/vi/iBijIqbxGVE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=iBijIqbxGVE">光明日报发表逆天文章，“为回击高市早苗，我每月无偿多加5个班。”。《南风窗》采编主任因反对战狼外交，再被“爱国大V”群攻。中国男子在俄罗斯被当地警察连续敲诈【雪花每日新闻】</a></td>
 <td>Nov 22, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Nov 15, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ekwmNbcuDrA"><img width="200px" src="http://img.youtube.com/vi/ekwmNbcuDrA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ekwmNbcuDrA">全国多地出现医生大幅降薪，有医生兼职跑滴滴、送外卖。厅级干部4100元，失业人员185元，山东取暖补贴标准引发强烈争议。南宁地铁惊现“大便哥”，引发市民打卡。【雪花每日新闻】</a></td>
-<td>Nov 14, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=Xi1Y50ymW1o"><img width="200px" src="http://img.youtube.com/vi/Xi1Y50ymW1o/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Xi1Y50ymW1o">“叶公好龙”美国著名左派网红哈桑·皮克尔在天安门遭遇警察盘查。“双十一”格外冷清，引发商家快递员买家齐感叹。苹果在中国下架两款热门同志交友软件。【雪花每日新闻】</a></td>
-<td>Nov 13, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Nov 14, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
