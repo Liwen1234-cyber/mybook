@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=iBijIqbxGVE"><img width="200px" src="http://img.youtube.com/vi/iBijIqbxGVE/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=iBijIqbxGVE">光明日报发表逆天文章，“为回击高市早苗，我每月无偿多加5个班。”。《南风窗》采编主任因反对战狼外交，再被“爱国大V”群攻。中国男子在俄罗斯被当地警察连续敲诈【雪花每日新闻】</a></td>
+<td>Nov 22, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=sHh3xg8o7LQ"><img width="200px" src="http://img.youtube.com/vi/sHh3xg8o7LQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=sHh3xg8o7LQ">新疆警方发布视频，呼吁民众不要前往日本。“双向奔赴”，赴日游客退票50万张，俄罗斯宣布对中国免签。【雪花每日新闻】</a></td>
 <td>Nov 21, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Nov 14, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Xi1Y50ymW1o"><img width="200px" src="http://img.youtube.com/vi/Xi1Y50ymW1o/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Xi1Y50ymW1o">“叶公好龙”美国著名左派网红哈桑·皮克尔在天安门遭遇警察盘查。“双十一”格外冷清，引发商家快递员买家齐感叹。苹果在中国下架两款热门同志交友软件。【雪花每日新闻】</a></td>
-<td>Nov 13, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=OS73DbwYgP8"><img width="200px" src="http://img.youtube.com/vi/OS73DbwYgP8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=OS73DbwYgP8">因宣布“台湾有事就是日本有事”中国驻日领事扬言“斩首”高市早苗，引发日本舆论哗然央视播“沈伯洋”七分钟专题节目，遭沈伯洋贴脸开大“做习近平的节目未必能做满7分钟”【雪花每日新闻】</a></td>
-<td>Nov 11, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Nov 13, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
