@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=yDxO3pHxfgo"><img width="200px" src="http://img.youtube.com/vi/yDxO3pHxfgo/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=yDxO3pHxfgo">新疆政法委科普“投降罪”，引发数千网友群嘲，呼吁党员冲在前。新冠疫苗王者科兴生物退市，疫苗受害者维权困境雪上加霜。“油罐车事件”爆发499天后，前湖北首富兰世立向金龙鱼“宣战”【雪花每日新闻】</a></td>
+<td>Nov 23, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=3DMH3LV75xU"><img width="200px" src="http://img.youtube.com/vi/3DMH3LV75xU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=3DMH3LV75xU">活在“墙内”的感觉，你真的了解吗？恐惧，孤独，潜在的暴力，一眼望到尽头的生活……《隐墙》[奥地利]玛尔伦·豪斯霍费尔（The Wall, by Marlen Haushofer）</a></td>
 <td>Nov 22, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Nov 15, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=3hOTBKZpu0E"><img width="200px" src="http://img.youtube.com/vi/3hOTBKZpu0E/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=3hOTBKZpu0E">“小粉红”为什么那么憎恨“殖人”？普通人为何甘当暴政的同谋？《同流者》[意]莫拉维亚（Il conformista, by Alberto Moravia）</a></td>
-<td>Nov 15, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=ekwmNbcuDrA"><img width="200px" src="http://img.youtube.com/vi/ekwmNbcuDrA/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=ekwmNbcuDrA">全国多地出现医生大幅降薪，有医生兼职跑滴滴、送外卖。厅级干部4100元，失业人员185元，山东取暖补贴标准引发强烈争议。南宁地铁惊现“大便哥”，引发市民打卡。【雪花每日新闻】</a></td>
-<td>Nov 14, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Nov 15, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
