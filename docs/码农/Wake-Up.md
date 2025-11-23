@@ -42,6 +42,12 @@
 - [HSTU](./生成式推荐系统/GRs.md)
 - [综述](./生成式推荐系统/Gen_RecSys.md)
 
+## Diffusion
+
+- [李老师的研究](https://www.zhihu.com/question/1908479621466396378/answer/1910672718174589774)
+
+
+
 ## RL
 
 - [Delethink](./RL/Delethink.md)
