@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://guozh.net/mahathirs-secret-to-longevity/">从阿公说起长寿大人物的秘诀</a>- by guozh - Nov 25, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/25/%e9%80%89%e6%8b%a9%e4%ba%ba%e7%94%9f/">选择人生</a>- by onojyun - Nov 25, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11428">生成扩散模型漫谈（三十一）：预测数据而非噪声</a>- by sci_spaces - Nov 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/24/%e7%9f%a5%e8%af%86%e7%9a%84%e5%b9%b6%e5%8f%91%e7%97%87/">知识的并发症</a>- by onojyun - Nov 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://guozh.net/americans-immigrate-to-japan/">非编即润，但现在连美国土著都润出来了</a>- by guozh - Nov 23, 2025</li>
@@ -35,14 +37,12 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-373.html">科技爱好者周刊（第 373 期）：数据模型是新产品的核心</a>- by ruanyifeng - Nov 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-16">套 Cloudflare Warp 解决IP送中</a>- by est - Nov 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/12/%e7%bb%99%e4%bb%96%e4%bb%ac%e5%90%a7/">给他们吧</a>- by onojyun - Nov 12, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/12/%e8%a0%a2%e4%ba%ba%e7%9a%84%e7%81%b5%e6%9c%ba%e4%b8%80%e5%8a%a8/">蠢人的灵机一动</a>- by onojyun - Nov 12, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/doubao-seed-code.html">国产大模型接入 Claude Code 教程：以 Doubao-Seed-Code 为例</a>- by ruanyifeng - Nov 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/is-love-at-first-sight-a-hallucination/">一见钟情是幻觉吗？</a>- by stephenleng - Nov 9, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/is-idealization-in-romantic-love-an-illusion/">浪漫爱情中的理想化是一种错觉吗？</a>- by stephenleng - Nov 7, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-08">学习的方法论</a>- by est - Nov 7, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-372.html">科技爱好者周刊（第 372 期）：软件界面如何设计</a>- by ruanyifeng - Nov 7, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11390">n个正态随机数的最大值的渐近估计</a>- by sci_spaces - Nov 6, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-11">一个叛逆大爷的童年</a>- by est - Nov 6, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11390">n个正态随机数的最大值的渐近估计</a>- by sci_spaces - Nov 6, 2025</li><!-- BLOG:END -->
 
 </details>
 
