@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=DJ8SjAWa7eQ"><img width="200px" src="http://img.youtube.com/vi/DJ8SjAWa7eQ/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=DJ8SjAWa7eQ">粉红声称自己遭遇爱国大V出卖，被乌克兰以“间谍罪”逮捕。范冰冰获得金马奖最佳女主角奖，遭遇墙内删帖禁声【雪花每日新闻】</a></td>
+<td>Nov 26, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=yDxO3pHxfgo"><img width="200px" src="http://img.youtube.com/vi/yDxO3pHxfgo/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=yDxO3pHxfgo">新疆政法委科普“投降罪”，引发数千网友群嘲，呼吁党员冲在前。新冠疫苗王者科兴生物退市，疫苗受害者维权困境雪上加霜。“油罐车事件”爆发499天后，前湖北首富兰世立向金龙鱼“宣战”【雪花每日新闻】</a></td>
 <td>Nov 23, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Nov 16, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=T0q71RbfWjQ"><img width="200px" src="http://img.youtube.com/vi/T0q71RbfWjQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=T0q71RbfWjQ">中日外交冲突大升级，中国官方齐发力，斥责高市早苗台湾言论。纽约时报发表深度文章：中国看似强盛，民众生活却另有一番景象【雪花每日新闻】</a></td>
-<td>Nov 15, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=3hOTBKZpu0E"><img width="200px" src="http://img.youtube.com/vi/3hOTBKZpu0E/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=3hOTBKZpu0E">“小粉红”为什么那么憎恨“殖人”？普通人为何甘当暴政的同谋？《同流者》[意]莫拉维亚（Il conformista, by Alberto Moravia）</a></td>
 <td>Nov 15, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
