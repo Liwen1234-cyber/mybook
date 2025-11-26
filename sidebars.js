@@ -146,6 +146,33 @@ module.exports = {
     },
     {
       type: 'category',
+      label: 'AAAMLP-CN',
+      collapsible: true,
+      collapsed: true,
+      link: {
+        type: 'generated-index',
+        slug: '/AAAMLP-CN',
+        title: 'AAAMLP-CN',
+        description: 'Coding.',
+      },
+      items: [
+        'AAAMLP-CN/准备环境',
+        'AAAMLP-CN/无监督和有监督学习',
+        'AAAMLP-CN/交叉检验',
+        'AAAMLP-CN/评估指标',
+        'AAAMLP-CN/组织机器学习',
+        'AAAMLP-CN/处理分类变量',
+        'AAAMLP-CN/特征工程',
+        'AAAMLP-CN/特征选择',
+        'AAAMLP-CN/超参数优化',
+        'AAAMLP-CN/图像分类和分割方法',
+        'AAAMLP-CN/文本分类或回归方法',
+        'AAAMLP-CN/组合和堆叠方法',
+        'AAAMLP-CN/可重复代码和模型方法'
+      ]
+    },
+    {
+      type: 'category',
       label: '毛选',
       collapsible: true,
       collapsed: true,
