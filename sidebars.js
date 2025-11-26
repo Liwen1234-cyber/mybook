@@ -113,6 +113,7 @@ module.exports = {
         '学习/AI/verl',
         '学习/AI/DeepSpeed',
         '学习/AI/强化学习',
+        '学习/AI/Ensembling',
         '学习/工程矩阵/工程矩阵笔记',
         '学习/DOA估计',
         '学习/克拉美-罗界',
