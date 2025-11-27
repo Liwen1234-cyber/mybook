@@ -14,7 +14,7 @@ slug: /
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/trae-solo.html">终于有人做了 Subagent，TRAE 国内版 SOLO 模式来了</a>- by ruanyifeng - Nov 26, 2025</li>
-<li style="padding-left: 20px;"><a href="https://guozh.net/mahathirs-secret-to-longevity/">从阿公说起长寿大人物的秘诀</a>- by guozh - Nov 25, 2025</li>
+<li style="padding-left: 20px;"><a href="https://guozh.net/mahathirs-secret-to-longevity/">从广东阿公说起长寿大人物的秘诀</a>- by guozh - Nov 25, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/25/%e9%80%89%e6%8b%a9%e4%ba%ba%e7%94%9f/">选择人生</a>- by onojyun - Nov 25, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11428">生成扩散模型漫谈（三十一）：预测数据而非噪声</a>- by sci_spaces - Nov 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/24/%e7%9f%a5%e8%af%86%e7%9a%84%e5%b9%b6%e5%8f%91%e7%97%87/">知识的并发症</a>- by onojyun - Nov 24, 2025</li>
