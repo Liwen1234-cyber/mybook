@@ -161,7 +161,7 @@ module.exports = {
         'AAAMLP-CN/无监督和有监督学习',
         'AAAMLP-CN/交叉检验',
         'AAAMLP-CN/评估指标',
-        'AAAMLP-CN/组织机器学习',
+        'AAAMLP-CN/组织机器学习项目',
         'AAAMLP-CN/处理分类变量',
         'AAAMLP-CN/特征工程',
         'AAAMLP-CN/特征选择',
