@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=dKwSXWabnzE"><img width="200px" src="http://img.youtube.com/vi/dKwSXWabnzE/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=dKwSXWabnzE">摩友在上海和平饭店打开，遭遇周围便衣警察两秒突袭。西北大学一学生因多次公开发表否定中国共产党言论，被学校开除学籍。知名键政博主章北海称，自己被红三代死亡威胁。【雪花每日新闻】</a></td>
+<td>Nov 27, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=DJ8SjAWa7eQ"><img width="200px" src="http://img.youtube.com/vi/DJ8SjAWa7eQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=DJ8SjAWa7eQ">粉红声称自己遭遇爱国大V出卖，被乌克兰以“间谍罪”逮捕。范冰冰获得金马奖最佳女主角奖，遭遇墙内删帖禁声【雪花每日新闻】</a></td>
 <td>Nov 26, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Nov 17, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=-pDSvbDBTcY"><img width="200px" src="http://img.youtube.com/vi/-pDSvbDBTcY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=-pDSvbDBTcY">中日矛盾再升级 解放军宣布黄海实弹演习，驻日使馆提醒中国民众近期避免前往日本。教育部发布通知谨慎前往日本留学【雪花每日新闻】</a></td>
-<td>Nov 16, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=T0q71RbfWjQ"><img width="200px" src="http://img.youtube.com/vi/T0q71RbfWjQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=T0q71RbfWjQ">中日外交冲突大升级，中国官方齐发力，斥责高市早苗台湾言论。纽约时报发表深度文章：中国看似强盛，民众生活却另有一番景象【雪花每日新闻】</a></td>
-<td>Nov 15, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Nov 16, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
