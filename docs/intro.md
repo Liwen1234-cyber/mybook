@@ -59,7 +59,7 @@ slug: /
 
 <!-- YOUTUBE:START -->
 <tr><td><a href="https://www.youtube.com/watch?v=7Rmu81YI6qE"><img width="200px" src="http://img.youtube.com/vi/7Rmu81YI6qE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=7Rmu81YI6qE">香港发生63年来最严重火灾，超75人死亡，200余人失踪 安徽毫州一非法烟花厂发生爆炸，附近小学成废墟 昆明火车站试验列车撞击铁路施工队，造成11人死亡【雪花每日新闻】</a></td>
+<td><a href="https://www.youtube.com/watch?v=7Rmu81YI6qE">香港发生63年来最严重火灾，超94人死亡，200余人失踪 安徽毫州一非法烟花厂发生爆炸，附近小学成废墟 昆明火车站试验列车撞击铁路施工队，造成11人死亡【雪花每日新闻】</a></td>
 <td>Nov 27, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=dKwSXWabnzE"><img width="200px" src="http://img.youtube.com/vi/dKwSXWabnzE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=dKwSXWabnzE">摩友在上海和平饭店打开，遭遇周围便衣警察两秒突袭。西北大学一学生因多次公开发表否定中国共产党言论，被学校开除学籍。知名键政博主章北海称，自己被红三代死亡威胁。【雪花每日新闻】</a></td>
