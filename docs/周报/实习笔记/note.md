@@ -2,7 +2,7 @@
 
 ## 11.03-11.10
 
-[马尔可夫思考](https://deepwiki.com/McGill-NLP/the-markovian-thinker)
+### [马尔可夫思考](https://deepwiki.com/McGill-NLP/the-markovian-thinker)
 
 ### [一站式大模型](https://s3tlxskbq3.feishu.cn/docx/NyPqdCKraoXz9gxNVCfcIFdnnAc)
 
@@ -195,3 +195,8 @@ This separation of concerns is very powerful. It allows you to use a smaller, fa
 数据蒸馏+sft+rl 处理长think问题 这个有没有对应的开源项目
 
 Easy-RL
+
+#### 11.29
+
+[从零开始的verl框架解析](https://zhuanlan.zhihu.com/p/30876678559)
+
