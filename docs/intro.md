@@ -58,6 +58,12 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=Cj8z3RcMgW4"><img width="200px" src="http://img.youtube.com/vi/Cj8z3RcMgW4/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Cj8z3RcMgW4">演出一半现场断电！日本艺人演出突遭全面取消“哪位少爷吸了？” 直言不讳质疑政策，南通文旅一天涨粉300万 人民网发布视频“今晚吃叉烧”，评论区集体嘲讽逝者【雪花每日新闻】</a></td>
+<td>Nov 29, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=GTaPvZnScGg"><img width="200px" src="http://img.youtube.com/vi/GTaPvZnScGg/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=GTaPvZnScGg">文化是否有优劣之分？我们是否该承认一种价值观比另一种更好？《文化的重要作用：价值观如何影响人类进步（Culture Matters: How Values Shape Human Progress）》</a></td>
+<td>Nov 29, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=7Rmu81YI6qE"><img width="200px" src="http://img.youtube.com/vi/7Rmu81YI6qE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=7Rmu81YI6qE">香港发生63年来最严重火灾，超94人死亡，200余人失踪 安徽毫州一非法烟花厂发生爆炸，附近小学成废墟 昆明火车站试验列车撞击铁路施工队，造成11人死亡【雪花每日新闻】</a></td>
 <td>Nov 27, 2025</td></tr>
@@ -81,13 +87,7 @@ slug: /
 <td>Nov 21, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=a61e3lcvwZI"><img width="200px" src="http://img.youtube.com/vi/a61e3lcvwZI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=a61e3lcvwZI">中日冲突再升级，刘劲松“训斥”日本官员引发网友群嘲。解放军集体发声警告日本，山东医院开展批量伤员大型综合演练。广东珠海再发生随机捅人事件【雪花每日新闻】</a></td>
-<td>Nov 20, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=UOMb9dYdaNE"><img width="200px" src="http://img.youtube.com/vi/UOMb9dYdaNE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=UOMb9dYdaNE">中国再次打出舆论战组合拳，各国发声站队。因Cos日本角色，北京大学一学生遭老师尾随堵门。网友揭露戒网瘾机构伪装绑架未成年人【雪花每日新闻】</a></td>
-<td>Nov 17, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=YJoegm7kiUM"><img width="200px" src="http://img.youtube.com/vi/YJoegm7kiUM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=YJoegm7kiUM">【生成式人工智慧與機器學習導論2025】第 7 講：大型語言模型的學習歷程</a></td>
-<td>Nov 17, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Nov 20, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
