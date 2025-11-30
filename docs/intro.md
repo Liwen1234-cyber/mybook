@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-17">OpenWRT p910nd适配兄弟打印机</a>- by est - Nov 30, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-375.html">科技爱好者周刊（第 375 期）：一扇门的 Bug</a>- by ruanyifeng - Nov 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/27/%e9%80%89%e6%8b%a9%e6%b5%81%e9%87%8f/">选择流量</a>- by onojyun - Nov 27, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/trae-solo.html">终于有人做了 Subagent，TRAE 国内版 SOLO 模式来了</a>- by ruanyifeng - Nov 26, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-16">套 Cloudflare Warp 解决IP送中</a>- by est - Nov 12, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/doubao-seed-code.html">国产大模型接入 Claude Code 教程：以 Doubao-Seed-Code 为例</a>- by ruanyifeng - Nov 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/is-love-at-first-sight-a-hallucination/">一见钟情是幻觉吗？</a>- by stephenleng - Nov 9, 2025</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/is-idealization-in-romantic-love-an-illusion/">浪漫爱情中的理想化是一种错觉吗？</a>- by stephenleng - Nov 7, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-08">学习的方法论</a>- by est - Nov 7, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/is-idealization-in-romantic-love-an-illusion/">浪漫爱情中的理想化是一种错觉吗？</a>- by stephenleng - Nov 7, 2025</li><!-- BLOG:END -->
 
 </details>
 
