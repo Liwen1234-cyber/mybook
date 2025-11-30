@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=WT9FS4ojzw8"><img width="200px" src="http://img.youtube.com/vi/WT9FS4ojzw8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=WT9FS4ojzw8">香港民众自发前往火灾现场悼念，国安署警惕“以灾乱港”。送外卖是打工度假？央视紧急下架岁月静好宣传片。生育率下降，避孕药品和避孕用具将依法恢复征收增值税【雪花每日新闻】</a></td>
+<td>Nov 30, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Cj8z3RcMgW4"><img width="200px" src="http://img.youtube.com/vi/Cj8z3RcMgW4/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Cj8z3RcMgW4">演出一半现场断电！日本艺人演出突遭全面取消。“哪位少爷吸了？” 直言不讳质疑政策，南通文旅一天涨粉300万 。人民网发布视频“今晚吃叉烧”，评论区集体嘲讽逝者【雪花每日新闻】</a></td>
 <td>Nov 29, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Nov 22, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=sHh3xg8o7LQ"><img width="200px" src="http://img.youtube.com/vi/sHh3xg8o7LQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=sHh3xg8o7LQ">新疆警方发布视频，呼吁民众不要前往日本。“双向奔赴”，赴日游客退票50万张，俄罗斯宣布对中国免签。【雪花每日新闻】</a></td>
-<td>Nov 21, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=a61e3lcvwZI"><img width="200px" src="http://img.youtube.com/vi/a61e3lcvwZI/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=a61e3lcvwZI">中日冲突再升级，刘劲松“训斥”日本官员引发网友群嘲。解放军集体发声警告日本，山东医院开展批量伤员大型综合演练。广东珠海再发生随机捅人事件【雪花每日新闻】</a></td>
-<td>Nov 20, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Nov 21, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
