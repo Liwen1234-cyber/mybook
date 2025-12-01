@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/01/%e8%a2%ab%e9%87%8f%e5%8c%96%e7%9a%84%e6%84%8f%e4%b9%89/">被量化的意义</a>- by onojyun - Dec 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-17">OpenWRT p910nd适配兄弟打印机</a>- by est - Nov 30, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-375.html">科技爱好者周刊（第 375 期）：一扇门的 Bug</a>- by ruanyifeng - Nov 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/27/%e9%80%89%e6%8b%a9%e6%b5%81%e9%87%8f/">选择流量</a>- by onojyun - Nov 27, 2025</li>
@@ -37,7 +38,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/14/%e8%8b%8d%e8%9d%87/">苍蝇</a>- by onojyun - Nov 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/newlyweds-should-start-from-scratch-not-rely-on-parental-gifts/">新婚伴侣应该白手起家，而不是接受父母赠予</a>- by stephenleng - Nov 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://guozh.net/i-believe-that-bitcoin-really-has-a-future/">我相信比特币真有未来</a>- by guozh - Nov 14, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/14/%e6%84%9f%e6%83%85%e9%87%8c%e7%9a%84%e5%8f%97%e5%ae%b3%e8%80%85/">感情里的受害者</a>- by onojyun - Nov 14, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-373.html">科技爱好者周刊（第 373 期）：数据模型是新产品的核心</a>- by ruanyifeng - Nov 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-16">套 Cloudflare Warp 解决IP送中</a>- by est - Nov 12, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/doubao-seed-code.html">国产大模型接入 Claude Code 教程：以 Doubao-Seed-Code 为例</a>- by ruanyifeng - Nov 11, 2025</li>
