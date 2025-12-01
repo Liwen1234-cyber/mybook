@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=EnWz5XuOnIQ"><img width="200px" src="http://img.youtube.com/vi/EnWz5XuOnIQ/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=EnWz5XuOnIQ">【生成式人工智慧與機器學習導論2025】第 8 講：通用模型的終身學習 &lpar;Fine-tuning, Model Editing, Model Merging, Test-Time Training&rpar;</a></td>
+<td>Dec 1, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=WT9FS4ojzw8"><img width="200px" src="http://img.youtube.com/vi/WT9FS4ojzw8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=WT9FS4ojzw8">香港民众自发前往火灾现场悼念，国安署警惕“以灾乱港”。送外卖是打工度假？央视紧急下架岁月静好宣传片。生育率下降，避孕药品和避孕用具将依法恢复征收增值税【雪花每日新闻】</a></td>
 <td>Nov 30, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Nov 22, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=iBijIqbxGVE"><img width="200px" src="http://img.youtube.com/vi/iBijIqbxGVE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=iBijIqbxGVE">光明日报发表逆天文章，“为回击高市早苗，我每月无偿多加5个班。”。《南风窗》采编主任因反对战狼外交，再被“爱国大V”群攻。中国男子在俄罗斯被当地警察连续敲诈【雪花每日新闻】</a></td>
-<td>Nov 22, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=sHh3xg8o7LQ"><img width="200px" src="http://img.youtube.com/vi/sHh3xg8o7LQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=sHh3xg8o7LQ">新疆警方发布视频，呼吁民众不要前往日本。“双向奔赴”，赴日游客退票50万张，俄罗斯宣布对中国免签。【雪花每日新闻】</a></td>
-<td>Nov 21, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Nov 22, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
