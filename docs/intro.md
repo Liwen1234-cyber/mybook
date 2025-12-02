@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=lgrygt73hps"><img width="200px" src="http://img.youtube.com/vi/lgrygt73hps/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=lgrygt73hps">湖南男子引爆自家烟花店后，因无法忍受当地官员吃拿卡要。官媒辟谣滨崎步独自表演为不实消息惨遭打脸【雪花每日新闻】</a></td>
+<td>Dec 2, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=EnWz5XuOnIQ"><img width="200px" src="http://img.youtube.com/vi/EnWz5XuOnIQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=EnWz5XuOnIQ">【生成式人工智慧與機器學習導論2025】第 8 講：通用模型的終身學習 &lpar;Fine-tuning, Model Editing, Model Merging, Test-Time Training&rpar;</a></td>
 <td>Dec 1, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Nov 23, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=3DMH3LV75xU"><img width="200px" src="http://img.youtube.com/vi/3DMH3LV75xU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=3DMH3LV75xU">活在“墙内”的感觉，你真的了解吗？恐惧，孤独，潜在的暴力，一眼望到尽头的生活……《隐墙》[奥地利]玛尔伦·豪斯霍费尔（The Wall, by Marlen Haushofer）</a></td>
-<td>Nov 22, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=iBijIqbxGVE"><img width="200px" src="http://img.youtube.com/vi/iBijIqbxGVE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=iBijIqbxGVE">光明日报发表逆天文章，“为回击高市早苗，我每月无偿多加5个班。”。《南风窗》采编主任因反对战狼外交，再被“爱国大V”群攻。中国男子在俄罗斯被当地警察连续敲诈【雪花每日新闻】</a></td>
 <td>Nov 22, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
