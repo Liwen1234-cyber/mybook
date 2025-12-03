@@ -196,7 +196,14 @@ This separation of concerns is very powerful. It allows you to use a smaller, fa
 
 Easy-RL
 
-#### 11.29
+## 11.29
+
+### verl
 
 [从零开始的verl框架解析](https://zhuanlan.zhihu.com/p/30876678559)
 
+[AI Infra VeRL 框架入门&代码带读](https://zhuanlan.zhihu.com/p/27676081245)
+
+[Verl GRPO实现拆解讲解](https://www.cnblogs.com/AikN/p/18893668)
+
+[TinyZero复现](https://zhuanlan.zhihu.com/p/1903855264207200959)
