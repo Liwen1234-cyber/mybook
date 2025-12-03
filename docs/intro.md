@@ -13,6 +13,9 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/02/%e5%8f%aa%e4%b8%ba%e6%ac%a3%e8%b5%8f%e6%b2%bf%e9%80%94%e7%9a%84%e9%a3%8e%e6%99%af/">只为欣赏沿途的风景</a>- by onojyun - Dec 2, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/01/%e8%a2%ab%e9%87%8f%e5%8c%96%e7%9a%84%e6%84%8f%e4%b9%89/">被量化的意义</a>- by onojyun - Dec 1, 2025</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-17">OpenWRT p910nd适配兄弟打印机</a>- by est - Nov 30, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-375.html">科技爱好者周刊（第 375 期）：一扇门的 Bug</a>- by ruanyifeng - Nov 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/27/%e9%80%89%e6%8b%a9%e6%b5%81%e9%87%8f/">选择流量</a>- by onojyun - Nov 27, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/trae-solo.html">终于有人做了 Subagent，TRAE 国内版 SOLO 模式来了</a>- by ruanyifeng - Nov 26, 2025</li>
@@ -33,16 +36,13 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-12">美，创意，有趣，好奇，艺术，音乐和笑话</a>- by est - Nov 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/16/%e5%9d%8f%e4%ba%ba%e7%9a%84%e7%bb%9e%e5%b0%bd%e8%84%91%e6%b1%81-2-0/">坏人的绞尽脑汁 2.0</a>- by onojyun - Nov 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-10">影视飓风和小米</a>- by est - Nov 15, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/14/%e8%8b%8d%e8%9d%87/">苍蝇</a>- by onojyun - Nov 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/newlyweds-should-start-from-scratch-not-rely-on-parental-gifts/">新婚伴侣应该白手起家，而不是接受父母赠予</a>- by stephenleng - Nov 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://guozh.net/i-believe-that-bitcoin-really-has-a-future/">我相信比特币真有未来</a>- by guozh - Nov 14, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/14/%e6%84%9f%e6%83%85%e9%87%8c%e7%9a%84%e5%8f%97%e5%ae%b3%e8%80%85/">感情里的受害者</a>- by onojyun - Nov 14, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-373.html">科技爱好者周刊（第 373 期）：数据模型是新产品的核心</a>- by ruanyifeng - Nov 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-16">套 Cloudflare Warp 解决IP送中</a>- by est - Nov 12, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/doubao-seed-code.html">国产大模型接入 Claude Code 教程：以 Doubao-Seed-Code 为例</a>- by ruanyifeng - Nov 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/is-love-at-first-sight-a-hallucination/">一见钟情是幻觉吗？</a>- by stephenleng - Nov 9, 2025</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/is-idealization-in-romantic-love-an-illusion/">浪漫爱情中的理想化是一种错觉吗？</a>- by stephenleng - Nov 7, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-08">学习的方法论</a>- by est - Nov 7, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/is-idealization-in-romantic-love-an-illusion/">浪漫爱情中的理想化是一种错觉吗？</a>- by stephenleng - Nov 7, 2025</li><!-- BLOG:END -->
 
 </details>
 
@@ -58,8 +58,23 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=lgrygt73hps"><img width="200px" src="http://img.youtube.com/vi/lgrygt73hps/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=lgrygt73hps">湖南男子引爆自家烟花店后，因无法忍受当地官员吃拿卡要。官媒辟谣滨崎步独自表演为不实消息惨遭打脸【雪花每日新闻】</a></td>
+<td>Dec 2, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=EnWz5XuOnIQ"><img width="200px" src="http://img.youtube.com/vi/EnWz5XuOnIQ/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=EnWz5XuOnIQ">【生成式人工智慧與機器學習導論2025】第 8 講：通用模型的終身學習 &lpar;Fine-tuning, Model Editing, Model Merging, Test-Time Training&rpar;</a></td>
+<td>Dec 1, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=WT9FS4ojzw8"><img width="200px" src="http://img.youtube.com/vi/WT9FS4ojzw8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=WT9FS4ojzw8">香港民众自发前往火灾现场悼念，国安署警惕“以灾乱港”。送外卖是打工度假？央视紧急下架岁月静好宣传片。生育率下降，避孕药品和避孕用具将依法恢复征收增值税【雪花每日新闻】</a></td>
+<td>Nov 30, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=Cj8z3RcMgW4"><img width="200px" src="http://img.youtube.com/vi/Cj8z3RcMgW4/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Cj8z3RcMgW4">演出一半现场断电！日本艺人演出突遭全面取消。“哪位少爷吸了？” 直言不讳质疑政策，南通文旅一天涨粉300万 。人民网发布视频“今晚吃叉烧”，评论区集体嘲讽逝者【雪花每日新闻】</a></td>
+<td>Nov 29, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=GTaPvZnScGg"><img width="200px" src="http://img.youtube.com/vi/GTaPvZnScGg/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=GTaPvZnScGg">文化是否有优劣之分？我们是否该承认一种价值观比另一种更好？《文化的重要作用：价值观如何影响人类进步（Culture Matters: How Values Shape Human Progress）》</a></td>
+<td>Nov 29, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=7Rmu81YI6qE"><img width="200px" src="http://img.youtube.com/vi/7Rmu81YI6qE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=7Rmu81YI6qE">香港发生63年来最严重火灾，超94人死亡，200余人失踪 安徽毫州一非法烟花厂发生爆炸，附近小学成废墟 昆明火车站试验列车撞击铁路施工队，造成11人死亡【雪花每日新闻】</a></td>
+<td><a href="https://www.youtube.com/watch?v=7Rmu81YI6qE">香港发生63年来最严重火灾，超94人死亡，200余人失踪 。安徽毫州一非法烟花厂发生爆炸，附近小学成废墟。 昆明火车站试验列车撞击铁路施工队，造成11人死亡【雪花每日新闻】</a></td>
 <td>Nov 27, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=dKwSXWabnzE"><img width="200px" src="http://img.youtube.com/vi/dKwSXWabnzE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=dKwSXWabnzE">摩友在上海和平饭店打开，遭遇周围便衣警察两秒突袭。西北大学一学生因多次公开发表否定中国共产党言论，被学校开除学籍。知名键政博主章北海称，自己被红三代死亡威胁。【雪花每日新闻】</a></td>
@@ -72,28 +87,14 @@ slug: /
 <td>Nov 23, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=3DMH3LV75xU"><img width="200px" src="http://img.youtube.com/vi/3DMH3LV75xU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=3DMH3LV75xU">活在“墙内”的感觉，你真的了解吗？恐惧，孤独，潜在的暴力，一眼望到尽头的生活……《隐墙》[奥地利]玛尔伦·豪斯霍费尔（The Wall, by Marlen Haushofer）</a></td>
-<td>Nov 22, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=iBijIqbxGVE"><img width="200px" src="http://img.youtube.com/vi/iBijIqbxGVE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=iBijIqbxGVE">光明日报发表逆天文章，“为回击高市早苗，我每月无偿多加5个班。”。《南风窗》采编主任因反对战狼外交，再被“爱国大V”群攻。中国男子在俄罗斯被当地警察连续敲诈【雪花每日新闻】</a></td>
-<td>Nov 22, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=sHh3xg8o7LQ"><img width="200px" src="http://img.youtube.com/vi/sHh3xg8o7LQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=sHh3xg8o7LQ">新疆警方发布视频，呼吁民众不要前往日本。“双向奔赴”，赴日游客退票50万张，俄罗斯宣布对中国免签。【雪花每日新闻】</a></td>
-<td>Nov 21, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=a61e3lcvwZI"><img width="200px" src="http://img.youtube.com/vi/a61e3lcvwZI/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=a61e3lcvwZI">中日冲突再升级，刘劲松“训斥”日本官员引发网友群嘲。解放军集体发声警告日本，山东医院开展批量伤员大型综合演练。广东珠海再发生随机捅人事件【雪花每日新闻】</a></td>
-<td>Nov 20, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=UOMb9dYdaNE"><img width="200px" src="http://img.youtube.com/vi/UOMb9dYdaNE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=UOMb9dYdaNE">中国再次打出舆论战组合拳，各国发声站队。因Cos日本角色，北京大学一学生遭老师尾随堵门。网友揭露戒网瘾机构伪装绑架未成年人【雪花每日新闻】</a></td>
-<td>Nov 17, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=YJoegm7kiUM"><img width="200px" src="http://img.youtube.com/vi/YJoegm7kiUM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=YJoegm7kiUM">【生成式人工智慧與機器學習導論2025】第 7 講：大型語言模型的學習歷程</a></td>
-<td>Nov 17, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Nov 22, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
 ## GitHub Trending
 ### All language
 
+* 【2025-12-02】[MemoriLabs / Memori](https://github.com/MemoriLabs/Memori) - Open-Source Memory Engine for LLMs, AI Agents & Multi-Agent Systems
 * 【2025-11-11】[serverless-dns / serverless-dns](https://github.com/serverless-dns/serverless-dns) - The RethinkDNS resolver that deploys to Cloudflare Workers, Deno Deploy, Fastly, and Fly.io
 * 【2025-11-11】[google / adk-web](https://github.com/google/adk-web) - Agent Development Kit Web (adk web) is the built-in developer UI that is integrated with Agent Development Kit for easier agent development and debugging.
 * 【2025-11-11】[WICG / email-verification-protocol](https://github.com/WICG/email-verification-protocol) - verified autofill
@@ -395,6 +396,7 @@ slug: /
 
 ### Html
 
+* 【2025-11-30】[joyce677 / TrendRadar](https://github.com/joyce677/TrendRadar) - 一键监控今日头条、百度热搜、微博、抖音、知乎、B站等35个平台，智能关键词筛选，自动生成热点分析报告。支持企业微信、飞书、钉钉、Telegram推送，30秒网页部署，1分钟手机通知，无需编程基础。还有文字和图片版api可调用
 * 【2025-11-06】[Max-Eee / NeoPass](https://github.com/Max-Eee/NeoPass) - Your Essential Exam Companion for the Iamneo Portal & NPTEL Exams Disguised as NeoExamShield bypass
 * 【2025-11-06】[ovh / docs](https://github.com/ovh/docs) - Official repository containing all docs & guides of OVH Group
 * 【2025-11-05】[LangbaseInc / langui](https://github.com/LangbaseInc/langui) - UI for your AI. Open Source Tailwind components tailored for your GPT, generative AI, and LLM projects.
