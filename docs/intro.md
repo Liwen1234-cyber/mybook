@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=M9-IoU0Z0n8"><img width="200px" src="http://img.youtube.com/vi/M9-IoU0Z0n8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=M9-IoU0Z0n8">网信办宣布“四大网红”被处置 张雪峰发文回应。官媒发文《没有大国崛起，哪有小民尊严》，被民众群嘲。王世坚发表“拒陆宣言”，国台办：“没出息纯属作秀”。【雪花每日新闻】</a></td>
+<td>Dec 4, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=lgrygt73hps"><img width="200px" src="http://img.youtube.com/vi/lgrygt73hps/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=lgrygt73hps">湖南男子引爆自家烟花店后，因无法忍受当地官员吃拿卡要。官媒辟谣滨崎步独自表演为不实消息惨遭打脸【雪花每日新闻】</a></td>
 <td>Dec 2, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Nov 26, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=yDxO3pHxfgo"><img width="200px" src="http://img.youtube.com/vi/yDxO3pHxfgo/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=yDxO3pHxfgo">新疆政法委科普“投降罪”，引发数千网友群嘲，呼吁党员冲在前。新冠疫苗王者科兴生物退市，疫苗受害者维权困境雪上加霜。“油罐车事件”爆发499天后，前湖北首富兰世立向金龙鱼“宣战”【雪花每日新闻】</a></td>
-<td>Nov 23, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=3DMH3LV75xU"><img width="200px" src="http://img.youtube.com/vi/3DMH3LV75xU/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=3DMH3LV75xU">活在“墙内”的感觉，你真的了解吗？恐惧，孤独，潜在的暴力，一眼望到尽头的生活……《隐墙》[奥地利]玛尔伦·豪斯霍费尔（The Wall, by Marlen Haushofer）</a></td>
-<td>Nov 22, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Nov 23, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
