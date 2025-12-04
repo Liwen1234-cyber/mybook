@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/03/%e6%8e%a7%e5%88%b6%e7%8c%aa%e4%bb%b7/">控制猪价</a>- by onojyun - Dec 3, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/02/%e5%8f%aa%e4%b8%ba%e6%ac%a3%e8%b5%8f%e6%b2%bf%e9%80%94%e7%9a%84%e9%a3%8e%e6%99%af/">只为欣赏沿途的风景</a>- by onojyun - Dec 2, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/01/%e8%a2%ab%e9%87%8f%e5%8c%96%e7%9a%84%e6%84%8f%e4%b9%89/">被量化的意义</a>- by onojyun - Dec 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-17">OpenWRT p910nd适配兄弟打印机</a>- by est - Nov 30, 2025</li>
@@ -34,7 +35,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/17/%e9%81%b5%e5%ae%88%e6%b3%95%e5%be%8b/">遵守法律</a>- by onojyun - Nov 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/17/%e5%ae%a1%e7%be%8e%e6%98%af%e4%b8%80%e7%a7%8d%e5%ae%b6%e6%95%99%ef%bc%9f/">审美是一种家教？</a>- by onojyun - Nov 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-12">美，创意，有趣，好奇，艺术，音乐和笑话</a>- by est - Nov 16, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/16/%e5%9d%8f%e4%ba%ba%e7%9a%84%e7%bb%9e%e5%b0%bd%e8%84%91%e6%b1%81-2-0/">坏人的绞尽脑汁 2.0</a>- by onojyun - Nov 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-10">影视飓风和小米</a>- by est - Nov 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/newlyweds-should-start-from-scratch-not-rely-on-parental-gifts/">新婚伴侣应该白手起家，而不是接受父母赠予</a>- by stephenleng - Nov 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://guozh.net/i-believe-that-bitcoin-really-has-a-future/">我相信比特币真有未来</a>- by guozh - Nov 14, 2025</li>
