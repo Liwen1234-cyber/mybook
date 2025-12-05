@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11459">滑动平均视角下的权重衰减和学习率</a>- by sci_spaces - Dec 5, 2025</li>
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/perhaps-there-is-nothing-on-shore-on-illusory-goals/">也许岸上什么都没有：论虚幻的目标</a>- by stephenleng - Dec 5, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-376.html">科技爱好者周刊（第 376 期）：太空数据中心的争议</a>- by ruanyifeng - Dec 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-14">AI吊牌</a>- by est - Dec 4, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/03/%e6%8e%a7%e5%88%b6%e7%8c%aa%e4%bb%b7/">控制猪价</a>- by onojyun - Dec 3, 2025</li>
@@ -40,9 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-10">影视飓风和小米</a>- by est - Nov 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/newlyweds-should-start-from-scratch-not-rely-on-parental-gifts/">新婚伴侣应该白手起家，而不是接受父母赠予</a>- by stephenleng - Nov 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://guozh.net/i-believe-that-bitcoin-really-has-a-future/">我相信比特币真有未来</a>- by guozh - Nov 14, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-373.html">科技爱好者周刊（第 373 期）：数据模型是新产品的核心</a>- by ruanyifeng - Nov 14, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-16">套 Cloudflare Warp 解决IP送中</a>- by est - Nov 12, 2025</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/is-love-at-first-sight-a-hallucination/">一见钟情是幻觉吗？</a>- by stephenleng - Nov 9, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-373.html">科技爱好者周刊（第 373 期）：数据模型是新产品的核心</a>- by ruanyifeng - Nov 14, 2025</li><!-- BLOG:END -->
 
 </details>
 
