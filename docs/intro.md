@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-376.html">科技爱好者周刊（第 376 期）：太空数据中心的争议</a>- by ruanyifeng - Dec 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-14">AI吊牌</a>- by est - Dec 4, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/03/%e6%8e%a7%e5%88%b6%e7%8c%aa%e4%bb%b7/">控制猪价</a>- by onojyun - Dec 3, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/02/%e5%8f%aa%e4%b8%ba%e6%ac%a3%e8%b5%8f%e6%b2%bf%e9%80%94%e7%9a%84%e9%a3%8e%e6%99%af/">只为欣赏沿途的风景</a>- by onojyun - Dec 2, 2025</li>
@@ -41,7 +42,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://guozh.net/i-believe-that-bitcoin-really-has-a-future/">我相信比特币真有未来</a>- by guozh - Nov 14, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-373.html">科技爱好者周刊（第 373 期）：数据模型是新产品的核心</a>- by ruanyifeng - Nov 14, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-16">套 Cloudflare Warp 解决IP送中</a>- by est - Nov 12, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/doubao-seed-code.html">国产大模型接入 Claude Code 教程：以 Doubao-Seed-Code 为例</a>- by ruanyifeng - Nov 11, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/is-love-at-first-sight-a-hallucination/">一见钟情是幻觉吗？</a>- by stephenleng - Nov 9, 2025</li><!-- BLOG:END -->
 
 </details>
