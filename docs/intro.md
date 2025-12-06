@@ -58,6 +58,12 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=D1IM4qoID4I"><img width="200px" src="http://img.youtube.com/vi/D1IM4qoID4I/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=D1IM4qoID4I">“人民警察”到底对谁负责？是正义的卫士，还是暴政的打手？《一个无政府主义者的意外死亡》[意]达里奥·福（Accidental Death of an Anarchist, by Dario Fo）</a></td>
+<td>Dec 6, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=k6vutbvGdXE"><img width="200px" src="http://img.youtube.com/vi/k6vutbvGdXE/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=k6vutbvGdXE">俄罗斯对中国免签后，第一批中国游客遭遇大范围敲诈勒索。网红陈震被曝偷逃税 247 万后全网封杀。在坐的各位都是违法分子，信息墙越筑越高，国安、公安齐出动。【雪花每日新闻】</a></td>
+<td>Dec 6, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=_lt1QtqXmLo"><img width="200px" src="http://img.youtube.com/vi/_lt1QtqXmLo/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=_lt1QtqXmLo">南京中山陵桥下惊现中华民国界碑，网民纷纷祭奠引发景区紧急封桥。台湾宣布封锁小红书一年，国台办回应。【雪花每日新闻】</a></td>
 <td>Dec 5, 2025</td></tr>
@@ -81,13 +87,7 @@ slug: /
 <td>Nov 29, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=7Rmu81YI6qE"><img width="200px" src="http://img.youtube.com/vi/7Rmu81YI6qE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=7Rmu81YI6qE">香港发生63年来最严重火灾，超94人死亡，200余人失踪 。安徽毫州一非法烟花厂发生爆炸，附近小学成废墟。 昆明火车站试验列车撞击铁路施工队，造成11人死亡【雪花每日新闻】</a></td>
-<td>Nov 27, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=dKwSXWabnzE"><img width="200px" src="http://img.youtube.com/vi/dKwSXWabnzE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=dKwSXWabnzE">摩友在上海和平饭店打开，遭遇周围便衣警察两秒突袭。西北大学一学生因多次公开发表否定中国共产党言论，被学校开除学籍。知名键政博主章北海称，自己被红三代死亡威胁。【雪花每日新闻】</a></td>
-<td>Nov 27, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=DJ8SjAWa7eQ"><img width="200px" src="http://img.youtube.com/vi/DJ8SjAWa7eQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=DJ8SjAWa7eQ">粉红声称自己遭遇爱国大V出卖，被乌克兰以“间谍罪”逮捕。范冰冰获得金马奖最佳女主角奖，遭遇墙内删帖禁声【雪花每日新闻】</a></td>
-<td>Nov 26, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Nov 27, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
