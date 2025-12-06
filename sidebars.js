@@ -87,6 +87,7 @@ module.exports = {
         description: 'Thinking.',
       },
       items: [
+        '思考/权',
         '思考/如何选择',
         '思考/小故事',
         '思考/人间是否值得',
