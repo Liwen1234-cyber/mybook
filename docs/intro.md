@@ -24,9 +24,11 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-375.html">科技爱好者周刊（第 375 期）：一扇门的 Bug</a>- by ruanyifeng - Nov 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/27/%e9%80%89%e6%8b%a9%e6%b5%81%e9%87%8f/">选择流量</a>- by onojyun - Nov 27, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/trae-solo.html">终于有人做了 Subagent，TRAE 国内版 SOLO 模式来了</a>- by ruanyifeng - Nov 26, 2025</li>
+<li style="padding-left: 20px;"><a href="https://guozh.net/mahathirs-secret-to-longevity/">从广东阿公说起长寿大人物的秘诀</a>- by guozh - Nov 25, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/25/%e9%80%89%e6%8b%a9%e4%ba%ba%e7%94%9f/">选择人生</a>- by onojyun - Nov 25, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11428">生成扩散模型漫谈（三十一）：预测数据而非噪声</a>- by sci_spaces - Nov 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/24/%e7%9f%a5%e8%af%86%e7%9a%84%e5%b9%b6%e5%8f%91%e7%97%87/">知识的并发症</a>- by onojyun - Nov 24, 2025</li>
+<li style="padding-left: 20px;"><a href="https://guozh.net/americans-immigrate-to-japan/">非编即润，但现在连美国土著都润出来了</a>- by guozh - Nov 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/21/%e7%ab%a5%e5%b9%b4%e9%9d%9e%e6%97%a5%e8%ae%b0-i/">童年非日记 I</a>- by onojyun - Nov 21, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-374.html">科技爱好者周刊（第 374 期）：6GHz 的问题</a>- by ruanyifeng - Nov 21, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11416">Muon优化器指南：快速上手与关键细节</a>- by sci_spaces - Nov 19, 2025</li>
@@ -39,10 +41,8 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-12">美，创意，有趣，好奇，艺术，音乐和笑话</a>- by est - Nov 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-10">影视飓风和小米</a>- by est - Nov 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/newlyweds-should-start-from-scratch-not-rely-on-parental-gifts/">新婚伴侣应该白手起家，而不是接受父母赠予</a>- by stephenleng - Nov 14, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-373.html">科技爱好者周刊（第 373 期）：数据模型是新产品的核心</a>- by ruanyifeng - Nov 14, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-16">套 Cloudflare Warp 解决IP送中</a>- by est - Nov 12, 2025</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/is-love-at-first-sight-a-hallucination/">一见钟情是幻觉吗？</a>- by stephenleng - Nov 9, 2025</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/is-idealization-in-romantic-love-an-illusion/">浪漫爱情中的理想化是一种错觉吗？</a>- by stephenleng - Nov 7, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://guozh.net/i-believe-that-bitcoin-really-has-a-future/">我相信比特币真有未来</a>- by guozh - Nov 14, 2025</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-373.html">科技爱好者周刊（第 373 期）：数据模型是新产品的核心</a>- by ruanyifeng - Nov 14, 2025</li><!-- BLOG:END -->
 
 </details>
 
@@ -58,6 +58,12 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=D1IM4qoID4I"><img width="200px" src="http://img.youtube.com/vi/D1IM4qoID4I/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=D1IM4qoID4I">“人民警察”到底对谁负责？是正义的卫士，还是暴政的打手？《一个无政府主义者的意外死亡》[意]达里奥·福（Accidental Death of an Anarchist, by Dario Fo）</a></td>
+<td>Dec 6, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=k6vutbvGdXE"><img width="200px" src="http://img.youtube.com/vi/k6vutbvGdXE/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=k6vutbvGdXE">俄罗斯对中国免签后，第一批中国游客遭遇大范围敲诈勒索。网红陈震被曝偷逃税 247 万后全网封杀。在坐的各位都是违法分子，信息墙越筑越高，国安、公安齐出动。【雪花每日新闻】</a></td>
+<td>Dec 6, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=_lt1QtqXmLo"><img width="200px" src="http://img.youtube.com/vi/_lt1QtqXmLo/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=_lt1QtqXmLo">南京中山陵桥下惊现中华民国界碑，网民纷纷祭奠引发景区紧急封桥。台湾宣布封锁小红书一年，国台办回应。【雪花每日新闻】</a></td>
 <td>Dec 5, 2025</td></tr>
@@ -81,13 +87,7 @@ slug: /
 <td>Nov 29, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=7Rmu81YI6qE"><img width="200px" src="http://img.youtube.com/vi/7Rmu81YI6qE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=7Rmu81YI6qE">香港发生63年来最严重火灾，超94人死亡，200余人失踪 。安徽毫州一非法烟花厂发生爆炸，附近小学成废墟。 昆明火车站试验列车撞击铁路施工队，造成11人死亡【雪花每日新闻】</a></td>
-<td>Nov 27, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=dKwSXWabnzE"><img width="200px" src="http://img.youtube.com/vi/dKwSXWabnzE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=dKwSXWabnzE">摩友在上海和平饭店打开，遭遇周围便衣警察两秒突袭。西北大学一学生因多次公开发表否定中国共产党言论，被学校开除学籍。知名键政博主章北海称，自己被红三代死亡威胁。【雪花每日新闻】</a></td>
-<td>Nov 27, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=DJ8SjAWa7eQ"><img width="200px" src="http://img.youtube.com/vi/DJ8SjAWa7eQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=DJ8SjAWa7eQ">粉红声称自己遭遇爱国大V出卖，被乌克兰以“间谍罪”逮捕。范冰冰获得金马奖最佳女主角奖，遭遇墙内删帖禁声【雪花每日新闻】</a></td>
-<td>Nov 26, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Nov 27, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
