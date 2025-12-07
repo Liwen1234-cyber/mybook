@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/06/%e8%87%b4%e4%b8%ad%e5%9b%bd%e6%9c%80%e7%be%8e%e5%bf%99%e7%a2%8c%e8%80%85/">致中国最美忙碌者</a>- by onojyun - Dec 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11459">滑动平均视角下的权重衰减和学习率</a>- by sci_spaces - Dec 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/perhaps-there-is-nothing-on-shore-on-illusory-goals/">也许岸上什么都没有：论虚幻的目标</a>- by stephenleng - Dec 5, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-376.html">科技爱好者周刊（第 376 期）：太空数据中心的争议</a>- by ruanyifeng - Dec 5, 2025</li>
@@ -24,11 +25,9 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-375.html">科技爱好者周刊（第 375 期）：一扇门的 Bug</a>- by ruanyifeng - Nov 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/27/%e9%80%89%e6%8b%a9%e6%b5%81%e9%87%8f/">选择流量</a>- by onojyun - Nov 27, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/trae-solo.html">终于有人做了 Subagent，TRAE 国内版 SOLO 模式来了</a>- by ruanyifeng - Nov 26, 2025</li>
-<li style="padding-left: 20px;"><a href="https://guozh.net/mahathirs-secret-to-longevity/">从广东阿公说起长寿大人物的秘诀</a>- by guozh - Nov 25, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/25/%e9%80%89%e6%8b%a9%e4%ba%ba%e7%94%9f/">选择人生</a>- by onojyun - Nov 25, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11428">生成扩散模型漫谈（三十一）：预测数据而非噪声</a>- by sci_spaces - Nov 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/24/%e7%9f%a5%e8%af%86%e7%9a%84%e5%b9%b6%e5%8f%91%e7%97%87/">知识的并发症</a>- by onojyun - Nov 24, 2025</li>
-<li style="padding-left: 20px;"><a href="https://guozh.net/americans-immigrate-to-japan/">非编即润，但现在连美国土著都润出来了</a>- by guozh - Nov 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/21/%e7%ab%a5%e5%b9%b4%e9%9d%9e%e6%97%a5%e8%ae%b0-i/">童年非日记 I</a>- by onojyun - Nov 21, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-374.html">科技爱好者周刊（第 374 期）：6GHz 的问题</a>- by ruanyifeng - Nov 21, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11416">Muon优化器指南：快速上手与关键细节</a>- by sci_spaces - Nov 19, 2025</li>
@@ -37,12 +36,13 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/18/%e6%88%91%e5%9c%a8%e5%8d%97%e6%9e%81%e5%be%88%e6%83%b3%e4%bd%a0/">我在南极很想你</a>- by onojyun - Nov 18, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11404">AdamW的Weight RMS的渐近估计（下）</a>- by sci_spaces - Nov 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/17/%e9%81%b5%e5%ae%88%e6%b3%95%e5%be%8b/">遵守法律</a>- by onojyun - Nov 17, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/17/%e5%ae%a1%e7%be%8e%e6%98%af%e4%b8%80%e7%a7%8d%e5%ae%b6%e6%95%99%ef%bc%9f/">审美是一种家教？</a>- by onojyun - Nov 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-12">美，创意，有趣，好奇，艺术，音乐和笑话</a>- by est - Nov 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-10">影视飓风和小米</a>- by est - Nov 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/newlyweds-should-start-from-scratch-not-rely-on-parental-gifts/">新婚伴侣应该白手起家，而不是接受父母赠予</a>- by stephenleng - Nov 14, 2025</li>
-<li style="padding-left: 20px;"><a href="https://guozh.net/i-believe-that-bitcoin-really-has-a-future/">我相信比特币真有未来</a>- by guozh - Nov 14, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-373.html">科技爱好者周刊（第 373 期）：数据模型是新产品的核心</a>- by ruanyifeng - Nov 14, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-373.html">科技爱好者周刊（第 373 期）：数据模型是新产品的核心</a>- by ruanyifeng - Nov 14, 2025</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-16">套 Cloudflare Warp 解决IP送中</a>- by est - Nov 12, 2025</li>
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/is-love-at-first-sight-a-hallucination/">一见钟情是幻觉吗？</a>- by stephenleng - Nov 9, 2025</li>
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/is-idealization-in-romantic-love-an-illusion/">浪漫爱情中的理想化是一种错觉吗？</a>- by stephenleng - Nov 7, 2025</li><!-- BLOG:END -->
 
 </details>
 
@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=sjy3ojVF6iA"><img width="200px" src="http://img.youtube.com/vi/sjy3ojVF6iA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=sjy3ojVF6iA">爆红 3500 万次播放后秒遭下架，B站〈芳华〉政治解读视频引爆争议。台湾封禁小红书，《环球时报》回应“真相不会沉默，民意正在觉醒”。从弘法寺到微博禁词，权力越敏感，人民的代号就越荒诞【雪花每日新闻】</a></td>
+<td>Dec 7, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=D1IM4qoID4I"><img width="200px" src="http://img.youtube.com/vi/D1IM4qoID4I/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=D1IM4qoID4I">“人民警察”到底对谁负责？是正义的卫士，还是暴政的打手？《一个无政府主义者的意外死亡》[意]达里奥·福（Accidental Death of an Anarchist, by Dario Fo）</a></td>
 <td>Dec 6, 2025</td></tr>
@@ -84,16 +87,14 @@ slug: /
 <td>Nov 29, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=GTaPvZnScGg"><img width="200px" src="http://img.youtube.com/vi/GTaPvZnScGg/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=GTaPvZnScGg">文化是否有优劣之分？我们是否该承认一种价值观比另一种更好？《文化的重要作用：价值观如何影响人类进步（Culture Matters: How Values Shape Human Progress）》</a></td>
-<td>Nov 29, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=7Rmu81YI6qE"><img width="200px" src="http://img.youtube.com/vi/7Rmu81YI6qE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=7Rmu81YI6qE">香港发生63年来最严重火灾，超94人死亡，200余人失踪 。安徽毫州一非法烟花厂发生爆炸，附近小学成废墟。 昆明火车站试验列车撞击铁路施工队，造成11人死亡【雪花每日新闻】</a></td>
-<td>Nov 27, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Nov 29, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
 ## GitHub Trending
 ### All language
 
+* 【2025-12-06】[anthropics / claude-quickstarts](https://github.com/anthropics/claude-quickstarts) - A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API
 * 【2025-12-05】[sinelaw / fresh](https://github.com/sinelaw/fresh) - Text editor for your terminal: easy, powerful and fast
 * 【2025-12-05】[microsoft / VibeVoice](https://github.com/microsoft/VibeVoice) - Open-Source Frontier Voice AI
 * 【2025-12-04】[basecamp / fizzy](https://github.com/basecamp/fizzy) - Kanban as it should be. Not as it has been.
@@ -161,6 +162,7 @@ slug: /
 
 ### Java
 
+* 【2025-12-06】[1Panel-dev / CordysCRM](https://github.com/1Panel-dev/CordysCRM) - 🔥 新一代的开源 AI CRM 系统。An open-source AI CRM alternative to Salesforce.
 * 【2025-11-11】[bancika / diy-layout-creator](https://github.com/bancika/diy-layout-creator) - multi platform circuit layout and schematic drawing tool
 * 【2025-11-10】[JingMatrix / LSPosed](https://github.com/JingMatrix/LSPosed) - LSPosed Framework resuscitated
 * 【2025-11-02】[typetools / checker-framework](https://github.com/typetools/checker-framework) - Pluggable type-checking for Java
@@ -246,6 +248,7 @@ slug: /
 
 ### Jupyter-notebook
 
+* 【2025-12-06】[NVlabs / sionna](https://github.com/NVlabs/sionna) - Sionna: An Open-Source Library for Research on Communication Systems
 * 【2025-12-05】[yejy53 / Echo-4o](https://github.com/yejy53/Echo-4o) - Echo-4o
 * 【2025-11-11】[dauparas / ProteinMPNN](https://github.com/dauparas/ProteinMPNN) - Code for the ProteinMPNN paper
 * 【2025-11-07】[vllm-project / recipes](https://github.com/vllm-project/recipes) - Common recipes to run vLLM
@@ -344,6 +347,8 @@ slug: /
 
 ### Unknown
 
+* 【2025-12-06】[agucova / awesome-esp](https://github.com/agucova/awesome-esp) - 📶 A curated list of awesome ESP8266/32 projects and code
+* 【2025-12-06】[byJoey / cfnew](https://github.com/byJoey/cfnew) - 
 * 【2025-11-11】[datawhalechina / team-learning](https://github.com/datawhalechina/team-learning) - 主要展示Datawhale的组队学习计划。
 * 【2025-11-08】[Lets-DevOps / awesome-learning](https://github.com/Lets-DevOps/awesome-learning) - A curated list for DevOps learning resources. Join the slack channel to discuss more.
 * 【2025-11-07】[MoonshotAI / Kimi-K2](https://github.com/MoonshotAI/Kimi-K2) - Kimi K2 is the large language model series developed by Moonshot AI team
@@ -362,6 +367,9 @@ slug: /
 
 ### Go
 
+* 【2025-12-06】[tesserato / CodeWeaver](https://github.com/tesserato/CodeWeaver) - Weave your codebase into a single, navigable Markdown document
+* 【2025-12-06】[Adembc / lazyssh](https://github.com/Adembc/lazyssh) - A terminal-based SSH manager inspired by lazydocker and k9s - Written in go
+* 【2025-12-06】[docker / cagent](https://github.com/docker/cagent) - Agent Builder and Runtime by Docker Engineering
 * 【2025-11-11】[lin-snow / Ech0](https://github.com/lin-snow/Ech0) - Ech0 - 面向个人的新一代开源、自托管、专注思想流动的轻量级联邦发布平台
 * 【2025-11-09】[kimdre / doco-cd](https://github.com/kimdre/doco-cd) - Docker Compose Continuous Deployment
 * 【2025-11-08】[google / adk-go](https://github.com/google/adk-go) - An open-source, code-first Go toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.
