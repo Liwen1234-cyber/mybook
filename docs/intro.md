@@ -94,6 +94,8 @@ slug: /
 ## GitHub Trending
 ### All language
 
+* 【2025-12-08】[slidevjs / slidev](https://github.com/slidevjs/slidev) - Presentation Slides for Developers
+* 【2025-12-08】[cloudflare / vibesdk](https://github.com/cloudflare/vibesdk) - An open-source vibe coding platform that helps you build your own vibe-coding platform, built entirely on Cloudflare stack
 * 【2025-12-07】[NVIDIA / cutile-python](https://github.com/NVIDIA/cutile-python) - cuTile is a programming model for writing parallel kernels for NVIDIA GPUs
 * 【2025-12-07】[BeehiveInnovations / pal-mcp-server](https://github.com/BeehiveInnovations/pal-mcp-server) - The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Custom Model / All Of The Above] working as one.
 * 【2025-12-07】[microsoft / Foundry-Local](https://github.com/microsoft/Foundry-Local) - 
@@ -165,6 +167,8 @@ slug: /
 
 ### Java
 
+* 【2025-12-08】[risin42 / NagramX](https://github.com/risin42/NagramX) - A variant of Nagram with additional features.
+* 【2025-12-08】[ZalithLauncher / ZalithLauncher](https://github.com/ZalithLauncher/ZalithLauncher) - Zalith Launcher is a Minecraft launcher developed based on PojavLauncher, capable of running Minecraft: Java Edition on Android devices.
 * 【2025-12-07】[google / tsunami-security-scanner-plugins](https://github.com/google/tsunami-security-scanner-plugins) - This project aims to provide a central repository for many useful Tsunami Security Scanner plugins.
 * 【2025-12-06】[1Panel-dev / CordysCRM](https://github.com/1Panel-dev/CordysCRM) - 🔥 新一代的开源 AI CRM 系统。An open-source AI CRM alternative to Salesforce.
 * 【2025-11-11】[bancika / diy-layout-creator](https://github.com/bancika/diy-layout-creator) - multi platform circuit layout and schematic drawing tool
@@ -253,6 +257,7 @@ slug: /
 
 ### Jupyter-notebook
 
+* 【2025-12-08】[google-research / inksight](https://github.com/google-research/inksight) - 
 * 【2025-12-06】[NVlabs / sionna](https://github.com/NVlabs/sionna) - Sionna: An Open-Source Library for Research on Communication Systems
 * 【2025-12-05】[yejy53 / Echo-4o](https://github.com/yejy53/Echo-4o) - Echo-4o
 * 【2025-11-11】[dauparas / ProteinMPNN](https://github.com/dauparas/ProteinMPNN) - Code for the ProteinMPNN paper
