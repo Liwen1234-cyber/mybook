@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-18">获得自己在Google眼里的IP</a>- by est - Dec 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/06/%e8%87%b4%e4%b8%ad%e5%9b%bd%e6%9c%80%e7%be%8e%e5%bf%99%e7%a2%8c%e8%80%85/">致中国最美忙碌者</a>- by onojyun - Dec 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11459">滑动平均视角下的权重衰减和学习率</a>- by sci_spaces - Dec 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/perhaps-there-is-nothing-on-shore-on-illusory-goals/">也许岸上什么都没有：论虚幻的目标</a>- by stephenleng - Dec 5, 2025</li>
@@ -25,7 +26,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-375.html">科技爱好者周刊（第 375 期）：一扇门的 Bug</a>- by ruanyifeng - Nov 28, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/27/%e9%80%89%e6%8b%a9%e6%b5%81%e9%87%8f/">选择流量</a>- by onojyun - Nov 27, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/trae-solo.html">终于有人做了 Subagent，TRAE 国内版 SOLO 模式来了</a>- by ruanyifeng - Nov 26, 2025</li>
-<li style="padding-left: 20px;"><a href="https://guozh.net/mahathirs-secret-to-longevity/">从广东阿公说起长寿大人物的秘诀</a>- by guozh - Nov 25, 2025</li>
+<li style="padding-left: 20px;"><a href="https://guozh.net/mahathirs-secret-to-longevity/">科学修仙，想长寿不是怕死，是为了赢</a>- by guozh - Nov 25, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/25/%e9%80%89%e6%8b%a9%e4%ba%ba%e7%94%9f/">选择人生</a>- by onojyun - Nov 25, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11428">生成扩散模型漫谈（三十一）：预测数据而非噪声</a>- by sci_spaces - Nov 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/24/%e7%9f%a5%e8%af%86%e7%9a%84%e5%b9%b6%e5%8f%91%e7%97%87/">知识的并发症</a>- by onojyun - Nov 24, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-12">美，创意，有趣，好奇，艺术，音乐和笑话</a>- by est - Nov 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-10">影视飓风和小米</a>- by est - Nov 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/newlyweds-should-start-from-scratch-not-rely-on-parental-gifts/">新婚伴侣应该白手起家，而不是接受父母赠予</a>- by stephenleng - Nov 14, 2025</li>
-<li style="padding-left: 20px;"><a href="https://guozh.net/i-believe-that-bitcoin-really-has-a-future/">我相信比特币真有未来</a>- by guozh - Nov 14, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-373.html">科技爱好者周刊（第 373 期）：数据模型是新产品的核心</a>- by ruanyifeng - Nov 14, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://guozh.net/i-believe-that-bitcoin-really-has-a-future/">我相信比特币真有未来</a>- by guozh - Nov 14, 2025</li><!-- BLOG:END -->
 
 </details>
 
