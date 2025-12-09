@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/08/%e5%90%83%e9%a5%b1%e4%ba%86%e6%92%91%e7%9a%84%e6%89%8d%e4%bc%9a%e8%af%bb%e5%87%ba%e6%92%91%e7%9a%84%e6%84%8f%e4%b9%89/">吃饱了撑的才会读出撑的意义</a>- by onojyun - Dec 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-18">获得自己在Google眼里的IP</a>- by est - Dec 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/06/%e8%87%b4%e4%b8%ad%e5%9b%bd%e6%9c%80%e7%be%8e%e5%bf%99%e7%a2%8c%e8%80%85/">致中国最美忙碌者</a>- by onojyun - Dec 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11459">滑动平均视角下的权重衰减和学习率</a>- by sci_spaces - Dec 5, 2025</li>
@@ -38,7 +39,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/vs-code-minimax-m2.html">VS Code 使用国产大模型 MiniMax M2 教程</a>- by ruanyifeng - Nov 19, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/18/%e6%88%91%e5%9c%a8%e5%8d%97%e6%9e%81%e5%be%88%e6%83%b3%e4%bd%a0/">我在南极很想你</a>- by onojyun - Nov 18, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11404">AdamW的Weight RMS的渐近估计（下）</a>- by sci_spaces - Nov 17, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/17/%e9%81%b5%e5%ae%88%e6%b3%95%e5%be%8b/">遵守法律</a>- by onojyun - Nov 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-12">美，创意，有趣，好奇，艺术，音乐和笑话</a>- by est - Nov 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-10">影视飓风和小米</a>- by est - Nov 15, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/newlyweds-should-start-from-scratch-not-rely-on-parental-gifts/">新婚伴侣应该白手起家，而不是接受父母赠予</a>- by stephenleng - Nov 14, 2025</li>
