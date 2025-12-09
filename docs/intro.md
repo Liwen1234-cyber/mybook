@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=BeOSxiW07SQ"><img width="200px" src="http://img.youtube.com/vi/BeOSxiW07SQ/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=BeOSxiW07SQ">烽火戏黑皮：网传八一广场将发生抗议游行，引发南昌警方全城戒备。南京悼念民国风气不断，中山陵石桥栏杆被拆，灵谷寺国军公墓被人摆上了中华民国国旗【雪花每日新闻】</a></td>
+<td>Dec 9, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=sjy3ojVF6iA"><img width="200px" src="http://img.youtube.com/vi/sjy3ojVF6iA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=sjy3ojVF6iA">爆红 3500 万次播放后秒遭下架，B站〈芳华〉政治解读视频引爆争议。台湾封禁小红书，《环球时报》回应“真相不会沉默，民意正在觉醒”。从弘法寺到微博禁词，权力越敏感，人民的代号就越荒诞【雪花每日新闻】</a></td>
 <td>Dec 7, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Nov 30, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Cj8z3RcMgW4"><img width="200px" src="http://img.youtube.com/vi/Cj8z3RcMgW4/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Cj8z3RcMgW4">演出一半现场断电！日本艺人演出突遭全面取消。“哪位少爷吸了？” 直言不讳质疑政策，南通文旅一天涨粉300万 。人民网发布视频“今晚吃叉烧”，评论区集体嘲讽逝者【雪花每日新闻】</a></td>
-<td>Nov 29, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=GTaPvZnScGg"><img width="200px" src="http://img.youtube.com/vi/GTaPvZnScGg/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=GTaPvZnScGg">文化是否有优劣之分？我们是否该承认一种价值观比另一种更好？《文化的重要作用：价值观如何影响人类进步（Culture Matters: How Values Shape Human Progress）》</a></td>
 <td>Nov 29, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
