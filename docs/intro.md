@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=wMGoEs9whcM"><img width="200px" src="http://img.youtube.com/vi/wMGoEs9whcM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=wMGoEs9whcM">全国各地下发通知抵制圣诞节，吴京举报给自己P圣诞帽的网友。郑州高校一副校长要求全体学生给自己儿子投票，爆料学生遭班主任生命威胁。【雪花每日新闻】</a></td>
+<td>Dec 11, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=BeOSxiW07SQ"><img width="200px" src="http://img.youtube.com/vi/BeOSxiW07SQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=BeOSxiW07SQ">烽火戏黑皮：网传八一广场将发生抗议游行，引发南昌警方全城戒备。南京悼念民国风气不断，中山陵石桥栏杆被拆，灵谷寺国军公墓被人摆上了中华民国国旗【雪花每日新闻】</a></td>
 <td>Dec 9, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Dec 1, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=WT9FS4ojzw8"><img width="200px" src="http://img.youtube.com/vi/WT9FS4ojzw8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=WT9FS4ojzw8">香港民众自发前往火灾现场悼念，国安署警惕“以灾乱港”。送外卖是打工度假？央视紧急下架岁月静好宣传片。生育率下降，避孕药品和避孕用具将依法恢复征收增值税【雪花每日新闻】</a></td>
-<td>Nov 30, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=Cj8z3RcMgW4"><img width="200px" src="http://img.youtube.com/vi/Cj8z3RcMgW4/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Cj8z3RcMgW4">演出一半现场断电！日本艺人演出突遭全面取消。“哪位少爷吸了？” 直言不讳质疑政策，南通文旅一天涨粉300万 。人民网发布视频“今晚吃叉烧”，评论区集体嘲讽逝者【雪花每日新闻】</a></td>
-<td>Nov 29, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Nov 30, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
