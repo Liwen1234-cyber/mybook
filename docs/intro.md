@@ -13,6 +13,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11469">让炼丹更科学一些（二）：将结论推广到无界域</a>- by sci_spaces - Dec 12, 2025</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-11">三星堆的猜想</a>- by est - Dec 12, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-377.html">科技爱好者周刊（第 377 期）：14万美元的贫困线</a>- by ruanyifeng - Dec 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/08/%e5%90%83%e9%a5%b1%e4%ba%86%e6%92%91%e7%9a%84%e6%89%8d%e4%bc%9a%e8%af%bb%e5%87%ba%e6%92%91%e7%9a%84%e6%84%8f%e4%b9%89/">吃饱了撑的才会读出撑的意义</a>- by onojyun - Dec 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-18">获得自己在Google眼里的IP</a>- by est - Dec 8, 2025</li>
@@ -40,9 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11404">AdamW的Weight RMS的渐近估计（下）</a>- by sci_spaces - Nov 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-12">美，创意，有趣，好奇，艺术，音乐和笑话</a>- by est - Nov 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-10">影视飓风和小米</a>- by est - Nov 15, 2025</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/newlyweds-should-start-from-scratch-not-rely-on-parental-gifts/">新婚伴侣应该白手起家，而不是接受父母赠予</a>- by stephenleng - Nov 14, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-16">套 Cloudflare Warp 解决IP送中</a>- by est - Nov 12, 2025</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/is-love-at-first-sight-a-hallucination/">一见钟情是幻觉吗？</a>- by stephenleng - Nov 9, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/newlyweds-should-start-from-scratch-not-rely-on-parental-gifts/">新婚伴侣应该白手起家，而不是接受父母赠予</a>- by stephenleng - Nov 14, 2025</li><!-- BLOG:END -->
 
 </details>
 
