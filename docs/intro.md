@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=aYJ3NH8_Aiw"><img width="200px" src="http://img.youtube.com/vi/aYJ3NH8_Aiw/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=aYJ3NH8_Aiw">国防部开设推特账号，引发恶评一片，网友：这不是抖音，没人惯着你。村支书卖小米被小米投诉下架：国货之光，照不到中国农民【雪花每日新闻】</a></td>
+<td>Dec 12, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=wMGoEs9whcM"><img width="200px" src="http://img.youtube.com/vi/wMGoEs9whcM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=wMGoEs9whcM">全国各地下发通知抵制圣诞节，吴京举报给自己P圣诞帽的网友。郑州高校一副校长要求全体学生给自己儿子投票，爆料学生遭班主任生命威胁。【雪花每日新闻】</a></td>
 <td>Dec 11, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Dec 2, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=EnWz5XuOnIQ"><img width="200px" src="http://img.youtube.com/vi/EnWz5XuOnIQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=EnWz5XuOnIQ">【生成式人工智慧與機器學習導論2025】第 8 講：通用模型的終身學習 &lpar;Fine-tuning, Model Editing, Model Merging, Test-Time Training&rpar;</a></td>
-<td>Dec 1, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=WT9FS4ojzw8"><img width="200px" src="http://img.youtube.com/vi/WT9FS4ojzw8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=WT9FS4ojzw8">香港民众自发前往火灾现场悼念，国安署警惕“以灾乱港”。送外卖是打工度假？央视紧急下架岁月静好宣传片。生育率下降，避孕药品和避孕用具将依法恢复征收增值税【雪花每日新闻】</a></td>
-<td>Nov 30, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Dec 1, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
