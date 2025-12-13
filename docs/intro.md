@@ -113,64 +113,6 @@ slug: /
 * 【2025-12-04】[DayuanJiang / next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) - A next.js web application that integrates AI capabilities with draw.io diagrams. This app allows you to create, modify, and enhance diagrams through natural language commands and AI-assisted visualization.
 * 【2025-12-04】[wshobson / agents](https://github.com/wshobson/agents) - Intelligent automation and multi-agent orchestration for Claude Code
 * 【2025-12-02】[MemoriLabs / Memori](https://github.com/MemoriLabs/Memori) - Open-Source Memory Engine for LLMs, AI Agents & Multi-Agent Systems
-* 【2025-11-11】[serverless-dns / serverless-dns](https://github.com/serverless-dns/serverless-dns) - The RethinkDNS resolver that deploys to Cloudflare Workers, Deno Deploy, Fastly, and Fly.io
-* 【2025-11-11】[google / adk-web](https://github.com/google/adk-web) - Agent Development Kit Web (adk web) is the built-in developer UI that is integrated with Agent Development Kit for easier agent development and debugging.
-* 【2025-11-11】[WICG / email-verification-protocol](https://github.com/WICG/email-verification-protocol) - verified autofill
-* 【2025-11-10】[lzhoang2801 / OpCore-Simplify](https://github.com/lzhoang2801/OpCore-Simplify) - A tool designed to simplify the creation of OpenCore EFI
-* 【2025-11-10】[microsoft / call-center-ai](https://github.com/microsoft/call-center-ai) - Send a phone call from AI agent, in an API call. Or, directly call the bot from the configured phone number!
-* 【2025-11-10】[opencloud-eu / opencloud](https://github.com/opencloud-eu/opencloud) - 🌤️This is the main repository of the OpenCloud server. It contains the golang codebase for the backend services.
-* 【2025-11-09】[HyDE-Project / HyDE](https://github.com/HyDE-Project/HyDE) - HyDE, your Development Environment 🖥️💻
-* 【2025-11-08】[TodePond / GulfOfMexico](https://github.com/TodePond/GulfOfMexico) - perfect programming language
-* 【2025-11-08】[jamwithai / arxiv-paper-curator](https://github.com/jamwithai/arxiv-paper-curator) - 
-* 【2025-11-07】[antiwork / gumroad](https://github.com/antiwork/gumroad) - Sell stuff and see what sticks
-* 【2025-11-07】[coder / code-server](https://github.com/coder/code-server) - VS Code in the browser
-* 【2025-11-06】[ad-on-is / rachoon](https://github.com/ad-on-is/rachoon) - 🦝 Rachoon — A self-hostable way to handle invoices
-* 【2025-11-06】[KotatsuApp / Kotatsu](https://github.com/KotatsuApp/Kotatsu) - Manga reader for Android
-* 【2025-11-06】[GuMengYu / music-you](https://github.com/GuMengYu/music-you) - 🪗 一个美观简约的Material Design 3 (Material You) 风格pc音乐播放器
-* 【2025-11-04】[mudler / edgevpn](https://github.com/mudler/edgevpn) - ⛵ The immutable, decentralized, statically built p2p VPN without any central server and automatic discovery! Create decentralized introspectable tunnels over p2p with shared tokens
-* 【2025-11-03】[sst / opentui](https://github.com/sst/opentui) - OpenTUI is a library for building terminal user interfaces (TUIs)
-* 【2025-11-02】[GeeeekExplorer / nano-vllm](https://github.com/GeeeekExplorer/nano-vllm) - Nano vLLM
-* 【2025-11-01】[get-convex / chef](https://github.com/get-convex/chef) - The only AI app builder that knows backend
-* 【2025-11-01】[suitenumerique / docs](https://github.com/suitenumerique/docs) - A collaborative note taking, wiki and documentation platform that scales. Built with Django and React.
-* 【2025-11-01】[lingodotdev / lingo.dev](https://github.com/lingodotdev/lingo.dev) - ⚡ Lingo.dev - open-source, AI-powered i18n toolkit for instant localization with LLMs. Bring your own LLM or use Lingo.dev Localization Engine. Join discord:
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ### Java
 
@@ -183,20 +125,6 @@ slug: /
 * 【2025-12-08】[ZalithLauncher / ZalithLauncher](https://github.com/ZalithLauncher/ZalithLauncher) - Zalith Launcher is a Minecraft launcher developed based on PojavLauncher, capable of running Minecraft: Java Edition on Android devices.
 * 【2025-12-07】[google / tsunami-security-scanner-plugins](https://github.com/google/tsunami-security-scanner-plugins) - This project aims to provide a central repository for many useful Tsunami Security Scanner plugins.
 * 【2025-12-06】[1Panel-dev / CordysCRM](https://github.com/1Panel-dev/CordysCRM) - 🔥 新一代的开源 AI CRM 系统。An open-source AI CRM alternative to Salesforce.
-* 【2025-11-11】[bancika / diy-layout-creator](https://github.com/bancika/diy-layout-creator) - multi platform circuit layout and schematic drawing tool
-* 【2025-11-10】[JingMatrix / LSPosed](https://github.com/JingMatrix/LSPosed) - LSPosed Framework resuscitated
-* 【2025-11-02】[typetools / checker-framework](https://github.com/typetools/checker-framework) - Pluggable type-checking for Java
-
-
-
-
-
-
-
-
-
-
-
 
 ### Python
 
@@ -210,68 +138,13 @@ slug: /
 * 【2025-12-05】[RosettaCommons / foundry](https://github.com/RosettaCommons/foundry) - Central repository for biomolecular foundation models with shared trainers and pipeline components
 * 【2025-12-05】[github / spec-kit](https://github.com/github/spec-kit) - 💫 Toolkit to help you get started with Spec-Driven Development
 * 【2025-12-04】[zhu-xlab / GlobalBuildingAtlas](https://github.com/zhu-xlab/GlobalBuildingAtlas) - 
-* 【2025-11-24】[langbot-app / LangBot](https://github.com/langbot-app/LangBot) - Production-grade platform for building IM bots / 生产级即时通信机器人开发平台. Bots for QQ / QQ频道 / Discord / LINE / WeChat(微信, 企业微信)/ Telegram / 飞书 / 钉钉 / Slack e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Google Gemini, Nano Banana, Kimi, PPIO, Ollama, MiniMax, SiliconFlow, Qwen, Moonshot, MCP etc. LLM & Agent & RAG
-* 【2025-11-14】[RLinf / RLinf](https://github.com/RLinf/RLinf) - RLinf is a flexible and scalable open-source infrastructure designed for post-training foundation models (LLMs, VLMs, VLAs) via reinforcement learning.
-* 【2025-11-12】[googlefonts / googlesans-code](https://github.com/googlefonts/googlesans-code) - The Google Sans Code font family
-* 【2025-11-11】[GibsonAI / Memori](https://github.com/GibsonAI/Memori) - Open-Source Memory Engine for LLMs, AI Agents & Multi-Agent Systems
-* 【2025-11-11】[alibaba / ROLL](https://github.com/alibaba/ROLL) - An Efficient and User-Friendly Scaling Library for Reinforcement Learning with Large Language Models
-* 【2025-11-09】[OpenHands / OpenHands](https://github.com/OpenHands/OpenHands) - 🙌 OpenHands: Code Less, Make More
-* 【2025-11-09】[mozilla-ai / any-llm](https://github.com/mozilla-ai/any-llm) - Communicate with an LLM provider using a single interface
-* 【2025-11-08】[google-deepmind / mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie) - A collection of high-quality models for the MuJoCo physics engine, curated by Google DeepMind.
-* 【2025-11-08】[AI-Hypercomputer / maxtext](https://github.com/AI-Hypercomputer/maxtext) - A simple, performant and scalable Jax LLM!
-* 【2025-11-07】[droidrun / droidrun](https://github.com/droidrun/droidrun) - 
-* 【2025-11-07】[JerBouma / FinanceDatabase](https://github.com/JerBouma/FinanceDatabase) - This is a database of 300.000+ symbols containing Equities, ETFs, Funds, Indices, Currencies, Cryptocurrencies and Money Markets.
-* 【2025-11-07】[langchain-ai / langgraph-swarm-py](https://github.com/langchain-ai/langgraph-swarm-py) - For your multi-agent needs
-* 【2025-11-06】[usestrix / strix](https://github.com/usestrix/strix) - ✨ Open-source AI hackers for your apps 👨🏻‍💻
-* 【2025-11-02】[Pipelex / pipelex](https://github.com/Pipelex/pipelex) - Pipelex: open-source language for AI Agents to create and run repeatable AI workflows
-* 【2025-11-01】[unitreerobotics / unitree_rl_lab](https://github.com/unitreerobotics/unitree_rl_lab) - This is a repository for reinforcement learning implementation for Unitree robots, based on IsaacLab.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ### Matlab
 
 * 【2025-12-12】[MaCFP / matl-db](https://github.com/MaCFP/matl-db) - Condensed Phase Material Database
 * 【2025-12-12】[Linfeng-Tang / Image-Fusion](https://github.com/Linfeng-Tang/Image-Fusion) - Deep Learning-based Image Fusion: A Survey
-* 【2025-11-05】[csrc-sdsu / mole](https://github.com/csrc-sdsu/mole) - The Mimetic Operators Library Enhanced
-
-
 
 ### Markdown
-
-
-
-
 
 ### Jupyter-notebook
 
@@ -279,60 +152,10 @@ slug: /
 * 【2025-12-08】[google-research / inksight](https://github.com/google-research/inksight) - 
 * 【2025-12-06】[NVlabs / sionna](https://github.com/NVlabs/sionna) - Sionna: An Open-Source Library for Research on Communication Systems
 * 【2025-12-05】[yejy53 / Echo-4o](https://github.com/yejy53/Echo-4o) - Echo-4o
-* 【2025-11-11】[dauparas / ProteinMPNN](https://github.com/dauparas/ProteinMPNN) - Code for the ProteinMPNN paper
-* 【2025-11-07】[vllm-project / recipes](https://github.com/vllm-project/recipes) - Common recipes to run vLLM
-* 【2025-11-06】[vandijklab / cell2sentence](https://github.com/vandijklab/cell2sentence) - Cell2Sentence: Teaching Large Language Models the Language of Biology
-* 【2025-11-05】[bowang-lab / scGPT](https://github.com/bowang-lab/scGPT) - 
-* 【2025-11-04】[ed-donner / production](https://github.com/ed-donner/production) - Repo for my course on Generative AI and Agentic AI in Production
-* 【2025-11-04】[zju3dv / GVHMR](https://github.com/zju3dv/GVHMR) - Code for "GVHMR: World-Grounded Human Motion Recovery via Gravity-View Coordinates", Siggraph Asia 2024
-* 【2025-11-02】[algorithmica-org / algorithmica](https://github.com/algorithmica-org/algorithmica) - A computer science textbook
-* 【2025-11-01】[gonka-ai / gonka](https://github.com/gonka-ai/gonka) - Gonka AI Compute
-* 【2025-11-01】[intro-stat-learning / ISLP_labs](https://github.com/intro-stat-learning/ISLP_labs) - Up-to-date version of labs for ISLP
-
-
-
-
-
-
-
-
-
 
 ### Javascript
 
 * 【2025-12-04】[ollm / OpenComic](https://github.com/ollm/OpenComic) - Comic and Manga reader, written with Node.js and using Electron
-* 【2025-11-10】[marko-js / marko](https://github.com/marko-js/marko) - A declarative, HTML-based language that makes building web apps fun
-* 【2025-11-10】[Stremio / stremio-addon-sdk](https://github.com/Stremio/stremio-addon-sdk) - 🧙 A Node.js SDK for creating and publishing Stremio add-ons
-* 【2025-11-09】[kanoqwq / UFI-TOOLS](https://github.com/kanoqwq/UFI-TOOLS) - A functional tools for zte devices (F50 | U30 Air)
-* 【2025-11-08】[leukipp / touchkio](https://github.com/leukipp/touchkio) - Home Assistant Touch Panel Kiosk application for a Linux device (e.g. Raspberry Pi) with Touch Display.
-* 【2025-11-05】[meodai / color-names](https://github.com/meodai/color-names) - Large list of handpicked color names 🌈
-* 【2025-11-02】[reisxd / TizenTube](https://github.com/reisxd/TizenTube) - A TizenBrew module to remove ads and add support for SponsorBlock for your Tizen TV.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ### C
 
@@ -343,44 +166,12 @@ slug: /
 * 【2025-12-09】[Xilinx / dma_ip_drivers](https://github.com/Xilinx/dma_ip_drivers) - Xilinx QDMA IP Drivers
 * 【2025-12-05】[stackia / rtp2httpd](https://github.com/stackia/rtp2httpd) - Multicast RTP/RTSP to Unicast HTTP stream converter, optimized for China IPTV
 * 【2025-12-04】[coredevices / PebbleOS](https://github.com/coredevices/PebbleOS) - 
-* 【2025-11-09】[NMminer1024 / NMMiner](https://github.com/NMminer1024/NMMiner) - A tiny BTC miner base on esp32 series，I'd rather call it BTC lottery
-* 【2025-11-06】[xodiosx / XoDos](https://github.com/xodiosx/XoDos) - 
-* 【2025-11-03】[vtereshkov / umka-lang](https://github.com/vtereshkov/umka-lang) - Umka: a statically typed embeddable scripting language
-* 【2025-11-01】[drh / lcc](https://github.com/drh/lcc) - The lcc retargetable ANSI C compiler
-
-
-
-
-
-
-
-
-
-
-
 
 ### Css
 
 * 【2025-12-10】[linuxmint / mint-themes](https://github.com/linuxmint/mint-themes) - Mint-X, Mint-Y..
 * 【2025-12-09】[stevedylandev / bhvr](https://github.com/stevedylandev/bhvr) - A monorepo template using Bun, Hono, Vite, and React
 * 【2025-12-07】[InioX / matugen-themes](https://github.com/InioX/matugen-themes) - 
-* 【2025-11-11】[loof2736 / scyfin](https://github.com/loof2736/scyfin) - Custom theme for Jellyfin WebUI
-* 【2025-11-08】[Au5-ai / Au5](https://github.com/Au5-ai/Au5) - Self-hosted real-time meeting note tacker for google meet.
-* 【2025-11-07】[GregTech-Odyssey / GregTech-Odyssey](https://github.com/GregTech-Odyssey/GregTech-Odyssey) - 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ### Unknown
 
@@ -389,21 +180,6 @@ slug: /
 * 【2025-12-07】[ebertti / awesome-telegram](https://github.com/ebertti/awesome-telegram) - Collection great groups, channels, bots and libraries for Telegram
 * 【2025-12-06】[agucova / awesome-esp](https://github.com/agucova/awesome-esp) - 📶 A curated list of awesome ESP8266/32 projects and code
 * 【2025-12-06】[byJoey / cfnew](https://github.com/byJoey/cfnew) - 
-* 【2025-11-11】[datawhalechina / team-learning](https://github.com/datawhalechina/team-learning) - 主要展示Datawhale的组队学习计划。
-* 【2025-11-08】[Lets-DevOps / awesome-learning](https://github.com/Lets-DevOps/awesome-learning) - A curated list for DevOps learning resources. Join the slack channel to discuss more.
-* 【2025-11-07】[MoonshotAI / Kimi-K2](https://github.com/MoonshotAI/Kimi-K2) - Kimi K2 is the large language model series developed by Moonshot AI team
-* 【2025-11-06】[reqable / reqable-app](https://github.com/reqable/reqable-app) - Reqable issue track repo
-* 【2025-11-05】[kakoni / awesome-healthcare](https://github.com/kakoni/awesome-healthcare) - Curated list of awesome open source healthcare software, libraries, tools and resources.
-* 【2025-11-01】[seapear / AffinityOnLinux](https://github.com/seapear/AffinityOnLinux) - A repository that helps users get affinity software working on GNU/Linux 🐧
-
-
-
-
-
-
-
-
-
 
 ### Go
 
@@ -412,28 +188,6 @@ slug: /
 * 【2025-12-06】[tesserato / CodeWeaver](https://github.com/tesserato/CodeWeaver) - Weave your codebase into a single, navigable Markdown document
 * 【2025-12-06】[Adembc / lazyssh](https://github.com/Adembc/lazyssh) - A terminal-based SSH manager inspired by lazydocker and k9s - Written in go
 * 【2025-12-06】[docker / cagent](https://github.com/docker/cagent) - Agent Builder and Runtime by Docker Engineering
-* 【2025-11-11】[lin-snow / Ech0](https://github.com/lin-snow/Ech0) - Ech0 - 面向个人的新一代开源、自托管、专注思想流动的轻量级联邦发布平台
-* 【2025-11-09】[kimdre / doco-cd](https://github.com/kimdre/doco-cd) - Docker Compose Continuous Deployment
-* 【2025-11-08】[google / adk-go](https://github.com/google/adk-go) - An open-source, code-first Go toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.
-* 【2025-11-08】[coze-dev / coze-loop](https://github.com/coze-dev/coze-loop) - Next-generation AI Agent Optimization Platform: Cozeloop addresses challenges in AI agent development by providing full-lifecycle management capabilities from development, debugging, and evaluation to monitoring.
-* 【2025-11-08】[beclab / Olares](https://github.com/beclab/Olares) - Olares: An Open-Source Personal Cloud to Reclaim Your Data
-* 【2025-11-06】[ayn2op / discordo](https://github.com/ayn2op/discordo) - A lightweight, secure, and feature-rich Discord terminal (TUI) client.
-* 【2025-11-03】[raghavyuva / nixopus](https://github.com/raghavyuva/nixopus) - Open Source Alternative to vercel, heroku, netlify with simplified workflows
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ### C++
 
@@ -441,48 +195,10 @@ slug: /
 * 【2025-12-11】[juliansteenbakker / flutter_secure_storage](https://github.com/juliansteenbakker/flutter_secure_storage) - A Flutter plugin for securely storing sensitive data using encrypted storage.
 * 【2025-12-05】[royshil / obs-localvocal](https://github.com/royshil/obs-localvocal) - OBS plugin for local speech recognition and captioning using AI
 * 【2025-12-04】[uxlfoundation / oneDNN](https://github.com/uxlfoundation/oneDNN) - oneAPI Deep Neural Network Library (oneDNN)
-* 【2025-11-12】[nst / JSONTestSuite](https://github.com/nst/JSONTestSuite) - A comprehensive test suite for RFC 8259 compliant JSON parsers
-* 【2025-11-11】[perspective-dev / perspective](https://github.com/perspective-dev/perspective) - A data visualization and analytics component, especially well-suited for large and/or streaming datasets.
-* 【2025-11-11】[NVIDIA / CUDALibrarySamples](https://github.com/NVIDIA/CUDALibrarySamples) - CUDA Library Samples
-* 【2025-11-10】[WiVRn / WiVRn](https://github.com/WiVRn/WiVRn) - The Linux OpenXR streaming application to standalone headsets
-* 【2025-11-10】[TheAssassin / AppImageLauncher](https://github.com/TheAssassin/AppImageLauncher) - Helper application for Linux distributions serving as a kind of "entry point" for running and integrating AppImages
-* 【2025-11-07】[nndeploy / nndeploy](https://github.com/nndeploy/nndeploy) - 一款简单易用和高性能的AI部署框架 | An Easy-to-Use and High-Performance AI Deployment Framework
-* 【2025-11-04】[jurplel / qView](https://github.com/jurplel/qView) - Practical and minimal image viewer
-* 【2025-11-04】[pqrs-org / Karabiner-Elements](https://github.com/pqrs-org/Karabiner-Elements) - Karabiner-Elements is a powerful tool for customizing keyboards on macOS
-
-
-
-
-
-
-
-
-
-
-
-
 
 ### Html
 
 * 【2025-12-11】[keeweb / keeweb](https://github.com/keeweb/keeweb) - Free cross-platform password manager compatible with KeePass
 * 【2025-12-07】[newrelic / newrelic-browser-agent](https://github.com/newrelic/newrelic-browser-agent) - New Relic Browser Agent
 * 【2025-12-04】[murtaza-nasir / speakr](https://github.com/murtaza-nasir/speakr) - Speakr is a personal, self-hosted web application designed for transcribing audio recordings
-* 【2025-11-30】[joyce677 / TrendRadar](https://github.com/joyce677/TrendRadar) - 一键监控今日头条、百度热搜、微博、抖音、知乎、B站等35个平台，智能关键词筛选，自动生成热点分析报告。支持企业微信、飞书、钉钉、Telegram推送，30秒网页部署，1分钟手机通知，无需编程基础。还有文字和图片版api可调用
-* 【2025-11-06】[Max-Eee / NeoPass](https://github.com/Max-Eee/NeoPass) - Your Essential Exam Companion for the Iamneo Portal & NPTEL Exams Disguised as NeoExamShield bypass
-* 【2025-11-06】[ovh / docs](https://github.com/ovh/docs) - Official repository containing all docs & guides of OVH Group
-* 【2025-11-05】[LangbaseInc / langui](https://github.com/LangbaseInc/langui) - UI for your AI. Open Source Tailwind components tailored for your GPT, generative AI, and LLM projects.
-* 【2025-11-04】[hillelkingqt / GeminiDesk](https://github.com/hillelkingqt/GeminiDesk) - An unofficial Electron-based Gemini Desktop App for Google Gemini – clean, fast, and always accessible.
-* 【2025-11-02】[github / personal-website](https://github.com/github/personal-website) - Code that'll help you kickstart a personal website that showcases your work as a software developer.
-
-
-
-
-
-
-
-
-
-
-
-
 
