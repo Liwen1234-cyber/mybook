@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=YkeboFlZXeY"><img width="200px" src="http://img.youtube.com/vi/YkeboFlZXeY/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=YkeboFlZXeY">自由选择？根本不存在！社会的“温柔的”结构性暴力，如何把人一步步逼向既定的轨迹……《回归家庭》[英] 沙尼·奥加德（Heading Home, by Shani Orgad）</a></td>
+<td>Dec 13, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=TjXatZrpuM0"><img width="200px" src="http://img.youtube.com/vi/TjXatZrpuM0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=TjXatZrpuM0">浙金中心暴雷，投资者超200亿逾期，维权现场爆发冲突。备注“狗狗币”把银行吓到封卡：草木皆兵式风控逼你交流水写保证书。网友购入80元玩具飞机，刚起飞就被派出所来电，玩具也要实名报备雪花每日新闻】</a></td>
 <td>Dec 13, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Dec 5, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=M9-IoU0Z0n8"><img width="200px" src="http://img.youtube.com/vi/M9-IoU0Z0n8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=M9-IoU0Z0n8">网信办宣布“四大网红”被处置 张雪峰发文回应。官媒发文《没有大国崛起，哪有小民尊严》，被民众群嘲。王世坚发表“拒陆宣言”，国台办：“没出息纯属作秀”。【雪花每日新闻】</a></td>
-<td>Dec 4, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=lgrygt73hps"><img width="200px" src="http://img.youtube.com/vi/lgrygt73hps/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=lgrygt73hps">湖南男子引爆自家烟花店后，因无法忍受当地官员吃拿卡要。官媒辟谣滨崎步独自表演为不实消息惨遭打脸【雪花每日新闻】</a></td>
-<td>Dec 2, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Dec 4, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
