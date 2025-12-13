@@ -182,10 +182,9 @@ class DETR(nn.Module):
         pos = torch.cat([self.col_embed[:W].unsqueeze(0).repeat(H, 1, 1),
        					 self.row_embed[:H].unsqueeze(1).repeat(1, W, 1),
        					 ], dim=-1).flatten(0, 1).unsqueeze(1) # 位置编码
-       					 
+
         h = self.transformer(pos + h.flatten(2).permute(2, 0, 1),self.query_pos.unsqueeze(1))
         return self.linear_class(h), self.linear_bbox(h).sigmoid()
-
 
 detr = DETR(num_classes=91, hidden_dim=256, nheads=8, num_encoder_layers=6, num_decoder_layers=6)
 detr.eval()
@@ -414,8 +413,4 @@ logits, bboxes = detr(inputs)
 * Scalability：模型越大越好，数据集越多越好
 * 使用masked vision-language modeling，即图像部分也做掩码重建（完形填空）。后续[VL-BEiT](https://paperswithcode.com/paper/vl-beit-generative-vision-language)做到了这一点。
 * 数据增强：消融试验中数据增强的提升是最大的，作者希望可以优化这一块。
-
-
-
-
 

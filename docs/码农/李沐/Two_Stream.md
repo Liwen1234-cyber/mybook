@@ -317,7 +317,7 @@ def init_weights(self, ctx):
                 temporal_2d = nd.expand_dims(weights2d[key2d].data(), axis=2)
                 inflated_2d = nd.broadcast_to(temporal_2d, shape=[0, 0, temporal_dim, 0, 0]) / temporal_dim 
                 # 上一步就是Bootstrapping操作，将2D网络参数复制temporal_dim份，然后再除以temporal_dim
-                
+
                 assert inflated_2d.shape == weights3d[key3d].shape, 'the shape of %s and %s does not match. ' % (key2d, key3d)
                 weights3d[key3d].set_data(inflated_2d)
                 cnt += 1

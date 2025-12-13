@@ -410,7 +410,7 @@ text = clip.tokenize(["plane", "dog", "a cat","bird"]).to(device)
 with torch.no_grad():
     image_features = model.encode_image(image)
     text_features = model.encode_text(text)
-    
+
     logits_per_image, logits_per_text = model(image, text) # 计算图文特征相似性
     probs = logits_per_image.softmax(dim=-1).cpu().numpy() # 和图片最相似的文本就是图片的类别
 
@@ -624,12 +624,6 @@ Label probs: [[0.01408994 0.015231   0.05491581 0.00206337 0.91369987]]
 
 `Lseg`使用CLIP的预训练模型和大概框架，融合了文本和图片特征去做分割，但依旧是一个有监督的学习过程，还是需要手工标注的数据集；`GroupViT` 从头训练了一个分割模型，但是用的目标函数和`CLIP`的对比学习目标函数一样，局限之一就是背景类处理得不够好。
 
-
-
-
-
-
-
 ---
 
 ### 三、CLIP目标检测
@@ -655,7 +649,7 @@ ViLD 方法的研究重点在两阶段目标检测方法的第二阶段，即得
 ![在这里插入图片描述](./images/416a8b0e72356b49c9d56669dcd815ac.png)
 
 * (a)：Mask R-CNN框架。  
-  
+
   一阶段得到的候选框`proposals`经过检测头得到 `region embeddings`，然后经过分类头得到预测的`bounding box`以及对应的类别。损失分为定位损失（回归损失）和分类损失。
 * (b) ：`ViLD-text` 分支
   * N个`proposals`经过一些处理得到类似图a中的N个 `region embeddings`（图片特征）。

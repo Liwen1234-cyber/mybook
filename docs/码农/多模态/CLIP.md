@@ -104,8 +104,6 @@ top_probs, top_labels = text_probs.cpu().topk(5, dim=-1)
 
 得到的预测概率如下所示，可以看到6个图像，CLIP模型均能够以绝对的置信度给出正确的分类结果：
 
-  
-
 ![](./images/v2-00749f75a141a99c98207fab0c91c2ad_1440w.jpg)
 
 使用CLIP进行zero-shot分类，另外一个比较重要的地方是**文本描述的生成**，上面的例子我们采用`A photo of {label}`，但其实也有其它选择，比如我们直接用类别标签，这其实属于最近NLP领域比较火的一个研究：prompt learning或者prompt engineering，具体可以见这篇综述论文：[Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods in Natural Language Processing](https://arxiv.org/abs/2107.13586)，简单来说，prompt learning的核心是通过构建合适prompt（提示）来使预训练模型能够直接应用到下游任务，这和之前的预训练+微调属于不同的范式。论文也说了，如果我们直接采用类别标签作为文本描述，那么很多文本就是一个单词，缺少具体的上下文，而且也和CLIP的训练数据不太一致，效果上会不如采用`A photo of {label}`（ImageNet数据集上可以提升1.3%）。论文也实验了采用80个不同的prompt来进行集成，发现在ImageNet数据集上能带来3.5%的提升，具体见CLIP公开的[notebook](https://github.com/openai/CLIP/blob/main/notebooks/Prompt_Engineering_for_ImageNet.ipynb)。下图对比了基于ResNet的CLIP模型直接采用类别名与进行prompt engineering和ensembling的效果对比：
@@ -165,8 +163,6 @@ CLIP能实现这么好的zero-shot性能，大家很可能质疑CLIP的训练数
 
 CLIP可以应用在目标检测任务上，实现zero-shot检测，即检测训练数据集没有包含的类别，比如谷歌提出的[ViLD](https://arxiv.org/abs/2104.13921)基于CLIP实现了开放词汇的物体检测，其主体架构如下所示，其基本思路和zero-shot分类相似，只不过这里是用文本特征和ROI特征来计算相似度。
 
-  
-
 ![](./images/v2-ddfc12257d738a7997c0544ca7d5a4a4_1440w.jpg)
 
 Meta AI的最新工作[Detic](https://arxiv.org/abs/2201.02605)可以检测2000个类，背后也用到了CLIP：
@@ -214,6 +210,4 @@ CLIP本身就是多模态模型，所以它也可以用在用图像-文本多模
 除了一些应用研究工作，其实还有针对CLIP的一些改进工作，最新的一篇论文[Democratizing Contrastive Language-Image Pre-training: A CLIP Benchmark of Data, Model, and Supervision](https://arxiv.org/abs/2203.05796)总结了几种对CLIP的改进：
 
 ![](./images/v2-be2cbb4ef28b344e5789936052637e5e_1440w.jpg)
-
-
 

@@ -191,8 +191,6 @@ GANs也有很多局限性，比如：
 
 ![aa](./images/3ca1347d0875031c9465ad46b8d2bde1.png)
 
-
-
 #### 3.4 变分自编码器VAE
 
 > 论文：《[Auto-Encoding Variational Bayes](https://paperswithcode.com/paper/auto-encoding-variational-bayes)》

@@ -66,8 +66,6 @@
 </dependencyManagement>
 ```
 
-
-
 - 注意事项：子工程引入依赖时，无需指定  `<version>`  版本号，父工程统一管理。变更依赖版本，只需在父工程中统一变更。
 
 - 自定义属性/引用属性
@@ -177,7 +175,7 @@
            <url>http://192.168.150.101:8081/repository/maven-snapshots/</url>
        </snapshotRepository>
    </distributionManagement>
-   
+
    ```
 
 3. 设置私服依赖下载的仓库组地址（ settings.xml 中的 mirrors、profiles 中配置）
