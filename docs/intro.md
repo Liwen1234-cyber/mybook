@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=TjXatZrpuM0"><img width="200px" src="http://img.youtube.com/vi/TjXatZrpuM0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=TjXatZrpuM0">浙金中心暴雷，投资者超200亿逾期，维权现场爆发冲突。备注“狗狗币”把银行吓到封卡：草木皆兵式风控逼你交流水写保证书。网友购入80元玩具飞机，刚起飞就被派出所来电，玩具也要实名报备雪花每日新闻】</a></td>
+<td>Dec 13, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=aYJ3NH8_Aiw"><img width="200px" src="http://img.youtube.com/vi/aYJ3NH8_Aiw/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=aYJ3NH8_Aiw">国防部开设推特账号，引发恶评一片，网友：这不是抖音，没人惯着你。村支书卖小米被小米投诉下架：国货之光，照不到中国农民【雪花每日新闻】</a></td>
 <td>Dec 12, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Dec 4, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=lgrygt73hps"><img width="200px" src="http://img.youtube.com/vi/lgrygt73hps/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=lgrygt73hps">湖南男子引爆自家烟花店后，因无法忍受当地官员吃拿卡要。官媒辟谣滨崎步独自表演为不实消息惨遭打脸【雪花每日新闻】</a></td>
-<td>Dec 2, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=EnWz5XuOnIQ"><img width="200px" src="http://img.youtube.com/vi/EnWz5XuOnIQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=EnWz5XuOnIQ">【生成式人工智慧與機器學習導論2025】第 8 講：通用模型的終身學習 &lpar;Fine-tuning, Model Editing, Model Merging, Test-Time Training&rpar;</a></td>
-<td>Dec 1, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Dec 2, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
