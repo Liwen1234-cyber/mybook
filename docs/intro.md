@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=Wnb9a8Cz7RE"><img width="200px" src="http://img.youtube.com/vi/Wnb9a8Cz7RE/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Wnb9a8Cz7RE">曾冒死拍摄新疆集中营的公民记者关恒或被特朗普政府遣返。易力声工人抗议进入第五天，上千工人围困工厂要求释放被捕工友【雪花每日新闻】</a></td>
+<td>Dec 14, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=YkeboFlZXeY"><img width="200px" src="http://img.youtube.com/vi/YkeboFlZXeY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=YkeboFlZXeY">自由选择？根本不存在！社会的“温柔的”结构性暴力，如何把人一步步逼向既定的轨迹……《回归家庭》[英] 沙尼·奥加德（Heading Home, by Shani Orgad）</a></td>
 <td>Dec 13, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Dec 6, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=_lt1QtqXmLo"><img width="200px" src="http://img.youtube.com/vi/_lt1QtqXmLo/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=_lt1QtqXmLo">南京中山陵桥下惊现中华民国界碑，网民纷纷祭奠引发景区紧急封桥。台湾宣布封锁小红书一年，国台办回应。【雪花每日新闻】</a></td>
-<td>Dec 5, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=M9-IoU0Z0n8"><img width="200px" src="http://img.youtube.com/vi/M9-IoU0Z0n8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=M9-IoU0Z0n8">网信办宣布“四大网红”被处置 张雪峰发文回应。官媒发文《没有大国崛起，哪有小民尊严》，被民众群嘲。王世坚发表“拒陆宣言”，国台办：“没出息纯属作秀”。【雪花每日新闻】</a></td>
-<td>Dec 4, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Dec 5, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
