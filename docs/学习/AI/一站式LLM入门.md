@@ -4252,15 +4252,11 @@ BERT其实还有另一个预训练任务，即下一句 at预测(Next Sentence P
 
 ## **chatLLM的训练分哪几个阶段**
 
-
-
 大模型从训练任务上分三块：
 
 1\. 基座模型预训练。2. 基于基座模型的指令训练 3. 指令模型人类对齐训练
 
 ## **预训练**
-
-
 
 ### **如何构造预训练数据**
 
@@ -4406,7 +4402,7 @@ https://github.com/ymcui/Chinese-LLaMA-Alpaca
 
 ## **RLHF**
 
-[Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback](https://arxiv.org/abs/2204.05862)[Illustrating Reinforcement Learning from Human Feedback (RLHF)](https://huggingface.co/blog/rlhf)
+[Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback](https://arxiv.org/abs/2204.05862)、[Illustrating Reinforcement Learning from Human Feedback ](https://huggingface.co/blog/rlhf)
 
 推荐项目:
 
@@ -4429,7 +4425,7 @@ https://github.com/ymcui/Chinese-LLaMA-Alpaca
 
 1.  评价模型的标注
     1.  数据的收集
-    2.  标注标准的制定：遵循指令与人类价值观的权衡[InstructGPT的标注说明(中文版).pdf](https://drive.weixin.qq.com/s?k=ACIAOQdkAAcXPoRYUJANAAJwZkACo)[InstructGPT的标注说明.pdf](https://drive.weixin.qq.com/s?k=ACIAOQdkAAcyzi0iqDANAAJwZkACo)
+    2.  标注标准的制定：遵循指令与人类价值观的权衡[InstructGPT的标注说明(中文版).pdf](https://drive.weixin.qq.com/s?k=ACIAOQdkAAcXPoRYUJANAAJwZkACo)、[InstructGPT的标注说明.pdf](https://drive.weixin.qq.com/s?k=ACIAOQdkAAcyzi0iqDANAAJwZkACo)
 2.  评价模型的训练：如何衡量人类偏好
 3.  高效稳定的强化学习算法探索
 
