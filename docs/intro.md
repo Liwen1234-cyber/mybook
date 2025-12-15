@@ -58,6 +58,12 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/shorts/Q5w61PXKuTM"><img width="200px" src="http://img.youtube.com/vi/Q5w61PXKuTM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/Q5w61PXKuTM">CUDA out of memory 是心碎的聲音</a></td>
+<td>Dec 14, 2025</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=ccqCDD9LqCA"><img width="200px" src="http://img.youtube.com/vi/ccqCDD9LqCA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=ccqCDD9LqCA">【生成式人工智慧與機器學習導論2025】第 9 講：影像和聲音上的生成策略 — Diffusion/Flow-matching 系列和接龍 &lpar;Autoregressive&rpar; 這兩條世界線的交會</a></td>
+<td>Dec 14, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Wnb9a8Cz7RE"><img width="200px" src="http://img.youtube.com/vi/Wnb9a8Cz7RE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Wnb9a8Cz7RE">曾冒死拍摄新疆集中营的公民记者关恒或被特朗普政府遣返。易力声工人抗议进入第五天，上千工人围困工厂要求释放被捕工友【雪花每日新闻】</a></td>
 <td>Dec 14, 2025</td></tr>
@@ -81,13 +87,7 @@ slug: /
 <td>Dec 7, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=D1IM4qoID4I"><img width="200px" src="http://img.youtube.com/vi/D1IM4qoID4I/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=D1IM4qoID4I">“人民警察”到底对谁负责？是正义的卫士，还是暴政的打手？《一个无政府主义者的意外死亡》[意]达里奥·福（Accidental Death of an Anarchist, by Dario Fo）</a></td>
-<td>Dec 6, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=k6vutbvGdXE"><img width="200px" src="http://img.youtube.com/vi/k6vutbvGdXE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=k6vutbvGdXE">俄罗斯对中国免签后，第一批中国游客遭遇大范围敲诈勒索。网红陈震被曝偷逃税 247 万后全网封杀。在坐的各位都是违法分子，信息墙越筑越高，国安、公安齐出动。【雪花每日新闻】</a></td>
-<td>Dec 6, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=_lt1QtqXmLo"><img width="200px" src="http://img.youtube.com/vi/_lt1QtqXmLo/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=_lt1QtqXmLo">南京中山陵桥下惊现中华民国界碑，网民纷纷祭奠引发景区紧急封桥。台湾宣布封锁小红书一年，国台办回应。【雪花每日新闻】</a></td>
-<td>Dec 5, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Dec 6, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
