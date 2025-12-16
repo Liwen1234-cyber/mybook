@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=RNVKdjvSRF4"><img width="200px" src="http://img.youtube.com/vi/RNVKdjvSRF4/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=RNVKdjvSRF4">各地被交警查扣的电动车摩托车被交警在倒卖，运往非洲。网友发现自己摩托车出现在刚果街头.孝感高一学生发起罢课抗议，要求放假。【雪花每日新闻】</a></td>
+<td>Dec 16, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/Q5w61PXKuTM"><img width="200px" src="http://img.youtube.com/vi/Q5w61PXKuTM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/Q5w61PXKuTM">CUDA out of memory 是心碎的聲音</a></td>
 <td>Dec 14, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Dec 9, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=sjy3ojVF6iA"><img width="200px" src="http://img.youtube.com/vi/sjy3ojVF6iA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=sjy3ojVF6iA">爆红 3500 万次播放后秒遭下架，B站〈芳华〉政治解读视频引爆争议。台湾封禁小红书，《环球时报》回应“真相不会沉默，民意正在觉醒”。从弘法寺到微博禁词，权力越敏感，人民的代号就越荒诞【雪花每日新闻】</a></td>
-<td>Dec 7, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=D1IM4qoID4I"><img width="200px" src="http://img.youtube.com/vi/D1IM4qoID4I/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=D1IM4qoID4I">“人民警察”到底对谁负责？是正义的卫士，还是暴政的打手？《一个无政府主义者的意外死亡》[意]达里奥·福（Accidental Death of an Anarchist, by Dario Fo）</a></td>
-<td>Dec 6, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Dec 7, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
