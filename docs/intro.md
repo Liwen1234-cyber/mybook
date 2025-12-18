@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=wz26a1AkB-s"><img width="200px" src="http://img.youtube.com/vi/wz26a1AkB-s/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=wz26a1AkB-s">黎智英多项罪名被判成立，香港新闻从自由走到终点。泰国轰炸电诈园区，引发网民一致好评：“原来反炸不靠APP”。【雪花每日新闻】</a></td>
+<td>Dec 18, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=RNVKdjvSRF4"><img width="200px" src="http://img.youtube.com/vi/RNVKdjvSRF4/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=RNVKdjvSRF4">各地被交警查扣的电动车摩托车被交警在倒卖，运往非洲。网友发现自己摩托车出现在刚果街头.孝感高一学生发起罢课抗议，要求放假。【雪花每日新闻】</a></td>
 <td>Dec 16, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Dec 11, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=BeOSxiW07SQ"><img width="200px" src="http://img.youtube.com/vi/BeOSxiW07SQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=BeOSxiW07SQ">烽火戏黑皮：网传八一广场将发生抗议游行，引发南昌警方全城戒备。南京悼念民国风气不断，中山陵石桥栏杆被拆，灵谷寺国军公墓被人摆上了中华民国国旗【雪花每日新闻】</a></td>
-<td>Dec 9, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=sjy3ojVF6iA"><img width="200px" src="http://img.youtube.com/vi/sjy3ojVF6iA/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=sjy3ojVF6iA">爆红 3500 万次播放后秒遭下架，B站〈芳华〉政治解读视频引爆争议。台湾封禁小红书，《环球时报》回应“真相不会沉默，民意正在觉醒”。从弘法寺到微博禁词，权力越敏感，人民的代号就越荒诞【雪花每日新闻】</a></td>
-<td>Dec 7, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Dec 9, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
