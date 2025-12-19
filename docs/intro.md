@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=RQjQ9y1HlO4"><img width="200px" src="http://img.youtube.com/vi/RQjQ9y1HlO4/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=RQjQ9y1HlO4">路透独家报道，揭露中国正在举全国之力进行芯片“曼哈顿”计划，习近平亲自指挥亲自部署。郑智化首次回应深圳机场事件，直言“文明与野蛮永远没有办法沟通”【雪花每日新闻】</a></td>
+<td>Dec 19, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=wz26a1AkB-s"><img width="200px" src="http://img.youtube.com/vi/wz26a1AkB-s/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=wz26a1AkB-s">黎智英多项罪名被判成立，香港新闻从自由走到终点。泰国轰炸电诈园区，引发网民一致好评：“原来反炸不靠APP”。【雪花每日新闻】</a></td>
 <td>Dec 18, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Dec 12, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=wMGoEs9whcM"><img width="200px" src="http://img.youtube.com/vi/wMGoEs9whcM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=wMGoEs9whcM">全国各地下发通知抵制圣诞节，吴京举报给自己P圣诞帽的网友。郑州高校一副校长要求全体学生给自己儿子投票，爆料学生遭班主任生命威胁。【雪花每日新闻】</a></td>
-<td>Dec 11, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=BeOSxiW07SQ"><img width="200px" src="http://img.youtube.com/vi/BeOSxiW07SQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=BeOSxiW07SQ">烽火戏黑皮：网传八一广场将发生抗议游行，引发南昌警方全城戒备。南京悼念民国风气不断，中山陵石桥栏杆被拆，灵谷寺国军公墓被人摆上了中华民国国旗【雪花每日新闻】</a></td>
-<td>Dec 9, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Dec 11, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
