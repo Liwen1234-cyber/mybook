@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=kJEf67NJHjg"><img width="200px" src="http://img.youtube.com/vi/kJEf67NJHjg/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=kJEf67NJHjg">为什么说“现代化就是西方化”？现代资本主义为何诞生于西方？《新教伦理与资本主义精神》[德] 马克斯·韦伯（Etica Protestante by Max Weber）</a></td>
+<td>Dec 20, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=6XsVXu6zC7U"><img width="200px" src="http://img.youtube.com/vi/6XsVXu6zC7U/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=6XsVXu6zC7U">“润物细无声”，落日海盗事件揭露中共外宣招募手段。海南封关后，当地蔬菜价格大幅上涨【雪花每日新闻】</a></td>
 <td>Dec 20, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Dec 13, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=TjXatZrpuM0"><img width="200px" src="http://img.youtube.com/vi/TjXatZrpuM0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=TjXatZrpuM0">浙金中心暴雷，投资者超200亿逾期，维权现场爆发冲突。备注“狗狗币”把银行吓到封卡：草木皆兵式风控逼你交流水写保证书。网友购入80元玩具飞机，刚起飞就被派出所来电，玩具也要实名报备雪花每日新闻】</a></td>
-<td>Dec 13, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=aYJ3NH8_Aiw"><img width="200px" src="http://img.youtube.com/vi/aYJ3NH8_Aiw/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=aYJ3NH8_Aiw">国防部开设推特账号，引发恶评一片，网友：这不是抖音，没人惯着你。村支书卖小米被小米投诉下架：国货之光，照不到中国农民【雪花每日新闻】</a></td>
-<td>Dec 12, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Dec 13, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
