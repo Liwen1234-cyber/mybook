@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=6XsVXu6zC7U"><img width="200px" src="http://img.youtube.com/vi/6XsVXu6zC7U/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=6XsVXu6zC7U">“润物细无声”，落日海盗事件揭露中共外宣招募手段。海南封关后，当地蔬菜价格大幅上涨【雪花每日新闻】</a></td>
+<td>Dec 20, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=RQjQ9y1HlO4"><img width="200px" src="http://img.youtube.com/vi/RQjQ9y1HlO4/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=RQjQ9y1HlO4">路透独家报道，揭露中国正在举全国之力进行芯片“曼哈顿”计划，习近平亲自指挥亲自部署。郑智化首次回应深圳机场事件，直言“文明与野蛮永远没有办法沟通”【雪花每日新闻】</a></td>
 <td>Dec 19, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Dec 13, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=aYJ3NH8_Aiw"><img width="200px" src="http://img.youtube.com/vi/aYJ3NH8_Aiw/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=aYJ3NH8_Aiw">国防部开设推特账号，引发恶评一片，网友：这不是抖音，没人惯着你。村支书卖小米被小米投诉下架：国货之光，照不到中国农民【雪花每日新闻】</a></td>
-<td>Dec 12, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=wMGoEs9whcM"><img width="200px" src="http://img.youtube.com/vi/wMGoEs9whcM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=wMGoEs9whcM">全国各地下发通知抵制圣诞节，吴京举报给自己P圣诞帽的网友。郑州高校一副校长要求全体学生给自己儿子投票，爆料学生遭班主任生命威胁。【雪花每日新闻】</a></td>
-<td>Dec 11, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Dec 12, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
