@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=_w0y9A9XYUk"><img width="200px" src="http://img.youtube.com/vi/_w0y9A9XYUk/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=_w0y9A9XYUk">宁波“小洛熙”事件新进展，医院公开尸检结果引发质疑罗永浩吐槽上海电信宽带，并称若再得不到解决将“在网上发疯【雪花每日新闻】</a></td>
+<td>Dec 21, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=kJEf67NJHjg"><img width="200px" src="http://img.youtube.com/vi/kJEf67NJHjg/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=kJEf67NJHjg">为什么说“现代化就是西方化”？现代资本主义为何诞生于西方？《新教伦理与资本主义精神》[德] 马克斯·韦伯（Etica Protestante by Max Weber）</a></td>
 <td>Dec 20, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Dec 14, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=YkeboFlZXeY"><img width="200px" src="http://img.youtube.com/vi/YkeboFlZXeY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=YkeboFlZXeY">自由选择？根本不存在！社会的“温柔的”结构性暴力，如何把人一步步逼向既定的轨迹……《回归家庭》[英] 沙尼·奥加德（Heading Home, by Shani Orgad）</a></td>
-<td>Dec 13, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=TjXatZrpuM0"><img width="200px" src="http://img.youtube.com/vi/TjXatZrpuM0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=TjXatZrpuM0">浙金中心暴雷，投资者超200亿逾期，维权现场爆发冲突。备注“狗狗币”把银行吓到封卡：草木皆兵式风控逼你交流水写保证书。网友购入80元玩具飞机，刚起飞就被派出所来电，玩具也要实名报备雪花每日新闻】</a></td>
 <td>Dec 13, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
