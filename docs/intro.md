@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=_s1T44fFDwg"><img width="200px" src="http://img.youtube.com/vi/_s1T44fFDwg/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=_s1T44fFDwg">“国家在流血，皇帝在笙歌”：俄军每天阵亡一千人，普京宣布自己正在谈恋爱。烟花之下：温州警察镇压基督教徒，拘捕百余名教徒【雪花每日新闻】</a></td>
+<td>Dec 22, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=_w0y9A9XYUk"><img width="200px" src="http://img.youtube.com/vi/_w0y9A9XYUk/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=_w0y9A9XYUk">宁波“小洛熙”事件新进展，医院公开尸检结果引发质疑罗永浩吐槽上海电信宽带，并称若再得不到解决将“在网上发疯【雪花每日新闻】</a></td>
 <td>Dec 21, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Dec 14, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Wnb9a8Cz7RE"><img width="200px" src="http://img.youtube.com/vi/Wnb9a8Cz7RE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Wnb9a8Cz7RE">曾冒死拍摄新疆集中营的公民记者关恒或被特朗普政府遣返。易力声工人抗议进入第五天，上千工人围困工厂要求释放被捕工友【雪花每日新闻】</a></td>
-<td>Dec 14, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=YkeboFlZXeY"><img width="200px" src="http://img.youtube.com/vi/YkeboFlZXeY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=YkeboFlZXeY">自由选择？根本不存在！社会的“温柔的”结构性暴力，如何把人一步步逼向既定的轨迹……《回归家庭》[英] 沙尼·奥加德（Heading Home, by Shani Orgad）</a></td>
-<td>Dec 13, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Dec 14, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
