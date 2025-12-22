@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=CbIPjrOj2Tc"><img width="200px" src="http://img.youtube.com/vi/CbIPjrOj2Tc/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=CbIPjrOj2Tc">【生成式人工智慧與機器學習導論2025】第 10 講：語音語言模型發展史 &lpar;本課程前段內容為歷史回顧，2025 年的技術從 1:42:00 開始&rpar;</a></td>
+<td>Dec 22, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=_s1T44fFDwg"><img width="200px" src="http://img.youtube.com/vi/_s1T44fFDwg/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=_s1T44fFDwg">“国家在流血，皇帝在笙歌”：俄军每天阵亡一千人，普京宣布自己正在谈恋爱。烟花之下：温州警察镇压基督教徒，拘捕百余名教徒【雪花每日新闻】</a></td>
 <td>Dec 22, 2025</td></tr>
@@ -84,9 +87,6 @@ slug: /
 <td>Dec 14, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ccqCDD9LqCA"><img width="200px" src="http://img.youtube.com/vi/ccqCDD9LqCA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ccqCDD9LqCA">【生成式人工智慧與機器學習導論2025】第 9 講：影像和聲音上的生成策略 — Diffusion/Flow-matching 系列和接龍 &lpar;Autoregressive&rpar; 這兩條世界線的交會</a></td>
-<td>Dec 14, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=Wnb9a8Cz7RE"><img width="200px" src="http://img.youtube.com/vi/Wnb9a8Cz7RE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Wnb9a8Cz7RE">曾冒死拍摄新疆集中营的公民记者关恒或被特朗普政府遣返。易力声工人抗议进入第五天，上千工人围困工厂要求释放被捕工友【雪花每日新闻】</a></td>
 <td>Dec 14, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
