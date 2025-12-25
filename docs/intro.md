@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-12">程序员和普通人有什么不同之处</a>- by est - Dec 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/24/%e6%b7%ab%e7%a7%bd%e4%bf%a1%e6%81%af/">淫秽信息</a>- by onojyun - Dec 24, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/minimax-m2.1.html">我如何用 AI 处理历史遗留代码：MiniMax M2.1 升级体验</a>- by ruanyifeng - Dec 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/23/%e5%86%99%e5%9c%a82026%e5%b9%b4%e6%96%b0%e5%b9%b4%e4%b9%8b%e5%89%8d/">写在2026年新年之前</a>- by onojyun - Dec 23, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/01/%e8%a2%ab%e9%87%8f%e5%8c%96%e7%9a%84%e6%84%8f%e4%b9%89/">被量化的意义</a>- by onojyun - Dec 1, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-17">OpenWRT p910nd适配兄弟打印机</a>- by est - Nov 30, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-375.html">科技爱好者周刊（第 375 期）：一扇门的 Bug</a>- by ruanyifeng - Nov 28, 2025</li>
-<li style="padding-left: 20px;"><a href="https://www.evan.xin/4278/">2025年黑色星期五域名特卖：Dynadot优惠全解析</a>- by evan - Nov 27, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/27/%e9%80%89%e6%8b%a9%e6%b5%81%e9%87%8f/">选择流量</a>- by onojyun - Nov 27, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://www.evan.xin/4278/">2025年黑色星期五域名特卖：Dynadot优惠全解析</a>- by evan - Nov 27, 2025</li><!-- BLOG:END -->
 
 </details>
 
