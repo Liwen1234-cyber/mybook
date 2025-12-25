@@ -59,7 +59,7 @@ slug: /
 
 <!-- YOUTUBE:START -->
 <tr><td><a href="https://www.youtube.com/watch?v=qhhdEzr-quE"><img width="200px" src="http://img.youtube.com/vi/qhhdEzr-quE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=qhhdEzr-quE">长沙一小区爆发大规模外卖员抗议，一方有难，全城驰援。学生纵火引发火灾，58岁班主任因管理责任被判刑6年【雪花每日新闻】</a></td>
+<td><a href="https://www.youtube.com/watch?v=qhhdEzr-quE">长沙一小区爆发大规模外卖员抗议，一方有难，全城驰援。学生引发火灾，58岁班主任因管理责任被判刑6年【雪花每日新闻】</a></td>
 <td>Dec 25, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=CbIPjrOj2Tc"><img width="200px" src="http://img.youtube.com/vi/CbIPjrOj2Tc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=CbIPjrOj2Tc">【生成式人工智慧與機器學習導論2025】第 10 講：語音語言模型發展史 &lpar;本課程前段內容為歷史回顧，2025 年的技術從 1:42:00 開始&rpar;</a></td>
