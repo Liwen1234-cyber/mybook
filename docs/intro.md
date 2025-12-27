@@ -58,8 +58,11 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=JfpXVN8WL4Y"><img width="200px" src="http://img.youtube.com/vi/JfpXVN8WL4Y/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=JfpXVN8WL4Y">都翻墙出来了，却还是不敢说话？小粉红为何能那么松弛？如何克服恐惧、自我赋权？</a></td>
+<td>Dec 27, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=4N7aW9e5bKY"><img width="200px" src="http://img.youtube.com/vi/4N7aW9e5bKY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=4N7aW9e5bKY">26122025【雪花每日新闻】</a></td>
+<td><a href="https://www.youtube.com/watch?v=4N7aW9e5bKY">“非暴力不合作” 河北保定开展市场集中检查，全城商铺罢市停业。多地明令禁止过圣诞，官媒强调长津湖纪念日，引发网友群嘲。【雪花每日新闻】</a></td>
 <td>Dec 27, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=qhhdEzr-quE"><img width="200px" src="http://img.youtube.com/vi/qhhdEzr-quE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=qhhdEzr-quE">长沙一小区爆发大规模外卖员抗议，一方有难，全城驰援。学生引发火灾，58岁班主任因管理责任被判刑6年【雪花每日新闻】</a></td>
@@ -84,10 +87,7 @@ slug: /
 <td>Dec 19, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=wz26a1AkB-s"><img width="200px" src="http://img.youtube.com/vi/wz26a1AkB-s/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=wz26a1AkB-s">黎智英多项罪名被判成立，香港新闻从自由走到终点。泰国轰炸电诈园区，引发网民一致好评：“原来反炸不靠APP”。【雪花每日新闻】</a></td>
-<td>Dec 18, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=RNVKdjvSRF4"><img width="200px" src="http://img.youtube.com/vi/RNVKdjvSRF4/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=RNVKdjvSRF4">各地被交警查扣的电动车摩托车被交警在倒卖，运往非洲。网友发现自己摩托车出现在刚果街头.孝感高一学生发起罢课抗议，要求放假。【雪花每日新闻】</a></td>
-<td>Dec 16, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Dec 18, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
