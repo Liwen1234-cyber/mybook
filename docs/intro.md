@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=4N7aW9e5bKY"><img width="200px" src="http://img.youtube.com/vi/4N7aW9e5bKY/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=4N7aW9e5bKY">26122025【雪花每日新闻】</a></td>
+<td>Dec 27, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=qhhdEzr-quE"><img width="200px" src="http://img.youtube.com/vi/qhhdEzr-quE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=qhhdEzr-quE">长沙一小区爆发大规模外卖员抗议，一方有难，全城驰援。学生引发火灾，58岁班主任因管理责任被判刑6年【雪花每日新闻】</a></td>
 <td>Dec 25, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Dec 18, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=RNVKdjvSRF4"><img width="200px" src="http://img.youtube.com/vi/RNVKdjvSRF4/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=RNVKdjvSRF4">各地被交警查扣的电动车摩托车被交警在倒卖，运往非洲。网友发现自己摩托车出现在刚果街头.孝感高一学生发起罢课抗议，要求放假。【雪花每日新闻】</a></td>
-<td>Dec 16, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/shorts/Q5w61PXKuTM"><img width="200px" src="http://img.youtube.com/vi/Q5w61PXKuTM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/Q5w61PXKuTM">CUDA out of memory 是心碎的聲音</a></td>
-<td>Dec 14, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Dec 16, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
