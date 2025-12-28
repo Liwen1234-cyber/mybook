@@ -23,8 +23,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11486">为什么DeltaNet要加L2 Normalize？</a>- by sci_spaces - Dec 23, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-378.html">科技爱好者周刊（第 378 期）：预测是新的互联网热点</a>- by ruanyifeng - Dec 19, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/on-the-bride-receiving-ceremony-and-door-blocking-games-in-chinese-weddings/">论中式婚礼中的接亲与堵门游戏</a>- by stephenleng - Dec 17, 2025</li>
-<li style="padding-left: 20px;"><a href="https://www.evan.xin/4318/">捷径的悖论：为什么最快的路，往往走得最远？</a>- by evan - Dec 16, 2025</li>
-<li style="padding-left: 20px;"><a href="https://www.evan.xin/4312/">草台班子突围术：功利外壳下的成长内核</a>- by evan - Dec 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11480">让炼丹更科学一些（三）：SGD的终点损失收敛</a>- by sci_spaces - Dec 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-15">gpt5.1 释义意大利、乌克兰国歌歌词</a>- by est - Dec 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/12/%e7%ba%aa%e5%bd%95%e7%89%87/">纪录片</a>- by onojyun - Dec 12, 2025</li>
@@ -33,8 +31,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-377.html">科技爱好者周刊（第 377 期）：14万美元的贫困线</a>- by ruanyifeng - Dec 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/08/%e5%90%83%e9%a5%b1%e4%ba%86%e6%92%91%e7%9a%84%e6%89%8d%e4%bc%9a%e8%af%bb%e5%87%ba%e6%92%91%e7%9a%84%e6%84%8f%e4%b9%89/">吃饱了撑的才会读出撑的意义</a>- by onojyun - Dec 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-18">获得自己在Google眼里的IP</a>- by est - Dec 8, 2025</li>
-<li style="padding-left: 20px;"><a href="https://www.evan.xin/4299/">灵光 AI 打造｜职场能力排序工具，精准锚定成长发力点</a>- by evan - Dec 8, 2025</li>
-<li style="padding-left: 20px;"><a href="https://www.evan.xin/4293/">90天闷声赚了8W美金！</a>- by evan - Dec 7, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/06/%e8%87%b4%e4%b8%ad%e5%9b%bd%e6%9c%80%e7%be%8e%e5%bf%99%e7%a2%8c%e8%80%85/">致中国最美忙碌者</a>- by onojyun - Dec 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11459">滑动平均视角下的权重衰减和学习率</a>- by sci_spaces - Dec 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/perhaps-there-is-nothing-on-shore-on-illusory-goals/">也许岸上什么都没有：论虚幻的目标</a>- by stephenleng - Dec 5, 2025</li>
@@ -42,7 +38,11 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-14">AI吊牌</a>- by est - Dec 4, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/03/%e6%8e%a7%e5%88%b6%e7%8c%aa%e4%bb%b7/">控制猪价</a>- by onojyun - Dec 3, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/02/%e5%8f%aa%e4%b8%ba%e6%ac%a3%e8%b5%8f%e6%b2%bf%e9%80%94%e7%9a%84%e9%a3%8e%e6%99%af/">只为欣赏沿途的风景</a>- by onojyun - Dec 2, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/01/%e8%a2%ab%e9%87%8f%e5%8c%96%e7%9a%84%e6%84%8f%e4%b9%89/">被量化的意义</a>- by onojyun - Dec 1, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/01/%e8%a2%ab%e9%87%8f%e5%8c%96%e7%9a%84%e6%84%8f%e4%b9%89/">被量化的意义</a>- by onojyun - Dec 1, 2025</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-17">OpenWRT p910nd适配兄弟打印机</a>- by est - Nov 30, 2025</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/11/weekly-issue-375.html">科技爱好者周刊（第 375 期）：一扇门的 Bug</a>- by ruanyifeng - Nov 28, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/27/%e9%80%89%e6%8b%a9%e6%b5%81%e9%87%8f/">选择流量</a>- by onojyun - Nov 27, 2025</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/11/25/%e9%80%89%e6%8b%a9%e4%ba%ba%e7%94%9f/">选择人生</a>- by onojyun - Nov 25, 2025</li><!-- BLOG:END -->
 
 </details>
 
