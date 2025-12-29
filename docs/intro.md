@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=rcKYHglh_1E"><img width="200px" src="http://img.youtube.com/vi/rcKYHglh_1E/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=rcKYHglh_1E">老艺术家齐聚美国豪宅歌唱祖国引发群嘲，姜昆辟谣被打脸。 中式“圣诞节”，大批民众自发前往韶山祭奠毛泽东诞辰。【雪花每日新闻】</a></td>
+<td>Dec 29, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=JfpXVN8WL4Y"><img width="200px" src="http://img.youtube.com/vi/JfpXVN8WL4Y/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=JfpXVN8WL4Y">都翻墙出来了，却还是不敢说话？小粉红为何能那么松弛？如何克服恐惧、自我赋权？</a></td>
 <td>Dec 27, 2025</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Dec 20, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=RQjQ9y1HlO4"><img width="200px" src="http://img.youtube.com/vi/RQjQ9y1HlO4/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=RQjQ9y1HlO4">路透独家报道，揭露中国正在举全国之力进行芯片“曼哈顿”计划，习近平亲自指挥亲自部署。郑智化首次回应深圳机场事件，直言“文明与野蛮永远没有办法沟通”【雪花每日新闻】</a></td>
-<td>Dec 19, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=wz26a1AkB-s"><img width="200px" src="http://img.youtube.com/vi/wz26a1AkB-s/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=wz26a1AkB-s">黎智英多项罪名被判成立，香港新闻从自由走到终点。泰国轰炸电诈园区，引发网民一致好评：“原来反炸不靠APP”。【雪花每日新闻】</a></td>
-<td>Dec 18, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Dec 19, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
