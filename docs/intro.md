@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://www.evan.xin/4333/">EVANMI.TOP域名列表再次升级</a>- by evan - Dec 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-14">礼教的核心议题是——认爹</a>- by est - Dec 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/29/%e6%88%90%e5%b9%b4%e4%ba%ba%e7%9a%84%e7%ab%a5%e8%af%9d%e4%b8%96%e7%95%8c/">成年人的童话世界</a>- by onojyun - Dec 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/29/%e8%ae%b8%e6%84%bf%e6%b1%a0/">许愿池</a>- by onojyun - Dec 29, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/06/%e8%87%b4%e4%b8%ad%e5%9b%bd%e6%9c%80%e7%be%8e%e5%bf%99%e7%a2%8c%e8%80%85/">致中国最美忙碌者</a>- by onojyun - Dec 6, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11459">滑动平均视角下的权重衰减和学习率</a>- by sci_spaces - Dec 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/perhaps-there-is-nothing-on-shore-on-illusory-goals/">也许岸上什么都没有：论虚幻的目标</a>- by stephenleng - Dec 5, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-376.html">科技爱好者周刊（第 376 期）：太空数据中心的争议</a>- by ruanyifeng - Dec 5, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-14">AI吊牌</a>- by est - Dec 4, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-376.html">科技爱好者周刊（第 376 期）：太空数据中心的争议</a>- by ruanyifeng - Dec 5, 2025</li><!-- BLOG:END -->
 
 </details>
 
