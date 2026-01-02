@@ -13,8 +13,11 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-01">LLM的弱点——不能很好的讲笑话？</a>- by est - Jan 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/01/%e8%ae%ae%e8%ae%ba%e6%96%87%e5%86%99%e5%a4%9a%e4%ba%86%e4%bc%9a%e4%bc%a4%e5%ae%b3%e5%a4%a7%e8%84%91%e5%90%97%ef%bc%9f/">议论文写多了会伤害大脑吗？</a>- by onojyun - Jan 1, 2026</li>
+<li style="padding-left: 20px;"><a href="https://www.evan.xin/4341/">且听App：罗永浩的AI讲书新作，如何用声音重塑阅读？</a>- by evan - Dec 31, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/31/%e6%b6%88%e9%98%b2%e6%84%8f%e8%af%86/">消防意识</a>- by onojyun - Dec 31, 2025</li>
+<li style="padding-left: 20px;"><a href="https://www.evan.xin/4333/">EVANMI.TOP域名列表再次升级</a>- by evan - Dec 30, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-14">礼教的核心议题是——认爹</a>- by est - Dec 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/29/%e6%88%90%e5%b9%b4%e4%ba%ba%e7%9a%84%e7%ab%a5%e8%af%9d%e4%b8%96%e7%95%8c/">成年人的童话世界</a>- by onojyun - Dec 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/29/%e8%ae%b8%e6%84%bf%e6%b1%a0/">许愿池</a>- by onojyun - Dec 29, 2025</li>
@@ -28,6 +31,8 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11486">为什么DeltaNet要加L2 Normalize？</a>- by sci_spaces - Dec 23, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-378.html">科技爱好者周刊（第 378 期）：预测是新的互联网热点</a>- by ruanyifeng - Dec 19, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/on-the-bride-receiving-ceremony-and-door-blocking-games-in-chinese-weddings/">论中式婚礼中的接亲与堵门游戏</a>- by stephenleng - Dec 17, 2025</li>
+<li style="padding-left: 20px;"><a href="https://www.evan.xin/4318/">捷径的悖论：为什么最快的路，往往走得最远？</a>- by evan - Dec 16, 2025</li>
+<li style="padding-left: 20px;"><a href="https://www.evan.xin/4312/">草台班子突围术：功利外壳下的成长内核</a>- by evan - Dec 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11480">让炼丹更科学一些（三）：SGD的终点损失收敛</a>- by sci_spaces - Dec 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-15">gpt5.1 释义意大利、乌克兰国歌歌词</a>- by est - Dec 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/12/%e7%ba%aa%e5%bd%95%e7%89%87/">纪录片</a>- by onojyun - Dec 12, 2025</li>
@@ -36,13 +41,8 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-377.html">科技爱好者周刊（第 377 期）：14万美元的贫困线</a>- by ruanyifeng - Dec 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/08/%e5%90%83%e9%a5%b1%e4%ba%86%e6%92%91%e7%9a%84%e6%89%8d%e4%bc%9a%e8%af%bb%e5%87%ba%e6%92%91%e7%9a%84%e6%84%8f%e4%b9%89/">吃饱了撑的才会读出撑的意义</a>- by onojyun - Dec 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-18">获得自己在Google眼里的IP</a>- by est - Dec 8, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/06/%e8%87%b4%e4%b8%ad%e5%9b%bd%e6%9c%80%e7%be%8e%e5%bf%99%e7%a2%8c%e8%80%85/">致中国最美忙碌者</a>- by onojyun - Dec 6, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11459">滑动平均视角下的权重衰减和学习率</a>- by sci_spaces - Dec 5, 2025</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/perhaps-there-is-nothing-on-shore-on-illusory-goals/">也许岸上什么都没有：论虚幻的目标</a>- by stephenleng - Dec 5, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-376.html">科技爱好者周刊（第 376 期）：太空数据中心的争议</a>- by ruanyifeng - Dec 5, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-14">AI吊牌</a>- by est - Dec 4, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/03/%e6%8e%a7%e5%88%b6%e7%8c%aa%e4%bb%b7/">控制猪价</a>- by onojyun - Dec 3, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-17">OpenWRT p910nd适配兄弟打印机</a>- by est - Nov 30, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://www.evan.xin/4299/">灵光 AI 打造｜职场能力排序工具，精准锚定成长发力点</a>- by evan - Dec 8, 2025</li>
+<li style="padding-left: 20px;"><a href="https://www.evan.xin/4293/">90天闷声赚了8W美金！</a>- by evan - Dec 7, 2025</li><!-- BLOG:END -->
 
 </details>
 
