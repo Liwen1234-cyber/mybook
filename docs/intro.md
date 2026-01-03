@@ -58,6 +58,12 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=LvTL44cir54"><img width="200px" src="http://img.youtube.com/vi/LvTL44cir54/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=LvTL44cir54">极权体制的“恐聚症”：全国戒备防止民众跨年，各地市民因放烟花被捕【雪花每日新闻】</a></td>
+<td>Jan 3, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=_AtrkVD8J4M"><img width="200px" src="http://img.youtube.com/vi/_AtrkVD8J4M/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=_AtrkVD8J4M">压迫的底层逻辑：恐惧与依赖，使我们不得不屈从！《血孩子》[美]奥克塔维娅·巴特勒（Bloodchild, by Octavia Butler）</a></td>
+<td>Jan 3, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=rcKYHglh_1E"><img width="200px" src="http://img.youtube.com/vi/rcKYHglh_1E/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=rcKYHglh_1E">老艺术家齐聚美国豪宅歌唱祖国引发群嘲，姜昆辟谣被打脸。 中式“圣诞节”，大批民众自发前往韶山祭奠毛泽东诞辰。【雪花每日新闻】</a></td>
 <td>Dec 29, 2025</td></tr>
@@ -81,13 +87,7 @@ slug: /
 <td>Dec 21, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=kJEf67NJHjg"><img width="200px" src="http://img.youtube.com/vi/kJEf67NJHjg/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=kJEf67NJHjg">为什么说“现代化就是西方化”？现代资本主义为何诞生于西方？《新教伦理与资本主义精神》[德] 马克斯·韦伯（Etica Protestante by Max Weber）</a></td>
-<td>Dec 20, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=6XsVXu6zC7U"><img width="200px" src="http://img.youtube.com/vi/6XsVXu6zC7U/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=6XsVXu6zC7U">“润物细无声”，落日海盗事件揭露中共外宣招募手段。海南封关后，当地蔬菜价格大幅上涨【雪花每日新闻】</a></td>
-<td>Dec 20, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=RQjQ9y1HlO4"><img width="200px" src="http://img.youtube.com/vi/RQjQ9y1HlO4/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=RQjQ9y1HlO4">路透独家报道，揭露中国正在举全国之力进行芯片“曼哈顿”计划，习近平亲自指挥亲自部署。郑智化首次回应深圳机场事件，直言“文明与野蛮永远没有办法沟通”【雪花每日新闻】</a></td>
-<td>Dec 19, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Dec 20, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
