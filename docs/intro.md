@@ -13,6 +13,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/03/%e5%8f%8c%e8%83%9e%e8%83%8e/">双胞胎</a>- by onojyun - Jan 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-01">LLM的弱点——不能很好的讲笑话？</a>- by est - Jan 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/01/%e8%ae%ae%e8%ae%ba%e6%96%87%e5%86%99%e5%a4%9a%e4%ba%86%e4%bc%9a%e4%bc%a4%e5%ae%b3%e5%a4%a7%e8%84%91%e5%90%97%ef%bc%9f/">议论文写多了会伤害大脑吗？</a>- by onojyun - Jan 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://www.evan.xin/4341/">且听App：罗永浩的AI讲书新作，如何用声音重塑阅读？</a>- by evan - Dec 31, 2025</li>
@@ -41,8 +42,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-377.html">科技爱好者周刊（第 377 期）：14万美元的贫困线</a>- by ruanyifeng - Dec 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/08/%e5%90%83%e9%a5%b1%e4%ba%86%e6%92%91%e7%9a%84%e6%89%8d%e4%bc%9a%e8%af%bb%e5%87%ba%e6%92%91%e7%9a%84%e6%84%8f%e4%b9%89/">吃饱了撑的才会读出撑的意义</a>- by onojyun - Dec 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-18">获得自己在Google眼里的IP</a>- by est - Dec 8, 2025</li>
-<li style="padding-left: 20px;"><a href="https://www.evan.xin/4299/">灵光 AI 打造｜职场能力排序工具，精准锚定成长发力点</a>- by evan - Dec 8, 2025</li>
-<li style="padding-left: 20px;"><a href="https://www.evan.xin/4293/">90天闷声赚了8W美金！</a>- by evan - Dec 7, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://www.evan.xin/4299/">灵光 AI 打造｜职场能力排序工具，精准锚定成长发力点</a>- by evan - Dec 8, 2025</li><!-- BLOG:END -->
 
 </details>
 
