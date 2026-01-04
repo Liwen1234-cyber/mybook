@@ -65,7 +65,7 @@ slug: /
 <td><a href="https://www.youtube.com/watch?v=LvTL44cir54">极权体制的“恐聚症”：全国戒备防止民众跨年，各地市民因放烟花被捕【雪花每日新闻】</a></td>
 <td>Jan 3, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=_AtrkVD8J4M"><img width="200px" src="http://img.youtube.com/vi/_AtrkVD8J4M/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=_AtrkVD8J4M">压迫的底层逻辑：恐惧与依赖，使我们不得不屈从！《血孩子》[美]奥克塔维娅·巴特勒（Bloodchild, by Octavia Butler）</a></td>
+<td><a href="https://www.youtube.com/watch?v=_AtrkVD8J4M">为什么感受到压迫的人，最终大都选择了屈从？这个故事道破了真相！《血孩子》[美]奥克塔维娅·巴特勒（Bloodchild, by Octavia Butler）</a></td>
 <td>Jan 3, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=rcKYHglh_1E"><img width="200px" src="http://img.youtube.com/vi/rcKYHglh_1E/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=rcKYHglh_1E">老艺术家齐聚美国豪宅歌唱祖国引发群嘲，姜昆辟谣被打脸。 中式“圣诞节”，大批民众自发前往韶山祭奠毛泽东诞辰。【雪花每日新闻】</a></td>
