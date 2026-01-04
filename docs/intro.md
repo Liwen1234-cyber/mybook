@@ -58,6 +58,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=DDr9wv47Cic"><img width="200px" src="http://img.youtube.com/vi/DDr9wv47Cic/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=DDr9wv47Cic">川普活捉马杜罗，美军1小时22分速通委内瑞拉，完成搜打撤。国内报复社会事件频发，网友制作《完全防止张献忠手册》【雪花每日新闻】</a></td>
+<td>Jan 3, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=LvTL44cir54"><img width="200px" src="http://img.youtube.com/vi/LvTL44cir54/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=LvTL44cir54">极权体制的“恐聚症”：全国戒备防止民众跨年，各地市民因放烟花被捕【雪花每日新闻】</a></td>
 <td>Jan 3, 2026</td></tr>
@@ -84,10 +87,7 @@ slug: /
 <td>Dec 22, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=_w0y9A9XYUk"><img width="200px" src="http://img.youtube.com/vi/_w0y9A9XYUk/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=_w0y9A9XYUk">宁波“小洛熙”事件新进展，医院公开尸检结果引发质疑罗永浩吐槽上海电信宽带，并称若再得不到解决将“在网上发疯【雪花每日新闻】</a></td>
-<td>Dec 21, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=kJEf67NJHjg"><img width="200px" src="http://img.youtube.com/vi/kJEf67NJHjg/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=kJEf67NJHjg">为什么说“现代化就是西方化”？现代资本主义为何诞生于西方？《新教伦理与资本主义精神》[德] 马克斯·韦伯（Etica Protestante by Max Weber）</a></td>
-<td>Dec 20, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Dec 21, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
