@@ -22,6 +22,8 @@
 - [bert微调](./bert/微调BERT进行中文文本分类.md)
 - [推荐系统](./推荐系统/推荐系统学习笔记.md)
 
+## [ArthurChiao's Blog](https://arthurchiao.art/articles-zh/)
+
 ## 李沐
 
 - [ResNet、Transformer、GAN、BERT](./李沐/ResNet、Transformer、GAN、BERT.md)
