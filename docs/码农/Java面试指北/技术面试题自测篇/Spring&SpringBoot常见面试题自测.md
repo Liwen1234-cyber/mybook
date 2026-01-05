@@ -50,7 +50,6 @@ Bean 的作用域通常有下面几种：
 | `application/global-session` | 每个 Web 应用启动时创建一个实例（仅 Web 应用）。 |
 | `websocket` | 每次 WebSocket 会话创建新实例（仅 Web 应用）。 |
 
-
 `singleton`（最常用，默认的作用域）和`prototype`这两个作用域是相对用的多点的，其他的基本不会用到。
 
 ### Bean 是线程安全的吗？⭐⭐⭐⭐
@@ -154,7 +153,6 @@ Spring 事务的详细介绍可以看我写的这篇文章：[Spring 事务详�
 | **Handler** | 请求处理器，处理实际请求的处理器。 |
 | **ViewResolver** | 视图解析器，根据 Handler 返回的逻辑视图 / 视图，解析并渲染真正的视图，并传递给 DispatcherServlet 响应客户端。 |
 
-
 Spring MVC 原理如下图所示：
 
 ![de6d2b213f112297298f3e223bf08f28.png](./images/1679453143761-f1525f51-95f2-48c5-9607-e7d5cb3b7a8a-815723.png)
@@ -187,10 +185,6 @@ Spring Boot 提供了三种 Web 容器，分别为 **Tomcat**、**Jetty** 和 **
 Spring Boot 的自动配置机制通过 `@EnableAutoConfiguration` 启动。该注解利用 `@Import` 注解导入了 `AutoConfigurationImportSelector` 类，而 `AutoConfigurationImportSelector` 类则负责加载并管理所有的自动配置类。这些自动配置类通常在`META-INF/spring.factories` 文件中声明，并根据项目的依赖和配置条件，通过条件注解（如 `@ConditionalOnClass`、`@ConditionalOnBean` 等）判断是否应该生效。
 
 ⭐ 自动配置是详细的源码解读可以参考 [JavaGuide](https://javaguide.cn/) 上这篇文章：[SpringBoot 自动装配原理详解](https://javaguide.cn/system-design/framework/spring/spring-boot-auto-assembly-principles.html)。
-
-
-
-
 
 > 更新: 2024-08-20 16:00:29  
 > 原文: <https://www.yuque.com/snailclimb/mf2z3k/glfl8qdvpiuf3ost>

@@ -2,25 +2,15 @@
 
 这是一位读者的 2022  字节跳动 Java 后端实习面经，已经拿到了 offer。字节虽然用 Go 居多，但也是有挺多 Java 岗位的招聘。
 
-
-
 ![8402aa7e-e8de-4c9a-8479-bc30152ec4d6.png](./images/1660295291170-4e1cf970-2912-4dd2-9730-07cd43f34a7f-274007.png)
-
-
 
 我对他在面试遇到的问题进行了整理并给出了详细的参考答案，希望对准备面试的小伙伴有帮助！另外，建议准备面试的小伙伴一定要多看一些面经，根据自己的简历多多自测，这对于面试非常有帮助！
 
-
-
 ## 个人情况
-
 
 末流 211，软件工程专业，2023 届毕业生。本来没抱多大希望，没想到最后过了。
 
-
-
 ## 一面(60分钟)
-
 
 1. 自我介绍。
 2. 问项目：登录鉴权是怎么做的？为什么采用 JWT 的方式？有什么好处？如何防止 Token 被篡改？
@@ -34,11 +24,7 @@
 10. [Leetcode 199. 二叉树的右视图](https://leetcode.cn/problems/binary-tree-right-side-view)
 11. ......
 
-
-
 **参考答案** （根据面试问题的顺序排序，部分微信外链无法直接打开，建议文末阅读原文） ：
-
-
 
 + [虾皮二面：什么是 JWT? 如何基于 JWT 进行身份验证？](https://mp.weixin.qq.com/s/NCbNKZcM7EiLM7tuF3ADxw)、[虾皮二面后续：JWT 身份认证优缺点](https://mp.weixin.qq.com/s/TrgG9oyNfPg2qa_7fpDY4w)
 + [Redis 5 种基础数据结构总结](https://mp.weixin.qq.com/s?__biz=Mzg2OTA0Njk0OA==&mid=2247526650&idx=1&sn=15042ffbe9ef97cccafbe9e4c2de5dad&chksm=cea12731f9d6ae276dee602e769b491e8979068c3f633ba95ea0338cd34dfc613941522e56f2&token=973133388&lang=zh_CN#rd)、[Redis 数据同步和数据迁移如何做？](https://cloud.tencent.com/developer/article/1780093)
@@ -50,10 +36,7 @@
 + [ReentrantLock源码详细解读](https://zhuanlan.zhihu.com/p/65727594)
 + [HTTP vs HTTPS（应用层）](https://javaguide.cn/cs-basics/network/http&https.html)
 
-
-
 ## 二面（50分钟）
-
 
 1. 自我介绍。
 2. 问计算机网络：  HTTPS 和HTTP 区别、SSL/TLS 的工作原理、中间人攻击了解吗？
@@ -67,11 +50,7 @@
 10. [Leetcode 32. 最长有效括号](https://leetcode-cn.com/problems/longest-valid-parentheses/)、[Leetcode 110. 平衡二叉树](https://leetcode.cn/problems/balanced-binary-tree/)
 11. ......
 
-
-
 **参考答案** （根据面试问题的顺序排序，部分微信外链无法直接打开，建议文末阅读原文） ：
-
-
 
 + [HTTP vs HTTPS（应用层）](https://javaguide.cn/cs-basics/network/http&https.html)、[你连 HTTPS 原理都不懂,还讲“中间人攻击”?](https://juejin.cn/post/6844904065227292685)
 + [TCP 与 UDP 的区别？](https://mp.weixin.qq.com/s/resXoYuUnkx6C6EeYCge_w)、[TCP 为什么要三次握手?](https://mp.weixin.qq.com/s/LHaImSd-sTvt7QWqisE21w)
@@ -82,14 +61,9 @@
 + [类加载器详解](https://javaguide.cn/java/jvm/classloader.html)、[JVM自定义类加载器在代码扩展性的实践](https://mp.weixin.qq.com/s/ACvkfcu6LDjoPpyBnPWMJg)
 + [10 道 BAT 大厂海量数据面试题（附题解+方法总结）](https://mp.weixin.qq.com/s/rjGqxUvrEqJNlo09GrT1Dw)、[海量大数据处理面试题和思路总结](https://mp.weixin.qq.com/s/LA6KNG5CgLUvICjFhQ3O0A)
 
-
-
 ## 三面
 
-
 这一面问的技术问题变少了很多，更多的是和面试官交流技术思维。
-
-
 
 1. 自我介绍。
 2. 你感觉你一二面表现的怎么样？
@@ -100,23 +74,14 @@
 7. [Leetcode 44.二叉树每层找最大值](https://leetcode.cn/problems/hPov7L/)
 8. ......
 
-
-
 **参考答案** （根据面试问题的顺序排序，部分微信外链无法直接打开，建议文末阅读原文） ：
-
-
 
 + [如何构建一个爬虫代理服务？](http://kaito-kidd.com/2015/11/02/proxies-service/)
 + [解析分布式系统的缓存设计](https://segmentfault.com/a/1190000041689802)
 
-
-
 ## HR 面
 
-
 随便聊了一下。
-
-
 
 1. 自我介绍。
 2. 项目里面做了什么，担任什么角色，最有成就感的事情。
@@ -126,18 +91,11 @@
 6. 平时除了技术喜欢干什么？
 7. ......
 
-
-
 ## 总结
-
 
 字节的面试难度还是比较大的，不过，效率很高，体验也很不错。几个面试官给我的感觉还是不错的，一看就是做技术的，不整一些虚头巴脑的东西。
 
-
-
 面试之前，我一直对照着 JavaGuide 网站（地址：javaguide.cn）和 [《Java 面试指北》](https://mp.weixin.qq.com/s?__biz=Mzg2OTA0Njk0OA==&mid=2247527615&idx=3&sn=3df279f2804f170ebc8306aa356afd42&scene=21#wechat_redirect)复习知识点，准备对应的八股文。Java 后端的知识点比较多，我主要是根据自己的简历来进行针对性地复习。面试的时候，不出意外，面试官问的几乎都是简历上写的东西。
-
-
 
 > 更新: 2022-08-12 17:08:21  
 > 原文: <https://www.yuque.com/snailclimb/mf2z3k/ls6wp0>

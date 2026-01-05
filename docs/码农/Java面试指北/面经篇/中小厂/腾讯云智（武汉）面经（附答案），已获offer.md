@@ -2,21 +2,13 @@
 
 分享一位球友面试腾讯云智（腾讯集团旗下的全资子公司）投稿的面经，主要记录了自己在面试过程中遇到的问题。校招和社招都适用，也欢迎大家多多分享自己的面经，优质面经有大红包奖励。
 
-
-
 下面是正文。
-
-
 
 本人在湖北的一所民办二本，学校非常一般。参加了 23 届秋招，由于寒气逼人，快到年底才拿到 offer，感谢腾讯云智！！！
 
-
-
 ## 腾讯云智（武汉）
 
-
 ### 一面(40min)
-
 
 1. 自我介绍；
 2. 项目中的 Redis 是如何使用的？
@@ -33,15 +25,9 @@
 13. 手写链表翻转；
 14. 反问（个人表现、二面一般什么时候通知）。
 
-
-
 本来以为一面凉了，结果过了两个星期收到了二面的通知。
 
-
-
 答案：
-
-
 
 + [Redis 常见面试题总结(上)](https://javaguide.cn/database/redis/redis-questions-01.html)、[Redis 常见面试题总结(下)](https://javaguide.cn/database/redis/redis-questions-02.html)
 + [乐观锁和悲观锁详解](https://javaguide.cn/java/concurrent/optimistic-lock-and-pessimistic-lock.html)
@@ -50,10 +36,7 @@
 + [十大经典排序算法总结](https://javaguide.cn/cs-basics/algorithms/10-classical-sorting-algorithms.html)
 + [反转链表(Reverse Linked List) - 力扣(LeetCode)](https://leetcode.cn/problems/reverse-linked-list/)
 
-
-
 ### 二面(40min)
-
 
 1. 自我介绍
 2. 项目中用到了哪些 SQL 优化手段；
@@ -75,11 +58,7 @@
 18. 滑动窗口机制；
 19. 反问（个人表现、后续的面试流程、部门的业务方向、技术栈）。
 
-
-
 答案：
-
-
 
 + [《Java 面试指北》的技术面试题篇-高并发](https://javaguide.cn/zhuanlan/java-mian-shi-zhi-bei.html)
 + [MySQL 执行计划分析](https://javaguide.cn/database/mysql/mysql-query-execution-plan.html)
@@ -93,10 +72,7 @@
 + [Java 并发常见面试题总结（中）](https://javaguide.cn/java/concurrent/java-concurrent-questions-02.html)、[Java 并发常见面试题总结（下）](https://javaguide.cn/java/concurrent/java-concurrent-questions-02.html)
 + [计算机网络常见面试题总结](https://javaguide.cn/cs-basics/network/other-network-questions.html)
 
-
-
 ### HR 面(20min)
-
 
 1. 自我介绍；
 2. 哪里人，目前是不是在武汉；
@@ -108,22 +84,13 @@
 8. 手里面还有没有其他 offer；
 9. ......
 
-
-
 到了 HR 面基本稳了，HR 面过了大概一周发了 Offer。
-
-
 
 ## 总结
 
-
 腾讯云智的面试效率比较低，很慢，但面试官总体给我的感觉还可以。
 
-
-
 听网上的人说腾讯云智是内包，不太好。不过，我个人还是非常感谢腾讯云智给了我 offer。它不嫌弃我学校不好，我也不嫌弃它可能是个内包。如果后续没有其他更好的 offer，我就去腾讯云智了。
-
-
 
 > 更新: 2023-03-21 15:10:46  
 > 原文: <https://www.yuque.com/snailclimb/mf2z3k/rbc1abk22uf4qokn>
