@@ -45,10 +45,12 @@
 ## Diffusion
 
 - [李老师的研究](https://www.zhihu.com/question/1908479621466396378/answer/1910672718174589774)
+- [周弈帆博客](https://zhouyifan.net/tags/%E6%89%A9%E6%95%A3%E6%A8%A1%E5%9E%8B/)
 
 ## RL
 
 - [Delethink](./RL/Delethink.md)
+- [RLHF](./RLHF学习指南/RLHF学习指南.md)
 
 ## 🌌[Java面试指北](./Java面试指北/index.md)
 
