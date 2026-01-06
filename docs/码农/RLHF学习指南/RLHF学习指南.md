@@ -19,10 +19,15 @@
    7. [简历包装可下载资料](https://jcng0mail1pt.feishu.cn/wiki/FbAMw17C3iIbeWkLTlecxQaCnmc?from=from_copylink)
 
 > 训练医疗大模型，实现了包括有监督微调、RLHF，Base model：Llama3.2-3B，Qwen2.5-3B  
+>
 > n1，n2，n3，n4，n5 都是数字  
+>
 > SFT：针对基于 n1k 通用数据以及 n2k 医疗数据上微调模型后在 CEval 医疗指标上成绩会下降的问题。将 CEval 医疗指标验证集使用**某个向量模型**进行向量化，作为目标数据分布，再将 shibing624/medical 中 200w 条数据向量化。将向量做相似度匹配，选出匹配度大于某个值的数据作为微调数据集。**CEval 中 physician 成绩由 xxx 提高到 xxx**。**在 1k 医疗数据上 ppl 由 xxx 下降至 xxx。（面试官可能会评价，把评测集当做目标来召回是不是作弊？）**  
+>
 > PPO：将 shibing624/medical 数据集使用医疗大模型构造病人病历特征得到 n3k 数据，再由 Baichuan4-Turbo 基于病人病情以及病历特征构造出推理数据，并由此生成 n4k 偏好数据集。将 n4k 偏好数据集混入通用偏好数据 n5k 构造出 10k 偏好数据集，先训练 reward model，再基于 SFT 后的模型进行 PPO 训练。模型最终具有医学推理能力。  
+>
 > GRPO：怎么样怎么样  
+>
 > 修改奖励函数：怎么样怎么样
 >
 > **根据评测集进行召回的相关数据更新：**
