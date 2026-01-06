@@ -60,6 +60,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=3n02wXT7oEo"><img width="200px" src="http://img.youtube.com/vi/3n02wXT7oEo/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=3n02wXT7oEo">马杜罗在纽约被游街示众，全程松弛感拉满，合影比耶拜年。全球庆祝独裁者被捕，唯独中国官媒如丧考妣，李毅激愤落泪狂扇自己巴掌【雪花每日新闻】</a></td>
+<td>Jan 5, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=DDr9wv47Cic"><img width="200px" src="http://img.youtube.com/vi/DDr9wv47Cic/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=DDr9wv47Cic">川普活捉马杜罗，美军1小时22分速通委内瑞拉，完成搜打撤。国内报复社会事件频发，网友制作《完全防止张献忠手册》【雪花每日新闻】</a></td>
 <td>Jan 3, 2026</td></tr>
@@ -86,10 +89,7 @@ slug: /
 <td>Dec 22, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=_s1T44fFDwg"><img width="200px" src="http://img.youtube.com/vi/_s1T44fFDwg/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=_s1T44fFDwg">“国家在流血，皇帝在笙歌”：俄军每天阵亡一千人，普京宣布自己正在谈恋爱。烟花之下：温州警察镇压基督教徒，拘捕百余名教徒【雪花每日新闻】</a></td>
-<td>Dec 22, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=_w0y9A9XYUk"><img width="200px" src="http://img.youtube.com/vi/_w0y9A9XYUk/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=_w0y9A9XYUk">宁波“小洛熙”事件新进展，医院公开尸检结果引发质疑罗永浩吐槽上海电信宽带，并称若再得不到解决将“在网上发疯【雪花每日新闻】</a></td>
-<td>Dec 21, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Dec 22, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
