@@ -15,6 +15,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-01">「负面」</a>- by est - Jan 6, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/06/%e8%90%bd%e5%9c%a8%e6%97%b6%e9%97%b4%e8%a7%84%e5%88%99%e9%87%8c%e7%9a%84%e9%80%83%e4%ba%a1/">落在时间规则里的逃亡</a>- by onojyun - Jan 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/04/%e6%97%a0%e6%83%85%e5%90%83%e4%b8%8e%e6%9c%89%e6%83%85%e9%a3%9f/">无情吃与有情食</a>- by onojyun - Jan 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/04/%e8%bd%a6%e7%a5%b8-ix/">车祸 IX</a>- by onojyun - Jan 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/03/%e5%8f%8c%e8%83%9e%e8%83%8e/">双胞胎</a>- by onojyun - Jan 3, 2026</li>
@@ -36,15 +38,13 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/on-the-bride-receiving-ceremony-and-door-blocking-games-in-chinese-weddings/">论中式婚礼中的接亲与堵门游戏</a>- by stephenleng - Dec 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11480">让炼丹更科学一些（三）：SGD的终点损失收敛</a>- by sci_spaces - Dec 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-15">gpt5.1 释义意大利、乌克兰国歌歌词</a>- by est - Dec 12, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/12/%e7%ba%aa%e5%bd%95%e7%89%87/">纪录片</a>- by onojyun - Dec 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11469">让炼丹更科学一些（二）：将结论推广到无界域</a>- by sci_spaces - Dec 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-11">三星堆的猜想</a>- by est - Dec 12, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-377.html">科技爱好者周刊（第 377 期）：14万美元的贫困线</a>- by ruanyifeng - Dec 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-18">获得自己在Google眼里的IP</a>- by est - Dec 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11459">滑动平均视角下的权重衰减和学习率</a>- by sci_spaces - Dec 5, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/perhaps-there-is-nothing-on-shore-on-illusory-goals/">也许岸上什么都没有：论虚幻的目标</a>- by stephenleng - Dec 5, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-376.html">科技爱好者周刊（第 376 期）：太空数据中心的争议</a>- by ruanyifeng - Dec 5, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-14">AI吊牌</a>- by est - Dec 4, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-376.html">科技爱好者周刊（第 376 期）：太空数据中心的争议</a>- by ruanyifeng - Dec 5, 2025</li><!-- BLOG:END -->
 
 </details>
 
