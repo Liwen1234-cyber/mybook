@@ -15,6 +15,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/arriving-at-the-end-of-the-assembly-line/">来到流水线的尽头</a>- by stephenleng - Jan 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-01">「负面」</a>- by est - Jan 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/06/%e8%90%bd%e5%9c%a8%e6%97%b6%e9%97%b4%e8%a7%84%e5%88%99%e9%87%8c%e7%9a%84%e9%80%83%e4%ba%a1/">落在时间规则里的逃亡</a>- by onojyun - Jan 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/04/%e6%97%a0%e6%83%85%e5%90%83%e4%b8%8e%e6%9c%89%e6%83%85%e9%a3%9f/">无情吃与有情食</a>- by onojyun - Jan 4, 2026</li>
@@ -43,8 +44,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-377.html">科技爱好者周刊（第 377 期）：14万美元的贫困线</a>- by ruanyifeng - Dec 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-18">获得自己在Google眼里的IP</a>- by est - Dec 8, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11459">滑动平均视角下的权重衰减和学习率</a>- by sci_spaces - Dec 5, 2025</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/perhaps-there-is-nothing-on-shore-on-illusory-goals/">也许岸上什么都没有：论虚幻的目标</a>- by stephenleng - Dec 5, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-376.html">科技爱好者周刊（第 376 期）：太空数据中心的争议</a>- by ruanyifeng - Dec 5, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/perhaps-there-is-nothing-on-shore-on-illusory-goals/">也许岸上什么都没有：论虚幻的目标</a>- by stephenleng - Dec 5, 2025</li><!-- BLOG:END -->
 
 </details>
 
