@@ -60,6 +60,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=1HMK98JWi7w"><img width="200px" src="http://img.youtube.com/vi/1HMK98JWi7w/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=1HMK98JWi7w">伊朗反哈梅内伊抗议进入第十天，各地民众走上街头，警察倒戈，人民呼吁回归世俗。日本参议员石平访问台湾，称自己用行动证明中华民国与中华人民共和国互不隶属【雪花每日新闻】</a></td>
+<td>Jan 8, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=3n02wXT7oEo"><img width="200px" src="http://img.youtube.com/vi/3n02wXT7oEo/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=3n02wXT7oEo">马杜罗在纽约被游街示众，全程松弛感拉满，合影比耶拜年。全球庆祝独裁者被捕，唯独中国官媒如丧考妣，李毅激愤落泪狂扇自己巴掌【雪花每日新闻】</a></td>
 <td>Jan 5, 2026</td></tr>
@@ -86,9 +89,6 @@ slug: /
 <td>Dec 25, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=CbIPjrOj2Tc"><img width="200px" src="http://img.youtube.com/vi/CbIPjrOj2Tc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=CbIPjrOj2Tc">【生成式人工智慧與機器學習導論2025】第 10 講：語音語言模型發展史 &lpar;本課程前段內容為歷史回顧，2025 年的技術從 1:42:00 開始&rpar;</a></td>
-<td>Dec 22, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=_s1T44fFDwg"><img width="200px" src="http://img.youtube.com/vi/_s1T44fFDwg/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=_s1T44fFDwg">“国家在流血，皇帝在笙歌”：俄军每天阵亡一千人，普京宣布自己正在谈恋爱。烟花之下：温州警察镇压基督教徒，拘捕百余名教徒【雪花每日新闻】</a></td>
 <td>Dec 22, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
