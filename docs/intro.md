@@ -15,6 +15,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/08/%e4%b8%80%e4%b8%aa%e9%99%8c%e7%94%9f%e5%a5%b3%e4%ba%ba%e7%9a%84%e6%9d%a5%e8%ae%bf/">一个陌生女人的来访</a>- by onojyun - Jan 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/arriving-at-the-end-of-the-assembly-line/">来到流水线的尽头</a>- by stephenleng - Jan 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-01">「负面」</a>- by est - Jan 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/06/%e8%90%bd%e5%9c%a8%e6%97%b6%e9%97%b4%e8%a7%84%e5%88%99%e9%87%8c%e7%9a%84%e9%80%83%e4%ba%a1/">落在时间规则里的逃亡</a>- by onojyun - Jan 6, 2026</li>
@@ -33,7 +34,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-12">程序员和普通人有什么不同之处</a>- by est - Dec 24, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/24/%e6%b7%ab%e7%a7%bd%e4%bf%a1%e6%81%af/">淫秽信息</a>- by onojyun - Dec 24, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/minimax-m2.1.html">我如何用 AI 处理历史遗留代码：MiniMax M2.1 升级体验</a>- by ruanyifeng - Dec 23, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/23/%e5%86%99%e5%9c%a82026%e5%b9%b4%e6%96%b0%e5%b9%b4%e4%b9%8b%e5%89%8d/">写在2026年新年之前</a>- by onojyun - Dec 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11486">为什么DeltaNet要加L2 Normalize？</a>- by sci_spaces - Dec 23, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-378.html">科技爱好者周刊（第 378 期）：预测是新的互联网热点</a>- by ruanyifeng - Dec 19, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/on-the-bride-receiving-ceremony-and-door-blocking-games-in-chinese-weddings/">论中式婚礼中的接亲与堵门游戏</a>- by stephenleng - Dec 17, 2025</li>
