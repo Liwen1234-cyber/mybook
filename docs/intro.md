@@ -60,6 +60,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=KINyAwTjGL0"><img width="200px" src="http://img.youtube.com/vi/KINyAwTjGL0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=KINyAwTjGL0">京城酒肉臭，河北冻死骨。天价取暖费下，河北老人被迫挨冻。尘埃落定，太子集团创始人陈志因涉嫌跨国犯罪，被柬埔寨逮捕并遣送回中国。【雪花每日新闻】</a></td>
+<td>Jan 9, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=1HMK98JWi7w"><img width="200px" src="http://img.youtube.com/vi/1HMK98JWi7w/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=1HMK98JWi7w">伊朗反哈梅内伊抗议进入第十天，各地民众走上街头，警察倒戈，人民呼吁回归世俗。日本参议员石平访问台湾，称自己用行动证明中华民国与中华人民共和国互不隶属【雪花每日新闻】</a></td>
 <td>Jan 8, 2026</td></tr>
@@ -86,10 +89,7 @@ slug: /
 <td>Dec 27, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=qhhdEzr-quE"><img width="200px" src="http://img.youtube.com/vi/qhhdEzr-quE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=qhhdEzr-quE">长沙一小区爆发大规模外卖员抗议，一方有难，全城驰援。学生引发火灾，58岁班主任因管理责任被判刑6年【雪花每日新闻】</a></td>
-<td>Dec 25, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=CbIPjrOj2Tc"><img width="200px" src="http://img.youtube.com/vi/CbIPjrOj2Tc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=CbIPjrOj2Tc">【生成式人工智慧與機器學習導論2025】第 10 講：語音語言模型發展史 &lpar;本課程前段內容為歷史回顧，2025 年的技術從 1:42:00 開始&rpar;</a></td>
-<td>Dec 22, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Dec 25, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
