@@ -60,6 +60,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=HWhqelNfKiw"><img width="200px" src="http://img.youtube.com/vi/HWhqelNfKiw/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=HWhqelNfKiw">终于还是去了日本……人生最痛的领悟：祖国才是敌国，“敌国”则是友邦</a></td>
+<td>Jan 10, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=D5Ys6-Zkcug"><img width="200px" src="http://img.youtube.com/vi/D5Ys6-Zkcug/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=D5Ys6-Zkcug">河南驻马店一中学生校内离奇身亡，家长控诉，被当局特警重兵维稳。重庆垫江中学暴力剪发引众怒：学生遭教师殴打，涉事教师上午道歉下午返岗。【雪花每日新闻】</a></td>
 <td>Jan 10, 2026</td></tr>
@@ -86,9 +89,6 @@ slug: /
 <td>Dec 29, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=JfpXVN8WL4Y"><img width="200px" src="http://img.youtube.com/vi/JfpXVN8WL4Y/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=JfpXVN8WL4Y">都翻墙出来了，却还是不敢说话？小粉红为何能那么松弛？如何克服恐惧、自我赋权？</a></td>
-<td>Dec 27, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=4N7aW9e5bKY"><img width="200px" src="http://img.youtube.com/vi/4N7aW9e5bKY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=4N7aW9e5bKY">“非暴力不合作” 河北保定开展市场集中检查，全城商铺罢市停业。多地明令禁止过圣诞，官媒强调长津湖纪念日，引发网友群嘲。【雪花每日新闻】</a></td>
 <td>Dec 27, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
