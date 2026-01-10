@@ -15,6 +15,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/10/%e5%b9%b3%e5%ba%b8%e7%9a%84%e5%8e%9f%e5%88%9b%e6%80%a7/">平庸的原创性</a>- by onojyun - Jan 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11530">让炼丹更科学一些（五）：基于梯度精调学习率</a>- by sci_spaces - Jan 9, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/weekly-issue-380.html">科技爱好者周刊（第 380 期）：为什么人们拥抱&quot;不对称收益&quot;</a>- by ruanyifeng - Jan 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/08/%e4%b8%80%e4%b8%aa%e9%99%8c%e7%94%9f%e5%a5%b3%e4%ba%ba%e7%9a%84%e6%9d%a5%e8%ae%bf/">一个陌生女人的来访</a>- by onojyun - Jan 8, 2026</li>
@@ -34,7 +35,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-13">“缸中之脑” 被我破解了</a>- by est - Dec 26, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-379.html">科技爱好者周刊（第 379 期）：《硅谷钢铁侠》摘录</a>- by ruanyifeng - Dec 25, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-12">程序员和普通人有什么不同之处</a>- by est - Dec 24, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/24/%e6%b7%ab%e7%a7%bd%e4%bf%a1%e6%81%af/">淫秽信息</a>- by onojyun - Dec 24, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/minimax-m2.1.html">我如何用 AI 处理历史遗留代码：MiniMax M2.1 升级体验</a>- by ruanyifeng - Dec 23, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11486">为什么DeltaNet要加L2 Normalize？</a>- by sci_spaces - Dec 23, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-378.html">科技爱好者周刊（第 378 期）：预测是新的互联网热点</a>- by ruanyifeng - Dec 19, 2025</li>
