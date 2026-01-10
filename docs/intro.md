@@ -60,6 +60,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=D5Ys6-Zkcug"><img width="200px" src="http://img.youtube.com/vi/D5Ys6-Zkcug/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=D5Ys6-Zkcug">河南驻马店一中学生校内离奇身亡，家长控诉，被当局特警重兵维稳。重庆垫江中学暴力剪发引众怒：学生遭教师殴打，涉事教师上午道歉下午返岗。【雪花每日新闻】</a></td>
+<td>Jan 10, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=KINyAwTjGL0"><img width="200px" src="http://img.youtube.com/vi/KINyAwTjGL0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=KINyAwTjGL0">京城酒肉臭，河北冻死骨。天价取暖费下，河北老人被迫挨冻。尘埃落定，太子集团创始人陈志因涉嫌跨国犯罪，被柬埔寨逮捕并遣送回中国。【雪花每日新闻】</a></td>
 <td>Jan 9, 2026</td></tr>
@@ -86,10 +89,7 @@ slug: /
 <td>Dec 27, 2025</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=4N7aW9e5bKY"><img width="200px" src="http://img.youtube.com/vi/4N7aW9e5bKY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=4N7aW9e5bKY">“非暴力不合作” 河北保定开展市场集中检查，全城商铺罢市停业。多地明令禁止过圣诞，官媒强调长津湖纪念日，引发网友群嘲。【雪花每日新闻】</a></td>
-<td>Dec 27, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=qhhdEzr-quE"><img width="200px" src="http://img.youtube.com/vi/qhhdEzr-quE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=qhhdEzr-quE">长沙一小区爆发大规模外卖员抗议，一方有难，全城驰援。学生引发火灾，58岁班主任因管理责任被判刑6年【雪花每日新闻】</a></td>
-<td>Dec 25, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Dec 27, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
