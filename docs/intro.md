@@ -15,6 +15,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-01">I made a paste service</a>- by est - Jan 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/10/%e5%b9%b3%e5%ba%b8%e7%9a%84%e5%8e%9f%e5%88%9b%e6%80%a7/">平庸的原创性</a>- by onojyun - Jan 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11530">让炼丹更科学一些（五）：基于梯度精调学习率</a>- by sci_spaces - Jan 9, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/weekly-issue-380.html">科技爱好者周刊（第 380 期）：为什么人们拥抱&quot;不对称收益&quot;</a>- by ruanyifeng - Jan 9, 2026</li>
@@ -43,8 +44,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-15">gpt5.1 释义意大利、乌克兰国歌歌词</a>- by est - Dec 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11469">让炼丹更科学一些（二）：将结论推广到无界域</a>- by sci_spaces - Dec 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-11">三星堆的猜想</a>- by est - Dec 12, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-377.html">科技爱好者周刊（第 377 期）：14万美元的贫困线</a>- by ruanyifeng - Dec 12, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdout-18">获得自己在Google眼里的IP</a>- by est - Dec 8, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-377.html">科技爱好者周刊（第 377 期）：14万美元的贫困线</a>- by ruanyifeng - Dec 12, 2025</li><!-- BLOG:END -->
 
 </details>
 
