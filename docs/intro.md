@@ -60,6 +60,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=YLS_uFCKxSY"><img width="200px" src="http://img.youtube.com/vi/YLS_uFCKxSY/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=YLS_uFCKxSY">伊朗断网戒严，少女当街用领袖照片点烟，特朗普宣布美国或将介入【雪花每日新闻】</a></td>
+<td>Jan 11, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=HWhqelNfKiw"><img width="200px" src="http://img.youtube.com/vi/HWhqelNfKiw/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=HWhqelNfKiw">终于还是去了日本……人生最痛的领悟：祖国才是敌国，“敌国”则是友邦</a></td>
 <td>Jan 10, 2026</td></tr>
@@ -86,10 +89,7 @@ slug: /
 <td>Jan 3, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=rcKYHglh_1E"><img width="200px" src="http://img.youtube.com/vi/rcKYHglh_1E/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=rcKYHglh_1E">老艺术家齐聚美国豪宅歌唱祖国引发群嘲，姜昆辟谣被打脸。 中式“圣诞节”，大批民众自发前往韶山祭奠毛泽东诞辰。【雪花每日新闻】</a></td>
-<td>Dec 29, 2025</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=JfpXVN8WL4Y"><img width="200px" src="http://img.youtube.com/vi/JfpXVN8WL4Y/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=JfpXVN8WL4Y">都翻墙出来了，却还是不敢说话？小粉红为何能那么松弛？如何克服恐惧、自我赋权？</a></td>
-<td>Dec 27, 2025</td></tr><!-- YOUTUBE:END -->
+<td>Dec 29, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
