@@ -15,6 +15,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/12/%e5%85%b3%e4%ba%8e%e8%8e%ab%e6%af%94%e4%b9%8c%e6%96%af%e6%8a%84%e8%a2%ad%e4%bb%96%e4%ba%ba%e5%8d%9a%e5%ae%a2%e4%b9%8b%e6%83%85%e5%86%b5%e8%af%b4%e6%98%8e/">关于莫比乌斯抄袭他人博客情况说明</a>- by onojyun - Jan 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-01">I made a paste service</a>- by est - Jan 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/10/%e5%b9%b3%e5%ba%b8%e7%9a%84%e5%8e%9f%e5%88%9b%e6%80%a7/">平庸的原创性</a>- by onojyun - Jan 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11530">让炼丹更科学一些（五）：基于梯度精调学习率</a>- by sci_spaces - Jan 9, 2026</li>
@@ -27,7 +28,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/04/%e8%bd%a6%e7%a5%b8-ix/">车祸 IX</a>- by onojyun - Jan 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/03/%e5%8f%8c%e8%83%9e%e8%83%8e/">双胞胎</a>- by onojyun - Jan 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-01">LLM的弱点——不能很好的讲笑话？</a>- by est - Jan 1, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/01/%e8%ae%ae%e8%ae%ba%e6%96%87%e5%86%99%e5%a4%9a%e4%ba%86%e4%bc%9a%e4%bc%a4%e5%ae%b3%e5%a4%a7%e8%84%91%e5%90%97%ef%bc%9f/">议论文写多了会伤害大脑吗？</a>- by onojyun - Jan 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/31/%e6%b6%88%e9%98%b2%e6%84%8f%e8%af%86/">消防意识</a>- by onojyun - Dec 31, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-14">礼教的核心议题是——认爹</a>- by est - Dec 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/29/%e6%88%90%e5%b9%b4%e4%ba%ba%e7%9a%84%e7%ab%a5%e8%af%9d%e4%b8%96%e7%95%8c/">成年人的童话世界</a>- by onojyun - Dec 29, 2025</li>
