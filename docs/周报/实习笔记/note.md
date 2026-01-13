@@ -53,8 +53,92 @@
 
 [VeRL 框架](https://zhuanlan.zhihu.com/p/27676081245)
 
-
 ### [AgentFlow](https://github.com/lupantech/AgentFlow/)
+
+#### Situation (背景)
+搭建多Agent系统, 主要是针对作业批改的任务, 提高作业批改的准确率, 提高泛化能力, 对于不确定的题目的推理, 给出更加准确的答案。当前工具增强推理方法面临**可扩展性**和**泛化能力**的限制，主流方法如Search-R1训练单个LLM来交错推理步骤和工具调用，但这种方法在长期推理任务中表现不佳。
+
+#### Task (任务)
+AgentFlow旨在构建一个**可训练的、工具集成的智能体框架**，通过模块化架构和在线优化算法，在复杂推理任务中实现卓越的规划、工具使用和长期推理能力
+
+#### Action (行动)
+
+##### 核心架构设计
+- **四智能体模块化系统**：Planner（规划器）、Executor（执行器）、Verifier（验证器）、Generator（生成器）通过共享内存协调工作  
+- **Flow-GRPO优化算法**：直接在系统中优化规划器智能体，使用在线强化学习进行长期推理任务优化  
+
+##### 技术实现
+- **核心编排器**：`Solver`类在`solver.py`中协调整个问题解决工作流程  
+- **工具系统集成**：支持多种工具包括`base_generator`、`python_coder`、`google_search`等  
+- **双模式运行**：推理模式使用预训练模型，训练模式使用Flow-GRPO在线优化  
+
+#### Result (结果)
+
+##### 性能提升
+AgentFlow（基于Qwen-2.5-7B-Instruct）在10个基准测试中超越顶级基线：
+- **搜索任务**：+14.9%提升
+- **智能体推理**：+14.0%提升  
+- **数学推理**：+14.5%提升
+- **科学推理**：+4.1%提升  
+
+##### 技术突破
+- **超越大模型**：甚至优于约200B参数的GPT-4o模型  
+- **开源贡献**：项目已在NeurIPS 2025 Efficient Reasoning Workshop被接收，并获得HuggingFace Daily Paper 
+
+#### Notes
+AgentFlow项目通过创新的模块化架构和在线优化算法，成功解决了工具增强推理中的关键挑战。其核心价值在于将复杂的推理任务分解为专门的智能体模块，并通过Flow-GRPO算法实现持续优化，在保持较小模型规模的同时实现了超越大型模型的性能。
+
+Wiki pages you might want to explore:
+- [Overview (lupantech/AgentFlow)](/wiki/lupantech/AgentFlow#1)
+- [System Architecture Overview (lupantech/AgentFlow)](/wiki/lupantech/AgentFlow#3.1)
+
+##### Citations
+
+**File:** README.md (L34-39)
+```markdown
+#### 📣 News
+- **[2025.10.26]** 📚 Our project introduction has been featured on **[DeepWiki](https://deepwiki.com/lupantech/AgentFlow)**!
+- **[2025.10.16]** 🏆 Our paper has been accepted by [**NeurIPS 2025 Efficient Reasoning Workshop**](https://efficient-reasoning.github.io/)!
+- **[2025.10.13]** 📸 Excited to have a tutorial video for AgentFlow covered by Discover AI on **[YouTube](https://www.youtube.com/watch?v=kIQbCQIH1SI)**!
+- **[2025.10.10]** 🚀 Our X [post](https://x.com/lupantech/status/1976016000345919803) received **1K+ likes**! Feel free to check out the post and join the discussion! 💬
+- **[2025.10.08]** 🔥 We are honored to be featured as 🤗 HuggingFace **[Daily Paper #2](https://huggingface.co/papers/2510.05592)**.
+```
+
+**File:** README.md (L41-50)
+```markdown
+#### 🌟 Why AgentFlow?
+AgentFlow is a **trainable, tool-integrated agentic framework** designed to overcome the **scalability** and **generalization limits** of today’s tool-augmented reasoning approaches. 
+
+Unlike prevailing approaches such as [Search-R1](https://github.com/PeterGriffinJin/Search-R1) which train a **single LLM** to interleave reasoning steps with tool calls, **AgentFlow** introduces a **modular agentic system** with four specialized modules: 🧭 **Planner**, 🛠 **Executor**, ✅ **Verifier**, and ✍️ **Generator**.
+
+![framework_overall](assets/img/framework.png)
+
+For effective planning and tool use, the framework directly **optimizes planner agent within the system** in an **online fashion** using **Flow-based Group Refined Policy Optimization (Flow-GRPO)**, achieving superior performance across diverse domains with improved tool-calling reliability and long-horizon reasoning capabilities.
+
+![flow_grpo](assets/img/flow_grpo.png)
+```
+
+**File:** README.md (L66-69)
+```markdown
+- 🧩 **Modular Agentic System** – Four specialized agent modules (**Planner**, **Executor**, **Verifier**, **Generator**) that coordinate via evolving memory and integrated tools across multiple turns.  
+- 🔗 **Multi-Tool Integration** – Seamlessly connect with diverse tool ecosystems, including `base_generator`, `python_coder`, `google_search`, `wikipedia_search`, `web_search`, and more.  
+- 🎯 **Flow-GRPO Algorithm** – Enables **in-the-flow agent optimization** for **long-horizon reasoning tasks** with sparse rewards.
+- 📈 **Proven Results** – **AgentFlow (7B Backbone)** beats top baselines on 10 benchmarks, with **+14.9% search**, **+14.0% agentic**, **+14.5% math**, **+4.1% science**, even outperforming ~200B-parameter **GPT-4o**.
+```
+
+**File:** README.md (L74-81)
+```markdown
+**AgentFlow (Qwen-2.5-7B-Instruct Backbone)** outperforms top baselines on 10 benchmarks:  
+- **+14.9%** on search  
+- **+14.0%** on agentic reasoning  
+- **+14.5%** on math  
+- **+4.1%** on science  
+
+💡 Even surpasses larger proprietary models like **GPT-4o (~200B)**.
+
+```
+
+
 
 只训练 Planer
 
