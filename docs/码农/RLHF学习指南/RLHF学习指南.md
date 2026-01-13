@@ -1,4 +1,6 @@
-# 个人总结
+# RLHF指南
+
+## 个人总结
 
 - bg：2本中9硕，无论文，无大厂实习经历，单纯对 RL 特别熟悉，把 VERL 的框架改了又改，所以了解得深入。秋招面试主讲强化学习项目。
 - 主包：4 月学习 RLHF，看了小红书 RZ 的帖子了解流程，上手做项目，找到实习后疯狂看代码。
@@ -67,7 +69,7 @@
   1. 主要看这个[代码文件](https://github.com/volcengine/verl/blob/main/verl/trainer/ppo/core_algos.py)
 * 靠这些RL理解冲到了  两个基座，一个淘天sspoffer，美团感谢信
 
-# 可以参考的复现项目
+## 可以参考的复现项目
 
 做简历的时候可以写这两个项目，更推荐第二个，因为更好讲故事
 
@@ -77,16 +79,16 @@
 
 
 
-# 打基础
+## 打基础
 
-## LLM 整体知识文档（包含八股）
+### LLM 整体知识文档（包含八股）
 
 R.Z 小红书博主 帖子
 
 最好自己学习下LLM大体流程，这是基础
 
 
-## 博客/UP主/手写博主（包含RL与LLM）
+### 博客/UP主/手写博主（包含RL与LLM）
 
 可以每个博主先看一眼，按需取用。每个博主都有特色，这是我筛选出来质量很好的博主
 
@@ -107,7 +109,7 @@ R.Z 小红书博主 帖子
 * [ ] [YouTube：7xTGNNLPyMI](https://www.youtube.com/watch?v=7xTGNNLPyMI)
 * [ ] [B站用户 18235884（主页）](https://space.bilibili.com/18235884)
 
-## 手写LLM与Agent的教程，按需使用
+### 手写LLM与Agent的教程，按需使用
 
 [可以学习下小k的手写LLM的教程，特别好](https://www.bilibili.com/video/BV1NdxPeVE6v?spm_id_from=333.788.player.switch\&vd_source=ef485aa35f543f317491cd42f8e954d1)
 
@@ -117,9 +119,9 @@ R.Z 小红书博主 帖子
 - [Datawhale：easy-rl](https://datawhalechina.github.io/easy-rl/#/)
 - [LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch/tree/main)
 
-# 进阶
+## 进阶
 
-## 系统学习强化学习
+### 系统学习强化学习
 
 配合R.Z笔记食用更佳
 
@@ -133,21 +135,25 @@ R.Z 小红书博主 帖子
 - [GitHub：study_rlhf](https://github.com/wlll123456/study_rlhf)
 - [GitHub：DRL-Pytorch](https://github.com/XinJingHao/DRL-Pytorch)
 
-### RL trick
+#### RL trick
 
 - [知乎：RL技巧合集 1](https://zhuanlan.zhihu.com/p/698852522)
 - [知乎：RL技巧合集 2](https://zhuanlan.zhihu.com/p/6327313416)
 
-# 一些其他笔记：学弟做的笔记
+## 一些其他笔记
 
-## DeepSeek R1
+### DeepSeek R1
 
 [DeepSeek基础](./DeepSeek基础/DeepSeek基础.md)
 
-## LLM
+### LLM
 
 [LLM基础](./LLM基础/LLM基础.md)
 
-## PEFT
+### PEFT
 
 [PEFT](./PEFT/PEFT.md)
+
+### notes
+
+[grpo_dapo_gspo](./notes/grpo_dapo_gspo.md)
