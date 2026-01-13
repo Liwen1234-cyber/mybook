@@ -109,6 +109,7 @@ module.exports = {
       items: [
         '周报/index',
         '学习/我的八股',
+        '学习/AI/rl_math',
         '学习/AI/Mamba',
         '学习/AI/SOTA',
         '学习/AI/LLM',
@@ -163,3 +164,4 @@ module.exports = {
     },
   ],
 };
+
