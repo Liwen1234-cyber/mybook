@@ -15,6 +15,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-02">精打细算VPS扫除</a>- by est - Jan 13, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/13/%e8%b0%8e%e8%a8%80%e6%88%90%e7%96%be/">谎言成疾</a>- by onojyun - Jan 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/12/%e5%85%b3%e4%ba%8e%e8%8e%ab%e6%af%94%e4%b9%8c%e6%96%af%e6%8a%84%e8%a2%ad%e4%bb%96%e4%ba%ba%e5%8d%9a%e5%ae%a2%e4%b9%8b%e6%83%85%e5%86%b5%e8%af%b4%e6%98%8e/">关于莫比乌斯抄袭他人博客情况说明</a>- by onojyun - Jan 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-01">I made a paste service</a>- by est - Jan 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/10/%e5%b9%b3%e5%ba%b8%e7%9a%84%e5%8e%9f%e5%88%9b%e6%80%a7/">平庸的原创性</a>- by onojyun - Jan 10, 2026</li>
@@ -31,7 +33,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/31/%e6%b6%88%e9%98%b2%e6%84%8f%e8%af%86/">消防意识</a>- by onojyun - Dec 31, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-14">礼教的核心议题是——认爹</a>- by est - Dec 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/29/%e6%88%90%e5%b9%b4%e4%ba%ba%e7%9a%84%e7%ab%a5%e8%af%9d%e4%b8%96%e7%95%8c/">成年人的童话世界</a>- by onojyun - Dec 29, 2025</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/29/%e8%ae%b8%e6%84%bf%e6%b1%a0/">许愿池</a>- by onojyun - Dec 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11494">让炼丹更科学一些（四）：新恒等式，新学习率</a>- by sci_spaces - Dec 26, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-13">“缸中之脑” 被我破解了</a>- by est - Dec 26, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-379.html">科技爱好者周刊（第 379 期）：《硅谷钢铁侠》摘录</a>- by ruanyifeng - Dec 25, 2025</li>
@@ -43,8 +44,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11480">让炼丹更科学一些（三）：SGD的终点损失收敛</a>- by sci_spaces - Dec 16, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-15">gpt5.1 释义意大利、乌克兰国歌歌词</a>- by est - Dec 12, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11469">让炼丹更科学一些（二）：将结论推广到无界域</a>- by sci_spaces - Dec 12, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-11">三星堆的猜想</a>- by est - Dec 12, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-377.html">科技爱好者周刊（第 377 期）：14万美元的贫困线</a>- by ruanyifeng - Dec 12, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-11">三星堆的猜想</a>- by est - Dec 12, 2025</li><!-- BLOG:END -->
 
 </details>
 
