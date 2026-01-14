@@ -88,60 +88,6 @@ AgentFlow（基于Qwen-2.5-7B-Instruct）在10个基准测试中超越顶级基�
 #### Notes
 AgentFlow项目通过创新的模块化架构和在线优化算法，成功解决了工具增强推理中的关键挑战。其核心价值在于将复杂的推理任务分解为专门的智能体模块，并通过Flow-GRPO算法实现持续优化，在保持较小模型规模的同时实现了超越大型模型的性能。
 
-Wiki pages you might want to explore:
-- [Overview (lupantech/AgentFlow)](/wiki/lupantech/AgentFlow#1)
-- [System Architecture Overview (lupantech/AgentFlow)](/wiki/lupantech/AgentFlow#3.1)
-
-##### Citations
-
-**File:** README.md (L34-39)
-```markdown
-#### 📣 News
-- **[2025.10.26]** 📚 Our project introduction has been featured on **[DeepWiki](https://deepwiki.com/lupantech/AgentFlow)**!
-- **[2025.10.16]** 🏆 Our paper has been accepted by [**NeurIPS 2025 Efficient Reasoning Workshop**](https://efficient-reasoning.github.io/)!
-- **[2025.10.13]** 📸 Excited to have a tutorial video for AgentFlow covered by Discover AI on **[YouTube](https://www.youtube.com/watch?v=kIQbCQIH1SI)**!
-- **[2025.10.10]** 🚀 Our X [post](https://x.com/lupantech/status/1976016000345919803) received **1K+ likes**! Feel free to check out the post and join the discussion! 💬
-- **[2025.10.08]** 🔥 We are honored to be featured as 🤗 HuggingFace **[Daily Paper #2](https://huggingface.co/papers/2510.05592)**.
-```
-
-**File:** README.md (L41-50)
-```markdown
-#### 🌟 Why AgentFlow?
-AgentFlow is a **trainable, tool-integrated agentic framework** designed to overcome the **scalability** and **generalization limits** of today’s tool-augmented reasoning approaches. 
-
-Unlike prevailing approaches such as [Search-R1](https://github.com/PeterGriffinJin/Search-R1) which train a **single LLM** to interleave reasoning steps with tool calls, **AgentFlow** introduces a **modular agentic system** with four specialized modules: 🧭 **Planner**, 🛠 **Executor**, ✅ **Verifier**, and ✍️ **Generator**.
-
-![framework_overall](assets/img/framework.png)
-
-For effective planning and tool use, the framework directly **optimizes planner agent within the system** in an **online fashion** using **Flow-based Group Refined Policy Optimization (Flow-GRPO)**, achieving superior performance across diverse domains with improved tool-calling reliability and long-horizon reasoning capabilities.
-
-![flow_grpo](assets/img/flow_grpo.png)
-```
-
-**File:** README.md (L66-69)
-```markdown
-- 🧩 **Modular Agentic System** – Four specialized agent modules (**Planner**, **Executor**, **Verifier**, **Generator**) that coordinate via evolving memory and integrated tools across multiple turns.  
-- 🔗 **Multi-Tool Integration** – Seamlessly connect with diverse tool ecosystems, including `base_generator`, `python_coder`, `google_search`, `wikipedia_search`, `web_search`, and more.  
-- 🎯 **Flow-GRPO Algorithm** – Enables **in-the-flow agent optimization** for **long-horizon reasoning tasks** with sparse rewards.
-- 📈 **Proven Results** – **AgentFlow (7B Backbone)** beats top baselines on 10 benchmarks, with **+14.9% search**, **+14.0% agentic**, **+14.5% math**, **+4.1% science**, even outperforming ~200B-parameter **GPT-4o**.
-```
-
-**File:** README.md (L74-81)
-```markdown
-**AgentFlow (Qwen-2.5-7B-Instruct Backbone)** outperforms top baselines on 10 benchmarks:  
-- **+14.9%** on search  
-- **+14.0%** on agentic reasoning  
-- **+14.5%** on math  
-- **+4.1%** on science  
-
-💡 Even surpasses larger proprietary models like **GPT-4o (~200B)**.
-
-```
-
-
-
-只训练 Planer
-
 | Agent Module | Primary Responsibility       | Key Operations| Code Location|
 |-------|-------|----|--------|
 | Planner      | Planning and decision-making | Query analysis, next step generation, tool selection, verification, output generation |`agentflow/agentflow/models/planner.py`  |
@@ -477,4 +423,5 @@ Ray Worker 的解耦设计使得替换并行策略（如切换到 FSDP2 或 Mega
 2. **环境上下文过长** – 检查对应环境管理器的 `history_length` 与模板逻辑（例如 `WebshopEnvironmentManager.build_text_obs()` 在超过 13k 字符时会回退到无历史模板）。
 3. **奖励恒为 0** – 确认 `episode_rewards` 是否真的写入 `non_tensor_batch`（`rollout_loop.py:363-388`），以及奖励管理器是否启用了 `normalize_by_length`。
 4. **多模态 OOM** – 图片会被 `process_image()` 限制在 `[256^2, 2048^2]` 像素区间，可按需调整；此外记得在配置中设置合适的 `max_prompt_length` 与 `ppo_max_token_len_per_gpu`。
+
 
