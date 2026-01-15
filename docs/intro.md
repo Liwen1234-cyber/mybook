@@ -15,6 +15,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/15/%e4%b8%ba%e4%bb%80%e4%b9%88%e8%a6%81%e7%89%ba%e7%89%b2%e5%ad%a9%e5%ad%90%ef%bc%9f/">为什么要牺牲孩子？</a>- by onojyun - Jan 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-03">尝试让AI手搓个TTF格式生成器</a>- by est - Jan 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/14/%e8%a7%92%e8%89%b2%e6%89%ae%e6%bc%94/">角色扮演</a>- by onojyun - Jan 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-02">精打细算VPS扫除</a>- by est - Jan 13, 2026</li>
@@ -32,7 +33,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/04/%e8%bd%a6%e7%a5%b8-ix/">车祸 IX</a>- by onojyun - Jan 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/03/%e5%8f%8c%e8%83%9e%e8%83%8e/">双胞胎</a>- by onojyun - Jan 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-01">LLM的弱点——不能很好的讲笑话？</a>- by est - Jan 1, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2025/12/31/%e6%b6%88%e9%98%b2%e6%84%8f%e8%af%86/">消防意识</a>- by onojyun - Dec 31, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-14">礼教的核心议题是——认爹</a>- by est - Dec 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11494">让炼丹更科学一些（四）：新恒等式，新学习率</a>- by sci_spaces - Dec 26, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-13">“缸中之脑” 被我破解了</a>- by est - Dec 26, 2025</li>
