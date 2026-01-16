@@ -60,6 +60,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=-6P_NvnDSOI"><img width="200px" src="http://img.youtube.com/vi/-6P_NvnDSOI/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=-6P_NvnDSOI">疑似映射中共宣传口，麦当劳中国最新广告“绝不打没准备的蛋”遭紧急下架。伊朗抗议死亡人数或已过万， 中共希望哈梅内伊&quot;克服困难&quot;，美国总统特朗普呼吁伊朗爱国者继续抗争。【雪花每日新闻】</a></td>
+<td>Jan 15, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=LR-17MBjfwo"><img width="200px" src="http://img.youtube.com/vi/LR-17MBjfwo/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=LR-17MBjfwo">Li社区网络行动主义年度报告发布 以行动重塑民主中国的希望。伊朗抗议以致数百人死亡，特朗普宣布随时准备对伊朗人民提供帮助。三名女生因cos日漫“我的英雄学院”角色被人当街施暴【雪花每日新闻】</a></td>
 <td>Jan 13, 2026</td></tr>
@@ -86,9 +89,6 @@ slug: /
 <td>Jan 3, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=LvTL44cir54"><img width="200px" src="http://img.youtube.com/vi/LvTL44cir54/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=LvTL44cir54">极权体制的“恐聚症”：全国戒备防止民众跨年，各地市民因放烟花被捕【雪花每日新闻】</a></td>
-<td>Jan 3, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=_AtrkVD8J4M"><img width="200px" src="http://img.youtube.com/vi/_AtrkVD8J4M/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=_AtrkVD8J4M">为什么感受到压迫的人，最终大都选择了屈从？这个故事道破了真相！《血孩子》[美]奥克塔维娅·巴特勒（Bloodchild, by Octavia Butler）</a></td>
 <td>Jan 3, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
