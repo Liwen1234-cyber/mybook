@@ -15,6 +15,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-04">python版的mtr&lpar;traceroute for macOS&rpar;</a>- by est - Jan 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/15/%e4%b8%ba%e4%bb%80%e4%b9%88%e8%a6%81%e7%89%ba%e7%89%b2%e5%ad%a9%e5%ad%90%ef%bc%9f/">为什么要牺牲孩子？</a>- by onojyun - Jan 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-03">尝试让AI手搓个TTF格式生成器</a>- by est - Jan 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/14/%e8%a7%92%e8%89%b2%e6%89%ae%e6%bc%94/">角色扮演</a>- by onojyun - Jan 14, 2026</li>
@@ -43,8 +44,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-378.html">科技爱好者周刊（第 378 期）：预测是新的互联网热点</a>- by ruanyifeng - Dec 19, 2025</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/on-the-bride-receiving-ceremony-and-door-blocking-games-in-chinese-weddings/">论中式婚礼中的接亲与堵门游戏</a>- by stephenleng - Dec 17, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11480">让炼丹更科学一些（三）：SGD的终点损失收敛</a>- by sci_spaces - Dec 16, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-15">gpt5.1 释义意大利、乌克兰国歌歌词</a>- by est - Dec 12, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11469">让炼丹更科学一些（二）：将结论推广到无界域</a>- by sci_spaces - Dec 12, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stdin-15">gpt5.1 释义意大利、乌克兰国歌歌词</a>- by est - Dec 12, 2025</li><!-- BLOG:END -->
 
 </details>
 
