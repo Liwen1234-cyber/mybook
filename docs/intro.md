@@ -60,6 +60,12 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=Ej99MSDyhCE"><img width="200px" src="http://img.youtube.com/vi/Ej99MSDyhCE/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Ej99MSDyhCE">CIA再次公开招募中国线人，详细科普如何“网络投稿”。斩杀线登上纽约时报头版 中国紧急封禁相关词条。伊朗戒严 普京呼吁各国遵守国际法【雪花每日新闻】</a></td>
+<td>Jan 17, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=GuotF3KyVAE"><img width="200px" src="http://img.youtube.com/vi/GuotF3KyVAE/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=GuotF3KyVAE">每个键政圈博主都该看一看！请对你的书写负责，因为正是它们汇成了历史！《作家城堡》[德] 乌韦·诺伊玛尔（Das Schloss der Schriftsteller, by Uwe Neumahr）</a></td>
+<td>Jan 17, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=RbTgbE_okYM"><img width="200px" src="http://img.youtube.com/vi/RbTgbE_okYM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=RbTgbE_okYM">炒至天价的拉布布，实际来自监狱和童工。中国劳工观察发布调查报告，系统揭露拉布布制造中的血汗工厂。艾未未回国后盛赞中国发展，坦言中国护照是他永远的胎记【雪花每日新闻】</a></td>
 <td>Jan 16, 2026</td></tr>
@@ -83,13 +89,7 @@ slug: /
 <td>Jan 9, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=1HMK98JWi7w"><img width="200px" src="http://img.youtube.com/vi/1HMK98JWi7w/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=1HMK98JWi7w">伊朗反哈梅内伊抗议进入第十天，各地民众走上街头，警察倒戈，人民呼吁回归世俗。日本参议员石平访问台湾，称自己用行动证明中华民国与中华人民共和国互不隶属【雪花每日新闻】</a></td>
-<td>Jan 8, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=3n02wXT7oEo"><img width="200px" src="http://img.youtube.com/vi/3n02wXT7oEo/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=3n02wXT7oEo">马杜罗在纽约被游街示众，全程松弛感拉满，合影比耶拜年。全球庆祝独裁者被捕，唯独中国官媒如丧考妣，李毅激愤落泪狂扇自己巴掌【雪花每日新闻】</a></td>
-<td>Jan 5, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=DDr9wv47Cic"><img width="200px" src="http://img.youtube.com/vi/DDr9wv47Cic/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=DDr9wv47Cic">川普活捉马杜罗，美军1小时22分速通委内瑞拉，完成搜打撤。国内报复社会事件频发，网友制作《完全防止张献忠手册》【雪花每日新闻】</a></td>
-<td>Jan 3, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jan 8, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
