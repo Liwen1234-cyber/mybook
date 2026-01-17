@@ -2,7 +2,7 @@
 
 # 1. Introduction：人工智能概述
 
-## 1.1 人工智能概念与分支：
+## 1.1 人工智能概念与分支
 
 * 人工智能(Artificial Intelligence)是让各类机器载体上模拟并拥有类似生物的智能，让机器可以进行感知、学习、识别、推理等行为的计算机科学技术。
 
@@ -183,7 +183,7 @@
 
 ![](<images/截屏2023-04-14 下午10.59.20.png>)
 
-*图源邱锡鹏《神经网络与深度学习》，下同*
+
 
 * 浅层学习(Shallow Learning)，也称为表面学习或者传统学习，是一种机器学习方法，其主要通过构建浅层的、较简单的模型来进行模式识别、分类、回归等任务。
 
@@ -297,7 +297,7 @@ Eg. 如果想要建立起一个识别财务报表是否舞弊的模型：f(财�
 
 ![](<images/截屏2023-04-14 上午11.40.14.png>)
 
-## 2.1 神经网络概述：从MNIST手写数据集开始！
+## 2.1 神经网络概述：从MNIST手写数据集开始
 
 ### 2.1.1 语义鸿沟：为什么让机器产生智能这么难？
 
@@ -313,7 +313,7 @@ Eg. 如果想要建立起一个识别财务报表是否舞弊的模型：f(财�
 
 尽管人眼可以很轻易的去手写的数字，但如果我们把随便一张由人来手写的个位数字扔给计算机，让计算机从0～9中判断出来我们写的数字是哪一张，这件事就会变得非常困难。人类通过视觉感知能够轻松地理解图像中的内容(一张手写的3；一张路况图里的指示灯，行人和汽车)，包括物体、场景、语义信息等，并能够从图像中提取高级语义特征，如物体的形状、颜色、纹理、空间关系等；但是，计算机在处理图像时通常只能看到一些低级的视觉特征，如像素值、颜色直方图、边缘等，并且缺乏对图像高级语义信息的理解能力。**我们称这种人机差异为“语义鸿沟(Semantic Gap)”。**
 
-### 2.1.2 MNIST手写数据集的特征：把一张图表示为一个784维的向量！
+### 2.1.2 MNIST手写数据集的特征：把一张图表示为一个784维的向量
 
 对于一张黑白的手写的数字，我们应该以什么作为它的特征，输入给机器让他学习呢？答案是，构成这张图的28\*28=784个像素点的灰度！对于每一个像素，我们都给他赋一个从0到1的值。**一个像素点越黑，他就越接近0；一个像素点越白，他就越接近1。那么……**
 
@@ -363,7 +363,7 @@ A：激活函数通常作用于神经元的加权输入/激活前的值(weighted
 
 4. **Softmax函数：将输入映射为概率分布**(输出的向量的每一个值都为正而且元素之和为一)。常用于多分类问题的输出层。
 
-在手写的例子中，我们可以先用Sigmoid函数，那么神经元a9之中发生的事情就为：$ 
+在手写的例子中，我们可以先用Sigmoid函数，那么神经元a9之中发生的事情就为：$
 a_9=\sigma(\sum_{n=1}^8w_na_n-b_9)$，其中
 
 $\sigma ()$是对括号内的数字进行Sigmoid运算的意思。这里多出来了一个b，我们称之为偏置(Bias)，因为我们希望加权之和足够大，才可以让一个神经元得到激活。
@@ -380,7 +380,7 @@ A：激活函数引入了非线性操作，使得神经网络可以更好地拟�
 
 ![](<images/截屏2023-04-15 下午1.31.34.png>)
 
-#### 2.1.4.1 输入层和输出层：非常好理解！
+#### 2.1.4.1 输入层和输出层：非常好理解
 
 * 在前面的2.1.2里我们提到了，我们把一张手写的数字表示成了一个784维的向量，那么我们给向量的每一个元素都匹配一个神经元，那么输入层就有了784个神经元。输入层负责接收输入数据。
 
@@ -418,13 +418,13 @@ A：激活函数引入了非线性操作，使得神经网络可以更好地拟�
 
 这样的话，如果真的写了一横，产生的加权
 
-$ 
+$
 a_i^2=\sigma(\sum_{n=1}^tw_{1n}a_{1n}-b_i)
 $就最大了！
 
 隐层的存在使得神经网络具有强大的表达能力，能够处理复杂的非线性关系，并从输入数据中自动提取有用的特征。隐层的神经元数量、激活函数的选择以及层次结构的设计等因素都会对神经网络的性能和学习能力产生影响，因此在设计和训练神经网络时，隐层的设置通常需要经验和调优。
 
-#### 2.1.4.4 整个神经网络，就是一个有13002个可调节参数的超级大函数！
+#### 2.1.4.4 整个神经网络，就是一个有13002个可调节参数的超级大函数
 
 因为每条线都代表一个权重参数，每一个非输入层的神经元又都有一个自己的偏置，所以光是这个非常基础简单的神经网络，都有13002个参数可供调节。
 
@@ -584,7 +584,7 @@ OK，现在我们想象一个稍微复杂一点的二元函数：$z=f(x,y)$。�
 
 * 设有一个 n 变量的函数 $f(x_1, x_2, \ldots, x_n)$。
 
-* 这个函数在某一点 $(x_1^0, x_2^0, \ldots, x_n^0)$ 处的梯度记作 $\nabla f(x_1^0, x_2^0, \ldots, x_n^0)$ ，或： 
+* 这个函数在某一点 $(x_1^0, x_2^0, \ldots, x_n^0)$ 处的梯度记作 $\nabla f(x_1^0, x_2^0, \ldots, x_n^0)$ ，或：
 
 * $\frac{\partial f}{\partial x_1}(x_1^0, x_2^0, \ldots, x_n^0)\mathbf{i} + \frac{\partial f}{\partial x_2}(x_1^0, x_2^0, \ldots, x_n^0)\mathbf{j} + \ldots + \frac{\partial f}{\partial x_n}(x_1^0, x_2^0, \ldots, x_n^0)\mathbf{k}$
 
@@ -873,17 +873,17 @@ $\begin{bmatrix}
 
 **池化层(Pooling Layer)**于在特征图上进行**下采样(Downsampling)**。池化操作通常在卷积操作之后，可以帮助网络降低特征图的空间尺寸，并减少网络的参数数量，从而降低计算复杂度。
 
-#### 3.2.2.1 图解池化层：
+#### 3.2.2.1 图解池化层
 
 参考下图，对于一个20\*20的特征图，我们选择了一个10\*10的池化窗口，且池化步长为10，最后我们下采样得到了一个2\*2的矩阵。
 
 ![](<images/截屏2023-04-16 下午4.09.50.png>)
 
-#### 3.2.2.2 池化类型：
+#### 3.2.2.2 池化类型
 
 池池化层可以使用不同类型的池化操作，如最大池化(Max Pooling)、平均池化(Average Pooling)、全局平均池化(Global Average Pooling)等。一般来说我们都采用最大池化，即池化窗口中最大的一个元素，就是最后我们保留下来的元素。
 
-#### 3.2.2.3 池化层的主要功能：
+#### 3.2.2.3 池化层的主要功能
 
 1. 下采样(Downsampling)：池化层通过将特征图上的一组相邻像素值合并为一个代表性的值，从而降低特征图的尺寸。这样可以减小模型的计算复杂度，并且有助于提取局部特征。
 
@@ -1134,7 +1134,6 @@ $z^f=\sigma(W^f*[h^{t-1},x^t]+b^f)$
 > $z^i=\sigma(W^i*[h^{t-1},x^t]+b^i)$
 >
 > * tanh网络：用一个权重矩阵$W$来创建向量z(或者状态候选向量$\tilde{C^t}$)，他代表了这一步的输入信息。
-
 > $z=\tilde{C^t}=tanh(W*[h^{t-1},x^t]+b)$
 >
 > * 现在我们让$z\odot z^i$，就相当于把当前输入的东西的有价值的东西给记了下来。
@@ -1355,7 +1354,7 @@ $U_t = R_t+R_{t+1}+R_{t+2}+...$
 
 $U_t = R_t+\gamma R_{t+1}+\gamma^2 R_{t+2}+...$
 
-其中，$R_t$为第t次Action时系统给的奖励，$\gamma$是折现率，是一个介入0～1的实数。 
+其中，$R_t$为第t次Action时系统给的奖励，$\gamma$是折现率，是一个介入0～1的实数。
 
 $P[S'=s'|S=s,A=a]=p(s'|s,a)$
 
@@ -1887,13 +1886,13 @@ Encoder RNN负责对源语言进行编码，学习源语言的隐含特征。Enc
 
 很好理解，那么损失函数就是前一步最终生成的整个词表的概率分布与标准答案对应的one-hot向量的交叉熵函数，我们基于这个损失函数对RNN网络做梯度下降，从而让模型预测的越来越准。
 
-2. **预测时：**自产自销，每一步预测的结果，都送给下一步作为输入。这样的输出方法我们称为**自回归(Auto-regressive)**。参考下图，根据第一个输入\<start>符号和编码器送来的表示向量，先生成了预测结果$\hat{y_1}$。而后，根据前一步的输出$\hat{y_1}$(而不是标准答案$y_1$)，我们生成预测结果$\hat{y_2}$.后面我们会知道，GPT就是一个自回归的文本生成模型。自回归形式天然适合Generative的 场景，这不难理解，就像是我们写文章是从左往右边写边想的一样。
+1. **预测时：**自产自销，每一步预测的结果，都送给下一步作为输入。这样的输出方法我们称为**自回归(Auto-regressive)**。参考下图，根据第一个输入\<start>符号和编码器送来的表示向量，先生成了预测结果$\hat{y_1}$。而后，根据前一步的输出$\hat{y_1}$(而不是标准答案$y_1$)，我们生成预测结果$\hat{y_2}$.后面我们会知道，GPT就是一个自回归的文本生成模型。自回归形式天然适合Generative的 场景，这不难理解，就像是我们写文章是从左往右边写边想的一样。
 
 ![](images/image-21.png)
 
 Decoder的初始隐状态是基于Encoder RNN的输出，所以我们把Decoder称为一个条件语言模型。
 
-## 7.2 详解Decoder：他就是个语言模型！
+## 7.2 详解Decoder：他就是个语言模型
 
 ### 7.2.1 为什么训练和预测时的Decoder不一样？
 
@@ -2305,7 +2304,7 @@ ELMo模型使用的是特定任务上训练好的双向LSTM(bi-LSTM)进行词嵌
 
 参考资料：[一个介绍ELMo论文的PPT](https://www.slideshare.net/shuntaroy/a-review-of-deep-contextualized-word-representations-peters-2018)
 
-[【自然语言处理】ELMo, GPT等经典模型的介绍与对比 ](https://blog.csdn.net/weixin_39574469/article/details/119741048?ops_request_misc=%257B%2522request%255Fid%2522%253A%2522168208647816800186569091%2522%252C%2522scm%2522%253A%252220140713.130102334..%2522%257D\&request_id=168208647816800186569091\&biz_id=0\&utm_medium=distribute.pc_search_result.none-task-blog-2~all~top_positive~default-1-119741048-null-null.142^v86^control_2,239^v2^insert_chatgpt\&utm_term=ELMo\&spm=1018.2226.3001.4187) By CSDN用户 [张小猪的家](https://blog.csdn.net/weixin_39574469)
+[【自然语言处理】ELMo, GPT等经典模型的介绍与对比](https://blog.csdn.net/weixin_39574469/article/details/119741048?ops_request_misc=%257B%2522request%255Fid%2522%253A%2522168208647816800186569091%2522%252C%2522scm%2522%253A%252220140713.130102334..%2522%257D\&request_id=168208647816800186569091\&biz_id=0\&utm_medium=distribute.pc_search_result.none-task-blog-2~all~top_positive~default-1-119741048-null-null.142^v86^control_2,239^v2^insert_chatgpt\&utm_term=ELMo\&spm=1018.2226.3001.4187) By CSDN用户 [张小猪的家](https://blog.csdn.net/weixin_39574469)
 
 ![](images/image-36.png)
 
@@ -2794,9 +2793,9 @@ Transformer里可以调的参数其实并不多。
 
 * ULM-FiT这篇文章的作者想说，错的不是对LM做微调，问题出在我们缺乏如何有效训练它们的知识。相比于CV，NLP模型往往更浅，所以需要不同的微调方案。
 
-> - We propose a new method, Universal Language Model Fine-tuning (ULMFiT) that addresses these issues and enables robust inductive transfer learning for any NLP task, **akin to fine-tuning ImageNet models**: The same 3-layer LSTM architecture— with the same hyperparameters and no additions other than tuned dropout hyperparameters— outperforms highly engineered models and transfer learning approaches on six widely studied text classification tasks.
+> * We propose a new method, Universal Language Model Fine-tuning (ULMFiT) that addresses these issues and enables robust inductive transfer learning for any NLP task, **akin to fine-tuning ImageNet models**: The same 3-layer LSTM architecture— with the same hyperparameters and no additions other than tuned dropout hyperparameters— outperforms highly engineered models and transfer learning approaches on six widely studied text classification tasks.
 
-### 11.2.3 Cookie Monster的使用步骤：
+### 11.2.3 Cookie Monster的使用步骤
 
 #### 11.2.3.1 Cookie Monster提出的三个新的微调技术
 
@@ -2845,7 +2844,7 @@ ULM-FiT之前，NLP领域的Fine-tuning一直存在过拟合、灾难性遗忘�
 
 ***
 
-# 12.  它来了它来了，终于等到你！大篇幅详解GPT，GPT-2与GPT3！
+# 12.  它来了它来了，终于等到你！大篇幅详解GPT，GPT-2与GPT3
 
 **如果对Transformer还不熟悉，千万先回到第十章去把Transformer学明白！**
 
@@ -2993,7 +2992,6 @@ $L_3(\mathcal C)=\lambda L_1(\mathcal C)+L_2(\mathcal C)$
 通过这样的方法，这四个自任务就都变成了序列+标注的形式。尽管各自的形式还是稍微有一些不一样，**但不管输入形式如何、输出构造如何，中间的Transformer他是不会变的**。不管怎样，我们都不去改图中的Transformer的模型结构，这是GPT和之前工作的区别，也是这篇文章的一个核心卖点。
 
 > Previous work proposed learning task specific architectures on top of transferred representations . Such an approach re-introduces a significant amount of task-specific customization and does not use transfer learning for these additional architectural components. **Instead, we use a traversal-style approach, where we convert structured inputs into an ordered sequence that our pre-trained model can process. These input transformations allow us to avoid making extensive changes to the architecture across tasks.**
-
 > 到这里过，你可能还是会觉得比较困惑——因为GPT好像没什么新的！真正的卖点无非是在于12.1.2.3中提到的Task-specific input transformations。那么它是怎么做到如今这么复杂的问答的？耐心继续看下去吧！
 
 ***
@@ -3083,7 +3081,7 @@ MQAN具体是怎么做的这里先不展开讲了，但把各种下游子任务�
 
 那该怎么办？答案是站在巨人的肩膀上：12.2.1.2提到的[NLP十项全能竞赛](https://arxiv.org/abs/1806.08730)给我们带来了灵感！
 
-> But as exemplified in McCann et al. (2018), language provides a flexible way to specify tasks, inputs, and outputs, all as a sequence of symbols. For example, a translation training example can be written as the sequence (**`translate to french`**`, english text, french text`). Likewise, a reading comprehension training example can be written as` (`**`answer the question`**`, document, question, answer)`。
+> But as exemplified in McCann et al. (2018), language provides a flexible way to specify tasks, inputs, and outputs, all as a sequence of symbols. For example, a translation training example can be written as the sequence (**`translate to french`**`, english text, french text`). Likewise, a reading comprehension training example can be written as`(`**`answer the question`**`, document, question, answer)`。
 
 **也就是说，实现Zero-shot learning的前提就是，我们得能够做到不需要针对下游的任务，给模型的输入结构做专门的设计；而是只需要给模型指示，也就是提示词(Prompt)就好了。**Prompt这个词终于出现了！！！鼓掌！！！！
 
@@ -3262,7 +3260,7 @@ OpenAI在论文中几乎没怎么透露模型训练的具体细节，对超参�
 
 “我OpenAI就是饿死，死外边，从这里跳下去，也不会用你们Fine-tuning一点东西。”———“真香！”
 
-GPT-3即使没有怎么被训练用于代码生成，依然可以输出一些简单的代码，不过整体性能非常低罢了。那么，如果说给模型数量可观的代码，是不是这个模型就可以在代码生成上取得比较好的效果，甚至实现帮助程序员完成代码，作为一个辅助工具的作用？Codex就是这个思想。OpenAI团队收集了Github上所有的不重复的python代码，总计179GB(这引起了广泛的抨击)，并对收集的代码进行了简单过滤，去掉了过大的文件(>1MB)和过长的代码(>100行或单行超过1000个字符)，形成了一个数据集。利用这些数据集，他们Fine-tune了一个GPT3模型。
+GPT-3即使没有怎么被训练用于代码生成，依然可以输出一些简单的代码，不过整体性能非常低罢了。那么，如果说给模型数量可观的代码，是不是这个模型就可以在代码生成上取得比较好的效果，甚至实现帮助程序员完成代码，作为一个辅助工具的作用？Codex就是这个思想。OpenAI团队收集了Github上所有的不重复的Python代码，总计179GB(这引起了广泛的抨击)，并对收集的代码进行了简单过滤，去掉了过大的文件(>1MB)和过长的代码(>100行或单行超过1000个字符)，形成了一个数据集。利用这些数据集，他们Fine-tune了一个GPT3模型。
 
 虽然说Codex看起来很牛逼很特别，但是介绍它并不需要讲更多的复杂的原理：
 
@@ -3278,18 +3276,17 @@ Codex背后的论文：[【arxiv】Evaluating Large Language Models Trained on C
 
 > **Tune GPT-3以让其学会代码是我们收集的通往ChatGPT的第一块拼图！**
 >
-> 之所以要专门花篇幅介绍看起来没什么的CODEX，是因为有很多人推测(or认为)ChatGPT这样的大模型之所以涌现出了复杂的逻辑推理能力，多少是因为其学习了代码生成，在这个过程中大语言模型学会了Reasoning。参考：[How does GPT Obtain its Ability? Tracing Emergent Abilities of Language Models to their Sources](https://yaofu.notion.site/How-does-GPT-Obtain-its-Ability-Tracing-Emergent-Abilities-of-Language-Models-to-their-Sources-b9a57ac0fcf74f30a1ab9e3e36fa1dc1#929906a4292b4cceadabd92c47f3843f)，By [Yao Fu](https://franxyao.github.io/), yao.fu@ed.ac.uk
+> 之所以要专门花篇幅介绍看起来没什么的CODEX，是因为有很多人推测(or认为)ChatGPT这样的大模型之所以涌现出了复杂的逻辑推理能力，多少是因为其学习了代码生成，在这个过程中大语言模型学会了Reasoning。参考：[How does GPT Obtain its Ability? Tracing Emergent Abilities of Language Models to their Sources](https://yaofu.notion.site/How-does-GPT-Obtain-its-Ability-Tracing-Emergent-Abilities-of-Language-Models-to-their-Sources-b9a57ac0fcf74f30a1ab9e3e36fa1dc1#929906a4292b4cceadabd92c47f3843f)，By [Yao Fu](https://franxyao.github.io/), <yao.fu@ed.ac.uk>
 
 ***
 
-# 13. 预训练语言模型的新范式：Prompting！
+# 13. 预训练语言模型的新范式：Prompting
 
 ![](images/image-69.png)
 
 参考*12.3*，GPT-3提出了一个重要的概念—**上下文学习(in-context learning, ICL)**。
 
 > ICL其实就是Prompting的祖师爷，其一举把预语言模型实现下游任务应用的范式从Fine-Tuning时代引入到了Prompting时代。紧接着，面向超大预训练语言模型，Prompting出现了三个主要范式：上下文学习ICL，指令精调Instruction-tuning和思维链CoT。
-
 > Now, as of this writing in 2021, **we are in the middle of a second sea change, in which the “pre-train, fine-tune” procedure is replaced by one in which we dub “pre-train, prompt, and predict”.** In this paradigm, instead of adapting pre-trained LMs to downstream tasks via objective engineering, downstream tasks are reformulated to look more like those solved during the original LM training with the help of a textual prompt.
 >
 > ——[Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods in Natural Language Processing](https://arxiv.org/pdf/2107.13586.pdf)
@@ -3307,15 +3304,11 @@ Codex背后的论文：[【arxiv】Evaluating Large Language Models Trained on C
 ## 13.1 概念辨析：Prompting、Prompt tuning还有Prompt Learning
 
 > Prompting，指的是给语言模型输入一段特定的文本(即提示词)，从而引导模型去生成特定的我们想要的输出文本。他其实就类似我们在ChatGPT里打字的过程啦。
-
 > **Prompting refers to the process of giving a specific prompt or input text to a language model to guide its generation of a specific output text.** The prompt text can be in the form of a question, a sentence, or a few words that are related to the desired output. The language model then generates the output text based on the prompt and its own internal understanding of the language.
 >
 > In other words, Prompting is a technique used to guide the generation of specific output text using a language model, while Prompt Tuning is a technique used to adapt a pre-trained language model to a specific downstream task by fine-tuning it on task-specific data using prompts.
-
 > Prompting Tuning(提示微调)，和微调会更接近，是自动化生成“软提示”的一种方法。具体怎么work后面会介绍，不过在这里我们只需知道，Prompt tuning是微调的一种特殊形式，它是会改变模型的权重参数的，但它又比fine-tuning参数高效得多。
-
 > **"Prompt tuning", a simple yet effective mechanism for learning "soft prompts" to condition frozen language models to perform specific downstream tasks.**nlike the discrete text prompts used by GPT-3, soft prompts are learned through backpropagation and can be tuned to incorporate signal from any number of labeled examples. ——[The Power of Scale for Parameter-Efficient Prompt Tuning](https://arxiv.org/abs/2104.08691)
-
 > 先用一个高亮块快速讲清楚提示学习的定义：
 >
 > > **提示学习(Prompt Learning)是一个非常General的术语，可以理解为涉及到提示词的机器学习范式都算是提示学习。**单来说是通过一些方法编辑下游任务的输入，使其形式上模拟模型预训练过程使用的数据与任务。比如做情感分类任务时，监督学习的做法是输入“我今天考砸了”，模型输出分类的分数或分布，而提示学习的做法则是在“我今天考砸了”后拼接上自然语言描述“我感觉很 ____”，让模型生成后面的内容，再根据某种映射函数，将生成内容匹配到某一分类标签。
@@ -3327,7 +3320,6 @@ Codex背后的论文：[【arxiv】Evaluating Large Language Models Trained on C
 > **传统的预训练+微调**：预训练完后，利用有标签的下游数据集对模型做微调，这需要改变模型的权重与偏置参数。而后，基于下游任务输入x，模型预测输出y: P(y|x)。
 >
 > **新范式预训练+Prompt+Predict**：基于输入x，根据模版(Template)将其转为特定的结构化提示x'，x'是一个具有一定格式但是不完整的句子，有一些字段还没有被填充。对于x'，模型会基于概率对其进行填充，得到完整的输入$\hat x$。基于这个$\hat x$，模型再预测输出y。
-
 > Prompt learning is a general term that refers to the use of prompts in machine learning.  In the context of natural language processing, prompt learning involves training a language model to understand and respond to a specific set of prompts.
 
 最后再额外提一嘴Prompt Engineering。语言的发展经历了四个范式：基于符号主义的全监督学习时代、基于神经网络的全监督学习时代、预训练+微调阶段和预训练+提示词+预测阶段，这四个阶段分别对应了四类工程：特征工程(手动提取特征)、结构工程(搭建更好的神经网络结构以更好的提取特征)、目标工程(选取好的目标函数)和提示工程。**提示工程**，指的是精心去设计提示词Prompt，以让语言模型可以生成我们想要的输出，最大的发挥语言模型的潜力。
@@ -3554,7 +3546,6 @@ Prompt最早是研究者们为了下游任务设计出来的一种输入形式�
 > 对于一些软提示方法，例如Prefix-Tuning和P-tuning，他们重新审视了关于模版的定义，放弃了“模版由自然语言构成”这一常规要求，从而将模版的构建转化为连续参数优化问题，虽然简单，但却有效。
 >
 > ——[P-tuning:自动构建模版，释放语言模型潜能 - 科学空间|Scientific Spaces](https://spaces.ac.cn/archives/8295/comment-page-1) By 苏剑林大佬
-
 > 因为构建提示的目的是找到一种能让LM有效执行任务的方法，而不是供人使用，所以没有必要将提示限定为人类可理解的自然语言。正因如此，学者们又提出了连续提示(又称软提示)的方法，**直接在模型的嵌入空间中进行提示。**
 >
 > (说是这么说，但实际操作起来其实就是冻结模型的大部分参数，而只去fine-tune一部分代表了下游任务的参数，这部分没有被冻结的参数就是软提示)
@@ -3571,7 +3562,7 @@ Prompt最早是研究者们为了下游任务设计出来的一种输入形式�
 
 2. **更广泛的应用场景：**散这个限制可以使得模板可以适用于更广泛的应用场景。例如，对于一些非自然语言的任务，例如代码生成、机器翻译等，使用自然语言词汇表中的词向量来表示模板中的单词可能没有意义，因为这些任务需要的是代码或其他非自然语言的表示方式。
 
-#### 13.5.3.2 软提示为我们带来了什么：取消了模板由预训练的LM的参数决定的限制。
+#### 13.5.3.2 软提示为我们带来了什么：取消了模板由预训练的LM的参数决定的限制
 
 模板不再受预训练语言模型参数的参数化限制的意义在于，现在我们可以使用独立的模板参数来定义模板，而不需要依赖预训练语言模型的参数。
 
@@ -3649,7 +3640,7 @@ P-tuning，即通过在嵌入输入中插入可训练、微调的变量来学习
 
 **后面我们会看到，在2021年，软提示火了一整年，但后来谷歌依然用思维链提示，让硬提示狠狠的来了波文艺复兴。**
 
-### 13.5.4 推荐文章：
+### 13.5.4 推荐文章
 
 [【知乎】ChatGPT的前生: Prompting思想](https://zhuanlan.zhihu.com/p/608139212) By [潘小小](https://www.zhihu.com/people/pan-xiao-xiao-66-14)
 
@@ -3692,7 +3683,6 @@ P-tuning，即通过在嵌入输入中插入可训练、微调的变量来学习
 **这样的问题为什么会存在：Misaligned**
 
 > An Underlying Premise：我们反思这样的问题为什么会存在时，其实首先我们已经认可了一件前提：人工智能应该输出我们人类喜欢的、符合我们人类需求的东西，而不只是“精准”的下一词预测。
-
 > This is because the language modeling objective used for many recent large LMs—predicting the next token on a webpage from the internet—is different from the objective “follow the user’s instructions helpfully and safely” (Radford et al., 2019; Brown et al., 2020; Fedus et al., 2021; Rae et al., 2021; Thoppilan et al., 2022). Thus, we say that the language modeling objective is misaligned. Averting these unintended behaviors is especially important for language models that are deployed and used in hundreds of applications.
 
 我们每次向模型提一个问题，我们都期待模型给一个我们期待的，能够解决我们的问题而且安全无害的答案。这才是模型真正的目标函数。尽管LLM可以被以“Prompt”的输入来实现很多NLP任务，包括前面提到过的Zero-shot 0S、One-shot 1S、Few-shot FS，**但它的目标函数却很简单，无非是更好的去做下一词预测：**
@@ -3862,9 +3852,7 @@ Step3讲的其实非常简略，只是讲了算法思想的程度。如果想要
 * **InstructGPT models show promising generalization to instructions outside of the RLHF finetuning distribution.:泛化能力非常强，甚至可以从生成自然语言泛华到生成代码，从英语泛化到各种语言，哪怕代码生成、其他语言这些东西其实没有被RLHF微调过。**(相比之下，想要让GPT-3实现这些任务就更难，需要小心翼翼的去写prompt，而且哪怕这样有时候也会文不对题)
 
 > **We qualitatively probe InstructGPT’s capabilities, and find that it is able to follow instructions for summarizing code, answer questions about code, and sometimes follows instructions in different languages, despite these instructions being very rare in the fine-tuning distribution.**
-
 > In contrast, GPT-3 can perform these tasks but requires more careful prompting, and does not usually follow instructions in these domains.**This result is exciting because it suggests that our models are able to generalize the notion of “following instructions.”** They retain some alignment even on tasks for which they get very little direct supervision signal.
-
 > 这一结论也非常重要、非常激动人心(exciting)，因为OpenAI认为，这反映了**通过RLHF，InstructGPT不仅实现了更好的Alignment，它学到的东西可能还帮助他泛化到了“遵从指示”( our models are able to generalize the notion of “following instructions”)**。现在再回想起文章的标题，[Training language models to follow instructions with human feedback](https://arxiv.org/pdf/2203.02155.pdf)，便能理解这个标题的真正含义了。
 
 * **InstructGPT still makes simple mistakes：依然会犯一些无脑的错误，没有完全对齐**。不过这也正常啦，现在这样的效果已经很好了。
@@ -3885,7 +3873,7 @@ Step3讲的其实非常简略，只是讲了算法思想的程度。如果想要
 
 [参考：InstructGPT 论文精读【论文精读·48】](https://www.bilibili.com/video/BV1hd4y187CR/?buvid=ZE4EBEE92994324F407089826EE9BEE9DE8E\&is_story_h5=false\&mid=jOTTvC9MAcEUtHyHp%2B%2B2ww%3D%3D\&p=1\&plat_id=114\&share_from=ugc\&share_medium=iphone\&share_plat=ios\&share_session_id=AD8BBE31-8084-443E-99C6-F6936D247C54\&share_source=WEIXIN\&share_tag=s_i\&timestamp=1682653931\&unique_k=EPUNfG5\&up_id=1567748478)
 
-[参考：How does GPT Obtain its Ability? Tracing Emergent Abilities of Language Models to their Sources](https://yaofu.notion.site/How-does-GPT-Obtain-its-Ability-Tracing-Emergent-Abilities-of-Language-Models-to-their-Sources-b9a57ac0fcf74f30a1ab9e3e36fa1dc1#929906a4292b4cceadabd92c47f3843f) By [Yao Fu](https://franxyao.github.io/), yao.fu@ed.ac.uk
+[参考：How does GPT Obtain its Ability? Tracing Emergent Abilities of Language Models to their Sources](https://yaofu.notion.site/How-does-GPT-Obtain-its-Ability-Tracing-Emergent-Abilities-of-Language-Models-to-their-Sources-b9a57ac0fcf74f30a1ab9e3e36fa1dc1#929906a4292b4cceadabd92c47f3843f) By [Yao Fu](https://franxyao.github.io/), <yao.fu@ed.ac.uk>
 
 ### 13.6.6 所以指令微调都做了些什么
 
@@ -3953,7 +3941,7 @@ Self-consistency就是一个基于思维链的思想，去改变解码策略的�
 
 [关于涌现能力的介绍：【arxiv】Emergent Abilities of Large Language Models](https://arxiv.org/pdf/2206.07682.pdf)
 
-### 13.8.1 **什么是大语言模型的涌现**？——如果一种能力在较小的模型中不存在，但在较大的模型中存在，我们认为这种能力是涌现的。
+### 13.8.1 **什么是大语言模型的涌现**？——如果一种能力在较小的模型中不存在，但在较大的模型中存在，我们认为这种能力是涌现的
 
 > **Emergent abilities of LLMs**re formally defined as “the abilities that are not present in small models but arise in large models”, which is one of the most prominent features that distinguish LLMs from previous PLMs. It further introduces a notable characteristic when emergent abilities occur \[31]: performance rises significantly above random when the scale reaches a certain level.
 >
@@ -4005,7 +3993,6 @@ Self-consistency就是一个基于思维链的思想，去改变解码策略的�
 > 也就是说，涌现能力可能是一种海市蜃楼，主要是由于研究者选择了一种非线性或不连续地改变 per-token 错误率的度量，部分原因是由于拥有太少的测试数据，不足以准确估计较小模型的性能(从而导致较小的模型看起来完全不能执行任务)，另一部分原因是由于评估了太少的大规模模型。
 >
 > 参考：[斯坦福最新研究警告：别太迷信大模型涌现能力，那是度量选择的结果](https://mp.weixin.qq.com/s/tt9xYESUgw3V2c4XJu5ZVw)，机器之心
-
 > 也不要因为这篇文章就直接否定了涌现的存在，其实这篇文章也不完全严谨：
 >
 > 首先，许多任务指标的设计本来就无法是“线性”的，对于这类任务，不应该太强人所难。
@@ -4094,7 +4081,7 @@ BERT其实还有另一个预训练任务，即下一句 at预测(Next Sentence P
 
 > 也不想更新了，在Prompting时代看小模型的Fine-tune，意义不大捏
 
-# 15. 回看波澜壮阔的语言模型乃至NLP的发展史！
+# 15. 回看波澜壮阔的语言模型乃至NLP的发展史
 
 语言模型的发展历史分为三个阶段：全监督学习阶段、预训练+Fine-tuning阶段和预训练+Prompt+Predict阶段。
 
@@ -4250,15 +4237,15 @@ BERT其实还有另一个预训练任务，即下一句 at预测(Next Sentence P
 
 **语言模型学习过程的一种解释：是对数据的一种无损压缩，智能是无损压缩过程的副产物，压缩率越高智能越高。**[压缩下一个 token 通向超过人类的智能 - 知乎](https://zhuanlan.zhihu.com/p/619511222)
 
-## **chatLLM的训练分哪几个阶段**
+## chatLLM的训练分哪几个阶段
 
 大模型从训练任务上分三块：
 
 1\. 基座模型预训练。2. 基于基座模型的指令训练 3. 指令模型人类对齐训练
 
-## **预训练**
+## 预训练
 
-### **如何构造预训练数据**
+### 如何构造预训练数据
 
 预训练数据主要还是得来自互联网，一是直接下载自公开数据集比如C4，PILE，二是直接从互联网上爬取，然后自己清洗处理，比如CommonCrawl。数据特点是体量大，数据脏。主要任务就是数据清洗，对不同来源数据和类型数据分类管理，特别需要重视高质量中文数据的积累，我们主要从commomcrawl和知乎收集，CSDN，知网，题库
 
@@ -4269,7 +4256,7 @@ BERT其实还有另一个预训练任务，即下一句 at预测(Next Sentence P
 
 [LLMs训练的数据准备 - 知乎](https://zhuanlan.zhihu.com/p/619241179)
 
-### **预训练模型的选择**
+### 预训练模型的选择
 
 我们当前会使用[llama](https://arxiv.org/abs/2302.13971)开源模型作为我们的基座模型，一方面从头训练一个基座模型的算力要求可能超出了我们目前的能力范围，另一方面我们认为llama模型是经过了充分预训练比较有潜力的模型。我们的依据来源于以下几方面
 
@@ -4289,7 +4276,7 @@ BERT其实还有另一个预训练任务，即下一句 at预测(Next Sentence P
 
 
 
-### **如何训练LLM**
+### 如何训练LLM
 
 推荐阅读：
 
@@ -4309,27 +4296,27 @@ BERT其实还有另一个预训练任务，即下一句 at预测(Next Sentence P
 
 
 
-#### **训练LLM模型的难点**
+#### 训练LLM模型的难点
 
 一个模型参数不能完整放在一块显卡甚至一台机器上，所以在训练过程中需要根据实际硬件资源做三方面的权衡：
 
-- 算力与吞吐量
-- 通信
-- 开发效率
+* 算力与吞吐量
+* 通信
+* 开发效率
 
-#### **训练LLM需要了解的技术**
+#### 训练LLM需要了解的技术
 
-1.  并行策略
-    1.  数据并行，张量并行，管道并行
-    2.  Zero，fsdp
-    3.  HIVEMIND ，COLOSSAL-AI
-2.  通信方式：NCCL
-3.  其他：混合精度，bf16，Activation Checkpointing，flash attention，torch2.0， 8-bit Adam
-4.  主流实现：deepspeed， megatron，colossal-ai，bagua，fairscale(pytorch官方fsdp)
+1. 并行策略
+    1. 数据并行，张量并行，管道并行
+    2. Zero，fsdp
+    3. HIVEMIND ，COLOSSAL-AI
+2. 通信方式：NCCL
+3. 其他：混合精度，bf16，Activation Checkpointing，flash attention，torch2.0， 8-bit Adam
+4. 主流实现：deepspeed， megatron，colossal-ai，bagua，fairscale(pytorch官方fsdp)
 
 
 
-### **其他预训练LLM模型**
+### 其他预训练LLM模型
 
 目前在LLM的大部分模型都是受限的(api调用或者不公开)，只有少部分开源模型， 并且开源模型性能普遍不如受限模型：可以在这里找到更多LLM的信息：[Holistic Evaluation of Language Models (HELM)](https://crfm.stanford.edu/helm/latest/?models=1)
 
@@ -4337,83 +4324,81 @@ BERT其实还有另一个预训练任务，即下一句 at预测(Next Sentence P
 
 
 
-### **需要解决的问题**
+### 需要解决的问题
 
 当然llama模型存在几个问题需要我们去解决：
 
 当然llama存在一个问题，它是个纯英文训练的模型，中文能力很差，我们需要找到方法让llama模型的中英文能力得到平衡，所以我们需要搞明白以下问题
 
-1.  我们如何训练出一个业界最好的中英文LLMs
-    1.  是从头训练还是继续预训练
-    2.  继续预训练需要训练多少tokens
-    3.  中英文数据量怎么平衡？数据类型的比例有何影响
-    4.  怎么清理数据？怎么才算高质量的数据？数据质量对模型效果的影响有多少？
-2.  我们的实验规划应该怎么做？
-3.  哪些核心能力是跟基座模型相关性很大的，比如语言支持？代码生成？知识？多轮对话？这些核心能力，我们目前的现状如何？如何更好的支持？
-4.  关注我们与GPT-3.5有着代际差距的任务和指标，导致这么大差异的原因是否在基础模型上？如何通过基础模型优化来补短板
+1. 我们如何训练出一个业界最好的中英文LLMs
+    1. 是从头训练还是继续预训练
+    2. 继续预训练需要训练多少tokens
+    3. 中英文数据量怎么平衡？数据类型的比例有何影响
+    4. 怎么清理数据？怎么才算高质量的数据？数据质量对模型效果的影响有多少？
+2. 我们的实验规划应该怎么做？
+3. 哪些核心能力是跟基座模型相关性很大的，比如语言支持？代码生成？知识？多轮对话？这些核心能力，我们目前的现状如何？如何更好的支持？
+4. 关注我们与GPT-3.5有着代际差距的任务和指标，导致这么大差异的原因是否在基础模型上？如何通过基础模型优化来补短板
 
 
 
+## 指令训练
 
-
-## **指令训练**
-
-### **为什么需要指令学习**
+### 为什么需要指令学习
 
 [Scaling Instruction-Finetuned Language Models](https://arxiv.org/abs/2210.11416)
 
 [Self-Instruct: Aligning Language Model with Self Generated Instructions](https://arxiv.org/abs/2212.10560)
 
-### **如何构建指令数据集**
+### 如何构建指令数据集
 
-1.  通过chatgpt使用[self struct](https://arxiv.org/abs/2212.10560)生成，再通过人工清洗
-2.  通过标注人员和模型交互收集
-3.  通过公开模型测试收集
+1. 通过chatgpt使用[self struct](https://arxiv.org/abs/2212.10560)生成，再通过人工清洗
+2. 通过标注人员和模型交互收集
+3. 通过公开模型测试收集
 
 
-### **如何训练？指令数据对模型效果的影响？**
+### 如何训练？指令数据对模型效果的影响？
 
 [2303.14742.pdf (arxiv.org)](https://arxiv.org/pdf/2303.14742.pdf)
 
-### **什么是LoRA？什么是参数高效 P-Tuning**
+### 什么是LoRA？什么是参数高效 P-Tuning
 
 [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685)
 
 [Towards a Unified View of Parameter-Efficient Transfer Learning](https://arxiv.org/abs/2110.04366)
 
-### **成熟开源训练项目**
+### 成熟开源训练项目
 
 [GitHub - PhoebusSi/Alpaca-CoT: We extend CoT data to Alpaca to boost its reasoning ability. We are constantly expanding our collection of instruction-tuning data.](https://github.com/PhoebusSi/Alpaca-CoT)
 
 [GitHub - LianjiaTech/BELLE: BELLE: BE Large Language model Engine](https://github.com/LianjiaTech/BELLE)
 
-https://github.com/ymcui/Chinese-LLaMA-Alpaca
+<https://github.com/ymcui/Chinese-LLaMA-Alpaca>
 
-### **需要解决的问题**
+### 需要解决的问题
 
-1.  如何系统的进行指令学习训练？我们的研发路线图是什么？
-    1.  LLaMA模型英文指令学习最佳的训练规模是多少
-    2.  在LLaMA模型上通过中英混合的指令训练最佳训练规模是多少
-    3.  在中文预训练过的模型上中英混合的指令训练最佳训练规模是多少和问题2的最佳模型相比是否有优势
-    4.  我们的指令分布是什么？指令分布对模型性能的影响
-    5.  指令数据集质量对模型性能的影响
+1. 如何系统的进行指令学习训练？我们的研发路线图是什么？
+    1. LLaMA模型英文指令学习最佳的训练规模是多少
+    2. 在LLaMA模型上通过中英混合的指令训练最佳训练规模是多少
+    3. 在中文预训练过的模型上中英混合的指令训练最佳训练规模是多少和问题2的最佳模型相比是否有优势
+    4. 我们的指令分布是什么？指令分布对模型性能的影响
+    5. 指令数据集质量对模型性能的影响
 
-2.  如何通过指令学习显著加强某一个特定领域/任务的性能
+2. 如何通过指令学习显著加强某一个特定领域/任务的性能
 
-## **RLHF**
+## RLHF
 
-[Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback](https://arxiv.org/abs/2204.05862)、[Illustrating Reinforcement Learning from Human Feedback ](https://huggingface.co/blog/rlhf)
+[Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback](https://arxiv.org/abs/2204.05862)、[Illustrating Reinforcement Learning from Human Feedback](https://huggingface.co/blog/rlhf)
 
 推荐项目:
 
 [GitHub - lucidrains/PaLM-rlhf-pytorch: Implementation of RLHF (Reinforcement Learning with Human Feedback) on top of the PaLM architecture. Basically ChatGPT but with PaLM](https://github.com/lucidrains/PaLM-rlhf-pytorch)
 
-### **语言模型的两大问题**
+### 语言模型的两大问题
 
-1.  LLM 根据人类输入提示 (prompt) 生成结果的评估是主观和依赖上下文的,**评估指标**难定
-2.  现有的模型通常以预测下一个单词的方式和简单的损失函数 (如交叉熵) 来建模，没有显式地引入**人的偏好和主观意见**。
+1. LLM 根据人类输入提示 (prompt) 生成结果的评估是主观和依赖上下文的,**评估指标**难定
+2. 现有的模型通常以预测下一个单词的方式和简单的损失函数 (如交叉熵) 来建模，没有显式地引入**人的偏好和主观意见**。
 
-### **解决方案**
+### 解决方案
 
 **用生成文本的人工反馈作为性能衡量标准，或者更进一步用该反馈作为损失来优化模型**
 
@@ -4421,17 +4406,17 @@ https://github.com/ymcui/Chinese-LLaMA-Alpaca
 
 
 
-### **需要解决的问题**
+### 需要解决的问题
 
-1.  评价模型的标注
-    1.  数据的收集
-    2.  标注标准的制定：遵循指令与人类价值观的权衡[InstructGPT的标注说明(中文版).pdf](https://drive.weixin.qq.com/s?k=ACIAOQdkAAcXPoRYUJANAAJwZkACo)、[InstructGPT的标注说明.pdf](https://drive.weixin.qq.com/s?k=ACIAOQdkAAcyzi0iqDANAAJwZkACo)
-2.  评价模型的训练：如何衡量人类偏好
-3.  高效稳定的强化学习算法探索
+1. 评价模型的标注
+    1. 数据的收集
+    2. 标注标准的制定：遵循指令与人类价值观的权衡[InstructGPT的标注说明(中文版).pdf](https://drive.weixin.qq.com/s?k=ACIAOQdkAAcXPoRYUJANAAJwZkACo)、[InstructGPT的标注说明.pdf](https://drive.weixin.qq.com/s?k=ACIAOQdkAAcyzi0iqDANAAJwZkACo)
+2. 评价模型的训练：如何衡量人类偏好
+3. 高效稳定的强化学习算法探索
 
 
 
-## **如何测评**
+## 如何测评
 
 HELM : [Holistic Evaluation of Language Models (HELM)](https://crfm.stanford.edu/helm/latest/)
 
@@ -4443,29 +4428,29 @@ BBH：[2210.09261.pdf (arxiv.org)](https://arxiv.org/pdf/2210.09261.pdf) 23个�
 
 ~~CLUE: [CLUE: A Chinese Language Understanding Evaluation Benchmark](https://arxiv.org/abs/2004.05986) 中文语言理解测评基准~~
 
-SuperCLUE：[cluebenchmarks.com/superclue_open.html](https://www.cluebenchmarks.com/superclue_open.html)
+SuperCLUE：[cluebenchmarks.com/superclue_open.HTML](https://www.cluebenchmarks.com/superclue_open.html)
 
 
 评测那些事：[Open LLM 排行榜近况](https://huggingface.co/blog/zh/evaluating-mmlu-leaderboard)
 
-## **部署与工程**
+## 部署与工程
 
-### **int8量化**
+### int8量化
 
 [LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale](https://arxiv.org/abs/2208.07339)
 
-### **混合专家(MoE)方法以扩展模型规模**
+### 混合专家(MoE)方法以扩展模型规模
 
-1.  [Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity](https://arxiv.org/abs/2101.03961)
-2.  [Designing Effective Sparse Expert Models](https://arxiv.org/abs/2202.08906v1)
-3.  [FastMoE: A Fast Mixture-of-Expert Training System](https://arxiv.org/abs/2103.13262)
+1. [Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity](https://arxiv.org/abs/2101.03961)
+2. [Designing Effective Sparse Expert Models](https://arxiv.org/abs/2202.08906v1)
+3. [FastMoE: A Fast Mixture-of-Expert Training System](https://arxiv.org/abs/2103.13262)
 
-### **本地知识召回**
+### 本地知识召回
 
 通过对本地知识进行向量化然后匹配召回的方法让LLM学会外部知识
 
 
-### **推理与部署**
+### 推理与部署
 
 都在这里了：[How continuous batching enables 23x throughput in LLM inference while reducing p50 latency | Anyscale](https://www.anyscale.com/blog/continuous-batching-llm-inference)
 
@@ -4473,30 +4458,30 @@ SuperCLUE：[cluebenchmarks.com/superclue_open.html](https://www.cluebenchmarks.
 
 
 
-## **延申阅读**
+## 延申阅读
 
-### **关于LLM涌现能力背后的原理**
+### 关于LLM涌现能力背后的原理
 
 推荐阅读：
 
-1.  [What Is ChatGPT Doing … and Why Does It Work?&mdash;Stephen Wolfram Writings](https://writings.stephenwolfram.com/2023/02/what-is-chatgpt-doing-and-why-does-it-work/)
-2.  [In-context Learning and Induction Heads](https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html)
-3.  [An Explanation of In-context Learning as Implicit Bayesian Inference](https://arxiv.org/abs/2111.02080)
+1. [What Is ChatGPT Doing … and Why Does It Work?&mdash;Stephen Wolfram Writings](https://writings.stephenwolfram.com/2023/02/what-is-chatgpt-doing-and-why-does-it-work/)
+2. [In-context Learning and Induction Heads](https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html)
+3. [An Explanation of In-context Learning as Implicit Bayesian Inference](https://arxiv.org/abs/2111.02080)
 
-### **transformer优化**
+### transformer优化
 
-1.  [RWKV](https://github.com/BlinkDL/RWKV-LM)
-2.  [Flash Attention](https://arxiv.org/abs/2205.14135)
-3.  [Retro Attention](https://arxiv.org/abs/2112.04426)
+1. [RWKV](https://github.com/BlinkDL/RWKV-LM)
+2. [Flash Attention](https://arxiv.org/abs/2205.14135)
+3. [Retro Attention](https://arxiv.org/abs/2112.04426)
 
 
 
-## **推理拓展上下文**
+## 推理拓展上下文
 
-### **Position interpolation**
+### Position interpolation
 
-1.  来自[meta论文](https://arxiv.org/pdf/2307.02486.pdf)，针对推理外扩直接延长效果不好的情况下，选择反向压缩到2048之内，该方法根据论文可以证明最高能达到32k。
-2.  [ntk](https://www.reddit.com/r/LocalLLaMA/comments/14lz7j5/ntkaware_scaled_rope_allows_llama_models_to_have/)该方法没有正式发表成论文，只是论坛的博主提出的一种方法，但是相当有效，本质上还是针对ROPE的beta进制转换，直接使用即可直接扩展上下文到8k无需训练。
-3.  [NBCE](https://kexue.fm/archives/9632)由苏神提出来的一种外推方法，更多像一种trick，有明显的使用场景：**假设要预测的答案可以分为若干个片段，每个片段只依赖于一个Context。**无需训练，可直接使用，并且可以与上述两种方法结合。
-4.  [Transformer升级之路：12、无限外推的ReRoPE？ - 科学空间|Scientific Spaces](https://kexue.fm/archives/9708)
+1. 来自[meta论文](https://arxiv.org/pdf/2307.02486.pdf)，针对推理外扩直接延长效果不好的情况下，选择反向压缩到2048之内，该方法根据论文可以证明最高能达到32k。
+2. [ntk](https://www.reddit.com/r/LocalLLaMA/comments/14lz7j5/ntkaware_scaled_rope_allows_llama_models_to_have/)该方法没有正式发表成论文，只是论坛的博主提出的一种方法，但是相当有效，本质上还是针对ROPE的beta进制转换，直接使用即可直接扩展上下文到8k无需训练。
+3. [NBCE](https://kexue.fm/archives/9632)由苏神提出来的一种外推方法，更多像一种trick，有明显的使用场景：**假设要预测的答案可以分为若干个片段，每个片段只依赖于一个Context。**无需训练，可直接使用，并且可以与上述两种方法结合。
+4. [Transformer升级之路：12、无限外推的ReRoPE？ - 科学空间|Scientific Spaces](https://kexue.fm/archives/9708)
 

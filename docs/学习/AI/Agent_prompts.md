@@ -1,6 +1,6 @@
 # Agent prompts
 
->  From Claude code
+> From Claude code
 
 [Lead Agent](research_lead_agent.md)
 [Sub Agent](research_subagent.md)

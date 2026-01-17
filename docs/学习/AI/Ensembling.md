@@ -42,6 +42,7 @@ A coding solution was found in error correcting codes. The simplest error correc
 `10,3 101011001111101100111110110011`
 
 **Decoding:**
+
 ```
 1010110011
 1110110011
@@ -68,12 +69,14 @@ We will now show how these pseudo-classifiers are able to obtain 78% accuracy th
 
 For a majority vote with 3 members we can expect 4 outcomes:
 
-1.  **All three are correct**
+1. **All three are correct**
+
     ```
     0.7 * 0.7 * 0.7 = 0.3429
     ```
 
-2.  **Two are correct**
+2. **Two are correct**
+
     ```
     0.7 * 0.7 * 0.3
     + 0.7 * 0.3 * 0.7
@@ -81,7 +84,8 @@ For a majority vote with 3 members we can expect 4 outcomes:
     = 0.4409
     ```
 
-3.  **Two are wrong**
+3. **Two are wrong**
+
     ```
     0.3 * 0.3 * 0.7
     + 0.3 * 0.7 * 0.3
@@ -89,7 +93,8 @@ For a majority vote with 3 members we can expect 4 outcomes:
     = 0.189
     ```
 
-4.  **All three are wrong**
+4. **All three are wrong**
+
     ```
     0.3 * 0.3 * 0.3 = 0.027
     ```
@@ -111,6 +116,7 @@ When I first joined the team for KDD-cup 2014, Marios Michailidis (KazAnova) pro
 Creating an averaging ensemble from these diverse submissions gave us the biggest 50-spot jump on the leaderboard. Uncorrelated submissions clearly do better when ensembled than correlated submissions. But why?
 
 To see this, let us take 3 simple models again. The ground truth is still all 1’s:
+
 - `1111111100` = 80% accuracy
 - `1111111100` = 80% accuracy
 - `1011111100` = 70% accuracy.
@@ -119,6 +125,7 @@ These models are highly correlated in their predictions. When we take a majority
 `1111111100` = 80% accuracy
 
 Now we compare to 3 less-performing, but highly uncorrelated models:
+
 - `1111111100` = 80% accuracy
 - `0111011101` = 70% accuracy
 - `1000101111` = 60% accuracy
@@ -327,9 +334,9 @@ Netflix organized and popularized the first data science competitions. Competito
 
 Nevertheless, a number of papers and novel methods resulted from this challenge:
 
-*   [Feature-Weighted Linear Stacking](http://www.netflixprize.com/assets/ProgressPrize2008_BellKor.pdf)
-*   [Combining Predictions for Accurate Recommender Systems](http://www.cs.cornell.edu/courses/cs578/2007fa/NetflixBellKor.pdf)
-*   [The BigChaos Solution to the Netflix Prize](http://www.netflixprize.com/assets/BigChaos_Tuning_and_Blending.pdf)
+- [Feature-Weighted Linear Stacking](http://www.netflixprize.com/assets/ProgressPrize2008_BellKor.pdf)
+- [Combining Predictions for Accurate Recommender Systems](http://www.cs.cornell.edu/courses/cs578/2007fa/NetflixBellKor.pdf)
+- [The BigChaos Solution to the Netflix Prize](http://www.netflixprize.com/assets/BigChaos_Tuning_and_Blending.pdf)
 
 All are interesting, accessible and relevant reads when you want to improve your Kaggle game.
 
@@ -346,10 +353,10 @@ The basic idea behind stacked generalization is to use a pool of base classifier
 
 Let’s say you want to do 2-fold stacking:
 
-1.  Split the train set in 2 parts: `train_a` and `train_b`
-2.  Fit a first-stage model on `train_a` and create predictions for `train_b`
-3.  Fit the same model on `train_b` and create predictions for `train_a`
-4.  Finally fit the model on the entire train set and create predictions for the test set.
+1. Split the train set in 2 parts: `train_a` and `train_b`
+2. Fit a first-stage model on `train_a` and create predictions for `train_b`
+3. Fit the same model on `train_b` and create predictions for `train_a`
+4. Finally fit the model on the entire train set and create predictions for the test set.
 
 Now train a second-stage stacker model on the probabilities from the first-stage model(s).
 
@@ -368,15 +375,15 @@ With blending, instead of creating out-of-fold predictions for the train set, yo
 
 **Blending has a few benefits:**
 
-*   It is simpler than stacking.
-*   It wards against an information leak: The generalizers and stackers use different data.
-*   You do not need to share a seed for stratified folds with your teammates. Anyone can throw models in the ‘blender’ and the blender decides if it wants to keep that model or not.
+- It is simpler than stacking.
+- It wards against an information leak: The generalizers and stackers use different data.
+- You do not need to share a seed for stratified folds with your teammates. Anyone can throw models in the ‘blender’ and the blender decides if it wants to keep that model or not.
 
 **The cons are:**
 
-*   You use less data overall
-*   The final model may overfit to the holdout set.
-*   Your CV is more solid with stacking (calculated over more folds) than using a single small holdout set.
+- You use less data overall
+- The final model may overfit to the holdout set.
+- Your CV is more solid with stacking (calculated over more folds) than using a single small holdout set.
 
 As for performance, both techniques are able to give similar results, and it seems to be a matter of preference and skill which you prefer. I myself prefer stacking.
 
@@ -457,9 +464,9 @@ Stacking allows you to use classifiers for regression problems and vice versa. F
 
 Using classifiers for regression problems is a bit trickier. You use binning first: You turn the y-label into evenly spaced classes. A regression problem that requires you to predict wages can be turned into a multiclass classification problem like so:
 
-*   Everything under 20k is class 1.
-*   Everything between 20k and 40k is class 2.
-*   Everything over 40k is class 3.
+- Everything under 20k is class 1.
+- Everything between 20k and 40k is class 2.
+- Everything over 40k is class 3.
 
 The predicted probabilities for these classes can help a stacking regressor make better predictions.
 
@@ -496,9 +503,10 @@ A more concrete example of (semi-) online stacking is with ad click prediction. 
 When doing stacking/blending/meta-modeling it is healthy to think of every action as a hyper-parameter for the stacker model.
 
 So for instance:
-*   Not scaling the data
-*   Standard-Scaling the data
-*   Minmax scaling the data
+
+- Not scaling the data
+- Standard-Scaling the data
+- Minmax scaling the data
 
 are simply extra parameters to be tuned to improve the ensemble performance. Likewise, the number of base models to use can be seen as a parameter to optimize. Feature selection (top 70%) or imputation (impute missing features with a 0) are other examples of meta-parameters.
 
@@ -510,10 +518,11 @@ Like a random gridsearch is a good candidate for tuning algorithm parameters, so
 ### Model Selection
 
 You can further optimize scores by combining multiple ensembled models.
-*   **The ad-hoc approach:** Use averaging, voting or rank averaging on manually-selected well-performing ensembles.
-*   **Greedy forward model selection (Caruana et al.).** Start with a base ensemble of 3 or so good models. Add a model when it increases the train set score the most. By allowing put-back of models, a single model may be picked multiple times (weighing).
-*   **Genetic model selection** uses genetic algorithms and CV-scores as the fitness function. See for instance [inversion‘s solution ‘Strategy for top 25 position‘](https://www.kaggle.com/c/otto-group-product-classification-challenge/forums/t/13974/strategy-for-top-25-position).
-*   **I use a fully random method** inspired by Caruana’s method: Create a 100 or so ensembles from randomly selected ensembles (without placeback). Then pick the highest scoring model.
+
+- **The ad-hoc approach:** Use averaging, voting or rank averaging on manually-selected well-performing ensembles.
+- **Greedy forward model selection (Caruana et al.).** Start with a base ensemble of 3 or so good models. Add a model when it increases the train set score the most. By allowing put-back of models, a single model may be picked multiple times (weighing).
+- **Genetic model selection** uses genetic algorithms and CV-scores as the fitness function. See for instance [inversion‘s solution ‘Strategy for top 25 position‘](https://www.kaggle.com/c/otto-group-product-classification-challenge/forums/t/13974/strategy-for-top-25-position).
+- **I use a fully random method** inspired by Caruana’s method: Create a 100 or so ensembles from randomly selected ensembles (without placeback). Then pick the highest scoring model.
 
 ### Automation
 
@@ -555,15 +564,16 @@ The #1 and #2 winners of the Otto product classification challenge used ensemble
 ### Why create these Frankenstein ensembles?
 
 You may wonder why this exercise in futility: stacking and combining 1000s of models and computational hours is insanity right? Well… yes. But these monster ensembles still have their uses:
-*   You can win Kaggle competitions.
-*   You can beat most state-of-the-art academic benchmarks with a single approach.
-*   You can then compare your new-and-improved benchmark with the performance of a simpler, more production-friendly model
-*   One day, today’s computers and clouds will seem weak. You’ll be ready.
-*   It is possible to transfer knowledge from the ensemble back to a simpler shallow model (Hinton’s Dark Knowledge, Caruana’s Model Compression)
-*   Not all base models necessarily need to finish in time. In that regard, ensembling introduces a form of graceful degradation: loss of one model is not fatal for creating good predictions.
-*   Automated large ensembles ward against overfit and add a form of regularization, without requiring much tuning or selection. In principle stacking could be used by lay-people.
-*   It is currently one of the best methods to improve machine learning algorithms, perhaps telling use something about efficient human ensemble learning.
-*   A 1% increase in accuracy may push an investment fund from making a loss, into making a little less loss. More seriously: Improving healthcare screening methods helps save lives.
+
+- You can win Kaggle competitions.
+- You can beat most state-of-the-art academic benchmarks with a single approach.
+- You can then compare your new-and-improved benchmark with the performance of a simpler, more production-friendly model
+- One day, today’s computers and clouds will seem weak. You’ll be ready.
+- It is possible to transfer knowledge from the ensemble back to a simpler shallow model (Hinton’s Dark Knowledge, Caruana’s Model Compression)
+- Not all base models necessarily need to finish in time. In that regard, ensembling introduces a form of graceful degradation: loss of one model is not fatal for creating good predictions.
+- Automated large ensembles ward against overfit and add a form of regularization, without requiring much tuning or selection. In principle stacking could be used by lay-people.
+- It is currently one of the best methods to improve machine learning algorithms, perhaps telling use something about efficient human ensemble learning.
+- A 1% increase in accuracy may push an investment fund from making a loss, into making a little less loss. More seriously: Improving healthcare screening methods helps save lives.
 
 ---
 

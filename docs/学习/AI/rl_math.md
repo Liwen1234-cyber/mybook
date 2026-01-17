@@ -3,10 +3,12 @@
 > [原文](https://zhuanlan.zhihu.com/p/27100972384)
 
 ## 原理简介
+
 - 模仿 DeepSeek-R1-Zero：对话格式为 `User: {question}`，`Assistant: <think>…</think> answer`，通过训练促使模型先在 `<think>` 中推理再给出答案。
 - 主要监督信号：格式正确性、答案正确性、语言一致性（与提问语言一致，避免混杂）。
 
 ## 实验设置
+
 - **基座模型**：Qwen2.5-14B-Base；Qwen2.5-32B-Base。
 - **训练数据**
   - DeepScaleR（AIME、AMC、Omni-MATH、Still，约 4 万条，难度高）。
@@ -28,7 +30,9 @@
   - weight_decay=0.1；actor_lr=5e-7；critic_lr=9e-6。
 
 ## 测评结果（OpenR1）
+
 ### 14B 系列
+
 | 实验 ID | 关键设置 | AIME24 | MATH500 |
 | --- | --- | --- | --- |
 | DeepSeek-R1-Distill-Qwen-14B | / | 53.3 | 94 |
@@ -52,6 +56,7 @@
 | exp25 | DeepScaleR · REINFORCE++ · kl=0.001 · n=8 · Instruct B · 1/0 | 10 | 80.4 (+45.2) |
 
 ### 32B 系列
+
 | 实验 ID | 关键设置 | AIME24 | MATH500 |
 | --- | --- | --- | --- |
 | DeepSeek-R1-Distill-Qwen-32B | / | 72.6 | 94.3 |
@@ -59,6 +64,7 @@
 | exp18 | DeepScaleR · RLOO · kl=0 · n=8 · Instruct B · 1/0 | 23.3 (+23.3) | 83.6 (+40.2) |
 
 ## 重点分析
+
 - **Aha moment**：通过检测 `<think>` 中的关键词（如“wait”）发现自发反思行为。早期步骤即可出现，说明基座已具备拟人化反思；但反思并不保证正确。强制 `<think>` 仅出现一次可能压制自然多轮思考。
 - **KL 系数**（exp3/6/7）：较大 KL (0.01) 限制了思维链延长，reward 和长度不同时增长；较小或 0 的 KL 提升 Benchmark。推测前期不需要 KL 约束，后期再拉回以防过拟合。
 - **数据集难度**（exp7 vs exp11）：简单题（GSM8K+MATH）不会出现长度与 reward 同增；难题显著提升困难 Benchmark 分数。RL 数据难度建模和课程学习是潜在方向。
@@ -69,6 +75,7 @@
 - **算法对比**（RLOO/REINFORCE/GRPO/REINFORCE++）：Reward 曲线相近，REINFORCE 略低；最终效果 REINFORCE++≈RLOO > GRPO > REINFORCE。REINFORCE++ 在相似 KL 增长下效果更好，policy loss 更平稳。
 
 ## 思考与开放问题
+
 - 思维链长度增长类似 test-time scaling：允许更多推理时间即可提升精度。
 - 影响思维链涌现的因素：题目难度、训练步数、奖励形态（惩罚答错可促使多想一步）。
 - 高效的思维链数据格式、R1 多阶段设计动机（每阶段重置基座、前序仅用于蒸馏）仍需进一步实验验证。

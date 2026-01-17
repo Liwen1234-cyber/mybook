@@ -194,15 +194,15 @@ GPipe是通过将一个batch的数据拆分为micro-batch实现，并且每一�
 
 - 横切map：
   - split操作
-  -  all-gather操作
+  - all-gather操作
 - 横切reduce：
-  -  all-reduce操作
-  -  identity操作
+  - all-reduce操作
+  - identity操作
 - 纵切map：
-  -  identity操作
+  - identity操作
   - all-reduce操作
 - 纵切reduce：
-  -  all-gather操作
+  - all-gather操作
   - split操作
 
 不过要注意下，实际的横切和纵切是分为map和reduce两步操作的，所以前向和后向的传播对于横切和纵切也有两步。根据这些，我们可以将Transformer的MLP和Multi Head Attention通过上面两种矩阵切分形式组合为下面的计算流程：
