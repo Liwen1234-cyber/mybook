@@ -60,6 +60,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=No_uX4LqId0"><img width="200px" src="http://img.youtube.com/vi/No_uX4LqId0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=No_uX4LqId0">因发明“美国斩杀线”，网红自称遭遇美国迫害，由国安和退伍解放军护送回国。网友曝光，中国网格员已达340万人，每年花费纳税人超2000亿元【雪花每日新闻】</a></td>
+<td>Jan 18, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Ej99MSDyhCE"><img width="200px" src="http://img.youtube.com/vi/Ej99MSDyhCE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Ej99MSDyhCE">CIA再次公开招募中国线人，详细科普如何“网络投稿”。斩杀线登上纽约时报头版 中国紧急封禁相关词条。伊朗戒严 普京呼吁各国遵守国际法【雪花每日新闻】</a></td>
 <td>Jan 17, 2026</td></tr>
@@ -86,10 +89,7 @@ slug: /
 <td>Jan 10, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=KINyAwTjGL0"><img width="200px" src="http://img.youtube.com/vi/KINyAwTjGL0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=KINyAwTjGL0">京城酒肉臭，河北冻死骨。天价取暖费下，河北老人被迫挨冻。尘埃落定，太子集团创始人陈志因涉嫌跨国犯罪，被柬埔寨逮捕并遣送回中国。【雪花每日新闻】</a></td>
-<td>Jan 9, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=1HMK98JWi7w"><img width="200px" src="http://img.youtube.com/vi/1HMK98JWi7w/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=1HMK98JWi7w">伊朗反哈梅内伊抗议进入第十天，各地民众走上街头，警察倒戈，人民呼吁回归世俗。日本参议员石平访问台湾，称自己用行动证明中华民国与中华人民共和国互不隶属【雪花每日新闻】</a></td>
-<td>Jan 8, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jan 9, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
