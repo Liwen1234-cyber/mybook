@@ -15,6 +15,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/on-socializing/">论社交</a>- by stephenleng - Jan 18, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/18/%e6%88%91%e6%98%af%e5%87%b6%e6%89%8b%ef%bc%8c%e4%b9%9f%e6%98%af%e5%8f%97%e5%ae%b3%e8%80%85/">我是凶手，也是受害者</a>- by onojyun - Jan 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-02">The Seal Manifesto: Against the Ephemeral</a>- by est - Jan 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11540">让炼丹更科学一些（六）：自上而下的精妙构造</a>- by sci_spaces - Jan 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/16/%e6%af%8f%e6%97%a5%e5%86%99%e4%bd%9c%e7%9a%84%e6%84%8f%e4%b9%89%e6%98%af%e4%bb%80%e4%b9%88%ef%bc%9f/">每日写作的意义是什么？</a>- by onojyun - Jan 16, 2026</li>
@@ -35,7 +37,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-01">「负面」</a>- by est - Jan 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/06/%e8%90%bd%e5%9c%a8%e6%97%b6%e9%97%b4%e8%a7%84%e5%88%99%e9%87%8c%e7%9a%84%e9%80%83%e4%ba%a1/">落在时间规则里的逃亡</a>- by onojyun - Jan 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/04/%e6%97%a0%e6%83%85%e5%90%83%e4%b8%8e%e6%9c%89%e6%83%85%e9%a3%9f/">无情吃与有情食</a>- by onojyun - Jan 4, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/04/%e8%bd%a6%e7%a5%b8-ix/">车祸 IX</a>- by onojyun - Jan 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-01">LLM的弱点——不能很好的讲笑话？</a>- by est - Jan 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-14">礼教的核心议题是——认爹</a>- by est - Dec 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11494">让炼丹更科学一些（四）：新恒等式，新学习率</a>- by sci_spaces - Dec 26, 2025</li>
@@ -43,8 +44,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-379.html">科技爱好者周刊（第 379 期）：《硅谷钢铁侠》摘录</a>- by ruanyifeng - Dec 25, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-12">程序员和普通人有什么不同之处</a>- by est - Dec 24, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/minimax-m2.1.html">我如何用 AI 处理历史遗留代码：MiniMax M2.1 升级体验</a>- by ruanyifeng - Dec 23, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11486">为什么DeltaNet要加L2 Normalize？</a>- by sci_spaces - Dec 23, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-378.html">科技爱好者周刊（第 378 期）：预测是新的互联网热点</a>- by ruanyifeng - Dec 19, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11486">为什么DeltaNet要加L2 Normalize？</a>- by sci_spaces - Dec 23, 2025</li><!-- BLOG:END -->
 
 </details>
 
