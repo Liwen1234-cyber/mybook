@@ -15,6 +15,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/19/%e6%88%91%e5%8f%af%e8%83%bd%e6%98%af%e4%b8%aa%e7%96%af%e5%ad%90/">我可能是个疯子</a>- by onojyun - Jan 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-04">Hard Things in Computer Science, And AI Aren’t Fixing Them</a>- by est - Jan 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-03">计算机科学里哪些极难的事</a>- by est - Jan 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/on-socializing/">论社交</a>- by stephenleng - Jan 18, 2026</li>
@@ -38,7 +39,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/arriving-at-the-end-of-the-assembly-line/">来到流水线的尽头</a>- by stephenleng - Jan 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-01">「负面」</a>- by est - Jan 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/06/%e8%90%bd%e5%9c%a8%e6%97%b6%e9%97%b4%e8%a7%84%e5%88%99%e9%87%8c%e7%9a%84%e9%80%83%e4%ba%a1/">落在时间规则里的逃亡</a>- by onojyun - Jan 6, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/04/%e6%97%a0%e6%83%85%e5%90%83%e4%b8%8e%e6%9c%89%e6%83%85%e9%a3%9f/">无情吃与有情食</a>- by onojyun - Jan 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-01">LLM的弱点——不能很好的讲笑话？</a>- by est - Jan 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-14">礼教的核心议题是——认爹</a>- by est - Dec 29, 2025</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11494">让炼丹更科学一些（四）：新恒等式，新学习率</a>- by sci_spaces - Dec 26, 2025</li>
