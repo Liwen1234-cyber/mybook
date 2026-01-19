@@ -9,8 +9,8 @@
    1. [手写LLM](https://github.com/karpathy/build-nanogpt)
 2. [学强化学习基础部分](https://hrl.boyuai.com/chapter/1/%E5%88%9D%E6%8E%A2%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0)
 3. 学习 RLHF 手写代码
-   * [知乎：RLHF手写代码解读](https://zhuanlan.zhihu.com/p/1903855264207200959)
-   * [GitHub：study_rlhf](https://github.com/wlll123456/study_rlhf)
+   - [知乎：RLHF手写代码解读](https://zhuanlan.zhihu.com/p/1903855264207200959)
+   - [GitHub：study_rlhf](https://github.com/wlll123456/study_rlhf)
 4. 简历项目：[RLHF训练医学大模型](https://github.com/shibing624/MedicalGPT)
    1. 数据迭代：这个 GitHub 自带一个很大的数据集，使用可以参考这个[思路](https://github.com/yuandaxia2001/HealthAI-2025)来构造数据使项目完整
    2. 构造出 chosen 和 reject 数据，进行 DPO 训练和奖励模型训练
@@ -41,6 +41,7 @@
 > - [physician.jsonl](./files/physician.jsonl)
 >
 > 使用 GLM-embedding-3 模型针对评测集做的向量化，得到评测集向量文件：
+>
 > - [clinical_medicine_vectorized.jsonl](./files/clinical_medicine_vectorized.jsonl)
 > - [basic_medicine_vectorized.jsonl](./files/basic_medicine_vectorized.jsonl)
 > - [physician_vectorized.jsonl](./files/physician_vectorized.jsonl)
@@ -48,34 +49,37 @@
 > 有了评测集的向量文件后，要与原始几百万条向量化数据做召回（原始文件找不到了）。
 >
 > 召回代码：
+>
 > - [get_data.py](./files/get_data.py)
 >
 > 召回输出的数据集：
+>
 > - [full_output_with_all_fields_clinical_medicine.jsonl](./files/full_output_with_all_fields_clinical_medicine.jsonl)
 > - [full_output_with_all_fields_basic_medicine.jsonl](./files/full_output_with_all_fields_basic_medicine.jsonl)
 > - [full_output_with_all_fields_physician.jsonl](./files/full_output_with_all_fields_physician.jsonl)
 >
 > 匹配后组合的训练数据集：
+>
 > - [merged_matches.jsonl](./files/merged_matches.jsonl)
 > - [merged_matches_sharegpt.jsonl](./files/merged_matches_sharegpt.jsonl)
 
-* 找到实习
+- 找到实习
   1. 用时一个月，打基础
-* [学强化学习进阶部分](https://hrl.boyuai.com/chapter/1/%E5%88%9D%E6%8E%A2%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0)
-* [学习公式推导](https://mp.weixin.qq.com/s/S72LO26IsZ8AED8sQKIWnQ)
-* 实习工作
+- [学强化学习进阶部分](https://hrl.boyuai.com/chapter/1/%E5%88%9D%E6%8E%A2%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0)
+- [学习公式推导](https://mp.weixin.qq.com/s/S72LO26IsZ8AED8sQKIWnQ)
+- 实习工作
   1. Debug VERL 并修改[框架](https://github.com/volcengine/verl/tree/main/verl)
-* 理解VERL 的核心代码，明白了不少RL增加稳定性与减小方差的trick ，从自己理解总结了两点RLHF的发展路径以及一直在优化的两个问题：
+- 理解VERL 的核心代码，明白了不少RL增加稳定性与减小方差的trick ，从自己理解总结了两点RLHF的发展路径以及一直在优化的两个问题：
   1. 主要看这个[代码文件](https://github.com/volcengine/verl/blob/main/verl/trainer/ppo/core_algos.py)
-* 靠这些RL理解冲到了  两个基座，一个淘天sspoffer，美团感谢信
+- 靠这些RL理解冲到了  两个基座，一个淘天sspoffer，美团感谢信
 
 ## 可以参考的复现项目
 
 做简历的时候可以写这两个项目，更推荐第二个，因为更好讲故事
 
-* [ ] [复现r1](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==\&mid=2247700308\&idx=1\&sn=aa6324d30cc6d054c1dbb238b013b9b5\&chksm=e98d1841220df3bd906ebe92682d4ff32dfa2fbd382fc714c8c457631de484068775c1c26846\&mpshare=1\&scene=2\&srcid=0206JNv8uw29ECf9inhhzaxg\&sharer_shareinfo=a3c5178266c37875a63b36d4a96bde91\&sharer_shareinfo_first=5cd0c564850ed06c98ad41d8c06b256f#rd)
+- [ ] [复现r1](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==\&mid=2247700308\&idx=1\&sn=aa6324d30cc6d054c1dbb238b013b9b5\&chksm=e98d1841220df3bd906ebe92682d4ff32dfa2fbd382fc714c8c457631de484068775c1c26846\&mpshare=1\&scene=2\&srcid=0206JNv8uw29ECf9inhhzaxg\&sharer_shareinfo=a3c5178266c37875a63b36d4a96bde91\&sharer_shareinfo_first=5cd0c564850ed06c98ad41d8c06b256f#rd)
 
-* [ ] [RLHF训练医学大模型](https://github.com/shibing624/MedicalGPT)
+- [ ] [RLHF训练医学大模型](https://github.com/shibing624/MedicalGPT)
 
 
 
@@ -101,13 +105,13 @@ R.Z 小红书博主 帖子
 - [知乎 @哈哈哈](https://www.zhihu.com/people/ha-ha-ha-83-41-55)
 - [知乎 @lemonround](https://www.zhihu.com/people/lemonround)
 
-* [ ] [你可是处女座啊](https://space.bilibili.com/21060026)
-* [ ] [B站用户 45156039（主页）](https://space.bilibili.com/45156039)
-* [ ] [B站用户 288748846（主页）](https://space.bilibili.com/288748846)
-* [ ] [B站用户 349950942（主页）](https://space.bilibili.com/349950942)
-* [ ] [B站用户 12420432（主页）](https://space.bilibili.com/12420432)
-* [ ] [YouTube：7xTGNNLPyMI](https://www.youtube.com/watch?v=7xTGNNLPyMI)
-* [ ] [B站用户 18235884（主页）](https://space.bilibili.com/18235884)
+- [ ] [你可是处女座啊](https://space.bilibili.com/21060026)
+- [ ] [B站用户 45156039（主页）](https://space.bilibili.com/45156039)
+- [ ] [B站用户 288748846（主页）](https://space.bilibili.com/288748846)
+- [ ] [B站用户 349950942（主页）](https://space.bilibili.com/349950942)
+- [ ] [B站用户 12420432（主页）](https://space.bilibili.com/12420432)
+- [ ] [YouTube：7xTGNNLPyMI](https://www.youtube.com/watch?v=7xTGNNLPyMI)
+- [ ] [B站用户 18235884（主页）](https://space.bilibili.com/18235884)
 
 ### 手写LLM与Agent的教程，按需使用
 
