@@ -15,6 +15,8 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-04">Hard Things in Computer Science, And AI Aren’t Fixing Them</a>- by est - Jan 18, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-03">计算机科学里哪些极难的事</a>- by est - Jan 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/on-socializing/">论社交</a>- by stephenleng - Jan 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/18/%e6%88%91%e6%98%af%e5%87%b6%e6%89%8b%ef%bc%8c%e4%b9%9f%e6%98%af%e5%8f%97%e5%ae%b3%e8%80%85/">我是凶手，也是受害者</a>- by onojyun - Jan 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-02">The Seal Manifesto: Against the Ephemeral</a>- by est - Jan 17, 2026</li>
@@ -42,9 +44,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11494">让炼丹更科学一些（四）：新恒等式，新学习率</a>- by sci_spaces - Dec 26, 2025</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-13">“缸中之脑” 被我破解了</a>- by est - Dec 26, 2025</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/weekly-issue-379.html">科技爱好者周刊（第 379 期）：《硅谷钢铁侠》摘录</a>- by ruanyifeng - Dec 25, 2025</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-12">程序员和普通人有什么不同之处</a>- by est - Dec 24, 2025</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2025/12/minimax-m2.1.html">我如何用 AI 处理历史遗留代码：MiniMax M2.1 升级体验</a>- by ruanyifeng - Dec 23, 2025</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11486">为什么DeltaNet要加L2 Normalize？</a>- by sci_spaces - Dec 23, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-12">程序员和普通人有什么不同之处</a>- by est - Dec 24, 2025</li><!-- BLOG:END -->
 
 </details>
 
