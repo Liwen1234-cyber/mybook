@@ -15,6 +15,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/21/mbti-%e5%87%ba%e7%8e%b0%e4%b9%8b%e5%89%8d%ef%bc%8c%e6%88%91%e4%bb%ac%e5%a6%82%e4%bd%95%e7%90%86%e8%a7%a3%e5%bd%bc%e6%ad%a4/">MBTI标签出现之前，我们如何理解彼此</a>- by onojyun - Jan 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-05">今日被AI拷打</a>- by est - Jan 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-05">Linux服务器各类“面板”</a>- by est - Jan 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11549">为什么我们偏爱各向同性？基于最速下降的理解</a>- by sci_spaces - Jan 20, 2026</li>
@@ -37,7 +38,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/13/%e8%b0%8e%e8%a8%80%e6%88%90%e7%96%be/">谎言成疾</a>- by onojyun - Jan 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/12/%e5%85%b3%e4%ba%8e%e8%8e%ab%e6%af%94%e4%b9%8c%e6%96%af%e6%8a%84%e8%a2%ad%e4%bb%96%e4%ba%ba%e5%8d%9a%e5%ae%a2%e4%b9%8b%e6%83%85%e5%86%b5%e8%af%b4%e6%98%8e/">关于莫比乌斯抄袭他人博客情况说明</a>- by onojyun - Jan 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-01">I made a paste service</a>- by est - Jan 10, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/10/%e5%b9%b3%e5%ba%b8%e7%9a%84%e5%8e%9f%e5%88%9b%e6%80%a7/">平庸的原创性</a>- by onojyun - Jan 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11530">让炼丹更科学一些（五）：基于梯度精调学习率</a>- by sci_spaces - Jan 9, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/weekly-issue-380.html">科技爱好者周刊（第 380 期）：为什么人们拥抱&quot;不对称收益&quot;</a>- by ruanyifeng - Jan 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/arriving-at-the-end-of-the-assembly-line/">来到流水线的尽头</a>- by stephenleng - Jan 7, 2026</li>
