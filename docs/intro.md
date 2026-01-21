@@ -96,6 +96,7 @@ slug: /
 ## GitHub Trending
 ### All language
 
+* 【2026-01-21】[tambo-ai / tambo](https://github.com/tambo-ai/tambo) - Generative UI SDK for React
 * 【2026-01-18】[tobi / try](https://github.com/tobi/try) - fresh directories for every vibe
 * 【2026-01-16】[Gentleman-Programming / Gentleman.Dots](https://github.com/Gentleman-Programming/Gentleman.Dots) - My personal configuration for LazyVim !
 * 【2026-01-16】[iOfficeAI / AionUi](https://github.com/iOfficeAI/AionUi) - Free, local, open-source Cowork for Gemini CLI, Claude Code, Codex, Opencode, Qwen Code, Goose Cli, Auggie, and more | 🌟 Star if you like it!
@@ -129,6 +130,7 @@ slug: /
 
 ### Python
 
+* 【2026-01-21】[karpathy / nanochat](https://github.com/karpathy/nanochat) - The best ChatGPT that $100 can buy.
 * 【2026-01-20】[verygoodplugins / automem](https://github.com/verygoodplugins/automem) - AutoMem is a graph-vector memory service that gives AI assistants durable, relational memory:
 * 【2026-01-20】[thu-ml / tianshou](https://github.com/thu-ml/tianshou) - An elegant PyTorch deep reinforcement learning library.
 * 【2026-01-19】[The-Pocket / PocketFlow](https://github.com/The-Pocket/PocketFlow) - Pocket Flow: 100-line LLM framework. Let Agents build Agents!
@@ -196,6 +198,7 @@ slug: /
 * 【2026-01-06】[HermanChen / mpp](https://github.com/HermanChen/mpp) - Rockchip MPP(Media Process Platfrom)
 ### Css
 
+* 【2026-01-21】[khaneliman / dotfiles](https://github.com/khaneliman/dotfiles) - Multi platform and desktop environment dotfiles for developers.
 * 【2026-01-19】[alb-uss / SECMON](https://github.com/alb-uss/SECMON) - SECMON is a web-based tool for the automation of infosec watching and vulnerability management with a web interface.
 * 【2026-01-18】[simple-login / website](https://github.com/simple-login/website) - SimpleLogin website - https://simplelogin.io
 * 【2026-01-18】[SwordPuffin / Rewaita](https://github.com/SwordPuffin/Rewaita) - Bring color to Adwaita
