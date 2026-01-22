@@ -60,6 +60,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=y0ywWwd02t4"><img width="200px" src="http://img.youtube.com/vi/y0ywWwd02t4/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=y0ywWwd02t4">远洋捕捞来到币圈，程序员因拥有上百枚比特币遭遇河南警察抓捕，河南税务部门公务员集体发出联名信，抗议业务繁重待遇极低。滨崎步发布巡演回顾，称上海空无一人的演唱会是自己此生最好的演出【雪花每日新闻】</a></td>
+<td>Jan 22, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=TzAIp1os9QA"><img width="200px" src="http://img.youtube.com/vi/TzAIp1os9QA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=TzAIp1os9QA">小洛熙案开庭，全国各地民众前往声援，小洛熙家属下跪致谢。包钢爆炸致至少84人受伤，内蒙政府要求包钢自查【雪花每日新闻】</a></td>
 <td>Jan 20, 2026</td></tr>
@@ -86,9 +89,6 @@ slug: /
 <td>Jan 11, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=HWhqelNfKiw"><img width="200px" src="http://img.youtube.com/vi/HWhqelNfKiw/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=HWhqelNfKiw">终于还是去了日本……人生最痛的领悟：祖国才是敌国，“敌国”则是友邦</a></td>
-<td>Jan 10, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=D5Ys6-Zkcug"><img width="200px" src="http://img.youtube.com/vi/D5Ys6-Zkcug/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=D5Ys6-Zkcug">河南驻马店一中学生校内离奇身亡，家长控诉，被当局特警重兵维稳。重庆垫江中学暴力剪发引众怒：学生遭教师殴打，涉事教师上午道歉下午返岗。【雪花每日新闻】</a></td>
 <td>Jan 10, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
