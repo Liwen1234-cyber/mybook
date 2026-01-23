@@ -60,6 +60,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=P6u4bBEw5G0"><img width="200px" src="http://img.youtube.com/vi/P6u4bBEw5G0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=P6u4bBEw5G0">香港理工大学举行“爱国主义教育基地”揭牌仪式,中国科技光速进步，华为手表可测出橙子的心率血氧【雪花每日新闻】</a></td>
+<td>Jan 23, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=y0ywWwd02t4"><img width="200px" src="http://img.youtube.com/vi/y0ywWwd02t4/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=y0ywWwd02t4">远洋捕捞来到币圈，程序员因拥有上百枚比特币遭遇河南警察抓捕，河南税务部门公务员集体发出联名信，抗议业务繁重待遇极低。滨崎步发布巡演回顾，称上海空无一人的演唱会是自己此生最好的演出【雪花每日新闻】</a></td>
 <td>Jan 22, 2026</td></tr>
@@ -86,10 +89,7 @@ slug: /
 <td>Jan 13, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=YLS_uFCKxSY"><img width="200px" src="http://img.youtube.com/vi/YLS_uFCKxSY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=YLS_uFCKxSY">伊朗断网戒严，少女当街用领袖照片点烟，特朗普宣布美国或将介入【雪花每日新闻】</a></td>
-<td>Jan 11, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=HWhqelNfKiw"><img width="200px" src="http://img.youtube.com/vi/HWhqelNfKiw/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=HWhqelNfKiw">终于还是去了日本……人生最痛的领悟：祖国才是敌国，“敌国”则是友邦</a></td>
-<td>Jan 10, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jan 11, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
