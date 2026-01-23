@@ -15,6 +15,7 @@ slug: /
 <details>
   <summary>ARTICLES LIST</summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/ai-native-workspace.html">AI native Workspace 也许是智能体的下一阶段</a>- by ruanyifeng - Jan 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/22/%e4%bd%a0%e4%bb%a5%e4%b8%ba%e4%bd%a0%e5%9c%a8%e7%90%86%e8%a7%a3%ef%bc%8c%e5%85%b6%e5%ae%9e%e4%bd%a0%e5%9c%a8%e8%b4%b4%e6%a0%87%e7%ad%be/">你以为你在理解，其实你在贴标签</a>- by onojyun - Jan 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/nvren-nanren-xiyinli/">女人想要什么样的男人？一个构建统一理论的尝试</a>- by stephenleng - Jan 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/21/mbti-%e5%87%ba%e7%8e%b0%e4%b9%8b%e5%89%8d%ef%bc%8c%e6%88%91%e4%bb%ac%e5%a6%82%e4%bd%95%e7%90%86%e8%a7%a3%e5%bd%bc%e6%ad%a4/">MBTI标签出现之前，我们如何理解彼此</a>- by onojyun - Jan 21, 2026</li>
@@ -43,8 +44,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/weekly-issue-380.html">科技爱好者周刊（第 380 期）：为什么人们拥抱&quot;不对称收益&quot;</a>- by ruanyifeng - Jan 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/arriving-at-the-end-of-the-assembly-line/">来到流水线的尽头</a>- by stephenleng - Jan 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-01">「负面」</a>- by est - Jan 6, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-01">LLM的弱点——不能很好的讲笑话？</a>- by est - Jan 1, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2025/stderr-14">礼教的核心议题是——认爹</a>- by est - Dec 29, 2025</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-01">LLM的弱点——不能很好的讲笑话？</a>- by est - Jan 1, 2026</li><!-- BLOG:END -->
 
 </details>
 
