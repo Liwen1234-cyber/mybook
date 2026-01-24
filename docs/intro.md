@@ -60,6 +60,12 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=59iyiWfoXTM"><img width="200px" src="http://img.youtube.com/vi/59iyiWfoXTM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=59iyiWfoXTM">伊朗革命的反思：我们觉醒了，但却没觉悟；既想改变现状，又不想付出太大的代价……</a></td>
+<td>Jan 24, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=PHpeRD0-fJI"><img width="200px" src="http://img.youtube.com/vi/PHpeRD0-fJI/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=PHpeRD0-fJI">开源“反996”项目的程序员，最终加班猝死。湖南一网友下跪恳求“给一份双休、八小时的工作”，弹幕的网友纷纷表示，”站起来” “不许跪”。【雪花每日新闻】</a></td>
+<td>Jan 24, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=P6u4bBEw5G0"><img width="200px" src="http://img.youtube.com/vi/P6u4bBEw5G0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=P6u4bBEw5G0">香港理工大学举行“爱国主义教育基地”揭牌仪式,中国科技光速进步，华为手表可测出橙子的心率血氧【雪花每日新闻】</a></td>
 <td>Jan 23, 2026</td></tr>
@@ -83,13 +89,7 @@ slug: /
 <td>Jan 16, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=-6P_NvnDSOI"><img width="200px" src="http://img.youtube.com/vi/-6P_NvnDSOI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=-6P_NvnDSOI">疑似映射中共宣传口，麦当劳中国最新广告“绝不打没准备的蛋”遭紧急下架。伊朗抗议死亡人数或已过万， 中共希望哈梅内伊&quot;克服困难&quot;，美国总统特朗普呼吁伊朗爱国者继续抗争。【雪花每日新闻】</a></td>
-<td>Jan 15, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=LR-17MBjfwo"><img width="200px" src="http://img.youtube.com/vi/LR-17MBjfwo/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=LR-17MBjfwo">Li社区网络行动主义年度报告发布 以行动重塑民主中国的希望。伊朗抗议以致数百人死亡，特朗普宣布随时准备对伊朗人民提供帮助。三名女生因cos日漫“我的英雄学院”角色被人当街施暴【雪花每日新闻】</a></td>
-<td>Jan 13, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=YLS_uFCKxSY"><img width="200px" src="http://img.youtube.com/vi/YLS_uFCKxSY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=YLS_uFCKxSY">伊朗断网戒严，少女当街用领袖照片点烟，特朗普宣布美国或将介入【雪花每日新闻】</a></td>
-<td>Jan 11, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jan 15, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
