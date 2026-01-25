@@ -60,6 +60,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=XlwaKzBc5wM"><img width="200px" src="http://img.youtube.com/vi/XlwaKzBc5wM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=XlwaKzBc5wM">张又侠被抓，解放军遭遇“习近平斩杀线”，一年之内落马14名上将，六大军委仅剩一人。大批中国难民滞留在柬埔寨中国使馆门口，美国博主发推声援，呼吁中国救救自己的人民【雪花每日新闻】</a></td>
+<td>Jan 24, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=59iyiWfoXTM"><img width="200px" src="http://img.youtube.com/vi/59iyiWfoXTM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=59iyiWfoXTM">伊朗革命的反思：我们觉醒了，但却没觉悟；既想改变现状，又不想付出太大的代价……</a></td>
 <td>Jan 24, 2026</td></tr>
@@ -86,10 +89,7 @@ slug: /
 <td>Jan 17, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=RbTgbE_okYM"><img width="200px" src="http://img.youtube.com/vi/RbTgbE_okYM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=RbTgbE_okYM">炒至天价的拉布布，实际来自监狱和童工。中国劳工观察发布调查报告，系统揭露拉布布制造中的血汗工厂。艾未未回国后盛赞中国发展，坦言中国护照是他永远的胎记【雪花每日新闻】</a></td>
-<td>Jan 16, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=-6P_NvnDSOI"><img width="200px" src="http://img.youtube.com/vi/-6P_NvnDSOI/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=-6P_NvnDSOI">疑似映射中共宣传口，麦当劳中国最新广告“绝不打没准备的蛋”遭紧急下架。伊朗抗议死亡人数或已过万， 中共希望哈梅内伊&quot;克服困难&quot;，美国总统特朗普呼吁伊朗爱国者继续抗争。【雪花每日新闻】</a></td>
-<td>Jan 15, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jan 16, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
