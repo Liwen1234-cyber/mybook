@@ -6,7 +6,7 @@
 
 ### [一站式大模型](https://s3tlxskbq3.feishu.cn/docx/NyPqdCKraoXz9gxNVCfcIFdnnAc)
 
-这个从Long-COT到马尔科夫思考是不是可以类比为将Transformer退化为RNN ?
+这个从 Long-COT 到马尔科夫思考是不是可以类比为将 Transformer 退化为 RNN ?
 
 - 您提出的这个类比非常精彩和深刻，在很大程度上是成立的。
 
@@ -18,12 +18,15 @@
 
   1. Transformer vs. RNN:
     - Transformer 的核心是 Self-Attention 机制。在处理一个序列时，每个词（token）都可以直接与序列中所有其他词进行交互和计算。它拥有一个“上帝视角”，可以一步到位地看到全局信息。
-  - RNN (Recurrent Neural Network) 则是一个严格的序列模型。它在处理第 t 个词时，只能直接访问第 t-1 步传递过来的“隐藏状态”（hidden state）。这个隐藏状态就像是整个过去历史的一个压缩摘要。理论上它包含了过去的所有信息，但实际上，由于梯度消失/爆炸等问题，它对遥远历史的记忆非常有限。
-    - 退化关系：从可以访问全部历史（Transformer）退化到只能访问上一时刻的压缩历史（RNN），这是一种信息访问能力的降级，带来了计算上的序列依赖性。
-  2. Long-COT vs. 马尔科夫思考者 (Markovian Thinker):
-    - Long-COT (Chain-of-Thought) 在标准 Transformer 模型上运行时，模型在生成思考链的第 t 步时，它的注意力机制可以回顾并利用从第 1 步到第 t-1 步所有已经生成的完整思考内容。这同样是一个“上帝视角”，模型可以审视自己完整的“心路历程”。
-  - 马尔科夫思考者，根据其定义（Markov Property），在生成第 t 步思考时，其状态只依赖于第 t-1 步的状态，而与 t-2, t-3...等更早的步骤无关。它没有记忆，只看脚下的前一步。
-    - 退化关系：从可以回顾整个思考链（Long-COT on Transformer）退化到只依赖上一步的思考结果（马尔科夫思考者），这同样是一种信息访问能力的降级，强制模型进行一种“短视”的、线性的推理。
+
+- RNN (Recurrent Neural Network) 则是一个严格的序列模型。它在处理第 t 个词时，只能直接访问第 t-1 步传递过来的“隐藏状态”（hidden state）。这个隐藏状态就像是整个过去历史的一个压缩摘要。理论上它包含了过去的所有信息，但实际上，由于梯度消失/爆炸等问题，它对遥远历史的记忆非常有限。
+  - 退化关系：从可以访问全部历史（Transformer）退化到只能访问上一时刻的压缩历史（RNN），这是一种信息访问能力的降级，带来了计算上的序列依赖性。
+
+  1. Long-COT vs. 马尔科夫思考者 (Markovian Thinker):
+  - Long-COT (Chain-of-Thought) 在标准 Transformer 模型上运行时，模型在生成思考链的第 t 步时，它的注意力机制可以回顾并利用从第 1 步到第 t-1 步所有已经生成的完整思考内容。这同样是一个“上帝视角”，模型可以审视自己完整的“心路历程”。
+
+- 马尔科夫思考者，根据其定义（Markov Property），在生成第 t 步思考时，其状态只依赖于第 t-1 步的状态，而与 t-2, t-3...等更早的步骤无关。它没有记忆，只看脚下的前一步。
+  - 退化关系：从可以回顾整个思考链（Long-COT on Transformer）退化到只依赖上一步的思考结果（马尔科夫思考者），这同样是一种信息访问能力的降级，强制模型进行一种“短视”的、线性的推理。
 
 
 
@@ -37,9 +40,9 @@
 
 类比的精妙之处与局限性
 
-  - 精妙之处：这个类比完美地揭示了两种不同信息处理范式之间的核心差异。无论是在模型架构层面（Transformer vs. RNN）还是在推理过程层面（Long-COT vs.
+- 精妙之处：这个类比完美地揭示了两种不同信息处理范式之间的核心差异。无论是在模型架构层面（Transformer vs. RNN）还是在推理过程层面（Long-COT vs.
     Markovian），都是从一个高维、全局的依赖空间向一个低维、局部的状态空间进行的简化或“退化”。
-  - 局限性（或需注意的细节）：
+- 局限性（或需注意的细节）：
     a. 架构 vs. 过程：Transformer/RNN 是模型架构，而 Long-COT/马尔科夫思考是运行在这些架构之上的推理过程或算法范式。我们通常是在一个 Transformer
     架构上，通过不同的算法来实现或模拟这两种思考过程。
     b. RNN 的记忆并非严格马尔科夫：一个标准的 RNN 的隐藏状态理论上是对所有过去信息的编码，而不仅仅是前一个状态。所以 RNN
@@ -47,7 +50,7 @@
 
 结论：
 
-您的类比非常准确。将 Transformer 退化为 RNN，是从架构上限制了模型并行访问全局信息的能力；而将 Long-COT 
+您的类比非常准确。将 Transformer 退化为 RNN，是从架构上限制了模型并行访问全局信息的能力；而将 Long-COT
 退化为马尔科夫思考，则是从算法和推理过程上施加了类似的限制。两者都体现了为了简化模型、降低计算复杂度或实现某种特定的序列化结构，而牺牲对完整历史的访问能力。
 
 
@@ -56,37 +59,45 @@
 ### [AgentFlow](https://github.com/lupantech/AgentFlow/)
 
 #### Situation (背景)
-搭建多Agent系统, 主要是针对作业批改的任务, 提高作业批改的准确率, 提高泛化能力, 对于不确定的题目的推理, 给出更加准确的答案。当前工具增强推理方法面临**可扩展性**和**泛化能力**的限制，主流方法如Search-R1训练单个LLM来交错推理步骤和工具调用，但这种方法在长期推理任务中表现不佳。
+
+搭建多 Agent 系统, 主要是针对作业批改的任务, 提高作业批改的准确率, 提高泛化能力, 对于不确定的题目的推理, 给出更加准确的答案。当前工具增强推理方法面临 **可扩展性** 和 **泛化能力** 的限制，主流方法如 Search-R1 训练单个 LLM 来交错推理步骤和工具调用，但这种方法在长期推理任务中表现不佳。
 
 #### Task (任务)
-AgentFlow旨在构建一个**可训练的、工具集成的智能体框架**，通过模块化架构和在线优化算法，在复杂推理任务中实现卓越的规划、工具使用和长期推理能力
+
+AgentFlow 旨在构建一个 **可训练的、工具集成的智能体框架**，通过模块化架构和在线优化算法，在复杂推理任务中实现卓越的规划、工具使用和长期推理能力
 
 #### Action (行动)
 
 ##### 核心架构设计
+
 - **四智能体模块化系统**：Planner（规划器）、Executor（执行器）、Verifier（验证器）、Generator（生成器）通过共享内存协调工作  
-- **Flow-GRPO优化算法**：直接在系统中优化规划器智能体，使用在线强化学习进行长期推理任务优化  
+- **Flow-GRPO 优化算法**：直接在系统中优化规划器智能体，使用在线强化学习进行长期推理任务优化  
 
 ##### 技术实现
-- **核心编排器**：`Solver`类在`solver.py`中协调整个问题解决工作流程  
-- **工具系统集成**：支持多种工具包括`base_generator`、`python_coder`、`google_search`等  
-- **双模式运行**：推理模式使用预训练模型，训练模式使用Flow-GRPO在线优化  
+
+- **核心编排器**：`Solver` 类在 `solver.py` 中协调整个问题解决工作流程  
+- **工具系统集成**：支持多种工具包括 `base_generator`、`python_coder`、`google_search` 等  
+- **双模式运行**：推理模式使用预训练模型，训练模式使用 Flow-GRPO 在线优化  
 
 #### Result (结果)
 
 ##### 性能提升
-AgentFlow（基于Qwen-2.5-7B-Instruct）在10个基准测试中超越顶级基线：
+
+AgentFlow（基于 Qwen-2.5-7B-Instruct）在 10 个基准测试中超越顶级基线：
+
 - **搜索任务**：+14.9%提升
 - **智能体推理**：+14.0%提升  
 - **数学推理**：+14.5%提升
 - **科学推理**：+4.1%提升  
 
 ##### 技术突破
-- **超越大模型**：甚至优于约200B参数的GPT-4o模型  
-- **开源贡献**：项目已在NeurIPS 2025 Efficient Reasoning Workshop被接收，并获得HuggingFace Daily Paper 
+
+- **超越大模型**：甚至优于约 200B 参数的 GPT-4o 模型  
+- **开源贡献**：项目已在 NeurIPS 2025 Efficient Reasoning Workshop 被接收，并获得 HuggingFace Daily Paper
 
 #### Notes
-AgentFlow项目通过创新的模块化架构和在线优化算法，成功解决了工具增强推理中的关键挑战。其核心价值在于将复杂的推理任务分解为专门的智能体模块，并通过Flow-GRPO算法实现持续优化，在保持较小模型规模的同时实现了超越大型模型的性能。
+
+AgentFlow 项目通过创新的模块化架构和在线优化算法，成功解决了工具增强推理中的关键挑战。其核心价值在于将复杂的推理任务分解为专门的智能体模块，并通过 Flow-GRPO 算法实现持续优化，在保持较小模型规模的同时实现了超越大型模型的性能。
 
 | Agent Module | Primary Responsibility       | Key Operations| Code Location|
 |-------|-------|----|--------|
@@ -99,14 +110,15 @@ Planner agent 是 Flow-GRPO 优化的主要目标，使其能够在完整的系�
 
 数据传递
 
-您询问的是数据传输过程中的数据结构和轨迹结构。根据代码库上下文,这涉及到 AgentFlow 系统中的两个核心概念:  
+您询问的是数据传输过程中的数据结构和轨迹结构。根据代码库上下文, 这涉及到 AgentFlow 系统中的两个核心概念:  
 
 #### 数据传输中的数据结构
 
-在 AgentFlow 中,数据传输主要通过以下结构进行:
+在 AgentFlow 中, 数据传输主要通过以下结构进行:
 
 ##### 1. Memory 结构
-`Memory` 类用于在多轮执行过程中存储和传递数据 。每个 action 包含: 
+
+`Memory` 类用于在多轮执行过程中存储和传递数据 。每个 action 包含:
 
 - `tool_name`: 使用的工具名称
 - `sub_goal`: 子目标
@@ -114,16 +126,18 @@ Planner agent 是 Flow-GRPO 优化的主要目标，使其能够在完整的系�
 - `result`: 工具执行结果
 
 ##### 2. 执行流程中的数据传递
-在 `Solver.solve()` 方法中,数据按以下方式流转  :
 
-1. Planner 生成下一步行动,接收 `question`、`image_path`、`query_analysis` 和 `memory`
+在 `Solver.solve()` 方法中, 数据按以下方式流转  :
+
+1. Planner 生成下一步行动, 接收 `question`、`image_path`、`query_analysis` 和 `memory`
 2. Executor 生成工具命令并执行  
 3. 结果更新到 Memory  
 
 #### 轨迹(Trajectory)结构
 
 ##### 1. Triplet 基础结构
-轨迹由多个 `Triplet` 对象组成,每个 Triplet 代表一次交互  :
+
+轨迹由多个 `Triplet` 对象组成, 每个 Triplet 代表一次交互  :
 
 - `prompt`: 输入提示(包含 token_ids)
 - `response`: 模型响应(包含 token_ids)
@@ -131,7 +145,8 @@ Planner agent 是 Flow-GRPO 优化的主要目标，使其能够在完整的系�
 - `metadata`: 元数据(如 response_id、agent_name)
 
 ##### 2. Transition 结构
-在训练过程中,轨迹被转换为 `Transition` 对象  :
+
+在训练过程中, 轨迹被转换为 `Transition` 对象  :
 
 - `state`: 状态的 token ID 列表
 - `action`: 动作的 token ID 列表
@@ -140,6 +155,7 @@ Planner agent 是 Flow-GRPO 优化的主要目标，使其能够在完整的系�
 - `reward`: 奖励值
 
 ##### 3. 轨迹生成过程
+
 `TraceTree.to_trajectory()` 方法将追踪树转换为轨迹  :
 
 1. 查找所有 LLM 调用
@@ -148,7 +164,8 @@ Planner agent 是 Flow-GRPO 优化的主要目标，使其能够在完整的系�
 4. 生成 Triplet 列表
 
 ##### 4. 训练数据批次结构
-在训练时,轨迹被处理为批次数据  :
+
+在训练时, 轨迹被处理为批次数据  :
 
 ```python
 trace_list = [
@@ -158,13 +175,14 @@ trace_list = [
 ```
 
 每个样本包含:
+
 - `reward`: 最终奖励
 - `trace_list`: 轨迹列表
 - `data_id`: 数据标识符
 
 **Notes**
 
-训练输出中的 rollout JSON 文件也包含完整的执行轨迹,但格式不同于训练用的 Triplet 结构  。Rollout JSON 包含更详细的信息如 `query_analysis`、`memory`(工具执行历史)和 `direct_output`,主要用于分析和调试,而 Triplet 结构专门为强化学习训练设计,只包含 token IDs 和奖励信息。<cite />
+训练输出中的 rollout JSON 文件也包含完整的执行轨迹, 但格式不同于训练用的 Triplet 结构  。Rollout JSON 包含更详细的信息如 `query_analysis`、`memory`(工具执行历史)和 `direct_output`, 主要用于分析和调试, 而 Triplet 结构专门为强化学习训练设计, 只包含 token IDs 和奖励信息。<cite />
 
 
 
@@ -174,41 +192,41 @@ This project follows a "Planner-Executor" agentic architecture, which is a commo
 
   1. The Planner Agent
 
-  - Role: The "Brain" or "Strategist" of the operation. The Planner is the master agent that orchestrates the entire problem-solving process.
-  - Responsibilities:
-    - Query Analysis: It first analyzes the user's initial query to understand the core objectives and what kind of information is needed.
-    - Step-by-Step Planning: At each step, it looks at the current situation (including the original query and the results from previous steps) and decides on the single best "next step". This
+- Role: The "Brain" or "Strategist" of the operation. The Planner is the master agent that orchestrates the entire problem-solving process.
+- Responsibilities:
+  - Query Analysis: It first analyzes the user's initial query to understand the core objectives and what kind of information is needed.
+  - Step-by-Step Planning: At each step, it looks at the current situation (including the original query and the results from previous steps) and decides on the single best "next step". This
     involves choosing which tool to use and defining a specific sub-goal for that tool.
-    - Context Verification: After a tool is used, the Planner re-evaluates the situation. It decides if the information gathered so far is sufficient to answer the original query. If it is, it
+  - Context Verification: After a tool is used, the Planner re-evaluates the situation. It decides if the information gathered so far is sufficient to answer the original query. If it is, it
     gives the "STOP" signal; otherwise, it signals to "CONTINUE" with the next step.
-  - Model It Uses: The Planner uses the primary model you specify when you run the script.
-    - In quick_start.py, this is controlled by the llm_engine_name parameter, which you've set to your local Ollama model (ollama-deepseek-r1:7b).
-    - In the training configuration (train/config.yaml), this corresponds to the main BASE_MODEL (Qwen/Qwen1.5-1.8B-Chat) that is served via vLLM.
+- Model It Uses: The Planner uses the primary model you specify when you run the script.
+  - In quick_start.py, this is controlled by the llm_engine_name parameter, which you've set to your local Ollama model (ollama-deepseek-r1:7b).
+  - In the training configuration (train/config.yaml), this corresponds to the main BASE_MODEL (Qwen/Qwen1.5-1.8B-Chat) that is served via vLLM.
 
-  2. The Executor Agent
+  1. The Executor Agent
 
-  - Role: The "Hands" or "Doer" of the operation. The Executor takes the Planner's commands and carries them out.
-  - Responsibilities:
-    - Command Generation: It receives the tool name and sub-goal from the Planner. Its job is to then formulate the precise, executable code or command for that tool (e.g., generating the correct
-      Python syntax like tool.execute(query="...")).
-    - Command Execution: It then runs this command and captures the output (the result).
-  - Model It Uses: The Executor uses its own separate LLM to generate the tool commands. This is where your remote API configuration comes into play.
-    - In our latest setup for quick_start.py, we configured the Executor to use executor_llm_engine_name, which is set to "deepseek-r1".
-    - This triggers the logic in factory.py to use your remote API endpoint with your API key.
+- Role: The "Hands" or "Doer" of the operation. The Executor takes the Planner's commands and carries them out.
+- Responsibilities:
+  - Command Generation: It receives the tool name and sub-goal from the Planner. Its job is to then formulate the precise, executable code or command for that tool (e.g., generating the correct
+      Python syntax like tool.execute(query = "...")).
+  - Command Execution: It then runs this command and captures the output (the result).
+- Model It Uses: The Executor uses its own separate LLM to generate the tool commands. This is where your remote API configuration comes into play.
+  - In our latest setup for quick_start.py, we configured the Executor to use executor_llm_engine_name, which is set to "deepseek-r1".
+  - This triggers the logic in factory.py to use your remote API endpoint with your API key.
 
-  3. The Tool Agents
+  1. The Tool Agents
 
 This is a subtle but important category. Some of the "tools" are not just simple functions; they are themselves powered by LLMs and act as specialized, single-purpose agents.
 
-  - Role: Specialists that perform a single, well-defined task.
-  - Examples from your configuration:
-    - Google_Search_Tool: When this tool needs to process results or formulate a better search query, it can use its own LLM.
-    - Wikipedia_Search_Tool: Similarly, this tool can use an LLM to summarize articles or extract key information.
-    - Base_Generator_Tool: This tool's entire purpose is to act as a generalist agent to answer a query.
-  - Models They Use: The models for these tool agents are defined by the TOOL_ENGINE list in your train/config.yaml:
+- Role: Specialists that perform a single, well-defined task.
+- Examples from your configuration:
+  - Google_Search_Tool: When this tool needs to process results or formulate a better search query, it can use its own LLM.
+  - Wikipedia_Search_Tool: Similarly, this tool can use an LLM to summarize articles or extract key information.
+  - Base_Generator_Tool: This tool's entire purpose is to act as a generalist agent to answer a query.
+- Models They Use: The models for these tool agents are defined by the TOOL_ENGINE list in your train/config.yaml:
     TOOL_ENGINE: ["self", "self", "deepseek-r1", "deepseek-r1"]
-    - Base_Generator_Tool and Python_Coder_Tool are set to "self", meaning they use the main training model (the same one as the Planner).
-    - Google_Search_Tool and Wikipedia_Search_Tool are set to "deepseek-r1", meaning when they need LLM capabilities, they will also call your remote API via the logic in factory.py.
+  - Base_Generator_Tool and Python_Coder_Tool are set to "self", meaning they use the main training model (the same one as the Planner).
+  - Google_Search_Tool and Wikipedia_Search_Tool are set to "deepseek-r1", meaning when they need LLM capabilities, they will also call your remote API via the logic in factory.py.
 
 Summary Table
 
@@ -224,33 +242,32 @@ This separation of concerns is very powerful. It allows you to use a smaller, fa
 #### 算法对比
 
 Flow-GRPO 沿用了 GRPO 的优势估计与损失，但训练的对象、数据收集方式以及奖励注入链路都围绕 AgentFlow 的“流程化”代理体系做了大幅改造，因此和经典、单轮文本场景里的 GRPO 有几点关键差异：
+
 - 训练对象定位：经典 GRPO 直接优化单个 LLM 在静态 prompt→completion 数据集上的策略；Flow-GRPO 只微调 AgentFlow 流程中的 Planner，并让其与 Executor / Verifier / Generator 四个子代理协同，在真实多轮记忆与工具调用链里学习决策，侧重点是“系统内在线调度”，而不是单模型输出指出了四模块架构以及“在线优化 planner”的目标）。
-- 数据采集方式：传统 GRPO 在每个 prompt 上并行采样多条回答、离线计算组奖励；Flow-GRPO 通过 AgentFlowTrainer→AgentModeDaemon 把 Ray PPO 训练 loop 接到 AgentFlowServer，每个 batch 都要实际跑一整条任务流程、调用外部工具/LLM，生成 rollout.triplets（prompt/response/token_ids），再回填训练数据。这套“跑流程再学习”,说明 Flow-GRPO 是“在线环境交互 + 回传轨迹”的做法，而不是对静态语料做策略梯度。
+- 数据采集方式：传统 GRPO 在每个 prompt 上并行采样多条回答、离线计算组奖励；Flow-GRPO 通过 AgentFlowTrainer→AgentModeDaemon 把 Ray PPO 训练 loop 接到 AgentFlowServer，每个 batch 都要实际跑一整条任务流程、调用外部工具/LLM，生成 rollout.triplets（prompt/response/token_ids），再回填训练数据。这套“跑流程再学习”, 说明 Flow-GRPO 是“在线环境交互 + 回传轨迹”的做法，而不是对静态语料做策略梯度。
 - 奖励与 Advantage 结构：Flow-GRPO 把流程执行得到的 rollout.final_reward 映射回每一轮的 token level 分布，再拼成完整输入序列，以便 GRPO 算法继续“组平均 → 去均值”地计算 advantage。经典 GRPO 则通常直接用判题器/规则在每个回答结尾给奖励，没有多轮 trace 的展开或 token-level 回填。
 总的来说：Flow-GRPO 在优化目标（仍是 GRPO）、但在“交互式数据收集 + 多代理流 + 奖励写回”层面拓展，让 GRPO 适配 AgentFlow 的多轮、工具增强场景；而经典 GRPO 更像单模文本 RLHF。
 
 #### 四个模块
+
 四个模块都在 agentflow/agentflow/models 下面有对应实现，并且都在 agentflow/agentflow/solver.py 的 construct_solver() 里统一实例化。
+
 - Action Planner：agentflow/agentflow/models/planner.py 定义 Planner 类。它内部构建 planner ，并提供 generate_base_response、analyze_query、generate_next_step、verificate_context 等核心逻辑。
 - Tool Executor：agentflow/agentflow/models/executor.py 定义 Executor 类，负责根据 planner 给的 context/sub-goal 生成 tool command，再调用 Initializer 缓存的工具实例执行。
 - Executive Verifier：不是独立文件，而是 planner 内 verificate_context() + extract_conclusion() 这套 verifier 流程。
 - Solution Generator：最终答案生成也由 Planner 完成，分别是 generate_final_output() 和 generate_direct_output()。它使用同一 LLM 引擎把 memory 中的行动摘要成详细解和直接输出。
 
-### 
 
-数据蒸馏+sft+rl 处理长think问题 这个有没有对应的开源项目
-
-Easy-RL
 
 ## 11.29-12.05
 
 ### verl
 
-[从零开始的verl框架解析](https://zhuanlan.zhihu.com/p/30876678559)
+[从零开始的 verl 框架解析](https://zhuanlan.zhihu.com/p/30876678559)
 
 [AI Infra VeRL 框架入门&代码带读](https://zhuanlan.zhihu.com/p/27676081245)
 
-[Verl GRPO实现拆解讲解](https://www.cnblogs.com/AikN/p/18893668)
+[Verl GRPO 实现拆解讲解](https://www.cnblogs.com/AikN/p/18893668)
 
 
 [AgentLighting](https://github.com/microsoft/agent-lightning)
@@ -423,5 +440,4 @@ Ray Worker 的解耦设计使得替换并行策略（如切换到 FSDP2 或 Mega
 2. **环境上下文过长** – 检查对应环境管理器的 `history_length` 与模板逻辑（例如 `WebshopEnvironmentManager.build_text_obs()` 在超过 13k 字符时会回退到无历史模板）。
 3. **奖励恒为 0** – 确认 `episode_rewards` 是否真的写入 `non_tensor_batch`（`rollout_loop.py:363-388`），以及奖励管理器是否启用了 `normalize_by_length`。
 4. **多模态 OOM** – 图片会被 `process_image()` 限制在 `[256^2, 2048^2]` 像素区间，可按需调整；此外记得在配置中设置合适的 `max_prompt_length` 与 `ppo_max_token_len_per_gpu`。
-
 
