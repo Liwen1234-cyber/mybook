@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=zSzAhXaVWNA"><img width="200px" src="http://img.youtube.com/vi/zSzAhXaVWNA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=zSzAhXaVWNA">《华尔街日报》独家揭露，张又侠向美国出卖中国核武器机密。中国科技公司如何帮助伊朗政府镇压民众抗议【雪花每日新闻】</a></td>
+<td>Jan 27, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=XlwaKzBc5wM"><img width="200px" src="http://img.youtube.com/vi/XlwaKzBc5wM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=XlwaKzBc5wM">张又侠被抓，解放军遭遇“习近平斩杀线”，一年之内落马14名上将，六大军委仅剩一人。大批中国难民滞留在柬埔寨中国使馆门口，美国博主发推声援，呼吁中国救救自己的人民【雪花每日新闻】</a></td>
 <td>Jan 24, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Jan 17, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=GuotF3KyVAE"><img width="200px" src="http://img.youtube.com/vi/GuotF3KyVAE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=GuotF3KyVAE">每个键政圈博主都该看一看！请对你的书写负责，因为正是它们汇成了历史！《作家城堡》[德] 乌韦·诺伊玛尔（Das Schloss der Schriftsteller, by Uwe Neumahr）</a></td>
-<td>Jan 17, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=RbTgbE_okYM"><img width="200px" src="http://img.youtube.com/vi/RbTgbE_okYM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=RbTgbE_okYM">炒至天价的拉布布，实际来自监狱和童工。中国劳工观察发布调查报告，系统揭露拉布布制造中的血汗工厂。艾未未回国后盛赞中国发展，坦言中国护照是他永远的胎记【雪花每日新闻】</a></td>
-<td>Jan 16, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jan 17, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
