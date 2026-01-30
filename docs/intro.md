@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=zfP2376b11M"><img width="200px" src="http://img.youtube.com/vi/zfP2376b11M/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=zfP2376b11M">“斩杀线”理论上升到官媒对立：浙江省政府官方账号痛斥牢A污名化留学生。观察者网力挺牢A痛批中国政法大学教授罗翔的法理解读，怒斥“人命等价”不该存在。【雪花每日新闻】</a></td>
+<td>Jan 30, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=XD7j2EqTVyA"><img width="200px" src="http://img.youtube.com/vi/XD7j2EqTVyA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=XD7j2EqTVyA">金价暴涨，有人欢喜有人忧。深圳水贝珠宝商挤兑暴雷，投资者遭遇警方暴力镇压。美国防部高管回忆张又侠：清晰了解武统风险，担忧习近平从此误判台湾局势。中共公务员考题小秘诀，选“人民”全错。【雪花每日新闻】</a></td>
 <td>Jan 29, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Jan 20, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=No_uX4LqId0"><img width="200px" src="http://img.youtube.com/vi/No_uX4LqId0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=No_uX4LqId0">因发明“美国斩杀线”，网红自称遭遇美国迫害，由国安和退伍解放军护送回国。网友曝光，中国网格员已达340万人，每年花费纳税人超2000亿元【雪花每日新闻】</a></td>
-<td>Jan 18, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=Ej99MSDyhCE"><img width="200px" src="http://img.youtube.com/vi/Ej99MSDyhCE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Ej99MSDyhCE">CIA再次公开招募中国线人，详细科普如何“网络投稿”。斩杀线登上纽约时报头版 中国紧急封禁相关词条。伊朗戒严 普京呼吁各国遵守国际法【雪花每日新闻】</a></td>
-<td>Jan 17, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jan 18, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
