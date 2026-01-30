@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/jiancha-shouji-qinglv/">检查伴侣的手机：中国亲密关系中的一个恶习</a>- by stephenleng - Jan 29, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/kimi_k2.5.html">Kimi 的一体化，Manus 的分层</a>- by ruanyifeng - Jan 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/29/%e6%88%91%e8%ae%a8%e5%8e%8c%e8%a2%ab%e7%90%86%e8%a7%a3%e8%bf%99%e4%bb%b6%e4%ba%8b/">我讨厌“被理解”这件事</a>- by onojyun - Jan 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11578">一行代码将arXiv论文翻译成中文版</a>- by sci_spaces - Jan 28, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11540">让炼丹更科学一些（六）：自上而下的精妙构造</a>- by sci_spaces - Jan 16, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/weekly-issue-381.html">科技爱好者周刊（第 381 期）：中国 AI 大模型领导者在想什么</a>- by ruanyifeng - Jan 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-04">python版的mtr&lpar;traceroute for macOS&rpar;</a>- by est - Jan 15, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-03">尝试让AI手搓个TTF格式生成器</a>- by est - Jan 14, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-02">精打细算VPS扫除</a>- by est - Jan 13, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-03">尝试让AI手搓个TTF格式生成器</a>- by est - Jan 14, 2026</li><!-- BLOG:END -->
 
 </details>
 
