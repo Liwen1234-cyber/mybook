@@ -16,6 +16,8 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/30/%e5%bd%93%e6%88%91%e4%b8%8d%e5%86%8d%e5%86%99%e6%97%a5%e8%ae%b0%e7%9a%84%e9%82%a3%e4%b8%80%e5%a4%a9/">当我不再写日记的那一天</a>- by onojyun - Jan 30, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/weekly-issue-383.html">科技爱好者周刊（第 383 期）：你是第几级 AI 编程</a>- by ruanyifeng - Jan 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/jiancha-shouji-qinglv/">检查伴侣的手机：中国亲密关系中的一个恶习</a>- by stephenleng - Jan 29, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/kimi_k2.5.html">Kimi 的一体化，Manus 的分层</a>- by ruanyifeng - Jan 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/29/%e6%88%91%e8%ae%a8%e5%8e%8c%e8%a2%ab%e7%90%86%e8%a7%a3%e8%bf%99%e4%bb%b6%e4%ba%8b/">我讨厌“被理解”这件事</a>- by onojyun - Jan 29, 2026</li>
@@ -37,15 +39,13 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-05">Linux服务器各类“面板”</a>- by est - Jan 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11549">为什么我们偏爱各向同性？基于最速下降的理解</a>- by sci_spaces - Jan 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/20/%e5%bd%a9%e7%a5%a8/">彩票</a>- by onojyun - Jan 20, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/20/%e6%b3%bc%e5%86%b7%e6%b0%b4/">泼冷水</a>- by onojyun - Jan 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-04">Hard Things in Computer Science, And AI Aren’t Fixing Them</a>- by est - Jan 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-03">计算机科学里哪些极难的事</a>- by est - Jan 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/on-socializing/">论社交</a>- by stephenleng - Jan 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-02">The Seal Manifesto: Against the Ephemeral</a>- by est - Jan 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11540">让炼丹更科学一些（六）：自上而下的精妙构造</a>- by sci_spaces - Jan 16, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/weekly-issue-381.html">科技爱好者周刊（第 381 期）：中国 AI 大模型领导者在想什么</a>- by ruanyifeng - Jan 16, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-04">python版的mtr&lpar;traceroute for macOS&rpar;</a>- by est - Jan 15, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-03">尝试让AI手搓个TTF格式生成器</a>- by est - Jan 14, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-04">python版的mtr&lpar;traceroute for macOS&rpar;</a>- by est - Jan 15, 2026</li><!-- BLOG:END -->
 
 </details>
 
