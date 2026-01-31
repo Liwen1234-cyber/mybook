@@ -160,4 +160,6 @@ R.Z 小红书博主 帖子
 
 ### notes
 
-[grpo_dapo_gspo](./notes/grpo_dapo_gspo.md)
+[grpo_dapo_gspo 简化版对比](./notes/grpo_dapo_gspo.md)
+
+[PPO、GRPO、DAPO、GSPO、DCPO 对比](./notes/PPO、GRPO、DAPO、GSPO、DCPO对比.md)
