@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=fDSQmpmlhGI"><img width="200px" src="http://img.youtube.com/vi/fDSQmpmlhGI/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=fDSQmpmlhGI">X负责人承认，中共使用上千万账号操纵X上的网络舆论。宝可梦员工在靖国神社办活动，官媒集体出动，皮卡丘被批“拜鬼”【雪花每日新闻】</a></td>
+<td>Feb 1, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=1IMVTB1gV9Q"><img width="200px" src="http://img.youtube.com/vi/1IMVTB1gV9Q/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=1IMVTB1gV9Q">“百年国耻今日终结”，英国首相斯塔默访华大受侮辱，英首相发言人表示下次还来，塔利班立法承认“奴隶”制【雪花每日新闻】</a></td>
 <td>Jan 31, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Jan 24, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=P6u4bBEw5G0"><img width="200px" src="http://img.youtube.com/vi/P6u4bBEw5G0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=P6u4bBEw5G0">香港理工大学举行“爱国主义教育基地”揭牌仪式,中国科技光速进步，华为手表可测出橙子的心率血氧【雪花每日新闻】</a></td>
-<td>Jan 23, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=y0ywWwd02t4"><img width="200px" src="http://img.youtube.com/vi/y0ywWwd02t4/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=y0ywWwd02t4">远洋捕捞来到币圈，程序员因拥有上百枚比特币遭遇河南警察抓捕，河南税务部门公务员集体发出联名信，抗议业务繁重待遇极低。滨崎步发布巡演回顾，称上海空无一人的演唱会是自己此生最好的演出【雪花每日新闻】</a></td>
-<td>Jan 22, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jan 23, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
