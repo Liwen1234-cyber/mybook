@@ -11,42 +11,47 @@
 
 ### 涉及模型
 
-1. reward model [不训、及时奖励]、
-2. reference model [不训、计算 KL 散度、降低训偏风险]、
-3. critic/value model [训练、状态价值，是否生成人类偏好的评估，也是动作的期望估计]，
+1. reward model [不训、及时奖励]
+2. reference model [不训、计算 KL 散度、降低训偏风险]
+3. critic/value model [训练、状态价值，是否生成人类偏好的评估，也是动作的期望估计]
 4. actor/policy model [训练、目标模型，优化其按照人类偏好生成能力]
 
 ### 采样过程【单一采样】
 
-- 利用 old model 对每个 prompt 采样单个 response，没有特殊要求限制。
+- 利用 old model 对每个 prompt 采样单个 response，没有特殊要求限制
 
 ### 计算
 
 1. **reward**: RM 打分，通常用在 last token 的打分 [主流]。也有用所有 token 的平均值作为分值。[模型打分 $R_t$]
-   利用人类偏好数据，提起训练好的 RM 模型，通常为 0-1 分值。分值越大代表生成结果更符合人类偏好。
+   利用人类偏好数据，提起训练好的 RM 模型，通常为 0-1 分值。分值越大代表生成结果更符合人类偏好
 2. **Value**: [预期收益] critic/value model 对 response 的每一个 token 进行打分，目的是评估每个 token 状态下的价值，同时估计每个 token 生成时的动作价值期望。【模型打分 $V_t$ 】
-3. **优势函数** $A_t$ ：表示当前动作产生的实际价值估计 [ $R_t+\gamma\ast V_{t+1}$ ] 与当前状态下执行所有可能动作的期望价值 $V_t$。
-   当大于 0，表明当前动作产生的价值高于平均值，所以当前动作更有价值，更应该鼓励，当小于 0 时，说明当前动作产生的价值低于平均值，所有当前的动作价值不大，不应该鼓励。这样优化下可以在每步朝着最优的动作进行选择。 
+3. **优势函数** $A_t$ ：表示当前动作产生的实际价值估计 [ $R_t+\gamma\ast V_{t+1}$ ] 与当前状态下执行所有可能动作的期望价值 $V_t$
+   当大于 0，表明当前动作产生的价值高于平均值，所以当前动作更有价值，更应该鼓励，当小于 0 时，说明当前动作产生的价值低于平均值，所有当前的动作价值不大，不应该鼓励。这样优化下可以在每步朝着最优的动作进行选择
+
    $$
-   \begin{align*}A_t &= (R_t+\gamma\ast V_{t+1}) - V_t \\ \hat{A_t} &\overset{GAE} = (R_t+\gamma\ast V_{t+1} - V_t) + \gamma\ast \lambda\ast V_{t+1} \end{align*}
+   \begin{align *}A_t &= (R_t+\gamma\ast V_{t+1}) - V_t \\ \hat{A_t} &\overset{GAE} = (R_t+\gamma\ast V_{t+1} - V_t) + \gamma\ast \lambda\ast V_{t+1} \end{align*}
    $$
+
 4. **return**: [实际收益] 采用 AGE 的思想，利用后续 N 步的实际结果反推当前状态的实际收益，而非估计收益。结果更接近当前的收益。 这部分值是不会随着 off policy 过程中改变，主要是为了训练 critic。$return_t = \hat{A_t}+V_t $
 5. **KL 散度**: 防止模型训偏，分为两部分：
-   1. 在采样数据时根据 **old model 和 ref model 之间构建 KL**，结合 "rewards" 合并，并将其做为 rewards 的 **token_level_rewards。**
+
+   1. 在采样数据时根据 **old model 和 ref model 之间构建 KL**，结合 "rewards" 合并，并将其做为 rewards 的 **token_level_rewards**
 
        $$
-       \begin{align*}KL [Actor_{old}(X)||Ref(X)]&= E_{x\sim Actor_{old}(x)}[log\frac{Actor_{old}(x)}{Ref(x)}]\\&= log\_probs_{old}-ref\_log\_probs\end{align*}
+       \begin{align *}KL [Actor_{old}(X)||Ref(X)]&= E_{x\sim Actor_{old}(x)}[log\frac{Actor_{old}(x)}{Ref(x)}]\\&= log\_probs_{old}-ref\_log\_probs\end{align*}
        $$
 
    2. 在 off policy 训练过程中计算 **new model 和 ref model** 之间的 KL，随着训练进行计算。
 
         $$
-        \begin{align*}KL [Actor_{new}(X)||Ref(X)]&= E_{x\sim Actor_{new}(x)}[log\frac{Actor_{new}(x)}{Ref(x)}]\\&= log\_probs_{new}-ref\_log\_probs\end{align*}
+        \begin{align *}KL [Actor_{new}(X)||Ref(X)]&= E_{x\sim Actor_{new}(x)}[log\frac{Actor_{new}(x)}{Ref(x)}]\\&= log\_probs_{new}-ref\_log\_probs\end{align*}
         $$
 
-    注： 可以利用参考比如”use_kl_loss“来控制是否使用 KL。比如 trl 中利用直接使用第一种而不使用第二种。verl 中利用”use_kl_loss“来控制是否使用 [同时使用]。同时利用超参 [如 kl_loss_coef] 控制 KL 的占比。
+   3.
 
-    > PPO 中需要计算 value、return，常采用第一种方式将其作为 rewards 的一部分。
+    注： 可以利用参考比如”use_kl_loss“来控制是否使用 KL。比如 trl 中利用直接使用第一种而不使用第二种。verl 中利用”use_kl_loss“来控制是否使用 [同时使用]。同时利用超参 [如 kl_loss_coef] 控制 KL 的占比
+
+    > PPO 中需要计算 value、return，常采用第一种方式将其作为 rewards 的一部分
 
 6. **重要性采样**：off policy 训练时，训练时的输入不是当前模型的实时结果，是 old 模型的提前生成的结果，是用 old 的生成来训练新的模型，为了降低训练时 new 的偏差，需要使用重要性采样计算。
 
@@ -63,15 +68,15 @@
 
 ### Loss
 
-- **critic loss: 优化 critic model. 目的是为了使 critic 对每个状态价值更准确的预测，即使实际价值与预测价值越接近越好，也就是优势函数 A 越小越好。所用 MSE loss 即可。同样为了对 actor 对齐，也会对 value 进行 clip 裁剪处理即。**
+- **critic loss: 优化 critic model. 目的是为了使 critic 对每个状态价值更准确的预测，即使实际价值与预测价值越接近越好，也就是优势函数 A 越小越好。所用 MSE loss 即可。同样为了对 actor 对齐，也会对 value 进行 clip 裁剪处理即**
 - $\overset{clip}{v_t} = clip(v_t, \overset{old}{v_t}-\delta, \overset{old}{v_t}+\delta) $ $\begin{align*}&critic\_loss_t = MSE(V_t - return_t)=\frac{1}{2}（V_t- return_t）^2\\ &critic\_loss_{clip}= MSE(\overset{clip}{V}_t - return_t)=\frac{1}{2}（\overset{clip}{V}_t- return_t）^2\\ &\boxed{\mathbf{critic\_loss} = max(critic\_loss_t , critic\_loss_{clip}) } \end{align*} $
-- **actor loss: 优化 actor model。 目的是每次采取的动作能够产生更多的价值，即如果当前的动作价值高于平均期望值，环境话说就是当前产生的实际价值高于期望价值，即** $A_t>0$ 时，应该鼓励 actor 模型多产生这样的动作，相反，如果当前的动作价值低于评价期望值，即 $A_t<0$ ，应该尽量让 actor 模型少产生这样的动作。所有此时比较适用交叉熵作为损失函数。即
+- **actor loss: 优化 actor model。 目的是每次采取的动作能够产生更多的价值，即如果当前的动作价值高于平均期望值，环境话说就是当前产生的实际价值高于期望价值，** 即 $A_t>0$ 时，应该鼓励 actor 模型多产生这样的动作，相反，如果当前的动作价值低于评价期望值，即 $A_t<0$ ，应该尽量让 actor 模型少产生这样的动作。所有此时比较适用交叉熵作为损失函数。即
 
     $\begin{align*}&actor\_loss \\&=\hat{ \mathbb{E}}\left[min(\frac{p_{new}(a_t|s_t)}{p_{old}(a_t|s_t)}\hat{A_t},clip(\frac{p_{new}(a_t|s_t)}{p_{old}(a_t|s_t)},1-\epsilon,1+\epsilon)\hat{A_t}\right]\\&=\frac{1}{G}\sum^G_{t=1}min(\frac{p_{new}(a_t|s_t)}{p_{old}(a_t|s_t)}\hat{A_t},clip(\frac{p_{new}(a_t|s_t)}{p_{old}(a_t|s_t)},1-\epsilon,1+\epsilon)\hat{A_t})\end{align*}$
 
-> 注意，这里的 Loss 没有 KL 散度，是因为将 KL 散度放在了 A 中。
+> 注意，这里的 Loss 没有 KL 散度，是因为将 KL 散度放在了 A 中
 
-- **最终 backward 时 loss。**
+- **最终 backward 时 loss**
 - **联合 loss**：一种是讲 critic loss 以一定权重 [如 $\delta=1$ ] 将加入到 actor loss 上进行联合优化，这样 actor loss 也会优化 critic ，同样 critic loss 也会优化 actor。【如 verl 的实现】
 
 $$
@@ -80,7 +85,7 @@ $$
 
 - **分别优化**： 即两个 loss 分别进行 backward，将对方的值作为其中的常量处理。即 critic loss 只优化 critic model 参数。 actor loss 只优化 actor model 参数。【如 trl 的实现】
 
-> **在 off policy 过程中，只更新对应 new 的 p 和 value，其中 A、R、return、KL 都不会变化。**
+> **在 off policy 过程中，只更新对应 new 的 p 和 value，其中 A、R、return、KL 都不会变化**
 
 
 ---
@@ -116,15 +121,15 @@ $$
 
 1. Value【无】： GRPO 作者认为，**value 模型的效果好坏制约 critic 的训练效果，也限制模型潜力的发掘。所有在训练过程中丢弃了 Value model 的使用，所有 GRPO 中不存在 Value 值**。
 
-1. return【无】: 没有 Value, **自然没有 return 值。**
+1. return【无】: 没有 Value, **自然没有 return 值**
 
-1. 优势函数： GRPO 是利用多个采样结果进行投票仲裁的方式进行计算，当前 response 的奖励相对均值的大小进行估计，而不是 PPO 的 value 等反推逻辑进行计算。 **【只考虑当前 step 生成的 response 簇，当 reward 相同时，优势值为 0, 无效更新模型】**
+1. 优势函数： GRPO 是利用多个采样结果进行投票仲裁的方式进行计算，当前 response 的奖励相对均值的大小进行估计，而不是 PPO 的 value 等反推逻辑进行计算 **【只考虑当前 step 生成的 response 簇，当 reward 相同时，优势值为 0, 无效更新模型】**
 
     $$
     A_i =\frac{r_i-mean(\{r_1, r_2,\cdots, r_G\})}{\color{red}{\operatorname{std}(\{r_1, r_2,\cdots, r_G\})}}
     $$
 
-    > $r_i$ 表示每个 prompt 的采样 G 条 response 后对应第 i 条的 rewards。
+    > $r_i$ 表示每个 prompt 的采样 G 条 response 后对应第 $i$ 条的 rewards
 
 1. KL 散度： 相对 PPO 有部分存在差异。PPO 中常用的 K1 方式，且 DPO 采用的 K3.
 
@@ -179,14 +184,14 @@ $$
 A_i = r_i-mean(\{r_1, r_2,\cdots, r_G\})
 $$
 
-> $r_i$ 表示每个 prompt 的采样 G 条 response 后对应第 i 条的 rewards。
+> $r_i$ 表示每个 prompt 的采样 G 条 response 后对应第 $i$ 条的 rewards。
 
 ### Loss
 
 相对 GRPO，认为序列的 token 平均，会受到不同长度 response 的长度影响，导致出现每个 token 的作用在整体 loss 中会有不同的权重，进而弱化或强调 token 的影响，所有将 $\color{red}{\frac{1}{|o_i|}}$ 去掉，利用最大 response 长度 M 进行统一加权平均。
 
 $$
-\begin{align*}\mathcal{T}_{Dr.GRPO}(\theta)&={\color{red}{\frac{1}{G\times M}\sum_{i = 1}^G\sum_{t = 1}^{|\mathbf{o}_i|}}}\left\{\min\left [\frac{\pi_\theta(o_{i, t}|\mathbf{q},\mathbf{o}_{i,< t})}{\pi_{\theta_{old}}(o_{i, t}|\mathbf{q},\mathbf{o}_{i,< t})}\hat{A}_{i, t},\mathrm{clip}\left(\frac{\pi_\theta(o_{i, t}|\mathbf{q},\mathbf{o}_{i,< t})}{\pi_{\theta_{old}}(o_{i, t}|\mathbf{q},\mathbf{o}_{i,< t})},1-\varepsilon,1+\varepsilon\right)\hat{A}_{i, t}\right]\right\},.\end{align*}
+\begin{align *}\mathcal{T}_{Dr.GRPO}(\theta)&={\color{red}{\frac{1}{G\times M}\sum_{i = 1}^G\sum_{t = 1}^{|\mathbf{o}_i|}}}\left\{\min\left [\frac{\pi_\theta(o_{i, t}|\mathbf{q},\mathbf{o}_{i,< t})}{\pi_{\theta_{old}}(o_{i, t}|\mathbf{q},\mathbf{o}_{i,< t})}\hat{A}_{i, t},\mathrm{clip}\left(\frac{\pi_\theta(o_{i, t}|\mathbf{q},\mathbf{o}_{i,< t})}{\pi_{\theta_{old}}(o_{i, t}|\mathbf{q},\mathbf{o}_{i,< t})},1-\varepsilon,1+\varepsilon\right)\hat{A}_{i, t}\right]\right\},.\end{align*}
 $$
 
 
@@ -259,7 +264,7 @@ $$
 ### Loss：token-level loss
 
 $$
-\begin{align*}\mathcal{J}_{\mathrm{DAPO}}(\theta)&=\quad\mathbb{E}_{(q, a)\thicksim\mathcal{D},\{o_i\}_{i = 1}^G\thicksim\pi_{\theta_{\mathrm{old}}}}(\cdot|q)\\ &=\left[{\color{red}{\frac{1}{\sum_{i = 1}^G|o_i|}\sum_{i = 1}^G\sum_{t = 1}^{|o_i|}}}\min\left(r_{i, t}(\theta)\hat{A}_{i, t},\mathrm{~clip}\left(r_{i, t}(\theta),1-{\color{red}{\varepsilon_{\mathrm{low}}}},1+{\color{red}{\varepsilon_{\mathrm{high}}}}\right)\hat{A}_{i, t}\right)\right]\\ \color{red}{\mathrm{s}}&\color{red}{.\mathrm{t.}\quad0 <\left|\{o_i \mid \text{is\_equivalent}(a, o_i)\}\right|< G}\end{align*}
+\begin{align *}\mathcal{J}_{\mathrm{DAPO}}(\theta)&=\quad\mathbb{E}_{(q, a)\thicksim\mathcal{D},\{o_i\}_{i = 1}^G\thicksim\pi_{\theta_{\mathrm{old}}}}(\cdot|q)\\ &=\left [{\color{red}{\frac{1}{\sum_{i = 1}^G|o_i|}\sum_{i = 1}^G\sum_{t = 1}^{|o_i|}}}\min\left(r_{i, t}(\theta)\hat{A}_{i, t},\mathrm{~clip}\left(r_{i, t}(\theta),1-{\color{red}{\varepsilon_{\mathrm{low}}}},1+{\color{red}{\varepsilon_{\mathrm{high}}}}\right)\hat{A}_{i, t}\right)\right]\\ \color{red}{\mathrm{s}}&\color{red}{.\mathrm{t.}\quad0 <\left|\{o_i \mid \text{is\_equivalent}(a, o_i)\}\right|< G}\end{align*}
 $$
 
 论文中提到 GAPO 是 token-level loss 计算，GRPO 是 sample-level loss 计算，但在 VERL 代码中实际上 GRPO、PPO 也是 token level 计算。
@@ -354,7 +359,7 @@ $$
 
     $$
     \begin{align*}
-    0.5+\frac{1}{2}\sqrt{\max\left(1-\frac{4\epsilon_{low}}{q\left(x\right)},\ 0\right)}\le  r\left(x\right) \le 0.5+\frac{1}{2}\sqrt{1+\frac{4\epsilon_{high}}{q\left(x\right)}} 
+    0.5+\frac{1}{2}\sqrt{\max\left(1-\frac{4\epsilon_{low}}{q\left(x\right)},\ 0\right)}\le  r\left(x\right) \le 0.5+\frac{1}{2}\sqrt{1+\frac{4\epsilon_{high}}{q\left(x\right)}}
     \end{align*}
     $$
 
