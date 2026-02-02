@@ -109,6 +109,7 @@ slug: /
 
 ### Java
 
+* 【2026-02-02】[pgjdbc / pgjdbc](https://github.com/pgjdbc/pgjdbc) - Postgresql JDBC Driver
 * 【2026-02-01】[Trainguy9512 / locomotion](https://github.com/Trainguy9512/locomotion) -
 
 
@@ -127,6 +128,7 @@ slug: /
 
 ### Jupyter-notebook
 
+* 【2026-02-02】[rasbt / reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) - Implement a reasoning LLM in PyTorch from scratch, step by step
 
 
 ### JavaScript
@@ -135,6 +137,7 @@ slug: /
 
 ### C
 
+* 【2026-02-02】[libsdl-org / SDL_mixer](https://github.com/libsdl-org/SDL_mixer) - An audio mixer that supports various file formats for Simple Directmedia Layer.
 
 
 ### CSS
@@ -163,3 +166,9 @@ slug: /
 * 【2026-02-01】[codingforentrepreneurs / 30-Days-of-Python](https://github.com/codingforentrepreneurs/30-Days-of-Python) - Learn Python for the next 30 (or so) Days.
 * 【2026-02-01】[Philip2809 / neato-connected](https://github.com/Philip2809/neato-connected) - Control your neato vacuum cleaner locally via home assistant!
 
+### Javascript
+
+* 【2026-02-02】[Acode-Foundation / Acode](https://github.com/Acode-Foundation/Acode) - Acode - powerful text/code editor for android
+### Css
+
+* 【2026-02-02】[AvengeMedia / dms-plugin-registry](https://github.com/AvengeMedia/dms-plugin-registry) - Official and Third Party Plugins & Themes for DankMaterialShell
