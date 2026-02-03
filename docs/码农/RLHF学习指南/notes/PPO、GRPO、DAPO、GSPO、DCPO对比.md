@@ -29,7 +29,7 @@
    当大于 0，表明当前动作产生的价值高于平均值，所以当前动作更有价值，更应该鼓励，当小于 0 时，说明当前动作产生的价值低于平均值，所有当前的动作价值不大，不应该鼓励。这样优化下可以在每步朝着最优的动作进行选择
 
    $$
-   \begin{align *}A_t &= (R_t+\gamma\ast V_{t+1}) - V_t \\ \hat{A_t} &\overset{GAE} = (R_t+\gamma\ast V_{t+1} - V_t) + \gamma\ast \lambda\ast V_{t+1} \end{align*}
+   \begin{align*}A_t &= (R_t+\gamma\ast V_{t+1}) - V_t \\ \hat{A_t} &\overset{GAE} = (R_t+\gamma\ast V_{t+1} - V_t) + \gamma\ast \lambda\ast V_{t+1} \end{align*}
    $$
 
 4. **return**: [实际收益] 采用 AGE 的思想，利用后续 N 步的实际结果反推当前状态的实际收益，而非估计收益。结果更接近当前的收益。 这部分值是不会随着 off policy 过程中改变，主要是为了训练 critic。$return_t = \hat{A_t}+V_t $
@@ -38,13 +38,13 @@
    1. 在采样数据时根据 **old model 和 ref model 之间构建 KL**，结合 "rewards" 合并，并将其做为 rewards 的 **token_level_rewards**
 
        $$
-       \begin{align *}KL [Actor_{old}(X)||Ref(X)]&= E_{x\sim Actor_{old}(x)}[log\frac{Actor_{old}(x)}{Ref(x)}]\\&= log\_probs_{old}-ref\_log\_probs\end{align*}
+       \begin{align*}KL [Actor_{old}(X)||Ref(X)]&= E_{x\sim Actor_{old}(x)}[log\frac{Actor_{old}(x)}{Ref(x)}]\\&= log\_probs_{old}-ref\_log\_probs\end{align*}
        $$
 
    2. 在 off policy 训练过程中计算 **new model 和 ref model** 之间的 KL，随着训练进行计算。
 
         $$
-        \begin{align *}KL [Actor_{new}(X)||Ref(X)]&= E_{x\sim Actor_{new}(x)}[log\frac{Actor_{new}(x)}{Ref(x)}]\\&= log\_probs_{new}-ref\_log\_probs\end{align*}
+        \begin{align*}KL [Actor_{new}(X)||Ref(X)]&= E_{x\sim Actor_{new}(x)}[log\frac{Actor_{new}(x)}{Ref(x)}]\\&= log\_probs_{new}-ref\_log\_probs\end{align*}
         $$
 
    3.
@@ -191,7 +191,7 @@ $$
 相对 GRPO，认为序列的 token 平均，会受到不同长度 response 的长度影响，导致出现每个 token 的作用在整体 loss 中会有不同的权重，进而弱化或强调 token 的影响，所有将 $\color{red}{\frac{1}{|o_i|}}$ 去掉，利用最大 response 长度 M 进行统一加权平均。
 
 $$
-\begin{align *}\mathcal{T}_{Dr.GRPO}(\theta)&={\color{red}{\frac{1}{G\times M}\sum_{i = 1}^G\sum_{t = 1}^{|\mathbf{o}_i|}}}\left\{\min\left [\frac{\pi_\theta(o_{i, t}|\mathbf{q},\mathbf{o}_{i,< t})}{\pi_{\theta_{old}}(o_{i, t}|\mathbf{q},\mathbf{o}_{i,< t})}\hat{A}_{i, t},\mathrm{clip}\left(\frac{\pi_\theta(o_{i, t}|\mathbf{q},\mathbf{o}_{i,< t})}{\pi_{\theta_{old}}(o_{i, t}|\mathbf{q},\mathbf{o}_{i,< t})},1-\varepsilon,1+\varepsilon\right)\hat{A}_{i, t}\right]\right\},.\end{align*}
+\begin{align*}\mathcal{T}_{Dr.GRPO}(\theta)&={\color{red}{\frac{1}{G\times M}\sum_{i = 1}^G\sum_{t = 1}^{|\mathbf{o}_i|}}}\left\{\min\left [\frac{\pi_\theta(o_{i, t}|\mathbf{q},\mathbf{o}_{i,< t})}{\pi_{\theta_{old}}(o_{i, t}|\mathbf{q},\mathbf{o}_{i,< t})}\hat{A}_{i, t},\mathrm{clip}\left(\frac{\pi_\theta(o_{i, t}|\mathbf{q},\mathbf{o}_{i,< t})}{\pi_{\theta_{old}}(o_{i, t}|\mathbf{q},\mathbf{o}_{i,< t})},1-\varepsilon,1+\varepsilon\right)\hat{A}_{i, t}\right]\right\},.\end{align*}
 $$
 
 
@@ -264,7 +264,7 @@ $$
 ### Loss：token-level loss
 
 $$
-\begin{align *}\mathcal{J}_{\mathrm{DAPO}}(\theta)&=\quad\mathbb{E}_{(q, a)\thicksim\mathcal{D},\{o_i\}_{i = 1}^G\thicksim\pi_{\theta_{\mathrm{old}}}}(\cdot|q)\\ &=\left [{\color{red}{\frac{1}{\sum_{i = 1}^G|o_i|}\sum_{i = 1}^G\sum_{t = 1}^{|o_i|}}}\min\left(r_{i, t}(\theta)\hat{A}_{i, t},\mathrm{~clip}\left(r_{i, t}(\theta),1-{\color{red}{\varepsilon_{\mathrm{low}}}},1+{\color{red}{\varepsilon_{\mathrm{high}}}}\right)\hat{A}_{i, t}\right)\right]\\ \color{red}{\mathrm{s}}&\color{red}{.\mathrm{t.}\quad0 <\left|\{o_i \mid \text{is\_equivalent}(a, o_i)\}\right|< G}\end{align*}
+\begin{align*}\mathcal{J}_{\mathrm{DAPO}}(\theta)&=\quad\mathbb{E}_{(q, a)\thicksim\mathcal{D},\{o_i\}_{i = 1}^G\thicksim\pi_{\theta_{\mathrm{old}}}}(\cdot|q)\\ &=\left [{\color{red}{\frac{1}{\sum_{i = 1}^G|o_i|}\sum_{i = 1}^G\sum_{t = 1}^{|o_i|}}}\min\left(r_{i, t}(\theta)\hat{A}_{i, t},\mathrm{~clip}\left(r_{i, t}(\theta),1-{\color{red}{\varepsilon_{\mathrm{low}}}},1+{\color{red}{\varepsilon_{\mathrm{high}}}}\right)\hat{A}_{i, t}\right)\right]\\ \color{red}{\mathrm{s}}&\color{red}{.\mathrm{t.}\quad0 <\left|\{o_i \mid \text{is\_equivalent}(a, o_i)\}\right|< G}\end{align*}
 $$
 
 论文中提到 GAPO 是 token-level loss 计算，GRPO 是 sample-level loss 计算，但在 VERL 代码中实际上 GRPO、PPO 也是 token level 计算。
