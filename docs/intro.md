@@ -16,6 +16,8 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/03/%e9%9b%95%e5%a1%91/">雕塑</a>- by onojyun - Feb 3, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/03/%e9%a9%ac%e6%88%8f%e5%9b%a2/">马戏团</a>- by onojyun - Feb 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/02/%e7%ab%a5%e5%b9%b4%e9%9d%9e%e6%97%a5%e8%ae%b0-ii/">童年非日记 II</a>- by onojyun - Feb 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/30/%e5%bd%93%e6%88%91%e4%b8%8d%e5%86%8d%e5%86%99%e6%97%a5%e8%ae%b0%e7%9a%84%e9%82%a3%e4%b8%80%e5%a4%a9/">当我不再写日记的那一天</a>- by onojyun - Jan 30, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/weekly-issue-383.html">科技爱好者周刊（第 383 期）：你是第几级 AI 编程</a>- by ruanyifeng - Jan 30, 2026</li>
@@ -33,9 +35,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/23/%e6%97%a0%e6%b3%95%e4%b8%8e%e7%88%b6%e6%af%8d%e4%ba%b2%e8%bf%91%e7%9a%84%e6%88%91/">无法与父母亲近的我</a>- by onojyun - Jan 23, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/weekly-issue-382.html">科技爱好者周刊（第 382 期）：独立软件的黄昏</a>- by ruanyifeng - Jan 23, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/ai-native-workspace.html">AI native Workspace 也许是智能体的下一阶段</a>- by ruanyifeng - Jan 22, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/22/%e4%bd%a0%e4%bb%a5%e4%b8%ba%e4%bd%a0%e5%9c%a8%e7%90%86%e8%a7%a3%ef%bc%8c%e5%85%b6%e5%ae%9e%e4%bd%a0%e5%9c%a8%e8%b4%b4%e6%a0%87%e7%ad%be/">你以为你在理解，其实你在贴标签</a>- by onojyun - Jan 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/nvren-nanren-xiyinli/">女人想要什么样的男人？一个构建统一理论的尝试</a>- by stephenleng - Jan 21, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/21/mbti-%e5%87%ba%e7%8e%b0%e4%b9%8b%e5%89%8d%ef%bc%8c%e6%88%91%e4%bb%ac%e5%a6%82%e4%bd%95%e7%90%86%e8%a7%a3%e5%bd%bc%e6%ad%a4/">MBTI标签出现之前，我们如何理解彼此</a>- by onojyun - Jan 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-05">今日被AI拷打</a>- by est - Jan 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-05">Linux服务器各类“面板”</a>- by est - Jan 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11549">为什么我们偏爱各向同性？基于最速下降的理解</a>- by sci_spaces - Jan 20, 2026</li>
