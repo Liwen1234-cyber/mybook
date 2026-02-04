@@ -137,9 +137,6 @@ slug: /
 * 【2026-02-02】[rasbt / reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) - Implement a reasoning LLM in PyTorch from scratch, step by step
 
 
-### JavaScript
-
-
 
 ### C
 
