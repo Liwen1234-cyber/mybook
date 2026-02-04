@@ -1,6 +1,6 @@
 # PPO、GRPO、DAPO、GSPO、DCPO 对比
 
-## PPO
+## PPO(Proximal Policy Optimization)
 
 **多采用 off policy 训练**
 
@@ -47,9 +47,7 @@
         \begin{align*}KL [Actor_{new}(X)||Ref(X)]&= E_{x\sim Actor_{new}(x)}[log\frac{Actor_{new}(x)}{Ref(x)}]\\&= log\_probs_{new}-ref\_log\_probs\end{align*}
         $$
 
-   3.
-
-    注： 可以利用参考比如”use_kl_loss“来控制是否使用 KL。比如 trl 中利用直接使用第一种而不使用第二种。verl 中利用”use_kl_loss“来控制是否使用 [同时使用]。同时利用超参 [如 kl_loss_coef] 控制 KL 的占比
+   注： 可以利用参考比如”use_kl_loss“来控制是否使用 KL。比如 trl 中利用直接使用第一种而不使用第二种。verl 中利用”use_kl_loss“来控制是否使用 [同时使用]。同时利用超参 [如 kl_loss_coef] 控制 KL 的占比
 
     > PPO 中需要计算 value、return，常采用第一种方式将其作为 rewards 的一部分
 
@@ -58,21 +56,24 @@
     $r_t = \frac{p_{new}(a_t|s_t)}{p_{old}(a_t|s_t)}$
 
 7. **Clip 处理**：重要性采样虽然能解决 new 的偏差问题，但是无法解决采样过程中导致的方差变大问题，为了降低方差，当两者分布差距比较大时，**采取丢弃数据不训练 actor。** [**token 维度 clip, 不区分 token，固定对称 clip 范围**]
-
     $$
     min(\frac{p_{new}(a_t|s_t)}{p_{old}(a_t|s_t)}\hat{A_t}, clip(\frac{p_{new}(a_t|s_t)}{p_{old}(a_t|s_t)},1-\epsilon,1+\epsilon)\hat{A_t})
     $$
-
+    
     > off policy 过程中，只更新对应的 $p_new(a_t|s_t)$ 和 $v_t$
     > 经典参数： $\epsilon=0.2$
 
 ### Loss
 
-- **critic loss: 优化 critic model. 目的是为了使 critic 对每个状态价值更准确的预测，即使实际价值与预测价值越接近越好，也就是优势函数 A 越小越好。所用 MSE loss 即可。同样为了对 actor 对齐，也会对 value 进行 clip 裁剪处理即**
-- $\overset{clip}{v_t} = clip(v_t, \overset{old}{v_t}-\delta, \overset{old}{v_t}+\delta) $ $\begin{align*}&critic\_loss_t = MSE(V_t - return_t)=\frac{1}{2}（V_t- return_t）^2\\ &critic\_loss_{clip}= MSE(\overset{clip}{V}_t - return_t)=\frac{1}{2}（\overset{clip}{V}_t- return_t）^2\\ &\boxed{\mathbf{critic\_loss} = max(critic\_loss_t , critic\_loss_{clip}) } \end{align*} $
-- **actor loss: 优化 actor model。 目的是每次采取的动作能够产生更多的价值，即如果当前的动作价值高于平均期望值，环境话说就是当前产生的实际价值高于期望价值，** 即 $A_t>0$ 时，应该鼓励 actor 模型多产生这样的动作，相反，如果当前的动作价值低于评价期望值，即 $A_t<0$ ，应该尽量让 actor 模型少产生这样的动作。所有此时比较适用交叉熵作为损失函数。即
+- critic loss: 优化 critic model. 目的是为了使 critic 对每个状态价值更准确的预测，即使实际价值与预测价值越接近越好，也就是优势函数 A 越小越好。所用 MSE loss 即可。同样为了对 actor 对齐，也会对 value 进行 clip 裁剪处理即
+    $$
+    \overset{clip}{v_t} = clip(v_t, \overset{old}{v_t}-\delta, \overset{old}{v_t}+\delta) \\ \begin{align*}&critic\_loss_t = MSE(V_t - return_t)=\frac{1}{2}(V_t- return_t)^2\\ &critic\_loss_{clip}= MSE(\overset{clip}{V}_t - return_t)=\frac{1}{2}(\overset{clip}{V}_t- return_t)^2\\ &\boxed{\mathbf{critic\_loss} = max(critic\_loss_t , critic\_loss_{clip}) } \end{align*}
+    $$
+- **actor loss: 优化 actor model。 目的是每次采取的动作能够产生更多的价值，即如果当前的动作价值高于平均期望值，环境话说就是当前产生的实际价值高于期望价值，** 即 $A_t>0$ 时，应该鼓励 actor 模型多产生这样的动作，相反，如果当前的动作价值低于评价期望值，即 $A_t<0$ ，应该尽量让 actor 模型少产生这样的动作。所以此时比较适用交叉熵作为损失函数。即
 
-    $\begin{align*}&actor\_loss \\&=\hat{ \mathbb{E}}\left[min(\frac{p_{new}(a_t|s_t)}{p_{old}(a_t|s_t)}\hat{A_t},clip(\frac{p_{new}(a_t|s_t)}{p_{old}(a_t|s_t)},1-\epsilon,1+\epsilon)\hat{A_t}\right]\\&=\frac{1}{G}\sum^G_{t=1}min(\frac{p_{new}(a_t|s_t)}{p_{old}(a_t|s_t)}\hat{A_t},clip(\frac{p_{new}(a_t|s_t)}{p_{old}(a_t|s_t)},1-\epsilon,1+\epsilon)\hat{A_t})\end{align*}$
+    $$
+    \begin{align*} actor\_loss &= -\hat{ \mathbb{E}}\left[    min\left(        \frac{p_{new}(a_t|s_t)}{p_{old}(a_t|s_t)}\hat{A_t},        clip\left(\frac{p_{new}(a_t|s_t)}{p_{old}(a_t|s_t)},1-\epsilon,1+\epsilon\right)\hat{A_t}    \right) \right] \\ &= -\frac{1}{G}\sum^G_{t=1}    min\left(        \frac{p_{new}(a_t|s_t)}{p_{old}(a_t|s_t)}\hat{A_t},        clip\left(\frac{p_{new}(a_t|s_t)}{p_{old}(a_t|s_t)},1-\epsilon,1+\epsilon\right)\hat{A_t}    \right) \end{align*}
+    $$
 
 > 注意，这里的 Loss 没有 KL 散度，是因为将 KL 散度放在了 A 中
 
@@ -91,11 +92,11 @@ $$
 ---
 
 
-## GRPO
+## GRPO(Group Relative Policy Optimization)
 
 ### 数据要求
 
-- 原始数据集：只需要准备 prompt。【同 PPO】
+- 原始数据集：只需要准备 prompt【同 PPO】
 - 中间采样：需要利用 old model 进行 response 采样。**每次每条 prompt 在 PPO 只需采样一个，但在 GRPO 每次每条 prompt 要采样更多的 response，用来计算优势函数。**
 
 ### 采样过程：【多采样】
@@ -198,9 +199,9 @@ $$
 ---
 
 
-## DAPO
+## DAPO(Decoupled Clip and Dynamic sAmPling Policy Optimization)
 
-结合 Dr.GRPO, 在 GPRO 的基础上进行改进。
+结合 Dr.GRPO, 在 GPRO 的基础上进行改进
 
 - 涉及数据：同 GRPO
 
@@ -254,12 +255,12 @@ $$
 
     **所以采用** 分别设定限制的方式，即 $\mathrm{~clip}{\left(r_{i,t}(\theta),1-{\color{red}{\varepsilon_{low}}},1+{\color{red}{\varepsilon_{high}}}\right)}$ ，DAPO 中
 
-    - $\varepsilon_{low}=0.2,$ 与 PPO、GRPO 保持相同 [因为 clip 下限对探索空间影响不大[值非常小]，所有无需变大]。
-    - $\varepsilon_{high}=0.28,$ 提高 clip 的上限，提升低分空间的多样性探索空间。
+    - $\varepsilon_{low}=0.2,$ 与 PPO、GRPO 保持相同 [因为 clip 下限对探索空间影响不大[值非常小]，所有无需变大]
+    - $\varepsilon_{high}=0.28,$ 提高 clip 的上限，提升低分空间的多样性探索空间
 
-4. **其他同 GRPO，如无 value、无 return、优势函数计算、重要性采样都相同。**
+4. **其他同 GRPO，如无 value、无 return、优势函数计算、重要性采样都相同**
 
-> **优于动态采样中已经将 reward 相同的 response 簇丢弃，所有采样后参与模型更新的 advantage 绝大多数非零（当 reward 定于复杂时，可能簇中部分 response 将归为 0）**
+> **优于动态采样中已经将 reward 相同的 response 簇丢弃，所有采样后参与模型更新的 advantage 绝大多数非零(当 reward 定于复杂时，可能簇中部分 response 将归为 0)**
 
 ### Loss：token-level loss
 
@@ -271,7 +272,7 @@ $$
 
 
 
-## GSPO
+## GSPO(Group Sequence Policy Optimization)
 
 > **在单一模型上进行验证，与 PPO、GRPO、DAPO、Dr.GRPO 主要区别在于 clip 从 token 维度转换为 sequence 维度，并针对 MOE 做了 router.**
 
@@ -300,7 +301,7 @@ $$
     \mathcal{T}_{\mathrm{GSPO}}\left(\theta\right) = \frac{1}{G}\sum_{i = 1}^G\min\left( s_{i}\left(\theta\right)\hat{A}_{i}, \text{clip}(s_{i}\left(\theta\right),1-{\color{red}{\varepsilon_{\text{low}}}} ,1+{\color{red}{\varepsilon_{\text{high}}}})\hat{A}_{i} \right)
     $$
 
-4. 为 token 为单位，就是将对应的 $s_i$ 剔除梯度，并将 token 自身对大小做归一。
+4. 以 token 为单位，就是将对应的 $s_i$ 剔除梯度，并将 token 自身对大小做归一。
 
     $$
     \begin{align*}
@@ -316,12 +317,12 @@ $$
     $$
 
     > 对应 ${\color{red}{\varepsilon_{\mathrm{low}}}}=0.0003, {\color{red}{\varepsilon_{\mathrm{high}}}}=0.0004$ 相对 token-level 切割会非常小，可以等价于 token-level/response 长度的平均。
-    > **sequence-level clip 从 sequence 维度进行切割，避免高熵 sequence 参与模型训练，提高训练的稳定性。笔者认为 RL 是为了充分发挥模型自身多样性探索的自身能力，而高熵 sequence 携带的信息有利于模型多样性的探索，更激进 [高熵] 的 sequence 更有力 RL 训练。所以 GSPO 在一定程度上能够提高稳定性，但限制模型训练的能力。**
+    > **sequence-level clip 从 sequence 维度进行切割，避免高熵 sequence 参与模型训练，提高训练的稳定性。笔者认为 RL 是为了充分发挥模型自身多样性探索的自身能力，而高熵 sequence 携带的信息有利于模型多样性的探索，更激进 [高熵] 的 sequence 更有利 RL 训练。所以 GSPO 在一定程度上能够提高稳定性，但限制模型训练的能力。**
 
-## DCPO
+## DCPO(Dynamic Clipping Policy Optimization)
 
 > **在 qwen2.5 系列上四个模型进行验证，并对比了 GRPO\DAPO\GSPO, DCPO 更加有效。**
-> **主要解决主流 RL 中普遍存在的问题：1）固定 CLIP 范围对低概率 token 不友好，导致模型在高熵”rare token“上探索能力不足；2）现有 advantage 计算只考虑当前生成的 response 簇，而生成过程中存在很大随机性，导致相同 reward 时梯度为零以及随机性生成的 response 归一化后的 advantage 会波动更大，对模型训练稳定性不友好问题。**
+> **主要解决主流 RL 中普遍存在的问题：1)固定 CLIP 范围对低概率 token 不友好，导致模型在高熵”rare token“上探索能力不足；2)现有 advantage 计算只考虑当前生成的 response 簇，而生成过程中存在很大随机性，导致相同 reward 时梯度为零以及随机性生成的 response 归一化后的 advantage 会波动更大，对模型训练稳定性不友好问题。**
 
 - 涉及数据：同 GRPO、Dr.GRPO、DAPO
 
@@ -365,9 +366,9 @@ $$
 
     经典设置： $\epsilon_{low}=0.16,\epsilon_{high}=0.2, r(x)_{max}=10$
 
-    > 从图中可以看出，q(x)越小，可用的更新范围越大。比如：q(x)= 0.9 和 q(x)= 0.01 时。
-    > 固定的 clip 时， p(x)对应的上下限为 0.72-1.08，和 0.008-0.012.
-    > 动态的 clip 时，p(x)对应的上下限为 0.69-1.06， 和 0.005, 0.05. 在概率小的位置，上限更大。
+    > 从图中可以看出，q(x)越小，可用的更新范围越大。比如：q(x)= 0.9 和 q(x)= 0.01 时
+    > 固定的 clip 时， p(x)对应的上下限为 0.72-1.08，和 0.008-0.012
+    > 动态的 clip 时，p(x)对应的上下限为 0.69-1.06， 和 0.005, 0.05. 在概率小的位置，上限更大
 
 5. loss: 在 GRPO 的 sequence-level loss 基础上删除 batch 之间的平均，因为在计算 Advantage 标准化时已经获得了标准化关系，所有 response 如果进行 batch 平局，相应的标准化结果将被削弱，在模型更新时未充分发挥。【维持 advantage 的关系，充分发挥其作用】
 
