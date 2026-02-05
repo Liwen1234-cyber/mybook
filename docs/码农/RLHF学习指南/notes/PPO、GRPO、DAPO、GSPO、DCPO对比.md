@@ -61,6 +61,7 @@
     $$
     
     > off policy 过程中，只更新对应的 $p_new(a_t|s_t)$ 和 $v_t$
+    >
     > 经典参数： $\epsilon=0.2$
 
 ### Loss
@@ -317,6 +318,7 @@ $$
     $$
 
     > 对应 ${\color{red}{\varepsilon_{\mathrm{low}}}}=0.0003, {\color{red}{\varepsilon_{\mathrm{high}}}}=0.0004$ 相对 token-level 切割会非常小，可以等价于 token-level/response 长度的平均。
+    >
     > **sequence-level clip 从 sequence 维度进行切割，避免高熵 sequence 参与模型训练，提高训练的稳定性。笔者认为 RL 是为了充分发挥模型自身多样性探索的自身能力，而高熵 sequence 携带的信息有利于模型多样性的探索，更激进 [高熵] 的 sequence 更有利 RL 训练。所以 GSPO 在一定程度上能够提高稳定性，但限制模型训练的能力。**
 
 ## DCPO(Dynamic Clipping Policy Optimization)
