@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=6XGyZ9oouuY"><img width="200px" src="http://img.youtube.com/vi/6XGyZ9oouuY/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=6XGyZ9oouuY">“政变”后，习近平先后与美俄通电话，普京称中俄关系永远都是春天，特朗普表示对中美关系前景极度乐观。反对党党魁嘲讽英首相被习近平“牵着鼻子走”【雪花每日新闻】</a></td>
+<td>Feb 6, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=3PdskO7IdPw"><img width="200px" src="http://img.youtube.com/vi/3PdskO7IdPw/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=3PdskO7IdPw">山东德州戒网学校学生发动起义，教官立刻火速跑路。Papi酱讽刺春晚视频热传48小时后突遭集中下架。新四人帮：黎智英被列为“叛国乱党四人帮”之一。【雪花每日新闻】</a></td>
 <td>Feb 5, 2026</td></tr>
@@ -88,9 +91,6 @@ slug: /
 <td>Jan 27, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=XlwaKzBc5wM"><img width="200px" src="http://img.youtube.com/vi/XlwaKzBc5wM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=XlwaKzBc5wM">张又侠被抓，解放军遭遇“习近平斩杀线”，一年之内落马14名上将，六大军委仅剩一人。大批中国难民滞留在柬埔寨中国使馆门口，美国博主发推声援，呼吁中国救救自己的人民【雪花每日新闻】</a></td>
-<td>Jan 24, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=59iyiWfoXTM"><img width="200px" src="http://img.youtube.com/vi/59iyiWfoXTM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=59iyiWfoXTM">伊朗革命的反思：我们觉醒了，但却没觉悟；既想改变现状，又不想付出太大的代价……</a></td>
 <td>Jan 24, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
