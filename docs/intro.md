@@ -16,6 +16,9 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/06/%e9%a1%bd%e7%96%be/">顽疾</a>- by onojyun - Feb 6, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/06/%e9%82%a3%e5%a4%a9%e6%98%af%e4%b8%aa%e6%99%b4%e5%a4%a9/">那天是个晴天</a>- by onojyun - Feb 6, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/weekly-issue-384.html">科技爱好者周刊（第 384 期）：为什么软件股下跌</a>- by ruanyifeng - Feb 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-02">编程就是玩泥巴</a>- by est - Feb 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/05/%e6%88%91%e4%b8%8d%e5%86%8d%e5%86%99%e3%80%8c%e6%88%91%e3%80%8d/">我不再写“我”</a>- by onojyun - Feb 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11593">Adam优化器的最优超参数是β1=β2 ？</a>- by sci_spaces - Feb 4, 2026</li>
@@ -23,7 +26,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/03/%e9%9b%95%e5%a1%91/">雕塑</a>- by onojyun - Feb 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/03/%e9%a9%ac%e6%88%8f%e5%9b%a2/">马戏团</a>- by onojyun - Feb 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/02/%e7%ab%a5%e5%b9%b4%e9%9d%9e%e6%97%a5%e8%ae%b0-ii/">童年非日记 II</a>- by onojyun - Feb 2, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/30/%e5%bd%93%e6%88%91%e4%b8%8d%e5%86%8d%e5%86%99%e6%97%a5%e8%ae%b0%e7%9a%84%e9%82%a3%e4%b8%80%e5%a4%a9/">当我不再写日记的那一天</a>- by onojyun - Jan 30, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/weekly-issue-383.html">科技爱好者周刊（第 383 期）：你是第几级 AI 编程</a>- by ruanyifeng - Jan 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/jiancha-shouji-qinglv/">检查伴侣的手机：中国亲密关系中的一个恶习</a>- by stephenleng - Jan 29, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/kimi_k2.5.html">Kimi 的一体化，Manus 的分层</a>- by ruanyifeng - Jan 29, 2026</li>
@@ -32,7 +34,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/28/%e4%bb%96%e4%bb%ac%e6%83%b3%e7%9f%a5%e9%81%93%e7%9a%84%ef%bc%8c%e5%85%b6%e5%ae%9e%e4%b8%8d%e6%98%af%e8%b5%b0%e5%93%aa%e6%89%87%e9%97%a8/">他们想知道的，其实不是走哪扇门</a>- by onojyun - Jan 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/27/%e4%bd%9c%e5%93%81%e4%b8%80%e5%ae%9a%e8%a6%81%e4%b8%ba%e8%af%bb%e8%80%85%e8%b4%9f%e8%b4%a3%e5%90%97%ef%bc%9f/">作品一定要为读者负责吗？</a>- by onojyun - Jan 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11563">DeltaNet的核心逆矩阵的元素总是在[-1, 1]内</a>- by sci_spaces - Jan 26, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/26/%e7%be%8e%e5%8c%96%e7%bd%aa%e6%81%b6/">美化罪恶</a>- by onojyun - Jan 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/langman-aiqing-duyiwuer/">三人对谈：浪漫爱情是独一无二的吗？</a>- by stephenleng - Jan 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-06">AI搞不懂人称代词</a>- by est - Jan 25, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/weekly-issue-382.html">科技爱好者周刊（第 382 期）：独立软件的黄昏</a>- by ruanyifeng - Jan 23, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-04">Hard Things in Computer Science, And AI Aren’t Fixing Them</a>- by est - Jan 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-03">计算机科学里哪些极难的事</a>- by est - Jan 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/on-socializing/">论社交</a>- by stephenleng - Jan 18, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-02">The Seal Manifesto: Against the Ephemeral</a>- by est - Jan 17, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11540">让炼丹更科学一些（六）：自上而下的精妙构造</a>- by sci_spaces - Jan 16, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-02">The Seal Manifesto: Against the Ephemeral</a>- by est - Jan 17, 2026</li><!-- BLOG:END -->
 
 </details>
 
