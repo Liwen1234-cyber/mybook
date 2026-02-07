@@ -62,6 +62,12 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=-IhClSbxmUQ"><img width="200px" src="http://img.youtube.com/vi/-IhClSbxmUQ/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=-IhClSbxmUQ">新时代破四旧，知名动漫《名侦探柯南》深入辱华争议，粉丝现场直播煮周边。台币不再使用孙中山肖像，引发国务院和陆委会互呛。武大性骚扰事件后续，当事人杨女士道歉【雪花每日新闻】</a></td>
+<td>Feb 7, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=kc-N4bq0W0w"><img width="200px" src="http://img.youtube.com/vi/kc-N4bq0W0w/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=kc-N4bq0W0w">伊朗革命的失败，美国的不干涉，或许早已被计算出来？哪些人能听到这个时代的“神谕”？《算法与预言》[意]历山德罗·韦斯皮尼亚尼</a></td>
+<td>Feb 7, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=6XGyZ9oouuY"><img width="200px" src="http://img.youtube.com/vi/6XGyZ9oouuY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=6XGyZ9oouuY">“政变”后，习近平先后与美俄通电话，普京称中俄关系永远都是春天，特朗普表示对中美关系前景极度乐观。反对党党魁嘲讽英首相被习近平“牵着鼻子走”【雪花每日新闻】</a></td>
 <td>Feb 6, 2026</td></tr>
@@ -85,13 +91,7 @@ slug: /
 <td>Jan 30, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=XD7j2EqTVyA"><img width="200px" src="http://img.youtube.com/vi/XD7j2EqTVyA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=XD7j2EqTVyA">金价暴涨，有人欢喜有人忧。深圳水贝珠宝商挤兑暴雷，投资者遭遇警方暴力镇压。美国防部高管回忆张又侠：清晰了解武统风险，担忧习近平从此误判台湾局势。中共公务员考题小秘诀，选“人民”全错。【雪花每日新闻】</a></td>
-<td>Jan 29, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=zSzAhXaVWNA"><img width="200px" src="http://img.youtube.com/vi/zSzAhXaVWNA/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=zSzAhXaVWNA">《华尔街日报》独家揭露，张又侠向美国出卖中国核武器机密。中国科技公司如何帮助伊朗政府镇压民众抗议【雪花每日新闻】</a></td>
-<td>Jan 27, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=XlwaKzBc5wM"><img width="200px" src="http://img.youtube.com/vi/XlwaKzBc5wM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=XlwaKzBc5wM">张又侠被抓，解放军遭遇“习近平斩杀线”，一年之内落马14名上将，六大军委仅剩一人。大批中国难民滞留在柬埔寨中国使馆门口，美国博主发推声援，呼吁中国救救自己的人民【雪花每日新闻】</a></td>
-<td>Jan 24, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jan 29, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
