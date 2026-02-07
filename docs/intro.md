@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/07/%e7%88%b1%e7%9a%84%e6%8d%86%e7%bb%91/">爱的捆绑</a>- by onojyun - Feb 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/06/%e9%a1%bd%e7%96%be/">顽疾</a>- by onojyun - Feb 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/06/%e9%82%a3%e5%a4%a9%e6%98%af%e4%b8%aa%e6%99%b4%e5%a4%a9/">那天是个晴天</a>- by onojyun - Feb 6, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/weekly-issue-384.html">科技爱好者周刊（第 384 期）：为什么软件股下跌</a>- by ruanyifeng - Feb 6, 2026</li>
@@ -32,7 +33,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/29/%e6%88%91%e8%ae%a8%e5%8e%8c%e8%a2%ab%e7%90%86%e8%a7%a3%e8%bf%99%e4%bb%b6%e4%ba%8b/">我讨厌“被理解”这件事</a>- by onojyun - Jan 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11578">一行代码将arXiv论文翻译成中文版</a>- by sci_spaces - Jan 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/28/%e4%bb%96%e4%bb%ac%e6%83%b3%e7%9f%a5%e9%81%93%e7%9a%84%ef%bc%8c%e5%85%b6%e5%ae%9e%e4%b8%8d%e6%98%af%e8%b5%b0%e5%93%aa%e6%89%87%e9%97%a8/">他们想知道的，其实不是走哪扇门</a>- by onojyun - Jan 28, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/27/%e4%bd%9c%e5%93%81%e4%b8%80%e5%ae%9a%e8%a6%81%e4%b8%ba%e8%af%bb%e8%80%85%e8%b4%9f%e8%b4%a3%e5%90%97%ef%bc%9f/">作品一定要为读者负责吗？</a>- by onojyun - Jan 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11563">DeltaNet的核心逆矩阵的元素总是在[-1, 1]内</a>- by sci_spaces - Jan 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/langman-aiqing-duyiwuer/">三人对谈：浪漫爱情是独一无二的吗？</a>- by stephenleng - Jan 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-06">AI搞不懂人称代词</a>- by est - Jan 25, 2026</li>
