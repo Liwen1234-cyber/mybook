@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=0AdKsuyC1XI"><img width="200px" src="http://img.youtube.com/vi/0AdKsuyC1XI/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=0AdKsuyC1XI">一男子在偷拍网站发现自己与女友私密视频，BBC深度调查背后产业链。人权观察发布人权报告，中国“跨国镇压”趋势加剧。黎智英案将于9日判刑，香港市民携睡袋在法庭外排队声援【雪花每日新闻】</a></td>
+<td>Feb 8, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=-IhClSbxmUQ"><img width="200px" src="http://img.youtube.com/vi/-IhClSbxmUQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=-IhClSbxmUQ">新时代破四旧，知名动漫《名侦探柯南》深入辱华争议，粉丝现场直播煮周边。台币不再使用孙中山肖像，引发国务院和陆委会互呛。武大性骚扰事件后续，当事人杨女士道歉【雪花每日新闻】</a></td>
 <td>Feb 7, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Jan 31, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=zfP2376b11M"><img width="200px" src="http://img.youtube.com/vi/zfP2376b11M/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=zfP2376b11M">“斩杀线”理论上升到官媒对立：浙江省政府官方账号痛斥牢A污名化留学生。观察者网力挺牢A痛批中国政法大学教授罗翔的法理解读，怒斥“人命等价”不该存在。【雪花每日新闻】</a></td>
-<td>Jan 30, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=XD7j2EqTVyA"><img width="200px" src="http://img.youtube.com/vi/XD7j2EqTVyA/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=XD7j2EqTVyA">金价暴涨，有人欢喜有人忧。深圳水贝珠宝商挤兑暴雷，投资者遭遇警方暴力镇压。美国防部高管回忆张又侠：清晰了解武统风险，担忧习近平从此误判台湾局势。中共公务员考题小秘诀，选“人民”全错。【雪花每日新闻】</a></td>
-<td>Jan 29, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jan 30, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
