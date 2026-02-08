@@ -53,7 +53,9 @@
 
 6. 重要性采样：off policy 训练时，训练时的输入不是当前模型的实时结果，是 old 模型的提前生成的结果，是用 old 的生成来训练新的模型，为了降低训练时 new 的偏差，需要使用重要性采样计算。
 
-    $r_t = \frac{p_{new}(a_t|s_t)}{p_{old}(a_t|s_t)}$
+    $$
+    r_t = \frac{p_{new}(a_t|s_t)}{p_{old}(a_t|s_t)}
+    $$
 
 7. Clip 处理：重要性采样虽然能解决 new 的偏差问题，但是无法解决采样过程中导致的方差变大问题，为了降低方差，当两者分布差距比较大时，采取丢弃数据不训练 actor。 [token 维度 clip, 不区分 token，固定对称 clip 范围]
 
@@ -138,7 +140,9 @@ $$
 
 1. KL 散度： 相对 PPO 有部分存在差异。PPO 中常用的 K1 方式，且 DPO 采用的 K3.
 
-    $\mathrm{\mathbb{D}}_{KL}\left(\pi_{old}||\pi_{ref}\right)=\frac{\pi_{ref}(o_i|q)}{\pi_{old}(o_i|q)}-\log\frac{\pi_{ref}(o_i|q)}{\pi_{old}(o_i|q)}-1 $
+    $$
+    \mathrm{\mathbb{D}}_{KL}\left(\pi_{old}||\pi_{ref}\right)=\frac{\pi_{ref}(o_i|q)}{\pi_{old}(o_i|q)}-\log\frac{\pi_{ref}(o_i|q)}{\pi_{old}(o_i|q)}-1
+    $$
 
     > GRPO 中的 KL 散度常加在 new model 和 ref model 上，在 off policy 训练过程中进行计算和更新。
 
@@ -219,9 +223,14 @@ $$
 \color{red}{\mathrm{s}}\color{red}{.\mathrm{t.}\quad0 <\left|\{o_i\mid\text{is\_equivalent}(a, o_i)\}\right|< G}
 $$
 
-> $o_i$ 表示 G 个采样中第 i 个的 response。
-> a 表示对应 prompt 的 global label。
-> "is_equivalent" 表示是 response 结果和 global label 相同，即是否为正确的 response。  $\left|\{o_i\mid\text{is\_equivalent}(a,o_i)\}\right|$ , 表示在 G 个采样 response 中，response 为正确结果的个数。
+> $o_i$ 表示 G 个采样中第 i 个的 response
+>
+> a 表示对应 prompt 的 global label
+>
+> "is_equivalent" 表示是 response 结果和 global label 相同，即是否为正确的 response
+>
+> $\left|\{o_i\mid\text{is\_equivalent}(a,o_i)\}\right|$ , 表示在 G 个采样 response 中，response 为正确结果的个数。
+>
 > 该公式表示，G 个采样 response 不能全部是 True，也不能全部是 False 的 response。否则需要进行“丢弃 prompt 替补新 prompt”。
 
 ### 计算
@@ -322,7 +331,7 @@ $$
 
     > 对应 ${\color{red}{\varepsilon_{\mathrm{low}}}}=0.0003, {\color{red}{\varepsilon_{\mathrm{high}}}}=0.0004$ 相对 token-level 切割会非常小，可以等价于 token-level/response 长度的平均。
     >
-    > sequence-level clip 从 sequence 维度进行切割，避免高熵 sequence 参与模型训练，提高训练的稳定性。笔者认为 RL 是为了充分发挥模型自身多样性探索的自身能力，而高熵 sequence 携带的信息有利于模型多样性的探索，更激进 [高熵] 的 sequence 更有利 RL 训练。所以 GSPO 在一定程度上能够提高稳定性，但限制模型训练的能力。
+    > sequence-level clip 从 sequence 维度进行切割，避免高熵 sequence 参与模型训练，提高训练的稳定性。笔者认为 RL 是为了充分发挥模型自身多样性探索的自身能力，而高熵 sequence 携带的信息有利于模型多样性的探索，更激进**高熵**的 sequence 更有利 RL 训练。所以 GSPO 在一定程度上能够提高稳定性，但限制模型训练的能力。
 
 ## DCPO(Dynamic Clipping Policy Optimization)
 
@@ -351,7 +360,11 @@ $$
 
 3. advantage 【 Smooth Advantage Standardization 】:  针对当前 reward 相同导致 advantage 为零以及随机采样对相同 reward 在不同 step 中抖动问题，考虑累计生成 reward 的归一化进行平滑
 
-    $\hat{A}_{new,j}^i=\frac{\left(R^i_j-\mu_{new}^i\right)}{\sigma_{new}^i}  $ $\hat{A}_{total,j}^i=\frac{\left(R^i_j-\mu_{total}^i\right)}{\sigma_{total}^i}$ 对于同一个 prompt，基于当前 reward 计算 advantage 和基于累计 reward 计算 advantage。利用步数加权。
+    $$
+    \hat{A}_{new,j}^i=\frac{\left(R^i_j-\mu_{new}^i\right)}{\sigma_{new}^i}  \\ \hat{A}_{total,j}^i=\frac{\left(R^i_j-\mu_{total}^i\right)}{\sigma_{total}^i}
+    $$
+
+    对于同一个 prompt，基于当前 reward 计算 advantage 和基于累计 reward 计算 advantage。利用步数加权。
 
     $$
     \begin{align*}
@@ -362,7 +375,11 @@ $$
 
     为稳定 advantage 波动性，参与模型训练的 advantage 取其绝对值最小值。
 
-    $ \hat{A}^i_j=\begin{cases} \hat{SA}^i_{new,j} , & \text{when} \ |\hat{SA}^i_{new,j}| < |\hat{SA}^i_{total,j}|\\         \hat{SA}^i_{total,j} , & \text{otherwise} \end{cases}         $ 好处是：当 reward 相同时，将以 $\frac{1}{i}\hat{A}_{total,j}^i$ 权重参与模型更新过程中，即保留了 response 参与模型更新，又限制了其以很小的权重参与模型更新。
+    $$
+    \hat{A}^i_j=\begin{cases} \hat{SA}^i_{new,j} , & \text{when} \ |\hat{SA}^i_{new,j}| < |\hat{SA}^i_{total,j}|\\         \hat{SA}^i_{total,j} , & \text{otherwise} \end{cases}
+    $$
+
+    好处是：当 reward 相同时，将以 $\frac{1}{i}\hat{A}_{total,j}^i$ 权重参与模型更新过程中，即保留了 response 参与模型更新，又限制了其以很小的权重参与模型更新。
 
 4. CLIP(Dynamic-Adaptive Clipping): 从动态采样方差的偏差出发，推到出对应不同概率的上下限范围，使 clip 剪切范围随着概率的变化成反比变化，在低旧概率时，可参与模型训练的新概率范围越大，这对模型在低概率高熵域有极大的探索空间。即有理论支持，同时更符合实际使用意义。具体推到可参考 [LLMs-RL 中 off-policy 为什么要 clip 以及常见变体？(PPO\GRPO\DAPO\DC...](https://zhuanlan.zhihu.com/p/1945898330975630395) 和 [零梯度、零剪枝！DCPO 带你玩转强化学习](https://zhuanlan.zhihu.com/p/1945134097014960877)。 【token 维度，动态区间，更好学习 rare token 的信息】
 
@@ -377,7 +394,9 @@ $$
     经典设置： $\epsilon_{low}=0.16,\epsilon_{high}=0.2, r(x)_{max}=10$
 
     > 从图中可以看出，q(x)越小，可用的更新范围越大。比如：q(x)= 0.9 和 q(x)= 0.01 时
+    >
     > 固定的 clip 时， p(x)对应的上下限为 0.72-1.08，和 0.008-0.012
+    >
     > 动态的 clip 时，p(x)对应的上下限为 0.69-1.06， 和 0.005, 0.05. 在概率小的位置，上限更大
 
 5. loss: 在 GRPO 的 sequence-level loss 基础上删除 batch 之间的平均，因为在计算 Advantage 标准化时已经获得了标准化关系，所有 response 如果进行 batch 平局，相应的标准化结果将被削弱，在模型更新时未充分发挥。【维持 advantage 的关系，充分发挥其作用】
