@@ -109,6 +109,8 @@ module.exports = {
       items: [
         '周报/index',
         '学习/我的八股',
+        '学习/AI/论文/Kimi_K2',
+        '学习/AI/论文/Deepseek_v3.2',
         '学习/AI/rl_math',
         '学习/AI/Mamba',
         '学习/AI/SOTA',
