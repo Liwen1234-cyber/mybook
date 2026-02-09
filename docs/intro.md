@@ -16,6 +16,8 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/09/%e6%88%91%e4%b8%ba%e4%bb%80%e4%b9%88%e6%81%90%e6%83%a7ai%ef%bc%9f/">我为什么恐惧AI？</a>- by onojyun - Feb 9, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/09/%e5%9c%a8%e6%95%85%e4%ba%8b%e6%88%90%e4%b8%ba%e6%95%85%e4%ba%8b%e4%b9%8b%e5%89%8d/">在故事成为故事之前</a>- by onojyun - Feb 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/07/%e7%88%b1%e7%9a%84%e6%8d%86%e7%bb%91/">爱的捆绑</a>- by onojyun - Feb 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/06/%e9%a1%bd%e7%96%be/">顽疾</a>- by onojyun - Feb 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/06/%e9%82%a3%e5%a4%a9%e6%98%af%e4%b8%aa%e6%99%b4%e5%a4%a9/">那天是个晴天</a>- by onojyun - Feb 6, 2026</li>
@@ -27,11 +29,9 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/03/%e9%9b%95%e5%a1%91/">雕塑</a>- by onojyun - Feb 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/03/%e9%a9%ac%e6%88%8f%e5%9b%a2/">马戏团</a>- by onojyun - Feb 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/02/%e7%ab%a5%e5%b9%b4%e9%9d%9e%e6%97%a5%e8%ae%b0-ii/">童年非日记 II</a>- by onojyun - Feb 2, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/30/%e5%bd%93%e6%88%91%e4%b8%8d%e5%86%8d%e5%86%99%e6%97%a5%e8%ae%b0%e7%9a%84%e9%82%a3%e4%b8%80%e5%a4%a9/">当我不再写日记的那一天</a>- by onojyun - Jan 30, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/weekly-issue-383.html">科技爱好者周刊（第 383 期）：你是第几级 AI 编程</a>- by ruanyifeng - Jan 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/jiancha-shouji-qinglv/">检查伴侣的手机：中国亲密关系中的一个恶习</a>- by stephenleng - Jan 29, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/kimi_k2.5.html">Kimi 的一体化，Manus 的分层</a>- by ruanyifeng - Jan 29, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/01/29/%e6%88%91%e8%ae%a8%e5%8e%8c%e8%a2%ab%e7%90%86%e8%a7%a3%e8%bf%99%e4%bb%b6%e4%ba%8b/">我讨厌“被理解”这件事</a>- by onojyun - Jan 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11578">一行代码将arXiv论文翻译成中文版</a>- by sci_spaces - Jan 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11563">DeltaNet的核心逆矩阵的元素总是在[-1, 1]内</a>- by sci_spaces - Jan 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/langman-aiqing-duyiwuer/">三人对谈：浪漫爱情是独一无二的吗？</a>- by stephenleng - Jan 25, 2026</li>
