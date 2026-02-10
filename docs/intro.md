@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=RRJ2b9jihJ0"><img width="200px" src="http://img.youtube.com/vi/RRJ2b9jihJ0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=RRJ2b9jihJ0">自此香港无自由，黎智英以“勾结外国势力”罪名遭重判20年，李家超称其“罪恶滔天”【雪花每日新闻】</a></td>
+<td>Feb 9, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=0AdKsuyC1XI"><img width="200px" src="http://img.youtube.com/vi/0AdKsuyC1XI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=0AdKsuyC1XI">一男子在偷拍网站发现自己与女友私密视频，BBC深度调查背后产业链。人权观察发布人权报告，中国“跨国镇压”趋势加剧。黎智英案将于9日判刑，香港市民携睡袋在法庭外排队声援【雪花每日新闻】</a></td>
 <td>Feb 8, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Jan 31, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=tZw_w_a53wI"><img width="200px" src="http://img.youtube.com/vi/tZw_w_a53wI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=tZw_w_a53wI">政治抑郁，沉迷“听床”？靠幻觉纾解痛苦？来看看这本书吧！《鞑靼人沙漠》[意]迪诺·布扎蒂（Il deserto dei Tartari, by Dino Buzzati）</a></td>
-<td>Jan 31, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=zfP2376b11M"><img width="200px" src="http://img.youtube.com/vi/zfP2376b11M/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=zfP2376b11M">“斩杀线”理论上升到官媒对立：浙江省政府官方账号痛斥牢A污名化留学生。观察者网力挺牢A痛批中国政法大学教授罗翔的法理解读，怒斥“人命等价”不该存在。【雪花每日新闻】</a></td>
-<td>Jan 30, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jan 31, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
