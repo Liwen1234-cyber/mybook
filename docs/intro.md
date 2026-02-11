@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/11/%e9%82%a3%e4%b8%aa%e5%8f%ab%e8%80%81%e6%9d%a8%e7%9a%84%e4%ba%ba/">那个叫老杨的人</a>- by onojyun - Feb 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/10/%e9%ad%94%e9%95%9c%e9%ad%94%e9%95%9c%e5%91%8a%e8%af%89%e6%88%91/">魔镜魔镜告诉我</a>- by onojyun - Feb 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/09/%e6%88%91%e4%b8%ba%e4%bb%80%e4%b9%88%e6%81%90%e6%83%a7ai%ef%bc%9f/">我为什么恐惧AI？</a>- by onojyun - Feb 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/09/%e5%9c%a8%e6%95%85%e4%ba%8b%e6%88%90%e4%b8%ba%e6%95%85%e4%ba%8b%e4%b9%8b%e5%89%8d/">在故事成为故事之前</a>- by onojyun - Feb 9, 2026</li>
@@ -28,7 +29,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11593">Adam优化器的最优超参数是β1=β2 ？</a>- by sci_spaces - Feb 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/04/%e8%bf%99%e7%ae%97%e4%b8%8d%e7%ae%97%e6%98%af%e7%ab%a5%e5%b9%b4%e9%81%97%e6%86%be%ef%bc%9f/">这算不算是童年遗憾？</a>- by onojyun - Feb 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/03/%e9%9b%95%e5%a1%91/">雕塑</a>- by onojyun - Feb 3, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/03/%e9%a9%ac%e6%88%8f%e5%9b%a2/">马戏团</a>- by onojyun - Feb 3, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/weekly-issue-383.html">科技爱好者周刊（第 383 期）：你是第几级 AI 编程</a>- by ruanyifeng - Jan 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/jiancha-shouji-qinglv/">检查伴侣的手机：中国亲密关系中的一个恶习</a>- by stephenleng - Jan 29, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/kimi_k2.5.html">Kimi 的一体化，Manus 的分层</a>- by ruanyifeng - Jan 29, 2026</li>
