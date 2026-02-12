@@ -16,6 +16,9 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/12/%e4%bb%a3%e9%99%85%e9%81%97%e4%bc%a0%e7%9a%84%e7%bb%88%e7%bb%93/">代际遗传的终结</a>- by onojyun - Feb 12, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/12/%e5%85%b3%e4%ba%8e%e4%b8%80%e5%8f%aa%e4%b8%8d%e5%86%8d%e9%98%b2%e6%b0%b4%e7%9a%84%e8%a1%a8%e7%9a%84%e6%9c%80%e5%90%8e%e4%b8%80%e5%b0%8f%e6%97%b6/">关于一只不再防水的表的最后一小时</a>- by onojyun - Feb 12, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/glm-5.html">智谱旗舰 GLM-5 实测：对比 Opus 4.6 和 GPT-5.3-Codex</a>- by ruanyifeng - Feb 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/11/%e5%88%ab%e7%a7%9f%e7%a6%bb%e5%bc%82%e5%a5%b3%e4%ba%ba%e7%9a%84%e6%88%bf/">别租离异女人的房</a>- by onojyun - Feb 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/11/%e9%82%a3%e4%b8%aa%e5%8f%ab%e8%80%81%e6%9d%a8%e7%9a%84%e4%ba%ba/">那个叫老杨的人</a>- by onojyun - Feb 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/10/%e9%ad%94%e9%95%9c%e9%ad%94%e9%95%9c%e5%91%8a%e8%af%89%e6%88%91/">魔镜魔镜告诉我</a>- by onojyun - Feb 10, 2026</li>
@@ -26,9 +29,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/06/%e9%82%a3%e5%a4%a9%e6%98%af%e4%b8%aa%e6%99%b4%e5%a4%a9/">那天是个晴天</a>- by onojyun - Feb 6, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/weekly-issue-384.html">科技爱好者周刊（第 384 期）：为什么软件股下跌</a>- by ruanyifeng - Feb 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-02">编程就是玩泥巴</a>- by est - Feb 5, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/05/%e6%88%91%e4%b8%8d%e5%86%8d%e5%86%99%e3%80%8c%e6%88%91%e3%80%8d/">我不再写“我”</a>- by onojyun - Feb 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11593">Adam优化器的最优超参数是β1=β2 ？</a>- by sci_spaces - Feb 4, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/04/%e8%bf%99%e7%ae%97%e4%b8%8d%e7%ae%97%e6%98%af%e7%ab%a5%e5%b9%b4%e9%81%97%e6%86%be%ef%bc%9f/">这算不算是童年遗憾？</a>- by onojyun - Feb 4, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/weekly-issue-383.html">科技爱好者周刊（第 383 期）：你是第几级 AI 编程</a>- by ruanyifeng - Jan 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/jiancha-shouji-qinglv/">检查伴侣的手机：中国亲密关系中的一个恶习</a>- by stephenleng - Jan 29, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/kimi_k2.5.html">Kimi 的一体化，Manus 的分层</a>- by ruanyifeng - Jan 29, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11549">为什么我们偏爱各向同性？基于最速下降的理解</a>- by sci_spaces - Jan 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-04">Hard Things in Computer Science, And AI Aren’t Fixing Them</a>- by est - Jan 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-03">计算机科学里哪些极难的事</a>- by est - Jan 18, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/on-socializing/">论社交</a>- by stephenleng - Jan 18, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-02">The Seal Manifesto: Against the Ephemeral</a>- by est - Jan 17, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/on-socializing/">论社交</a>- by stephenleng - Jan 18, 2026</li><!-- BLOG:END -->
 
 </details>
 
