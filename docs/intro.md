@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=NO58d8R_fS8"><img width="200px" src="http://img.youtube.com/vi/NO58d8R_fS8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=NO58d8R_fS8">习近平不懂劳动法？快递员当面表示自己每天工作十几个小时，习近平毫无反应。祸及家人，香港首开“连坐”先河，异议人士郭凤仪父亲或因为27年前为女儿购买的保单面临7年刑期。【雪花每日新闻】</a></td>
+<td>Feb 12, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=RRJ2b9jihJ0"><img width="200px" src="http://img.youtube.com/vi/RRJ2b9jihJ0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=RRJ2b9jihJ0">自此香港无自由，黎智英以“勾结外国势力”罪名遭重判20年，李家超称其“罪恶滔天”【雪花每日新闻】</a></td>
 <td>Feb 9, 2026</td></tr>
@@ -88,9 +91,6 @@ slug: /
 <td>Feb 1, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=1IMVTB1gV9Q"><img width="200px" src="http://img.youtube.com/vi/1IMVTB1gV9Q/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=1IMVTB1gV9Q">“百年国耻今日终结”，英国首相斯塔默访华大受侮辱，英首相发言人表示下次还来，塔利班立法承认“奴隶”制【雪花每日新闻】</a></td>
-<td>Jan 31, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=tZw_w_a53wI"><img width="200px" src="http://img.youtube.com/vi/tZw_w_a53wI/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=tZw_w_a53wI">政治抑郁，沉迷“听床”？靠幻觉纾解痛苦？来看看这本书吧！《鞑靼人沙漠》[意]迪诺·布扎蒂（Il deserto dei Tartari, by Dino Buzzati）</a></td>
 <td>Jan 31, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
