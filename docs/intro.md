@@ -62,6 +62,12 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=OWRo_S_j098"><img width="200px" src="http://img.youtube.com/vi/OWRo_S_j098/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=OWRo_S_j098">大外宣是怎样练成的：揭秘政府宣传策略，用清醒对抗洗脑！《世界大战中的宣传技巧》[美]拉斯韦尔（Propaganda Technique In World War I, by Lasswell）</a></td>
+<td>Feb 14, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=MMvM3vo3abA"><img width="200px" src="http://img.youtube.com/vi/MMvM3vo3abA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=MMvM3vo3abA">天龙人炫耀父母退休金各超1.5万元，外卖骑手零下蹲在路边边吃盒饭边接单。【雪花每日新闻】</a></td>
+<td>Feb 14, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=NO58d8R_fS8"><img width="200px" src="http://img.youtube.com/vi/NO58d8R_fS8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=NO58d8R_fS8">习近平不懂劳动法？快递员当面表示自己每天工作十几个小时，习近平毫无反应。祸及家人，香港首开“连坐”先河，异议人士郭凤仪父亲或因为27年前为女儿购买的保单面临7年刑期。【雪花每日新闻】</a></td>
 <td>Feb 12, 2026</td></tr>
@@ -85,13 +91,7 @@ slug: /
 <td>Feb 5, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=CeYsYlYQCMY"><img width="200px" src="http://img.youtube.com/vi/CeYsYlYQCMY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=CeYsYlYQCMY">广西亮证姐后，又现亮衣姐。道路纠纷后北京大奔女从后备箱亮出公安大衣。“背后有强大的祖国”，韩国游客埃及机场被刁难韩大使馆派人协调，中国游客被罚款中国大使馆装死【雪花每日新闻】</a></td>
-<td>Feb 3, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=fDSQmpmlhGI"><img width="200px" src="http://img.youtube.com/vi/fDSQmpmlhGI/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=fDSQmpmlhGI">X负责人承认，中共使用上千万账号操纵X上的网络舆论。宝可梦员工在靖国神社办活动，官媒集体出动，皮卡丘被批“拜鬼”【雪花每日新闻】</a></td>
-<td>Feb 1, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=1IMVTB1gV9Q"><img width="200px" src="http://img.youtube.com/vi/1IMVTB1gV9Q/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=1IMVTB1gV9Q">“百年国耻今日终结”，英国首相斯塔默访华大受侮辱，英首相发言人表示下次还来，塔利班立法承认“奴隶”制【雪花每日新闻】</a></td>
-<td>Jan 31, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Feb 3, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
