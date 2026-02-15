@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/seed-2.0.html">字节全家桶 Seed 2.0 + TRAE 玩转 Skill</a>- by ruanyifeng - Feb 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/14/%e8%bd%a6%e7%a5%b8-x/">车祸 X</a>- by onojyun - Feb 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/14/%e7%a7%9f%e5%ae%a2%e5%9c%a8%e6%88%91%e7%9a%84%e6%88%bf%e5%ad%90%e4%bd%8f%e5%87%ba%e4%ba%86%e6%84%9f%e6%83%85%e6%80%8e%e4%b9%88%e5%8a%9e%ef%bc%9f/">租客在我的房子住出了感情怎么办？</a>- by onojyun - Feb 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-08">isomorphic-git 实现 sparse checkout &amp; commit</a>- by est - Feb 13, 2026</li>
@@ -39,7 +40,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11563">DeltaNet的核心逆矩阵的元素总是在[-1, 1]内</a>- by sci_spaces - Jan 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/langman-aiqing-duyiwuer/">三人对谈：浪漫爱情是独一无二的吗？</a>- by stephenleng - Jan 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-06">AI搞不懂人称代词</a>- by est - Jan 25, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/weekly-issue-382.html">科技爱好者周刊（第 382 期）：独立软件的黄昏</a>- by ruanyifeng - Jan 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/nvren-nanren-xiyinli/">女人想要什么样的男人？一个构建统一理论的尝试</a>- by stephenleng - Jan 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-05">今日被AI拷打</a>- by est - Jan 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-05">Linux服务器各类“面板”</a>- by est - Jan 20, 2026</li>
