@@ -16,19 +16,25 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11605">MuP之上：2. 线性层与最速下降</a>- by sci_spaces - Feb 15, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-09">安全的Python3沙箱——eval</a>- by est - Feb 15, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/15/%e8%91%ac%e7%a4%bc%e7%9a%84%e4%bb%bd%e5%ad%90%e9%92%b1/">葬礼的份子钱</a>- by onojyun - Feb 15, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/seed-2.0.html">字节全家桶 Seed 2.0 + TRAE 玩转 Skill</a>- by ruanyifeng - Feb 14, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/14/%e8%bd%a6%e7%a5%b8-x/">车祸 X</a>- by onojyun - Feb 14, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/14/%e7%a7%9f%e5%ae%a2%e5%9c%a8%e6%88%91%e7%9a%84%e6%88%bf%e5%ad%90%e4%bd%8f%e5%87%ba%e4%ba%86%e6%84%9f%e6%83%85%e6%80%8e%e4%b9%88%e5%8a%9e%ef%bc%9f/">租客在我的房子住出了感情怎么办？</a>- by onojyun - Feb 14, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-08">isomorphic-git 实现 sparse checkout &amp; commit</a>- by est - Feb 13, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/13/%e9%80%80%e7%a7%9f/">退租</a>- by onojyun - Feb 13, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/weekly-issue-385.html">科技爱好者周刊（第 385 期）：马斯克害怕中国车企吗？</a>- by ruanyifeng - Feb 12, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/12/%e4%bb%a3%e9%99%85%e9%81%97%e4%bc%a0%e7%9a%84%e7%bb%88%e7%bb%93/">代际遗传的终结</a>- by onojyun - Feb 12, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/12/%e5%85%b3%e4%ba%8e%e4%b8%80%e5%8f%aa%e4%b8%8d%e5%86%8d%e9%98%b2%e6%b0%b4%e7%9a%84%e8%a1%a8%e7%9a%84%e6%9c%80%e5%90%8e%e4%b8%80%e5%b0%8f%e6%97%b6/">关于一只不再防水的表的最后一小时</a>- by onojyun - Feb 12, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/glm-5.html">智谱旗舰 GLM-5 实测：对比 Opus 4.6 和 GPT-5.3-Codex</a>- by ruanyifeng - Feb 12, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/11/%e5%88%ab%e7%a7%9f%e7%a6%bb%e5%bc%82%e5%a5%b3%e4%ba%ba%e7%9a%84%e6%88%bf/">别租离异女人的房</a>- by onojyun - Feb 11, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/11/%e9%82%a3%e4%b8%aa%e5%8f%ab%e8%80%81%e6%9d%a8%e7%9a%84%e4%ba%ba/">那个叫老杨的人</a>- by onojyun - Feb 11, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/10/%e9%ad%94%e9%95%9c%e9%ad%94%e9%95%9c%e5%91%8a%e8%af%89%e6%88%91/">魔镜魔镜告诉我</a>- by onojyun - Feb 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/09/%e6%88%91%e4%b8%ba%e4%bb%80%e4%b9%88%e6%81%90%e6%83%a7ai%ef%bc%9f/">我为什么恐惧AI？</a>- by onojyun - Feb 9, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/09/%e5%9c%a8%e6%95%85%e4%ba%8b%e6%88%90%e4%b8%ba%e6%95%85%e4%ba%8b%e4%b9%8b%e5%89%8d/">在故事成为故事之前</a>- by onojyun - Feb 9, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/07/%e7%88%b1%e7%9a%84%e6%8d%86%e7%bb%91/">爱的捆绑</a>- by onojyun - Feb 7, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/06/%e9%a1%bd%e7%96%be/">顽疾</a>- by onojyun - Feb 6, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/06/%e9%82%a3%e5%a4%a9%e6%98%af%e4%b8%aa%e6%99%b4%e5%a4%a9/">那天是个晴天</a>- by onojyun - Feb 6, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/weekly-issue-384.html">科技爱好者周刊（第 384 期）：为什么软件股下跌</a>- by ruanyifeng - Feb 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-02">编程就是玩泥巴</a>- by est - Feb 5, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/05/%e6%88%91%e4%b8%8d%e5%86%8d%e5%86%99%e3%80%8c%e6%88%91%e3%80%8d/">我不再写“我”</a>- by onojyun - Feb 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11593">Adam优化器的最优超参数是β1=β2 ？</a>- by sci_spaces - Feb 4, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/04/%e8%bf%99%e7%ae%97%e4%b8%8d%e7%ae%97%e6%98%af%e7%ab%a5%e5%b9%b4%e9%81%97%e6%86%be%ef%bc%9f/">这算不算是童年遗憾？</a>- by onojyun - Feb 4, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/03/%e9%9b%95%e5%a1%91/">雕塑</a>- by onojyun - Feb 3, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/03/%e9%a9%ac%e6%88%8f%e5%9b%a2/">马戏团</a>- by onojyun - Feb 3, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/02/%e7%ab%a5%e5%b9%b4%e9%9d%9e%e6%97%a5%e8%ae%b0-ii/">童年非日记 II</a>- by onojyun - Feb 2, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/weekly-issue-383.html">科技爱好者周刊（第 383 期）：你是第几级 AI 编程</a>- by ruanyifeng - Jan 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/jiancha-shouji-qinglv/">检查伴侣的手机：中国亲密关系中的一个恶习</a>- by stephenleng - Jan 29, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/kimi_k2.5.html">Kimi 的一体化，Manus 的分层</a>- by ruanyifeng - Jan 29, 2026</li>
@@ -36,16 +42,10 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11563">DeltaNet的核心逆矩阵的元素总是在[-1, 1]内</a>- by sci_spaces - Jan 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/langman-aiqing-duyiwuer/">三人对谈：浪漫爱情是独一无二的吗？</a>- by stephenleng - Jan 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-06">AI搞不懂人称代词</a>- by est - Jan 25, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/weekly-issue-382.html">科技爱好者周刊（第 382 期）：独立软件的黄昏</a>- by ruanyifeng - Jan 23, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/ai-native-workspace.html">AI native Workspace 也许是智能体的下一阶段</a>- by ruanyifeng - Jan 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/nvren-nanren-xiyinli/">女人想要什么样的男人？一个构建统一理论的尝试</a>- by stephenleng - Jan 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-05">今日被AI拷打</a>- by est - Jan 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-05">Linux服务器各类“面板”</a>- by est - Jan 20, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11549">为什么我们偏爱各向同性？基于最速下降的理解</a>- by sci_spaces - Jan 20, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-04">Hard Things in Computer Science, And AI Aren’t Fixing Them</a>- by est - Jan 18, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-03">计算机科学里哪些极难的事</a>- by est - Jan 18, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/on-socializing/">论社交</a>- by stephenleng - Jan 18, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-02">The Seal Manifesto: Against the Ephemeral</a>- by est - Jan 17, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11549">为什么我们偏爱各向同性？基于最速下降的理解</a>- by sci_spaces - Jan 20, 2026</li><!-- BLOG:END -->
 
 </details>
 
@@ -62,6 +62,21 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=spn0Ola51iA"><img width="200px" src="http://img.youtube.com/vi/spn0Ola51iA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=spn0Ola51iA">凤凰网揭秘：环卫工人时薪低至3元，不如共享充电宝。金正恩是所有母亲的母亲，13岁金主爱或成为下一任母亲的母亲【雪花每日新闻】</a></td>
+<td>Feb 15, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=OWRo_S_j098"><img width="200px" src="http://img.youtube.com/vi/OWRo_S_j098/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=OWRo_S_j098">大外宣是怎样练成的：揭秘政府宣传策略，用清醒对抗洗脑！《世界大战中的宣传技巧》[美]拉斯韦尔（Propaganda Technique In World War I, by Lasswell）</a></td>
+<td>Feb 14, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=MMvM3vo3abA"><img width="200px" src="http://img.youtube.com/vi/MMvM3vo3abA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=MMvM3vo3abA">天龙人炫耀父母退休金各超1.5万元，外卖骑手零下蹲在路边边吃盒饭边接单。【雪花每日新闻】</a></td>
+<td>Feb 14, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=NO58d8R_fS8"><img width="200px" src="http://img.youtube.com/vi/NO58d8R_fS8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=NO58d8R_fS8">习近平不懂劳动法？快递员当面表示自己每天工作十几个小时，习近平毫无反应。祸及家人，香港首开“连坐”先河，异议人士郭凤仪父亲或因为27年前为女儿购买的保单面临7年刑期。【雪花每日新闻】</a></td>
+<td>Feb 12, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=RRJ2b9jihJ0"><img width="200px" src="http://img.youtube.com/vi/RRJ2b9jihJ0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=RRJ2b9jihJ0">自此香港无自由，黎智英以“勾结外国势力”罪名遭重判20年，李家超称其“罪恶滔天”【雪花每日新闻】</a></td>
+<td>Feb 9, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=0AdKsuyC1XI"><img width="200px" src="http://img.youtube.com/vi/0AdKsuyC1XI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=0AdKsuyC1XI">一男子在偷拍网站发现自己与女友私密视频，BBC深度调查背后产业链。人权观察发布人权报告，中国“跨国镇压”趋势加剧。黎智英案将于9日判刑，香港市民携睡袋在法庭外排队声援【雪花每日新闻】</a></td>
 <td>Feb 8, 2026</td></tr>
@@ -76,22 +91,7 @@ slug: /
 <td>Feb 6, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=3PdskO7IdPw"><img width="200px" src="http://img.youtube.com/vi/3PdskO7IdPw/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=3PdskO7IdPw">山东德州戒网学校学生发动起义，教官立刻火速跑路。Papi酱讽刺春晚视频热传48小时后突遭集中下架。新四人帮：黎智英被列为“叛国乱党四人帮”之一。【雪花每日新闻】</a></td>
-<td>Feb 5, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=CeYsYlYQCMY"><img width="200px" src="http://img.youtube.com/vi/CeYsYlYQCMY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=CeYsYlYQCMY">广西亮证姐后，又现亮衣姐。道路纠纷后北京大奔女从后备箱亮出公安大衣。“背后有强大的祖国”，韩国游客埃及机场被刁难韩大使馆派人协调，中国游客被罚款中国大使馆装死【雪花每日新闻】</a></td>
-<td>Feb 3, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=fDSQmpmlhGI"><img width="200px" src="http://img.youtube.com/vi/fDSQmpmlhGI/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=fDSQmpmlhGI">X负责人承认，中共使用上千万账号操纵X上的网络舆论。宝可梦员工在靖国神社办活动，官媒集体出动，皮卡丘被批“拜鬼”【雪花每日新闻】</a></td>
-<td>Feb 1, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=1IMVTB1gV9Q"><img width="200px" src="http://img.youtube.com/vi/1IMVTB1gV9Q/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=1IMVTB1gV9Q">“百年国耻今日终结”，英国首相斯塔默访华大受侮辱，英首相发言人表示下次还来，塔利班立法承认“奴隶”制【雪花每日新闻】</a></td>
-<td>Jan 31, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=tZw_w_a53wI"><img width="200px" src="http://img.youtube.com/vi/tZw_w_a53wI/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=tZw_w_a53wI">政治抑郁，沉迷“听床”？靠幻觉纾解痛苦？来看看这本书吧！《鞑靼人沙漠》[意]迪诺·布扎蒂（Il deserto dei Tartari, by Dino Buzzati）</a></td>
-<td>Jan 31, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=zfP2376b11M"><img width="200px" src="http://img.youtube.com/vi/zfP2376b11M/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=zfP2376b11M">“斩杀线”理论上升到官媒对立：浙江省政府官方账号痛斥牢A污名化留学生。观察者网力挺牢A痛批中国政法大学教授罗翔的法理解读，怒斥“人命等价”不该存在。【雪花每日新闻】</a></td>
-<td>Jan 30, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Feb 5, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
@@ -99,6 +99,14 @@ slug: /
 
 ### All language
 
+* 【2026-02-14】[letta-ai / letta-code](https://github.com/letta-ai/letta-code) - The memory-first coding agent
+* 【2026-02-13】[SynkraAI / aios-core](https://github.com/SynkraAI/aios-core) - Synkra AIOS: AI-Orchestrated System for Full Stack Development - Core Framework v4.0
+* 【2026-02-13】[google-deepmind / superhuman](https://github.com/google-deepmind/superhuman) - 
+* 【2026-02-13】[DebugSwift / DebugSwift](https://github.com/DebugSwift/DebugSwift) - A toolkit to make debugging iOS applications easier 🚀
+* 【2026-02-12】[danielmiessler / Personal_AI_Infrastructure](https://github.com/danielmiessler/Personal_AI_Infrastructure) - Agentic AI Infrastructure for magnifying HUMAN capabilities.
+* 【2026-02-12】[rowboatlabs / rowboat](https://github.com/rowboatlabs/rowboat) - Open-source AI coworker, with memory
+* 【2026-02-12】[cinnyapp / cinny](https://github.com/cinnyapp/cinny) - Yet another matrix client
+* 【2026-02-10】[carlvellotti / claude-code-pm-course](https://github.com/carlvellotti/claude-code-pm-course) - Interactive course teaching Product Managers how to use Claude Code effectively
 * 【2026-02-08】[pydantic / monty](https://github.com/pydantic/monty) - A minimal, secure Python interpreter written in Rust for use by AI
 * 【2026-02-08】[home-assistant / addons](https://github.com/home-assistant/addons) - ➕ Docker add-ons for Home Assistant
 * 【2026-02-07】[KeygraphHQ / shannon](https://github.com/KeygraphHQ/shannon) - Fully autonomous AI hacker to find actual exploits in your web apps. Shannon has achieved a 96.15% success rate on the hint-free, source-aware XBOW Benchmark.
@@ -122,6 +130,9 @@ slug: /
 
 ### Java
 
+* 【2026-02-12】[freerouting / freerouting](https://github.com/freerouting/freerouting) - Advanced PCB auto-router
+* 【2026-02-10】[eddyizm / tempus](https://github.com/eddyizm/tempus) - An open source and lightweight music client for Subsonic, designed and built natively for Android.
+* 【2026-02-09】[realnnpg / Glazed](https://github.com/realnnpg/Glazed) - Meteor client addon for DonutSMP
 * 【2026-02-04】[agentscope-ai / agentscope-java](https://github.com/agentscope-ai/agentscope-java) - AgentScope Java: Agent-Oriented Programming for Building LLM Applications
 * 【2026-02-02】[pgjdbc / pgjdbc](https://github.com/pgjdbc/pgjdbc) - Postgresql JDBC Driver
 * 【2026-02-01】[Trainguy9512 / locomotion](https://github.com/Trainguy9512/locomotion) -
@@ -130,6 +141,16 @@ slug: /
 
 ### Python
 
+* 【2026-02-14】[PsiACE / bub](https://github.com/PsiACE/bub) - Bub it. Build it.
+* 【2026-02-13】[K-Dense-AI / claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) - A set of ready to use scientific skills for Claude
+* 【2026-02-13】[jamwithai / production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) - 
+* 【2026-02-12】[Tencent / AngelSlim](https://github.com/Tencent/AngelSlim) - Model compression toolkit engineered for enhanced usability, comprehensiveness, and efficiency.
+* 【2026-02-11】[coleam00 / context-engineering-intro](https://github.com/coleam00/context-engineering-intro) - Context engineering is the new vibe coding - it's the way to actually make AI coding assistants work. Claude Code is the best for this so that's what this repo is centered around, but you can apply this strategy with any AI coding assistant!
+* 【2026-02-11】[element-hq / synapse](https://github.com/element-hq/synapse) - Synapse: Matrix homeserver written in Python/Twisted + Rust
+* 【2026-02-10】[baserow / baserow](https://github.com/baserow/baserow) - Build databases, automations, apps & agents with AI — no code. Open source platform available on cloud and self-hosted. GDPR, HIPAA, SOC 2 compliant. Best Airtable alternative.
+* 【2026-02-10】[suyiiyii / AutoGLM-GUI](https://github.com/suyiiyii/AutoGLM-GUI) - AutoGLM 的现代化 Web 图形界面 - 让 AI 自动化操作 Android 设备变得简单 已进化为你的专属自动化生产力工具
+* 【2026-02-09】[IAmTomShaw / f1-race-replay](https://github.com/IAmTomShaw/f1-race-replay) - An interactive Formula 1 race visualisation and data analysis tool built with Python! 🏎️
+* 【2026-02-09】[ulab-uiuc / LLMRouter](https://github.com/ulab-uiuc/LLMRouter) - LLMRouter: An Open-Source Library for LLM Routing
 * 【2026-02-08】[huggingface / speech-to-speech](https://github.com/huggingface/speech-to-speech) - Speech To Speech: an effort for an open-sourced and modular GPT4-o
 * 【2026-02-06】[SWE-agent / mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) - The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores >74% on SWE-bench verified!
 * 【2026-02-06】[httpie / cli](https://github.com/httpie/cli) - 🥧 HTTPie CLI — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more.
@@ -148,6 +169,10 @@ slug: /
 
 ### Jupyter-notebook
 
+* 【2026-02-14】[dvgodoy / PyTorchStepByStep](https://github.com/dvgodoy/PyTorchStepByStep) - Official repository of my book: "Deep Learning with PyTorch Step-by-Step: A Beginner's Guide"
+* 【2026-02-12】[microsoft / Dynamics-365-FastTrack-Implementation-Assets](https://github.com/microsoft/Dynamics-365-FastTrack-Implementation-Assets) - Dynamics 365 FastTrack Implementation guides
+* 【2026-02-12】[aws-solutions-library-samples / accelerated-intelligent-document-processing-on-aws](https://github.com/aws-solutions-library-samples/accelerated-intelligent-document-processing-on-aws) - This Guidance demonstrates a scalable, serverless approach for automated document processing and information extraction using AWS services, such as Amazon Bedrock Data Automation and Amazon Bedrock foundational models. It combines generative AI and optical character recognition (OCR) to process documents at scale.
+* 【2026-02-12】[lavishsheth / code](https://github.com/lavishsheth/code) - 
 * 【2026-02-08】[rahulnyk / knowledge_graph](https://github.com/rahulnyk/knowledge_graph) - Convert any text to a graph of knowledge. This can be used for Graph Augmented Generation or Knowledge Graph based QnA
 * 【2026-02-03】[HannesStark / boltzgen](https://github.com/HannesStark/boltzgen) - 
 * 【2026-02-02】[rasbt / reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) - Implement a reasoning LLM in PyTorch from scratch, step by step
@@ -156,6 +181,7 @@ slug: /
 
 ### C
 
+* 【2026-02-14】[dorianborian / sesame-robot](https://github.com/dorianborian/sesame-robot) - An open and affordable mini quadruped robot based on ESP32.
 * 【2026-02-07】[Snowflake-Labs / pg_lake](https://github.com/Snowflake-Labs/pg_lake) - pg_lake: Postgres with Iceberg and data lake access
 * 【2026-02-06】[bol-van / zapret2](https://github.com/bol-van/zapret2) - anti-dpi software
 * 【2026-02-04】[surge-synthesizer / shortcircuit-xt](https://github.com/surge-synthesizer/shortcircuit-xt) - Download the beta here : https://github.com/surge-synthesizer/shortcircuit-xt/releases/tag/Nightly
@@ -170,6 +196,11 @@ slug: /
 
 ### Unknown
 
+* 【2026-02-14】[OldUnreal / UT2004Patches](https://github.com/OldUnreal/UT2004Patches) - 
+* 【2026-02-13】[BehiSecc / awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills) - A curated list of Claude Skills.
+* 【2026-02-13】[open-saas-directory / awesome-native-macosx-apps](https://github.com/open-saas-directory/awesome-native-macosx-apps) - Curated list of lightweight native macOS apps built with Swift, SwiftUI & AppKit. Best native Mac applications for productivity, development & utilities. No Electron bloat. ⭐
+* 【2026-02-12】[teamspeak / teamspeak6-server](https://github.com/teamspeak/teamspeak6-server) - This TeamSpeak 6 Server Beta repository contains the latest beta version of the TeamSpeak 6 Server software, offering early access to improvements and bug fixes. This beta release is intended for testing and feedback before the stable version launch.
+* 【2026-02-12】[iCHAIT / awesome-macOS](https://github.com/iCHAIT/awesome-macOS) -  A curated list of awesome applications, softwares, tools and shiny things for macOS.
 * 【2026-02-06】[google / mcp](https://github.com/google/mcp) - Google 💚 MCP
 * 【2026-02-06】[ShepAlderson / copilot-orchestra](https://github.com/ShepAlderson/copilot-orchestra) - 
 * 【2026-02-03】[kirodotdev / powers](https://github.com/kirodotdev/powers) - Powers add specialized context and tools to the Kiro agents on-demand. No more MCP context overload.
@@ -177,6 +208,9 @@ slug: /
 
 ### Go
 
+* 【2026-02-13】[hakwerk / labca](https://github.com/hakwerk/labca) - A private Certificate Authority for internal (lab) use, based on the open source ACME Automated Certificate Management Environment implementation from Let's Encrypt (tm).
+* 【2026-02-12】[bia-pain-bache / BPB-Wizard](https://github.com/bia-pain-bache/BPB-Wizard) - A wizard to facilitate BPB Panel deployment and management.
+* 【2026-02-11】[asheshgoplani / agent-deck](https://github.com/asheshgoplani/agent-deck) - Terminal session manager for AI coding agents. One TUI for Claude, Gemini, OpenCode, Codex, and more.
 * 【2026-02-08】[ramonvermeulen / whosthere](https://github.com/ramonvermeulen/whosthere) - Local Area Network discovery tool with a modern Terminal User Interface (TUI) written in Go. Discover, explore, and understand your LAN in an intuitive way. Knock Knock.. who's there? 🚪
 * 【2026-02-04】[github / gh-aw](https://github.com/github/gh-aw) - GitHub Agentic Workflows
 * 【2026-02-03】[steveyegge / beads](https://github.com/steveyegge/beads) - Beads - A memory upgrade for your coding agent
@@ -187,6 +221,8 @@ slug: /
 
 ### C++
 
+* 【2026-02-12】[huaweicloud / huaweicloud-sdk-cpp-v3](https://github.com/huaweicloud/huaweicloud-sdk-cpp-v3) - 
+* 【2026-02-11】[alibaba / zvec](https://github.com/alibaba/zvec) - A lightweight, lightning-fast, in-process vector database
 * 【2026-02-06】[deepseek-ai / 3FS](https://github.com/deepseek-ai/3FS) - A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
 * 【2026-02-06】[echavet / MitsubishiCN105ESPHome](https://github.com/echavet/MitsubishiCN105ESPHome) - ESPHome firmware inspired by GeoffDavis’s esphome-mitsubishiheatpump, directly integrating the SwiCago library within its codebase.
 * 【2026-02-03】[StrikerX3 / Ymir](https://github.com/StrikerX3/Ymir) - Sega Saturn emulator
@@ -201,6 +237,10 @@ slug: /
 
 ### Javascript
 
+* 【2026-02-14】[gsd-build / get-shit-done](https://github.com/gsd-build/get-shit-done) - A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code and OpenCode.
+* 【2026-02-11】[liuw1535 / antigravity2api-nodejs](https://github.com/liuw1535/antigravity2api-nodejs) - 
+* 【2026-02-10】[yctimlin / mcp_excalidraw](https://github.com/yctimlin/mcp_excalidraw) - 
+* 【2026-02-10】[dwyl / learn-postgresql](https://github.com/dwyl/learn-postgresql) - 🐘 Learn how to use PostgreSQL and Structured Query Language (SQL) to store and query your relational data. 🔍
 * 【2026-02-07】[xinnan-tech / xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server) - 本项目为xiaozhi-esp32提供后端服务，帮助您快速搭建ESP32设备控制服务器。Backend service for xiaozhi-esp32, helps you quickly build an ESP32 device control server.
 * 【2026-02-05】[koosoli / ESPHomeDesigner](https://github.com/koosoli/ESPHomeDesigner) - A visual drag-and-drop editor for ESPHome displays (E-Ink, OLED, LCD, Touch), running as a Home Assistant integration or a standalone web app.
 * 【2026-02-05】[YUZU-Hub / appscreen](https://github.com/YUZU-Hub/appscreen) - Create screenshots for the iOS App Store
@@ -209,7 +249,10 @@ slug: /
 * 【2026-02-02】[Acode-Foundation / Acode](https://github.com/Acode-Foundation/Acode) - Acode - powerful text/code editor for android
 ### Css
 
+* 【2026-02-14】[eamonxg / luci-theme-aurora](https://github.com/eamonxg/luci-theme-aurora) - Aurora Theme is an OpenWrt LuCI theme for modern browsers, built with Tailwind CSS and Vite.
 * 【2026-02-02】[AvengeMedia / dms-plugin-registry](https://github.com/AvengeMedia/dms-plugin-registry) - Official and Third Party Plugins & Themes for DankMaterialShell
 ### Html
 
+* 【2026-02-12】[rekryt / iplist](https://github.com/rekryt/iplist) - IP Address Collection and Management Service with multiple output formats: mikrotik, json, text, ipset, nfset, clashx, keenetic, switchy, amnezia
+* 【2026-02-11】[OCA / server-brand](https://github.com/OCA/server-brand) - 
 * 【2026-02-04】[adongwanai / AgentGuide](https://github.com/adongwanai/AgentGuide) - https://adongwanai.github.io/AgentGuide | AI Agent开发指南 | LangGraph实战 | 高级RAG | 转行大模型 | 大模型面试 | 算法工程师 | 面试题库 | 强化学习｜数据合成
