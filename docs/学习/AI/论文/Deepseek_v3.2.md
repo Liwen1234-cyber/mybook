@@ -132,7 +132,7 @@
 
 <span style="color: inherit; background-color: rgb(247,105,100)">感觉这里强不强的主要原因，主要是数据迭代了，我v3.2比k2发的晚，所以可以蒸馏k2</span>
 
-![](./images/Deepseek v3.2-image.png)
+![](./images/Deepseek_v3.2-image.png)
 
 
 
@@ -150,7 +150,7 @@
 
 \- **结论**：这证明了合成数据包含的智能体任务对于现有顶尖模型来说依然极具挑战性，适合用于强化学习 。
 
-![](./images/Deepseek v3.2-image-1.png)
+![](./images/Deepseek_v3.2-image-1.png)
 
 ###### 合成任务能否泛化到现实世界？
 
@@ -162,7 +162,7 @@
 
 \- **结论**：这有力地证明了 **大规模合成数据** 在提升模型通用智能体能力（如泛化性和指令遵循）方面的独特潜力 。
 
-![](./images/Deepseek v3.2-image-2.png)
+![](./images/Deepseek_v3.2-image-2.png)
 
 ###### 核心结论
 
@@ -190,7 +190,7 @@
 
 <span style="color: inherit; background-color: rgb(247,105,100)">这个现象很反常，按理来说，全部丢弃上下文会有信息损失（不会再从头开始做嘛？还是说，因为这个任务步骤太长了（100+ step），所以可以丢弃，不会有什么影响？）</span>
 
-![](./images/Deepseek v3.2-image-3.png)
+![](./images/Deepseek_v3.2-image-3.png)
 
 ##### 实验结果与评估
 
