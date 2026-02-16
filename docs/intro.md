@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/shorts/_8YYisNLOBE"><img width="200px" src="http://img.youtube.com/vi/_8YYisNLOBE/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/_8YYisNLOBE">新年快乐！财源滚滚！马到成功！ #安争鸣</a></td>
+<td>Feb 16, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=spn0Ola51iA"><img width="200px" src="http://img.youtube.com/vi/spn0Ola51iA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=spn0Ola51iA">凤凰网揭秘：环卫工人时薪低至3元，不如共享充电宝。金正恩是所有母亲的母亲，13岁金主爱或成为下一任母亲的母亲【雪花每日新闻】</a></td>
 <td>Feb 15, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Feb 7, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=6XGyZ9oouuY"><img width="200px" src="http://img.youtube.com/vi/6XGyZ9oouuY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=6XGyZ9oouuY">“政变”后，习近平先后与美俄通电话，普京称中俄关系永远都是春天，特朗普表示对中美关系前景极度乐观。反对党党魁嘲讽英首相被习近平“牵着鼻子走”【雪花每日新闻】</a></td>
-<td>Feb 6, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=3PdskO7IdPw"><img width="200px" src="http://img.youtube.com/vi/3PdskO7IdPw/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=3PdskO7IdPw">山东德州戒网学校学生发动起义，教官立刻火速跑路。Papi酱讽刺春晚视频热传48小时后突遭集中下架。新四人帮：黎智英被列为“叛国乱党四人帮”之一。【雪花每日新闻】</a></td>
-<td>Feb 5, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Feb 6, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
