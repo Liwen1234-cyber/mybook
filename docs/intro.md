@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=ExcPXTqNFDA"><img width="200px" src="http://img.youtube.com/vi/ExcPXTqNFDA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=ExcPXTqNFDA">悉尼熊猫外卖联手中共警方跨国镇压不满薪资待遇的中国骑手，传唤威胁骑手在国内的家人【雪花每日新闻】</a></td>
+<td>Feb 20, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/_8YYisNLOBE"><img width="200px" src="http://img.youtube.com/vi/_8YYisNLOBE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/_8YYisNLOBE">新年快乐！财源滚滚！马到成功！ #安争鸣</a></td>
 <td>Feb 16, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Feb 7, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=kc-N4bq0W0w"><img width="200px" src="http://img.youtube.com/vi/kc-N4bq0W0w/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=kc-N4bq0W0w">伊朗革命的失败，美国的不干涉，或许早已被计算出来？哪些人能听到这个时代的“神谕”？《算法与预言》[意]历山德罗·韦斯皮尼亚尼</a></td>
-<td>Feb 7, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=6XGyZ9oouuY"><img width="200px" src="http://img.youtube.com/vi/6XGyZ9oouuY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=6XGyZ9oouuY">“政变”后，习近平先后与美俄通电话，普京称中俄关系永远都是春天，特朗普表示对中美关系前景极度乐观。反对党党魁嘲讽英首相被习近平“牵着鼻子走”【雪花每日新闻】</a></td>
-<td>Feb 6, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Feb 7, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
