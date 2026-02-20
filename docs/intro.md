@@ -16,6 +16,8 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/20/%e7%90%86%e8%ae%ba%e7%9a%84%e5%82%b2%e6%85%a2/">理论的傲慢</a>- by onojyun - Feb 20, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/20/%e5%b9%b4%e5%85%b3/">年关</a>- by onojyun - Feb 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/19/%e6%88%92%e7%83%9f/">戒烟</a>- by onojyun - Feb 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/19/%e5%8f%b0%e5%8e%86/">台历</a>- by onojyun - Feb 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/18/%e4%b9%9e%e8%ae%a8-ii/">乞讨 II</a>- by onojyun - Feb 18, 2026</li>
@@ -28,9 +30,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/14/%e8%bd%a6%e7%a5%b8-x/">车祸 X</a>- by onojyun - Feb 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/14/%e7%a7%9f%e5%ae%a2%e5%9c%a8%e6%88%91%e7%9a%84%e6%88%bf%e5%ad%90%e4%bd%8f%e5%87%ba%e4%ba%86%e6%84%9f%e6%83%85%e6%80%8e%e4%b9%88%e5%8a%9e%ef%bc%9f/">租客在我的房子住出了感情怎么办？</a>- by onojyun - Feb 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-08">isomorphic-git 实现 sparse checkout &amp; commit</a>- by est - Feb 13, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/13/%e9%80%80%e7%a7%9f/">退租</a>- by onojyun - Feb 13, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/weekly-issue-385.html">科技爱好者周刊（第 385 期）：马斯克害怕中国车企吗？</a>- by ruanyifeng - Feb 12, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/12/%e4%bb%a3%e9%99%85%e9%81%97%e4%bc%a0%e7%9a%84%e7%bb%88%e7%bb%93/">代际遗传的终结</a>- by onojyun - Feb 12, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/glm-5.html">智谱旗舰 GLM-5 实测：对比 Opus 4.6 和 GPT-5.3-Codex</a>- by ruanyifeng - Feb 12, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/weekly-issue-384.html">科技爱好者周刊（第 384 期）：为什么软件股下跌</a>- by ruanyifeng - Feb 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-02">编程就是玩泥巴</a>- by est - Feb 5, 2026</li>
