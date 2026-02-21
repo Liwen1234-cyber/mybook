@@ -62,6 +62,12 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=k1yIlT-uybQ"><img width="200px" src="http://img.youtube.com/vi/k1yIlT-uybQ/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=k1yIlT-uybQ">中国黑客窃取了五千名意大利国安数据。老人骑车摔倒，两初中生将其扶起遭索赔22万余元。【雪花每日新闻】</a></td>
+<td>Feb 21, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=rCXOykGcgyw"><img width="200px" src="http://img.youtube.com/vi/rCXOykGcgyw/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=rCXOykGcgyw">生活越苦，精力越不充沛，认知越落伍，未来越悲惨！资源匮乏的人，唯一的出路只有……</a></td>
+<td>Feb 21, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ExcPXTqNFDA"><img width="200px" src="http://img.youtube.com/vi/ExcPXTqNFDA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ExcPXTqNFDA">悉尼熊猫外卖联手中共警方跨国镇压不满薪资待遇的中国骑手，传唤威胁骑手在国内的家人【雪花每日新闻】</a></td>
 <td>Feb 20, 2026</td></tr>
@@ -85,13 +91,7 @@ slug: /
 <td>Feb 9, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=0AdKsuyC1XI"><img width="200px" src="http://img.youtube.com/vi/0AdKsuyC1XI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=0AdKsuyC1XI">一男子在偷拍网站发现自己与女友私密视频，BBC深度调查背后产业链。人权观察发布人权报告，中国“跨国镇压”趋势加剧。黎智英案将于9日判刑，香港市民携睡袋在法庭外排队声援【雪花每日新闻】</a></td>
-<td>Feb 8, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=-IhClSbxmUQ"><img width="200px" src="http://img.youtube.com/vi/-IhClSbxmUQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=-IhClSbxmUQ">新时代破四旧，知名动漫《名侦探柯南》深入辱华争议，粉丝现场直播煮周边。台币不再使用孙中山肖像，引发国务院和陆委会互呛。武大性骚扰事件后续，当事人杨女士道歉【雪花每日新闻】</a></td>
-<td>Feb 7, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=kc-N4bq0W0w"><img width="200px" src="http://img.youtube.com/vi/kc-N4bq0W0w/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=kc-N4bq0W0w">伊朗革命的失败，美国的不干涉，或许早已被计算出来？哪些人能听到这个时代的“神谕”？《算法与预言》[意]历山德罗·韦斯皮尼亚尼</a></td>
-<td>Feb 7, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Feb 8, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
