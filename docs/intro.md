@@ -23,6 +23,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/19/%e5%8f%b0%e5%8e%86/">台历</a>- by onojyun - Feb 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/18/%e4%b9%9e%e8%ae%a8-ii/">乞讨 II</a>- by onojyun - Feb 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/17/%e4%b9%9e%e8%ae%a8-i/">乞讨 I</a>- by onojyun - Feb 17, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-03">体细胞阶级论——当繁衍权被剥夺</a>- by est - Feb 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/16/%e9%99%a4%e5%a4%95%e5%a4%9c/">除夕夜</a>- by onojyun - Feb 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11605">MuP之上：2. 线性层与最速下降</a>- by sci_spaces - Feb 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-09">安全的Python3沙箱——eval</a>- by est - Feb 15, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-06">AI搞不懂人称代词</a>- by est - Jan 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/nvren-nanren-xiyinli/">女人想要什么样的男人？一个构建统一理论的尝试</a>- by stephenleng - Jan 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-05">今日被AI拷打</a>- by est - Jan 20, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-05">Linux服务器各类“面板”</a>- by est - Jan 20, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11549">为什么我们偏爱各向同性？基于最速下降的理解</a>- by sci_spaces - Jan 20, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-05">Linux服务器各类“面板”</a>- by est - Jan 20, 2026</li><!-- BLOG:END -->
 
 </details>
 
