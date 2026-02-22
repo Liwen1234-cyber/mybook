@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=ayEbZax1LHs"><img width="200px" src="http://img.youtube.com/vi/ayEbZax1LHs/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=ayEbZax1LHs">网易云上架习近平打码头像封面，评论区集体炸号。战狼大妈被现实打脸，怒骂俄罗斯，喷中国护照无用。【雪花每日新闻】</a></td>
+<td>Feb 22, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=k1yIlT-uybQ"><img width="200px" src="http://img.youtube.com/vi/k1yIlT-uybQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=k1yIlT-uybQ">中国黑客窃取了五千名意大利国安数据。老人骑车摔倒，两初中生将其扶起遭索赔22万余元。【雪花每日新闻】</a></td>
 <td>Feb 21, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Feb 12, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=RRJ2b9jihJ0"><img width="200px" src="http://img.youtube.com/vi/RRJ2b9jihJ0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=RRJ2b9jihJ0">自此香港无自由，黎智英以“勾结外国势力”罪名遭重判20年，李家超称其“罪恶滔天”【雪花每日新闻】</a></td>
-<td>Feb 9, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=0AdKsuyC1XI"><img width="200px" src="http://img.youtube.com/vi/0AdKsuyC1XI/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=0AdKsuyC1XI">一男子在偷拍网站发现自己与女友私密视频，BBC深度调查背后产业链。人权观察发布人权报告，中国“跨国镇压”趋势加剧。黎智英案将于9日判刑，香港市民携睡袋在法庭外排队声援【雪花每日新闻】</a></td>
-<td>Feb 8, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Feb 9, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
