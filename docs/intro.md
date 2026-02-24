@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=pCztbeuSbOI"><img width="200px" src="http://img.youtube.com/vi/pCztbeuSbOI/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=pCztbeuSbOI">科技博主极客湾因对比国产手机媒体机与市售机性能被下架。河南少女被当街殴打至昏迷，大量市民聚集当地警局为其发声，打人者至今未道歉【雪花每日新闻】</a></td>
+<td>Feb 24, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ayEbZax1LHs"><img width="200px" src="http://img.youtube.com/vi/ayEbZax1LHs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ayEbZax1LHs">网易云上架习近平打码头像封面，评论区集体炸号。战狼大妈被现实打脸，怒骂俄罗斯，喷中国护照无用。【雪花每日新闻】</a></td>
 <td>Feb 22, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Feb 14, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=NO58d8R_fS8"><img width="200px" src="http://img.youtube.com/vi/NO58d8R_fS8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=NO58d8R_fS8">习近平不懂劳动法？快递员当面表示自己每天工作十几个小时，习近平毫无反应。祸及家人，香港首开“连坐”先河，异议人士郭凤仪父亲或因为27年前为女儿购买的保单面临7年刑期。【雪花每日新闻】</a></td>
-<td>Feb 12, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=RRJ2b9jihJ0"><img width="200px" src="http://img.youtube.com/vi/RRJ2b9jihJ0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=RRJ2b9jihJ0">自此香港无自由，黎智英以“勾结外国势力”罪名遭重判20年，李家超称其“罪恶滔天”【雪花每日新闻】</a></td>
-<td>Feb 9, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Feb 12, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
