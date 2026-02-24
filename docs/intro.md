@@ -16,6 +16,8 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-04">观星有感</a>- by est - Feb 24, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/24/%e4%ba%ba%e7%94%9f%e7%9a%84%e5%bd%a9%e8%9b%8b/">人生的彩蛋</a>- by onojyun - Feb 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11626">MoE环游记：7、动态激活极简解</a>- by sci_spaces - Feb 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/23/%e6%97%a5%e5%ad%90%e7%bb%a7%e7%bb%ad/">日子继续</a>- by onojyun - Feb 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/22/%e6%af%8f%e4%b8%aa%e4%ba%ba%e9%83%bd%e6%98%af%e4%b8%80%e5%9b%a2%e6%98%9f%e4%ba%91/">每个人都是一团星云</a>- by onojyun - Feb 22, 2026</li>
@@ -28,7 +30,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/18/%e4%b9%9e%e8%ae%a8-ii/">乞讨 II</a>- by onojyun - Feb 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/17/%e4%b9%9e%e8%ae%a8-i/">乞讨 I</a>- by onojyun - Feb 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-03">体细胞阶级论——当繁衍权被剥夺</a>- by est - Feb 16, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/16/%e9%99%a4%e5%a4%95%e5%a4%9c/">除夕夜</a>- by onojyun - Feb 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11605">MuP之上：2. 线性层与最速下降</a>- by sci_spaces - Feb 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-09">安全的Python3沙箱——eval</a>- by est - Feb 15, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/seed-2.0.html">字节全家桶 Seed 2.0 + TRAE 玩转 Skill</a>- by ruanyifeng - Feb 14, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11578">一行代码将arXiv论文翻译成中文版</a>- by sci_spaces - Jan 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11563">DeltaNet的核心逆矩阵的元素总是在[-1, 1]内</a>- by sci_spaces - Jan 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/langman-aiqing-duyiwuer/">三人对谈：浪漫爱情是独一无二的吗？</a>- by stephenleng - Jan 25, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-06">AI搞不懂人称代词</a>- by est - Jan 25, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/nvren-nanren-xiyinli/">女人想要什么样的男人？一个构建统一理论的尝试</a>- by stephenleng - Jan 21, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-06">AI搞不懂人称代词</a>- by est - Jan 25, 2026</li><!-- BLOG:END -->
 
 </details>
 
