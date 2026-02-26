@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=VYE6WVLCPZI"><img width="200px" src="http://img.youtube.com/vi/VYE6WVLCPZI/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=VYE6WVLCPZI">“镜像”：Alysa Liu发文为父亲参与八九六四感到骄傲。斯坦福评论报批评谷爱凌是中国特色利己主义和机会主义者【雪花每日新闻】</a></td>
+<td>Feb 26, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=pCztbeuSbOI"><img width="200px" src="http://img.youtube.com/vi/pCztbeuSbOI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=pCztbeuSbOI">科技博主极客湾因对比国产手机媒体机与市售机性能被下架。河南少女被当街殴打至昏迷，大量市民聚集当地警局为其发声，打人者至今未道歉【雪花每日新闻】</a></td>
 <td>Feb 24, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Feb 14, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=MMvM3vo3abA"><img width="200px" src="http://img.youtube.com/vi/MMvM3vo3abA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=MMvM3vo3abA">天龙人炫耀父母退休金各超1.5万元，外卖骑手零下蹲在路边边吃盒饭边接单。【雪花每日新闻】</a></td>
-<td>Feb 14, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=NO58d8R_fS8"><img width="200px" src="http://img.youtube.com/vi/NO58d8R_fS8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=NO58d8R_fS8">习近平不懂劳动法？快递员当面表示自己每天工作十几个小时，习近平毫无反应。祸及家人，香港首开“连坐”先河，异议人士郭凤仪父亲或因为27年前为女儿购买的保单面临7年刑期。【雪花每日新闻】</a></td>
-<td>Feb 12, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Feb 14, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
