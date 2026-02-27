@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=OgwNw1EphIA"><img width="200px" src="http://img.youtube.com/vi/OgwNw1EphIA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=OgwNw1EphIA">上海一父亲将女儿价值上万的稀有谷子踩碎扔掉，母亲笑拍视频上传抖音。极客湾手机性能大横评在油管也被下架，极客湾直播称因不可抗力以后或无法继续手机性能测评。【雪花每日新闻】</a></td>
+<td>Feb 27, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=VYE6WVLCPZI"><img width="200px" src="http://img.youtube.com/vi/VYE6WVLCPZI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=VYE6WVLCPZI">“镜像”：Alysa Liu发文为父亲参与八九六四感到骄傲。斯坦福评论报批评谷爱凌是中国特色利己主义和机会主义者【雪花每日新闻】</a></td>
 <td>Feb 26, 2026</td></tr>
@@ -88,9 +91,6 @@ slug: /
 <td>Feb 15, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=OWRo_S_j098"><img width="200px" src="http://img.youtube.com/vi/OWRo_S_j098/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=OWRo_S_j098">大外宣是怎样练成的：揭秘政府宣传策略，用清醒对抗洗脑！《世界大战中的宣传技巧》[美]拉斯韦尔（Propaganda Technique In World War I, by Lasswell）</a></td>
-<td>Feb 14, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=MMvM3vo3abA"><img width="200px" src="http://img.youtube.com/vi/MMvM3vo3abA/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=MMvM3vo3abA">天龙人炫耀父母退休金各超1.5万元，外卖骑手零下蹲在路边边吃盒饭边接单。【雪花每日新闻】</a></td>
 <td>Feb 14, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
