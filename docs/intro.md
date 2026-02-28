@@ -62,6 +62,12 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=mcuSHHy7lXQ"><img width="200px" src="http://img.youtube.com/vi/mcuSHHy7lXQ/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=mcuSHHy7lXQ">解放军再陷“斩杀线”，两会前夕，习近平再度罢免了9位军方代表的人大资格【雪花每日新闻】</a></td>
+<td>Feb 28, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=Rvi4AUTQYuU"><img width="200px" src="http://img.youtube.com/vi/Rvi4AUTQYuU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Rvi4AUTQYuU">婚姻制度、传统家庭即将瓦解！机器人能取代的不只有工作，未来将是人机共生时代！《关系5.0：人机共生的情感革命》（Relationships 5.0, by Elyakim Kislev）</a></td>
+<td>Feb 28, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=OgwNw1EphIA"><img width="200px" src="http://img.youtube.com/vi/OgwNw1EphIA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=OgwNw1EphIA">上海一父亲将女儿价值上万的稀有谷子踩碎扔掉，母亲笑拍视频上传抖音。极客湾手机性能大横评在油管也被下架，极客湾直播称因不可抗力以后或无法继续手机性能测评。【雪花每日新闻】</a></td>
 <td>Feb 27, 2026</td></tr>
@@ -85,13 +91,7 @@ slug: /
 <td>Feb 20, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/_8YYisNLOBE"><img width="200px" src="http://img.youtube.com/vi/_8YYisNLOBE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/_8YYisNLOBE">新年快乐！财源滚滚！马到成功！ #安争鸣</a></td>
-<td>Feb 16, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=spn0Ola51iA"><img width="200px" src="http://img.youtube.com/vi/spn0Ola51iA/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=spn0Ola51iA">凤凰网揭秘：环卫工人时薪低至3元，不如共享充电宝。金正恩是所有母亲的母亲，13岁金主爱或成为下一任母亲的母亲【雪花每日新闻】</a></td>
-<td>Feb 15, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=OWRo_S_j098"><img width="200px" src="http://img.youtube.com/vi/OWRo_S_j098/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=OWRo_S_j098">大外宣是怎样练成的：揭秘政府宣传策略，用清醒对抗洗脑！《世界大战中的宣传技巧》[美]拉斯韦尔（Propaganda Technique In World War I, by Lasswell）</a></td>
-<td>Feb 14, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Feb 16, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
