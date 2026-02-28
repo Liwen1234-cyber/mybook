@@ -16,6 +16,8 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/mountains-seas-forests-and-snow-journeying-into-the-heart-of-jeju/">山、海、林与雪：走进济州岛的深处</a>- by stephenleng - Feb 28, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/28/%e5%bc%a0%e5%bb%ba%e5%9b%bd%e5%88%b0%e5%ba%95%e8%83%bd%e4%b8%8d%e8%83%bd%e9%a9%be%e9%a9%b6%e6%98%9f%e8%88%b0%e7%a9%bf%e8%b6%8a%e8%99%ab%e6%b4%9e%ef%bc%9f/">张建国到底能不能驾驶星舰穿越虫洞？</a>- by onojyun - Feb 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/27/%e5%93%b2%e5%ad%a6%e7%9c%9f%e7%9a%84%e6%9c%89%e4%bb%b7%e5%80%bc%e5%90%97%ef%bc%9f/">哲学真的有用吗？</a>- by onojyun - Feb 27, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/weekly-issue-386.html">科技爱好者周刊（第 386 期）：当外卖员接入 AI</a>- by ruanyifeng - Feb 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-06">Citrini的2028智力危机</a>- by est - Feb 26, 2026</li>
@@ -31,7 +33,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/21/%e5%bd%92%e6%a1%a3/">归档</a>- by onojyun - Feb 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/20/%e7%90%86%e8%ae%ba%e7%9a%84%e5%82%b2%e6%85%a2/">理论的傲慢</a>- by onojyun - Feb 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/20/%e5%b9%b4%e5%85%b3/">年关</a>- by onojyun - Feb 20, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/19/%e6%88%92%e7%83%9f/">戒烟</a>- by onojyun - Feb 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-03">体细胞阶级论——当繁衍权被剥夺</a>- by est - Feb 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11605">MuP之上：2. 线性层与最速下降</a>- by sci_spaces - Feb 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-09">安全的Python3沙箱——eval</a>- by est - Feb 15, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11593">Adam优化器的最优超参数是β1=β2 ？</a>- by sci_spaces - Feb 4, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/weekly-issue-383.html">科技爱好者周刊（第 383 期）：你是第几级 AI 编程</a>- by ruanyifeng - Jan 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/jiancha-shouji-qinglv/">检查伴侣的手机：中国亲密关系中的一个恶习</a>- by stephenleng - Jan 29, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11578">一行代码将arXiv论文翻译成中文版</a>- by sci_spaces - Jan 28, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11563">DeltaNet的核心逆矩阵的元素总是在[-1, 1]内</a>- by sci_spaces - Jan 26, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11578">一行代码将arXiv论文翻译成中文版</a>- by sci_spaces - Jan 28, 2026</li><!-- BLOG:END -->
 
 </details>
 
