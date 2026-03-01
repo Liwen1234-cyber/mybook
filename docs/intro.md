@@ -16,36 +16,36 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
-<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stderr-06"> 巴别塔，Vibe Coding 和 Lisp 之咒 </a>- by est - Feb 28, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://stephenleng.com/cn/mountains-seas-forests-and-snow-journeying-into-the-heart-of-jeju/"> 山、海、林与雪：走进济州岛的深处 </a>- by stephenleng - Feb 28, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://onojyun.com/2026/02/28/%e5%bc%a0%e5%bb%ba%e5%9b%bd%e5%88%b0%e5%ba%95%e8%83%bd%e4%b8%8d%e8%83%bd%e9%a9%be%e9%a9%b6%e6%98%9f%e8%88%b0%e7%a9%bf%e8%b6%8a%e8%99%ab%e6%b4%9e%ef%bc%9f/"> 张建国到底能不能驾驶星舰穿越虫洞？</a>- by onojyun - Feb 28, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://onojyun.com/2026/02/27/%e5%93%b2%e5%ad%a6%e7%9c%9f%e7%9a%84%e6%9c%89%e4%bb%b7%e5%80%bc%e5%90%97%ef%bc%9f/"> 哲学真的有用吗？</a>- by onojyun - Feb 27, 2026 </li>
-<li style="padding-left: 20px;"> <a href="http://www.ruanyifeng.com/blog/2026/02/weekly-issue-386.HTML"> 科技爱好者周刊（第 386 期）：当外卖员接入 AI </a>- by ruanyifeng - Feb 27, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stdin-06"> Citrini 的 2028 智力危机 </a>- by est - Feb 26, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://onojyun.com/2026/02/26/%e7%88%b6%e5%ad%90%e5%af%b9%e8%af%9d-i/"> 父子对话 I </a>- by onojyun - Feb 26, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://onojyun.com/2026/02/25/%e8%b5%a4%e8%a3%b8%e6%81%90%e6%83%a7/"> 赤裸恐惧 </a>- by onojyun - Feb 25, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stdin-05"> 中文不是唯一的意译语言 </a>- by est - Feb 25, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stdin-04"> 观星有感 </a>- by est - Feb 24, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://onojyun.com/2026/02/24/%e4%ba%ba%e7%94%9f%e7%9a%84%e5%bd%a9%e8%9b%8b/"> 人生的彩蛋 </a>- by onojyun - Feb 24, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://spaces.ac.cn/archives/11626"> MoE 环游记：7、动态激活极简解 </a>- by sci_spaces - Feb 23, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://onojyun.com/2026/02/23/%e6%97%a5%e5%ad%90%e7%bb%a7%e7%bb%ad/"> 日子继续 </a>- by onojyun - Feb 23, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://onojyun.com/2026/02/22/%e6%af%8f%e4%b8%aa%e4%ba%ba%e9%83%bd%e6%98%af%e4%b8%80%e5%9b%a2%e6%98%9f%e4%ba%91/"> 每个人都是一团星云 </a>- by onojyun - Feb 22, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://spaces.ac.cn/archives/11619"> MoE 环游记：6、最优分配促均衡 </a>- by sci_spaces - Feb 22, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://onojyun.com/2026/02/21/%e5%bd%92%e6%a1%a3/"> 归档 </a>- by onojyun - Feb 21, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://onojyun.com/2026/02/20/%e7%90%86%e8%ae%ba%e7%9a%84%e5%82%b2%e6%85%a2/"> 理论的傲慢 </a>- by onojyun - Feb 20, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://onojyun.com/2026/02/20/%e5%b9%b4%e5%85%b3/"> 年关 </a>- by onojyun - Feb 20, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stdin-03"> 体细胞阶级论——当繁衍权被剥夺 </a>- by est - Feb 16, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://spaces.ac.cn/archives/11605"> MuP 之上：2. 线性层与最速下降 </a>- by sci_spaces - Feb 15, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stdout-09"> 安全的 Python3 沙箱——eval </a>- by est - Feb 15, 2026 </li>
-<li style="padding-left: 20px;"> <a href="http://www.ruanyifeng.com/blog/2026/02/seed-2.0.HTML"> 字节全家桶 Seed 2.0 + TRAE 玩转 Skill </a>- by ruanyifeng - Feb 14, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stdout-08"> isomorphic-git 实现 sparse checkout &amp; commit </a>- by est - Feb 13, 2026 </li>
-<li style="padding-left: 20px;"> <a href="http://www.ruanyifeng.com/blog/2026/02/weekly-issue-385.HTML"> 科技爱好者周刊（第 385 期）：马斯克害怕中国车企吗？</a>- by ruanyifeng - Feb 12, 2026 </li>
-<li style="padding-left: 20px;"> <a href="http://www.ruanyifeng.com/blog/2026/02/glm-5.HTML"> 智谱旗舰 GLM-5 实测：对比 Opus 4.6 和 GPT-5.3-Codex </a>- by ruanyifeng - Feb 12, 2026 </li>
-<li style="padding-left: 20px;"> <a href="http://www.ruanyifeng.com/blog/2026/02/weekly-issue-384.HTML"> 科技爱好者周刊（第 384 期）：为什么软件股下跌 </a>- by ruanyifeng - Feb 6, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stdin-02"> 编程就是玩泥巴 </a>- by est - Feb 5, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://spaces.ac.cn/archives/11593"> Adam 优化器的最优超参数是 β1 = β2 ？</a>- by sci_spaces - Feb 4, 2026 </li>
-<li style="padding-left: 20px;"> <a href="http://www.ruanyifeng.com/blog/2026/01/weekly-issue-383.HTML"> 科技爱好者周刊（第 383 期）：你是第几级 AI 编程 </a>- by ruanyifeng - Jan 30, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://stephenleng.com/cn/jiancha-shouji-qinglv/"> 检查伴侣的手机：中国亲密关系中的一个恶习 </a>- by stephenleng - Jan 29, 2026 </li> <!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-06">巴别塔，Vibe Coding和Lisp之咒</a>- by est - Feb 28, 2026</li>
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/mountains-seas-forests-and-snow-journeying-into-the-heart-of-jeju/">山、海、林与雪：走进济州岛的深处</a>- by stephenleng - Feb 28, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/28/%e5%bc%a0%e5%bb%ba%e5%9b%bd%e5%88%b0%e5%ba%95%e8%83%bd%e4%b8%8d%e8%83%bd%e9%a9%be%e9%a9%b6%e6%98%9f%e8%88%b0%e7%a9%bf%e8%b6%8a%e8%99%ab%e6%b4%9e%ef%bc%9f/">张建国到底能不能驾驶星舰穿越虫洞？</a>- by onojyun - Feb 28, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/27/%e5%93%b2%e5%ad%a6%e7%9c%9f%e7%9a%84%e6%9c%89%e4%bb%b7%e5%80%bc%e5%90%97%ef%bc%9f/">哲学真的有用吗？</a>- by onojyun - Feb 27, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/weekly-issue-386.html">科技爱好者周刊（第 386 期）：当外卖员接入 AI</a>- by ruanyifeng - Feb 27, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-06">Citrini的2028智力危机</a>- by est - Feb 26, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/26/%e7%88%b6%e5%ad%90%e5%af%b9%e8%af%9d-i/">父子对话 I</a>- by onojyun - Feb 26, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/25/%e8%b5%a4%e8%a3%b8%e6%81%90%e6%83%a7/">赤裸恐惧</a>- by onojyun - Feb 25, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-05">中文不是唯一的意译语言</a>- by est - Feb 25, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-04">观星有感</a>- by est - Feb 24, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/24/%e4%ba%ba%e7%94%9f%e7%9a%84%e5%bd%a9%e8%9b%8b/">人生的彩蛋</a>- by onojyun - Feb 24, 2026</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11626">MoE环游记：7、动态激活极简解</a>- by sci_spaces - Feb 23, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/23/%e6%97%a5%e5%ad%90%e7%bb%a7%e7%bb%ad/">日子继续</a>- by onojyun - Feb 23, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/22/%e6%af%8f%e4%b8%aa%e4%ba%ba%e9%83%bd%e6%98%af%e4%b8%80%e5%9b%a2%e6%98%9f%e4%ba%91/">每个人都是一团星云</a>- by onojyun - Feb 22, 2026</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11619">MoE环游记：6、最优分配促均衡</a>- by sci_spaces - Feb 22, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/21/%e5%bd%92%e6%a1%a3/">归档</a>- by onojyun - Feb 21, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/20/%e7%90%86%e8%ae%ba%e7%9a%84%e5%82%b2%e6%85%a2/">理论的傲慢</a>- by onojyun - Feb 20, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/20/%e5%b9%b4%e5%85%b3/">年关</a>- by onojyun - Feb 20, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-03">体细胞阶级论——当繁衍权被剥夺</a>- by est - Feb 16, 2026</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11605">MuP之上：2. 线性层与最速下降</a>- by sci_spaces - Feb 15, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-09">安全的Python3沙箱——eval</a>- by est - Feb 15, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/seed-2.0.html">字节全家桶 Seed 2.0 + TRAE 玩转 Skill</a>- by ruanyifeng - Feb 14, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-08">isomorphic-git 实现 sparse checkout &amp; commit</a>- by est - Feb 13, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/weekly-issue-385.html">科技爱好者周刊（第 385 期）：马斯克害怕中国车企吗？</a>- by ruanyifeng - Feb 12, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/glm-5.html">智谱旗舰 GLM-5 实测：对比 Opus 4.6 和 GPT-5.3-Codex</a>- by ruanyifeng - Feb 12, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/weekly-issue-384.html">科技爱好者周刊（第 384 期）：为什么软件股下跌</a>- by ruanyifeng - Feb 6, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-02">编程就是玩泥巴</a>- by est - Feb 5, 2026</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11593">Adam优化器的最优超参数是β1=β2 ？</a>- by sci_spaces - Feb 4, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/weekly-issue-383.html">科技爱好者周刊（第 383 期）：你是第几级 AI 编程</a>- by ruanyifeng - Jan 30, 2026</li>
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/jiancha-shouji-qinglv/">检查伴侣的手机：中国亲密关系中的一个恶习</a>- by stephenleng - Jan 29, 2026</li><!-- BLOG:END -->
 
 </details>
 
