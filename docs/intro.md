@@ -122,6 +122,8 @@ slug: /
 
 ### C
 
+* 【2026-03-01】[heiher / hev-socks5-tunnel](https://github.com/heiher/hev-socks5-tunnel) - A lightweight, fast and reliable tun2socks
+* 【2026-03-01】[Unidata / netcdf-c](https://github.com/Unidata/netcdf-c) - Official GitHub repository for netCDF-C libraries and utilities.
 
 
 ### CSS
@@ -138,6 +140,7 @@ slug: /
 
 ### C++
 
+* 【2026-03-01】[FastFlowLM / FastFlowLM](https://github.com/FastFlowLM/FastFlowLM) - Run LLMs on AMD Ryzen™ AI NPUs in minutes. Just like Ollama - but purpose-built and deeply optimized for the AMD NPUs.
 
 
 ### HTML
