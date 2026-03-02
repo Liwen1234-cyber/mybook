@@ -1,10 +1,14 @@
 ## Agent(model)实战
 
+**类似于 RL 的过程**
+
 [AgentFlow](https://github.com/lupantech/AgentFlow/)
 
 [AgentLighting](https://github.com/microsoft/agent-lightning)
 
 ## Agent（WorkFlow）相关理论+实战
+
+**类似于设计有向无环图**
 
 [https://qiankunli.github.io/2018/09/04/technology_manage.html](http://qiankunli.github.io/2018/09/04/technology_manage.html)
 
@@ -74,7 +78,7 @@ GPT给出的VeRL与其他模块的关系
 
 LLM 基座的选择很重要，因为有的模型推理能力不足，或者缺乏具备创造/调用工具的能力，难以支持复杂的 Agent 任务。除了基座选择以外，Prompt 也是重要的一环，是让 Agent 实现自主的关键。具体来说，Prompt 可以同时起到角色定位、陈述性和流程性等记忆（用户喜好、工具定义、可行的工具流程）、思维能力增强（CoT 能力、反思能力、抽象思维、发散思维、归纳思维、思维结构塑造）和内外部感知（工具、环境的感知）等作用，优化速度很快而且成本很低。因此 Prompt 微调相比参数微调对 Agent 更为重要，更适合测试时适应，而且给用户的反馈是最直接的。参数微调则更适合在获得大量数据后将知识内化。CoT 实际上也可以看做一种自己 Prompt 自己的过程【论文】，有序化搜索空间，提升泛化能力，因此理论上来说存在不需要任何 System Prompt 的 Agent。【想法：Prompt 太多了也不好，每次推理速度很慢，如何实现 Prompt 的内化？可以将 Prompt LLM 的能力蒸馏到 w/o Prompt LLM 中，通过对比两个模型的性能来实现自我学习。或者自己将 Prompt 进行总结，对比总结前后的性能来有效提升 LLM 能力】
 
-Prompt 也会起到 ***负面作用***，比如我在设计 Agent 的时候，一开始就只设定了其智能助理的身份，结果 LLM 就丧失了利用自身知识的对话能力。比如，询问我设计的 Agent 某个动漫每一集的内容，它无法回答出来，而在无 Prompt 的情况下就可以很好的回答问题。最后，我在 Prompt 中引入了一个知识库的身份，引导其可以利用自身知识来回答问题，才部分解决了这一问题。还有比如 Prompt 如果包含不合理的工作流，也会让 LLM 效果更差。
+Prompt 也会起到 负面作用，比如我在设计 Agent 的时候，一开始就只设定了其智能助理的身份，结果 LLM 就丧失了利用自身知识的对话能力。比如，询问我设计的 Agent 某个动漫每一集的内容，它无法回答出来，而在无 Prompt 的情况下就可以很好的回答问题。最后，我在 Prompt 中引入了一个知识库的身份，引导其可以利用自身知识来回答问题，才部分解决了这一问题。还有比如 Prompt 如果包含不合理的工作流，也会让 LLM 效果更差。
 
 #### 2.2.Memory：RAG、记忆系统
 
@@ -283,9 +287,7 @@ Vicuna 用的是 ShareGPT 格式，类似 messages 列表。
 
 4.1.结合模型训练的 Agent
 
-4.2.
-
-[NLP 奇幻之旅：vLLM 入门（一）初始 vLLM](https://zhuanlan.zhihu.com/p/678869505)
+4.2.[NLP 奇幻之旅：vLLM 入门（一）初始 vLLM](https://zhuanlan.zhihu.com/p/678869505)
 
 4.3
 
@@ -293,3 +295,10 @@ Vicuna 用的是 ShareGPT 格式，类似 messages 列表。
 
 [SkyRL：首个现实环境、长周期 LLM Agent 的端到端 RL 流水线框架](https://mp.weixin.qq.com/s/GkojsbyCokoHgTOk6LrFuw)
 
+
+
+设计 action space 接近于帮 LLM agent 的抽象出它的 skills
+
+设计 state space 接近于帮 LLM 选择需要置入 上下文的内容或者写提示词
+
+reward function 相当于帮 LLM 设计 evaluation 和 verify 模块，直接决定 它的自行迭代环路的 转动速度
