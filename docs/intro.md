@@ -107,6 +107,7 @@ slug: /
 
 ### Python
 
+* 【2026-03-02】[TheCraigHewitt / seomachine](https://github.com/TheCraigHewitt/seomachine) - A specialized Claude Code workspace for creating long-form, SEO-optimized blog content for any business. This system helps you research, write, analyze, and optimize content that ranks well and serves your target audience.
 
 
 ### Matlab
@@ -118,6 +119,7 @@ slug: /
 
 ### Jupyter-notebook
 
+* 【2026-03-02】[huseinzol05 / Stock-Prediction-Models](https://github.com/huseinzol05/Stock-Prediction-Models) - Gathers machine learning and deep learning models for Stock forecasting including trading bots and simulations
 
 
 ### C
@@ -132,6 +134,9 @@ slug: /
 
 ### Unknown
 
+* 【2026-03-02】[bmorelli25 / Become-A-Full-Stack-Web-Developer](https://github.com/bmorelli25/Become-A-Full-Stack-Web-Developer) - Free resources for learning Full Stack Web Development
+* 【2026-03-02】[WildKernels / GKI_KernelSU_SUSFS](https://github.com/WildKernels/GKI_KernelSU_SUSFS) - GKI Kernels with KernelSU & SUSFS
+* 【2026-03-02】[ad-si / awesome-3d-printing](https://github.com/ad-si/awesome-3d-printing) - A curated list of awesome 3D printing resources
 
 
 ### Go
@@ -140,6 +145,7 @@ slug: /
 
 ### C++
 
+* 【2026-03-02】[microsoft / MIDI](https://github.com/microsoft/MIDI) - Windows MIDI Services
 * 【2026-03-01】[FastFlowLM / FastFlowLM](https://github.com/FastFlowLM/FastFlowLM) - Run LLMs on AMD Ryzen™ AI NPUs in minutes. Just like Ollama - but purpose-built and deeply optimized for the AMD NPUs.
 
 
@@ -149,3 +155,9 @@ slug: /
 
 ### JavaScript
 
+### Javascript
+
+* 【2026-03-02】[tiagozip / cap](https://github.com/tiagozip/cap) - The privacy-first, self-hosted CAPTCHA for the modern web.
+### Html
+
+* 【2026-03-02】[PanSalut / Koffan](https://github.com/PanSalut/Koffan) - Free selfhosted groceries list for families and shared households
