@@ -3,6 +3,10 @@ import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
 
 module.exports = {
+  i18n: {
+    defaultLocale: 'zh-CN',
+    locales: ['zh-CN'],
+  },
   title: 'Coisini',
   tagline: 'Developing with Coisini',
   url: 'https://doc.minddiy.top',
@@ -31,6 +35,9 @@ module.exports = {
     },
   ],
   themeConfig: {
+    colorMode: {
+      respectPrefersColorScheme: true,
+    },
     prism: {
       theme: themes.oneLight,
       darkTheme: themes.oneDark,
@@ -58,6 +65,10 @@ module.exports = {
     [
       '@docusaurus/preset-classic',
       {
+        sitemap: {
+          changefreq: 'daily',
+          priority: 0.5,
+        },
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
         },
