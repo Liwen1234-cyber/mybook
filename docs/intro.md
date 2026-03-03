@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-07">Configurable Intelligence</a>- by est - Mar 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11647">MuP之上：3. 特殊情况特殊处理</a>- by sci_spaces - Mar 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/02/%e8%a1%a8%e8%b1%a1%e7%9a%84%e9%97%ae%e9%a2%98/">表象的本质</a>- by onojyun - Mar 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/01/%e7%88%b9/">爹</a>- by onojyun - Mar 1, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/glm-5.html">智谱旗舰 GLM-5 实测：对比 Opus 4.6 和 GPT-5.3-Codex</a>- by ruanyifeng - Feb 12, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/weekly-issue-384.html">科技爱好者周刊（第 384 期）：为什么软件股下跌</a>- by ruanyifeng - Feb 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-02">编程就是玩泥巴</a>- by est - Feb 5, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11593">Adam优化器的最优超参数是β1=β2 ？</a>- by sci_spaces - Feb 4, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/01/weekly-issue-383.html">科技爱好者周刊（第 383 期）：你是第几级 AI 编程</a>- by ruanyifeng - Jan 30, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11593">Adam优化器的最优超参数是β1=β2 ？</a>- by sci_spaces - Feb 4, 2026</li><!-- BLOG:END -->
 
 </details>
 
