@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/03/%e6%88%91%e4%b8%ba%e4%bb%80%e4%b9%88%e6%8b%9b%e4%ba%ba%e8%ae%a8%e5%8e%8c%ef%bc%9f/">我为什么招人讨厌？</a>- by onojyun - Mar 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-07">Configurable Intelligence</a>- by est - Mar 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11647">MuP之上：3. 特殊情况特殊处理</a>- by sci_spaces - Mar 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/02/%e8%a1%a8%e8%b1%a1%e7%9a%84%e9%97%ae%e9%a2%98/">表象的本质</a>- by onojyun - Mar 2, 2026</li>
@@ -35,7 +36,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/23/%e6%97%a5%e5%ad%90%e7%bb%a7%e7%bb%ad/">日子继续</a>- by onojyun - Feb 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/22/%e6%af%8f%e4%b8%aa%e4%ba%ba%e9%83%bd%e6%98%af%e4%b8%80%e5%9b%a2%e6%98%9f%e4%ba%91/">每个人都是一团星云</a>- by onojyun - Feb 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11619">MoE环游记：6、最优分配促均衡</a>- by sci_spaces - Feb 22, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/21/%e5%bd%92%e6%a1%a3/">归档</a>- by onojyun - Feb 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-03">体细胞阶级论——当繁衍权被剥夺</a>- by est - Feb 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11605">MuP之上：2. 线性层与最速下降</a>- by sci_spaces - Feb 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-09">安全的Python3沙箱——eval</a>- by est - Feb 15, 2026</li>
