@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=I4jnMKiQ67Q"><img width="200px" src="http://img.youtube.com/vi/I4jnMKiQ67Q/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=I4jnMKiQ67Q">美以追杀哈梅内伊全过程：秘密追踪数月，闪电斩首伊朗40名高官，家族高层全灭。世界各地人民走上街头欢庆，中朝俄谴责美以违反国际法。因蜘蛛侠中出现的自由女神，遭中国禁映【雪花每日新闻】</a></td>
+<td>Mar 4, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=CJxvyoHg2QU"><img width="200px" src="http://img.youtube.com/vi/CJxvyoHg2QU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=CJxvyoHg2QU">哈梅内伊被斩首！以色列与美国对伊朗发动大规模袭击，多名伊朗政要高官被斩首【雪花每日新闻】</a></td>
 <td>Mar 1, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Feb 21, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=rCXOykGcgyw"><img width="200px" src="http://img.youtube.com/vi/rCXOykGcgyw/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=rCXOykGcgyw">生活越苦，精力越不充沛，认知越落伍，未来越悲惨！资源匮乏的人，唯一的出路只有……</a></td>
-<td>Feb 21, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=ExcPXTqNFDA"><img width="200px" src="http://img.youtube.com/vi/ExcPXTqNFDA/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=ExcPXTqNFDA">悉尼熊猫外卖联手中共警方跨国镇压不满薪资待遇的中国骑手，传唤威胁骑手在国内的家人【雪花每日新闻】</a></td>
-<td>Feb 20, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Feb 21, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
