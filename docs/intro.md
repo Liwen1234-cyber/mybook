@@ -16,6 +16,8 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/the-accessibility-of-romantic-love-the-middle-class-advantage-over-the-wealthy/">浪漫爱情的可获得性：中产阶级相对于富人的优势</a>- by stephenleng - Mar 4, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/04/%e9%9d%9e%e6%b3%a8%e6%84%8f%e7%9b%b2%e8%a7%86%e7%9a%84%e9%9d%92%e6%98%a5/">非注意盲视的青春</a>- by onojyun - Mar 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/03/%e6%88%91%e4%b8%ba%e4%bb%80%e4%b9%88%e6%8b%9b%e4%ba%ba%e8%ae%a8%e5%8e%8c%ef%bc%9f/">我为什么招人讨厌？</a>- by onojyun - Mar 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-07">Configurable Intelligence</a>- by est - Mar 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11647">MuP之上：3. 特殊情况特殊处理</a>- by sci_spaces - Mar 2, 2026</li>
@@ -34,7 +36,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/24/%e4%ba%ba%e7%94%9f%e7%9a%84%e5%bd%a9%e8%9b%8b/">人生的彩蛋</a>- by onojyun - Feb 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11626">MoE环游记：7、动态激活极简解</a>- by sci_spaces - Feb 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/23/%e6%97%a5%e5%ad%90%e7%bb%a7%e7%bb%ad/">日子继续</a>- by onojyun - Feb 23, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/22/%e6%af%8f%e4%b8%aa%e4%ba%ba%e9%83%bd%e6%98%af%e4%b8%80%e5%9b%a2%e6%98%9f%e4%ba%91/">每个人都是一团星云</a>- by onojyun - Feb 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11619">MoE环游记：6、最优分配促均衡</a>- by sci_spaces - Feb 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-03">体细胞阶级论——当繁衍权被剥夺</a>- by est - Feb 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11605">MuP之上：2. 线性层与最速下降</a>- by sci_spaces - Feb 15, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/weekly-issue-385.html">科技爱好者周刊（第 385 期）：马斯克害怕中国车企吗？</a>- by ruanyifeng - Feb 12, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/glm-5.html">智谱旗舰 GLM-5 实测：对比 Opus 4.6 和 GPT-5.3-Codex</a>- by ruanyifeng - Feb 12, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/weekly-issue-384.html">科技爱好者周刊（第 384 期）：为什么软件股下跌</a>- by ruanyifeng - Feb 6, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-02">编程就是玩泥巴</a>- by est - Feb 5, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11593">Adam优化器的最优超参数是β1=β2 ？</a>- by sci_spaces - Feb 4, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-02">编程就是玩泥巴</a>- by est - Feb 5, 2026</li><!-- BLOG:END -->
 
 </details>
 
