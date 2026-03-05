@@ -169,9 +169,6 @@ slug: /
 ### HTML
 
 
-
-### JavaScript
-
 ### Javascript
 
 * 【2026-03-04】[obsidianmd / obsidian-translations](https://github.com/obsidianmd/obsidian-translations) - Help translate Obsidian into your language.
