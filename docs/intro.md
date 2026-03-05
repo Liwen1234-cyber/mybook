@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=s7Vh0-QAg-8"><img width="200px" src="http://img.youtube.com/vi/s7Vh0-QAg-8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=s7Vh0-QAg-8">“史诗之怒”仍在继续，伊朗高层持续被动态清理，情报部门暗中寻求与美国谈判英国抓捕三名中共间谍，英国警方表示目前尚不存在对公众的直接威胁杜绝“谷爱凌”现象，美国议员尝试推动法案征税【雪花每日新闻】</a></td>
+<td>Mar 5, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=I4jnMKiQ67Q"><img width="200px" src="http://img.youtube.com/vi/I4jnMKiQ67Q/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=I4jnMKiQ67Q">美以追杀哈梅内伊全过程：秘密追踪数月，闪电斩首伊朗40名高官，家族高层全灭。世界各地人民走上街头欢庆，中朝俄谴责美以违反国际法。因蜘蛛侠中出现的自由女神，遭中国禁映【雪花每日新闻】</a></td>
 <td>Mar 4, 2026</td></tr>
@@ -88,9 +91,6 @@ slug: /
 <td>Feb 22, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=k1yIlT-uybQ"><img width="200px" src="http://img.youtube.com/vi/k1yIlT-uybQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=k1yIlT-uybQ">中国黑客窃取了五千名意大利国安数据。老人骑车摔倒，两初中生将其扶起遭索赔22万余元。【雪花每日新闻】</a></td>
-<td>Feb 21, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=rCXOykGcgyw"><img width="200px" src="http://img.youtube.com/vi/rCXOykGcgyw/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=rCXOykGcgyw">生活越苦，精力越不充沛，认知越落伍，未来越悲惨！资源匮乏的人，唯一的出路只有……</a></td>
 <td>Feb 21, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
