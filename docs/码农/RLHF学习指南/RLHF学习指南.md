@@ -164,5 +164,5 @@ R.Z 小红书博主 帖子
 
 [PPO、GRPO、DAPO、GSPO、DCPO 对比](./notes/PPO、GRPO、DAPO、GSPO、DCPO对比.md)
 
-[DAPO源码](./notes/da)
+[DAPO源码](./notes/dapo.md)
 
