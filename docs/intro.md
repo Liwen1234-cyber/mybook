@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-387.html">科技爱好者周刊（第 387 期）：你是领先的</a>- by ruanyifeng - Mar 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-17">AI 弑父</a>- by est - Mar 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/05/%e5%85%bb%e8%b7%9f%e8%82%b2/">养跟育</a>- by onojyun - Mar 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/the-accessibility-of-romantic-love-the-middle-class-advantage-over-the-wealthy/">浪漫爱情的可获得性：中产阶级相对于富人的优势</a>- by stephenleng - Mar 4, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/seed-2.0.html">字节全家桶 Seed 2.0 + TRAE 玩转 Skill</a>- by ruanyifeng - Feb 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-08">isomorphic-git 实现 sparse checkout &amp; commit</a>- by est - Feb 13, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/weekly-issue-385.html">科技爱好者周刊（第 385 期）：马斯克害怕中国车企吗？</a>- by ruanyifeng - Feb 12, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/glm-5.html">智谱旗舰 GLM-5 实测：对比 Opus 4.6 和 GPT-5.3-Codex</a>- by ruanyifeng - Feb 12, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/weekly-issue-384.html">科技爱好者周刊（第 384 期）：为什么软件股下跌</a>- by ruanyifeng - Feb 6, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/glm-5.html">智谱旗舰 GLM-5 实测：对比 Opus 4.6 和 GPT-5.3-Codex</a>- by ruanyifeng - Feb 12, 2026</li><!-- BLOG:END -->
 
 </details>
 
