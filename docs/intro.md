@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/06/dont-look-its-just-a-big-piece-of-shit/">别看了，不过就是拉了坨大的</a>- by onojyun - Mar 6, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-387.html">科技爱好者周刊（第 387 期）：你是领先的</a>- by ruanyifeng - Mar 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-17">AI 弑父</a>- by est - Mar 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/05/%e5%85%bb%e8%b7%9f%e8%82%b2/">养跟育</a>- by onojyun - Mar 5, 2026</li>
@@ -36,7 +37,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/25/%e8%b5%a4%e8%a3%b8%e6%81%90%e6%83%a7/">赤裸恐惧</a>- by onojyun - Feb 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-05">中文不是唯一的意译语言</a>- by est - Feb 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-04">观星有感</a>- by est - Feb 24, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/24/%e4%ba%ba%e7%94%9f%e7%9a%84%e5%bd%a9%e8%9b%8b/">人生的彩蛋</a>- by onojyun - Feb 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11626">MoE环游记：7、动态激活极简解</a>- by sci_spaces - Feb 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11619">MoE环游记：6、最优分配促均衡</a>- by sci_spaces - Feb 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-03">体细胞阶级论——当繁衍权被剥夺</a>- by est - Feb 16, 2026</li>
