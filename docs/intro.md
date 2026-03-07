@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=vYjyN7JeUyg"><img width="200px" src="http://img.youtube.com/vi/vYjyN7JeUyg/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=vYjyN7JeUyg">伊朗到底有多像中国？这支影片告诉你！“伟大领袖”霍梅尼的权力之路，像，真是太像了……</a></td>
+<td>Mar 7, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ABDia7JWpEc"><img width="200px" src="http://img.youtube.com/vi/ABDia7JWpEc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ABDia7JWpEc">两会代表发视频庆祝瑞雪兆丰年，骑手在大雪中流鼻血送外卖。特朗普呼吁伊朗外交官申请政治庇护，乌克兰驻南非大使拒绝调研哈梅内伊。济南日报报道哈梅内伊在空袭前坚守岗位，让9000万伊朗人先走【雪花每日新闻】</a></td>
 <td>Mar 6, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Feb 27, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=VYE6WVLCPZI"><img width="200px" src="http://img.youtube.com/vi/VYE6WVLCPZI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=VYE6WVLCPZI">“镜像”：Alysa Liu发文为父亲参与八九六四感到骄傲。斯坦福评论报批评谷爱凌是中国特色利己主义和机会主义者【雪花每日新闻】</a></td>
-<td>Feb 26, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=pCztbeuSbOI"><img width="200px" src="http://img.youtube.com/vi/pCztbeuSbOI/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=pCztbeuSbOI">科技博主极客湾因对比国产手机媒体机与市售机性能被下架。河南少女被当街殴打至昏迷，大量市民聚集当地警局为其发声，打人者至今未道歉【雪花每日新闻】</a></td>
-<td>Feb 24, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Feb 26, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
