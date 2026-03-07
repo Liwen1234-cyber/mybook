@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=ABDia7JWpEc"><img width="200px" src="http://img.youtube.com/vi/ABDia7JWpEc/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=ABDia7JWpEc">两会代表发视频庆祝瑞雪兆丰年，骑手在大雪中流鼻血送外卖。特朗普呼吁伊朗外交官申请政治庇护，乌克兰驻南非大使拒绝调研哈梅内伊。济南日报报道哈梅内伊在空袭前坚守岗位，让9000万伊朗人先走【雪花每日新闻】</a></td>
+<td>Mar 6, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=6cIAThDyi8o"><img width="200px" src="http://img.youtube.com/vi/6cIAThDyi8o/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=6cIAThDyi8o">两会开启，国务院总理李强宣布，2026年养老金标准将再提高20元巨款。“史诗之怒”战火不减，伊朗女足拒唱国歌，中国网友反为伊朗极权捐献巨款。英国边境警察在帮中共监视流亡港人【雪花每日新闻】</a></td>
 <td>Mar 6, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Feb 26, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=pCztbeuSbOI"><img width="200px" src="http://img.youtube.com/vi/pCztbeuSbOI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=pCztbeuSbOI">科技博主极客湾因对比国产手机媒体机与市售机性能被下架。河南少女被当街殴打至昏迷，大量市民聚集当地警局为其发声，打人者至今未道歉【雪花每日新闻】</a></td>
-<td>Feb 24, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=ayEbZax1LHs"><img width="200px" src="http://img.youtube.com/vi/ayEbZax1LHs/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=ayEbZax1LHs">网易云上架习近平打码头像封面，评论区集体炸号。战狼大妈被现实打脸，怒骂俄罗斯，喷中国护照无用。【雪花每日新闻】</a></td>
-<td>Feb 22, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Feb 24, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
