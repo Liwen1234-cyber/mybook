@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=ieziwfTF3jY"><img width="200px" src="http://img.youtube.com/vi/ieziwfTF3jY/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=ieziwfTF3jY">中国网友假扮美国人向美使馆寻求帮助，成功逃离中东战区。赴俄参军的中国人“蟋蟀”表示伊朗和中俄是盟友。美国众议院三主席联名致函卢比奥，要求将中国学生学者联谊会认定为中国政府“外国使团”【雪花每日新闻】</a></td>
+<td>Mar 7, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=vYjyN7JeUyg"><img width="200px" src="http://img.youtube.com/vi/vYjyN7JeUyg/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=vYjyN7JeUyg">伊朗到底有多像中国？这支影片告诉你！“伟大领袖”霍梅尼的权力之路，像，真是太像了……</a></td>
 <td>Mar 7, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Feb 28, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=OgwNw1EphIA"><img width="200px" src="http://img.youtube.com/vi/OgwNw1EphIA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=OgwNw1EphIA">上海一父亲将女儿价值上万的稀有谷子踩碎扔掉，母亲笑拍视频上传抖音。极客湾手机性能大横评在油管也被下架，极客湾直播称因不可抗力以后或无法继续手机性能测评。【雪花每日新闻】</a></td>
-<td>Feb 27, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=VYE6WVLCPZI"><img width="200px" src="http://img.youtube.com/vi/VYE6WVLCPZI/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=VYE6WVLCPZI">“镜像”：Alysa Liu发文为父亲参与八九六四感到骄傲。斯坦福评论报批评谷爱凌是中国特色利己主义和机会主义者【雪花每日新闻】</a></td>
-<td>Feb 26, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Feb 27, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
