@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=2rcJdFuNbZQ"><img width="200px" src="http://img.youtube.com/vi/2rcJdFuNbZQ/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=2rcJdFuNbZQ">解剖小龍蝦 — 以 OpenClaw 為例介紹 AI Agent 的運作原理</a></td>
+<td>Mar 9, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ieziwfTF3jY"><img width="200px" src="http://img.youtube.com/vi/ieziwfTF3jY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ieziwfTF3jY">中国网友假扮美国人向美使馆寻求帮助，成功逃离中东战区。赴俄参军的中国人“蟋蟀”表示伊朗和中俄是盟友。美国众议院三主席联名致函卢比奥，要求将中国学生学者联谊会认定为中国政府“外国使团”【雪花每日新闻】</a></td>
 <td>Mar 7, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Feb 28, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Rvi4AUTQYuU"><img width="200px" src="http://img.youtube.com/vi/Rvi4AUTQYuU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Rvi4AUTQYuU">婚姻制度、传统家庭即将瓦解！机器人能取代的不只有工作，未来将是人机共生时代！《关系5.0：人机共生的情感革命》（Relationships 5.0, by Elyakim Kislev）</a></td>
-<td>Feb 28, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=OgwNw1EphIA"><img width="200px" src="http://img.youtube.com/vi/OgwNw1EphIA/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=OgwNw1EphIA">上海一父亲将女儿价值上万的稀有谷子踩碎扔掉，母亲笑拍视频上传抖音。极客湾手机性能大横评在油管也被下架，极客湾直播称因不可抗力以后或无法继续手机性能测评。【雪花每日新闻】</a></td>
-<td>Feb 27, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Feb 28, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
