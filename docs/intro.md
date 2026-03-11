@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=WG9e2W2FFUU"><img width="200px" src="http://img.youtube.com/vi/WG9e2W2FFUU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=WG9e2W2FFUU">伊朗女足队员拒唱国歌遭威胁，上演大逃杀获澳洲全民营救终获庇护。王毅表示中国人在哪里都能感受到党和政府的温暖和牵挂，但大量中国船员船只滞留战区霍尔木兹海峡【雪花每日新闻】</a></td>
+<td>Mar 11, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=2rcJdFuNbZQ"><img width="200px" src="http://img.youtube.com/vi/2rcJdFuNbZQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=2rcJdFuNbZQ">解剖小龍蝦 — 以 OpenClaw 為例介紹 AI Agent 的運作原理</a></td>
 <td>Mar 9, 2026</td></tr>
@@ -88,9 +91,6 @@ slug: /
 <td>Mar 1, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=mcuSHHy7lXQ"><img width="200px" src="http://img.youtube.com/vi/mcuSHHy7lXQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=mcuSHHy7lXQ">解放军再陷“斩杀线”，两会前夕，习近平再度罢免了9位军方代表的人大资格【雪花每日新闻】</a></td>
-<td>Feb 28, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=Rvi4AUTQYuU"><img width="200px" src="http://img.youtube.com/vi/Rvi4AUTQYuU/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Rvi4AUTQYuU">婚姻制度、传统家庭即将瓦解！机器人能取代的不只有工作，未来将是人机共生时代！《关系5.0：人机共生的情感革命》（Relationships 5.0, by Elyakim Kislev）</a></td>
 <td>Feb 28, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
