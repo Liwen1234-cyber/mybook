@@ -33,6 +33,7 @@
 - [DALL-E2](./李沐/DALL-E2.md)
 - [DETR](./李沐/DETR.md)
 - [Two_Stream](./李沐/Two_Stream.md)
+- [视频理解论文串讲](./李沐/视频理解论文串讲.md)
 
 ## 多模态
 
