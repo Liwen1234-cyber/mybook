@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/11/shaving-foam-and-razors/">泡沫与剃须刀</a>- by onojyun - Mar 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/qiuhun-yiyi-shangyehua/">求婚的意义与中国人的商业化求婚</a>- by stephenleng - Mar 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/07/why-i-closed-my-blog-comments/">我为什么关闭博客评论？</a>- by onojyun - Mar 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/06/dont-look-its-just-a-big-piece-of-shit/">别看了，不过就是拉了坨大的</a>- by onojyun - Mar 6, 2026</li>
@@ -35,7 +36,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/27/%e5%93%b2%e5%ad%a6%e7%9c%9f%e7%9a%84%e6%9c%89%e4%bb%b7%e5%80%bc%e5%90%97%ef%bc%9f/">哲学真的有用吗？</a>- by onojyun - Feb 27, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/weekly-issue-386.html">科技爱好者周刊（第 386 期）：当外卖员接入 AI</a>- by ruanyifeng - Feb 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-06">Citrini的2028智力危机</a>- by est - Feb 26, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/26/%e7%88%b6%e5%ad%90%e5%af%b9%e8%af%9d-i/">父子对话 I</a>- by onojyun - Feb 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-05">中文不是唯一的意译语言</a>- by est - Feb 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-04">观星有感</a>- by est - Feb 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11626">MoE环游记：7、动态激活极简解</a>- by sci_spaces - Feb 23, 2026</li>
