@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=A28rLj3Abfo"><img width="200px" src="http://img.youtube.com/vi/A28rLj3Abfo/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=A28rLj3Abfo">习近平旧照玩梗帖遭删除封号，蔡英文被恶搞漫画大方回复“民主国家自由表达”。BBC称中共即将通过新法鼓励汉族与其他民族通婚，人权组织警告种族灭绝风险【雪花每日新闻】</a></td>
+<td>Mar 12, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=WG9e2W2FFUU"><img width="200px" src="http://img.youtube.com/vi/WG9e2W2FFUU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=WG9e2W2FFUU">伊朗女足队员拒唱国歌遭威胁，上演大逃杀获澳洲全民营救终获庇护。王毅表示中国人在哪里都能感受到党和政府的温暖和牵挂，但大量中国船员船只滞留战区霍尔木兹海峡【雪花每日新闻】</a></td>
 <td>Mar 11, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Mar 4, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=CJxvyoHg2QU"><img width="200px" src="http://img.youtube.com/vi/CJxvyoHg2QU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=CJxvyoHg2QU">哈梅内伊被斩首！以色列与美国对伊朗发动大规模袭击，多名伊朗政要高官被斩首【雪花每日新闻】</a></td>
-<td>Mar 1, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=mcuSHHy7lXQ"><img width="200px" src="http://img.youtube.com/vi/mcuSHHy7lXQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=mcuSHHy7lXQ">解放军再陷“斩杀线”，两会前夕，习近平再度罢免了9位军方代表的人大资格【雪花每日新闻】</a></td>
-<td>Feb 28, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Mar 1, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
