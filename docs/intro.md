@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-388.html">科技爱好者周刊（第 388 期）：测试是新的护城河</a>- by ruanyifeng - Mar 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11654">一种基于流式幂迭代的Muon实现思路</a>- by sci_spaces - Mar 12, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/arkclaw.html">零安装的&quot;云养虾&quot;：ArkClaw 使用指南</a>- by ruanyifeng - Mar 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/11/shaving-foam-and-razors/">泡沫与剃须刀</a>- by onojyun - Mar 11, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11619">MoE环游记：6、最优分配促均衡</a>- by sci_spaces - Feb 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-03">体细胞阶级论——当繁衍权被剥夺</a>- by est - Feb 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11605">MuP之上：2. 线性层与最速下降</a>- by sci_spaces - Feb 15, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-09">安全的Python3沙箱——eval</a>- by est - Feb 15, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/seed-2.0.html">字节全家桶 Seed 2.0 + TRAE 玩转 Skill</a>- by ruanyifeng - Feb 14, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-09">安全的Python3沙箱——eval</a>- by est - Feb 15, 2026</li><!-- BLOG:END -->
 
 </details>
 
