@@ -16,36 +16,36 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-07">2026 股灾？</a>- by est - Mar 13, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-388.html">科技爱好者周刊（第 388 期）：测试是新的护城河</a>- by ruanyifeng - Mar 12, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11654">一种基于流式幂迭代的Muon实现思路</a>- by sci_spaces - Mar 12, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/arkclaw.html">零安装的&quot;云养虾&quot;：ArkClaw 使用指南</a>- by ruanyifeng - Mar 12, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/11/shaving-foam-and-razors/">泡沫与剃须刀</a>- by onojyun - Mar 11, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/qiuhun-yiyi-shangyehua/">求婚的意义与中国人的商业化求婚</a>- by stephenleng - Mar 8, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/07/why-i-closed-my-blog-comments/">我为什么关闭博客评论？</a>- by onojyun - Mar 7, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/06/dont-look-its-just-a-big-piece-of-shit/">别看了，不过就是拉了坨大的</a>- by onojyun - Mar 6, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-387.html">科技爱好者周刊（第 387 期）：你是领先的</a>- by ruanyifeng - Mar 5, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-17">AI 弑父</a>- by est - Mar 5, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/05/%e5%85%bb%e8%b7%9f%e8%82%b2/">养跟育</a>- by onojyun - Mar 5, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/the-accessibility-of-romantic-love-the-middle-class-advantage-over-the-wealthy/">浪漫爱情的可获得性：中产阶级相对于富人的优势</a>- by stephenleng - Mar 4, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/04/%e9%9d%9e%e6%b3%a8%e6%84%8f%e7%9b%b2%e8%a7%86%e7%9a%84%e9%9d%92%e6%98%a5/">非注意盲视的青春</a>- by onojyun - Mar 4, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/03/%e6%88%91%e4%b8%ba%e4%bb%80%e4%b9%88%e6%8b%9b%e4%ba%ba%e8%ae%a8%e5%8e%8c%ef%bc%9f/">我为什么招人讨厌？</a>- by onojyun - Mar 3, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-07">Configurable Intelligence</a>- by est - Mar 2, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11647">MuP之上：3. 特殊情况特殊处理</a>- by sci_spaces - Mar 2, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/02/%e8%a1%a8%e8%b1%a1%e7%9a%84%e9%97%ae%e9%a2%98/">表象的本质</a>- by onojyun - Mar 2, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/01/%e7%88%b9/">爹</a>- by onojyun - Mar 1, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-06">巴别塔，Vibe Coding和Lisp之咒</a>- by est - Feb 28, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/mountains-seas-forests-and-snow-journeying-into-the-heart-of-jeju/">山、海、林与雪：走进济州岛的深处</a>- by stephenleng - Feb 28, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/28/%e5%bc%a0%e5%bb%ba%e5%9b%bd%e5%88%b0%e5%ba%95%e8%83%bd%e4%b8%8d%e8%83%bd%e9%a9%be%e9%a9%b6%e6%98%9f%e8%88%b0%e7%a9%bf%e8%b6%8a%e8%99%ab%e6%b4%9e%ef%bc%9f/">张建国到底能不能驾驶星舰穿越虫洞？</a>- by onojyun - Feb 28, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/02/27/%e5%93%b2%e5%ad%a6%e7%9c%9f%e7%9a%84%e6%9c%89%e4%bb%b7%e5%80%bc%e5%90%97%ef%bc%9f/">哲学真的有用吗？</a>- by onojyun - Feb 27, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/weekly-issue-386.html">科技爱好者周刊（第 386 期）：当外卖员接入 AI</a>- by ruanyifeng - Feb 27, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-06">Citrini的2028智力危机</a>- by est - Feb 26, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-05">中文不是唯一的意译语言</a>- by est - Feb 25, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-04">观星有感</a>- by est - Feb 24, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11626">MoE环游记：7、动态激活极简解</a>- by sci_spaces - Feb 23, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11619">MoE环游记：6、最优分配促均衡</a>- by sci_spaces - Feb 22, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-03">体细胞阶级论——当繁衍权被剥夺</a>- by est - Feb 16, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11605">MuP之上：2. 线性层与最速下降</a>- by sci_spaces - Feb 15, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stderr-07"> 2026 股灾？</a>- by est - Mar 13, 2026 </li>
+<li style="padding-left: 20px;"> <a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-388.html"> 科技爱好者周刊（第 388 期）：测试是新的护城河 </a>- by ruanyifeng - Mar 12, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://spaces.ac.cn/archives/11654"> 一种基于流式幂迭代的 Muon 实现思路 </a>- by sci_spaces - Mar 12, 2026 </li>
+<li style="padding-left: 20px;"> <a href="http://www.ruanyifeng.com/blog/2026/03/arkclaw.html"> 零安装的&quot; 云养虾&quot;：ArkClaw 使用指南 </a>- by ruanyifeng - Mar 12, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://onojyun.com/2026/03/11/shaving-foam-and-razors/"> 泡沫与剃须刀 </a>- by onojyun - Mar 11, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://stephenleng.com/cn/qiuhun-yiyi-shangyehua/"> 求婚的意义与中国人的商业化求婚 </a>- by stephenleng - Mar 8, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://onojyun.com/2026/03/07/why-i-closed-my-blog-comments/"> 我为什么关闭博客评论？</a>- by onojyun - Mar 7, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://onojyun.com/2026/03/06/dont-look-its-just-a-big-piece-of-shit/"> 别看了，不过就是拉了坨大的 </a>- by onojyun - Mar 6, 2026 </li>
+<li style="padding-left: 20px;"> <a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-387.html"> 科技爱好者周刊（第 387 期）：你是领先的 </a>- by ruanyifeng - Mar 5, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stderr-17"> AI 弑父 </a>- by est - Mar 5, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://onojyun.com/2026/03/05/%e5%85%bb%e8%b7%9f%e8%82%b2/"> 养跟育 </a>- by onojyun - Mar 5, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://stephenleng.com/cn/the-accessibility-of-romantic-love-the-middle-class-advantage-over-the-wealthy/"> 浪漫爱情的可获得性：中产阶级相对于富人的优势 </a>- by stephenleng - Mar 4, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://onojyun.com/2026/03/04/%e9%9d%9e%e6%b3%a8%e6%84%8f%e7%9b%b2%e8%a7%86%e7%9a%84%e9%9d%92%e6%98%a5/"> 非注意盲视的青春 </a>- by onojyun - Mar 4, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://onojyun.com/2026/03/03/%e6%88%91%e4%b8%ba%e4%bb%80%e4%b9%88%e6%8b%9b%e4%ba%ba%e8%ae%a8%e5%8e%8c%ef%bc%9f/"> 我为什么招人讨厌？</a>- by onojyun - Mar 3, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stdin-07"> Configurable Intelligence </a>- by est - Mar 2, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://spaces.ac.cn/archives/11647"> MuP 之上：3. 特殊情况特殊处理 </a>- by sci_spaces - Mar 2, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://onojyun.com/2026/03/02/%e8%a1%a8%e8%b1%a1%e7%9a%84%e9%97%ae%e9%a2%98/"> 表象的本质 </a>- by onojyun - Mar 2, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://onojyun.com/2026/03/01/%e7%88%b9/"> 爹 </a>- by onojyun - Mar 1, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stderr-06"> 巴别塔，Vibe Coding 和 Lisp 之咒 </a>- by est - Feb 28, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://stephenleng.com/cn/mountains-seas-forests-and-snow-journeying-into-the-heart-of-jeju/"> 山、海、林与雪：走进济州岛的深处 </a>- by stephenleng - Feb 28, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://onojyun.com/2026/02/28/%e5%bc%a0%e5%bb%ba%e5%9b%bd%e5%88%b0%e5%ba%95%e8%83%bd%e4%b8%8d%e8%83%bd%e9%a9%be%e9%a9%b6%e6%98%9f%e8%88%b0%e7%a9%bf%e8%b6%8a%e8%99%ab%e6%b4%9e%ef%bc%9f/"> 张建国到底能不能驾驶星舰穿越虫洞？</a>- by onojyun - Feb 28, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://onojyun.com/2026/02/27/%e5%93%b2%e5%ad%a6%e7%9c%9f%e7%9a%84%e6%9c%89%e4%bb%b7%e5%80%bc%e5%90%97%ef%bc%9f/"> 哲学真的有用吗？</a>- by onojyun - Feb 27, 2026 </li>
+<li style="padding-left: 20px;"> <a href="http://www.ruanyifeng.com/blog/2026/02/weekly-issue-386.html"> 科技爱好者周刊（第 386 期）：当外卖员接入 AI </a>- by ruanyifeng - Feb 27, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stdin-06"> Citrini 的 2028 智力危机 </a>- by est - Feb 26, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stdin-05"> 中文不是唯一的意译语言 </a>- by est - Feb 25, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stdin-04"> 观星有感 </a>- by est - Feb 24, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://spaces.ac.cn/archives/11626"> MoE 环游记：7、动态激活极简解 </a>- by sci_spaces - Feb 23, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://spaces.ac.cn/archives/11619"> MoE 环游记：6、最优分配促均衡 </a>- by sci_spaces - Feb 22, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stdin-03"> 体细胞阶级论——当繁衍权被剥夺 </a>- by est - Feb 16, 2026 </li>
+<li style="padding-left: 20px;"> <a href="https://spaces.ac.cn/archives/11605"> MuP 之上：2. 线性层与最速下降 </a>- by sci_spaces - Feb 15, 2026 </li> <!-- BLOG:END -->
 
 </details>
 
@@ -62,36 +62,36 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
-<tr><td><a href="https://www.youtube.com/watch?v=t0s4M9QAmqE"><img width="200px" src="http://img.youtube.com/vi/t0s4M9QAmqE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=t0s4M9QAmqE">14岁被夺走人生，19岁再入魔窟，河南少女绝望的五年。openclaw创始人发推证实腾讯偷取clawhub数据，并嫌clawhub限速导致腾讯偷取数据速度过慢【雪花每日新闻】</a></td>
-<td>Mar 13, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=9poK4wLwNqw"><img width="200px" src="http://img.youtube.com/vi/9poK4wLwNqw/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=9poK4wLwNqw">广东考公惊现现实版“宫心计”，心机岗一仅领先0.05分却p图高分搞崩岗二心态。哈梅内伊之子在史诗之怒第一日就遇袭受伤，伊朗总统表示6000年文明古国伊朗永远屹立不倒【雪花每日新闻】</a></td>
-<td>Mar 13, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=A28rLj3Abfo"><img width="200px" src="http://img.youtube.com/vi/A28rLj3Abfo/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=A28rLj3Abfo">习近平旧照玩梗帖遭删除封号，蔡英文被恶搞漫画大方回复“民主国家自由表达”。BBC称中共即将通过新法鼓励汉族与其他民族通婚，人权组织警告种族灭绝风险【雪花每日新闻】</a></td>
-<td>Mar 12, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=WG9e2W2FFUU"><img width="200px" src="http://img.youtube.com/vi/WG9e2W2FFUU/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=WG9e2W2FFUU">伊朗女足队员拒唱国歌遭威胁，上演大逃杀获澳洲全民营救终获庇护。王毅表示中国人在哪里都能感受到党和政府的温暖和牵挂，但大量中国船员船只滞留战区霍尔木兹海峡【雪花每日新闻】</a></td>
-<td>Mar 11, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=2rcJdFuNbZQ"><img width="200px" src="http://img.youtube.com/vi/2rcJdFuNbZQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=2rcJdFuNbZQ">解剖小龍蝦 — 以 OpenClaw 為例介紹 AI Agent 的運作原理</a></td>
-<td>Mar 9, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=ieziwfTF3jY"><img width="200px" src="http://img.youtube.com/vi/ieziwfTF3jY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=ieziwfTF3jY">中国网友假扮美国人向美使馆寻求帮助，成功逃离中东战区。赴俄参军的中国人“蟋蟀”表示伊朗和中俄是盟友。美国众议院三主席联名致函卢比奥，要求将中国学生学者联谊会认定为中国政府“外国使团”【雪花每日新闻】</a></td>
-<td>Mar 7, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=vYjyN7JeUyg"><img width="200px" src="http://img.youtube.com/vi/vYjyN7JeUyg/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=vYjyN7JeUyg">伊朗到底有多像中国？这支影片告诉你！“伟大领袖”霍梅尼的权力之路，像，真是太像了……</a></td>
-<td>Mar 7, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=ABDia7JWpEc"><img width="200px" src="http://img.youtube.com/vi/ABDia7JWpEc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=ABDia7JWpEc">两会代表发视频庆祝瑞雪兆丰年，骑手在大雪中流鼻血送外卖。特朗普呼吁伊朗外交官申请政治庇护，乌克兰驻南非大使拒绝调研哈梅内伊。济南日报报道哈梅内伊在空袭前坚守岗位，让9000万伊朗人先走【雪花每日新闻】</a></td>
-<td>Mar 6, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=6cIAThDyi8o"><img width="200px" src="http://img.youtube.com/vi/6cIAThDyi8o/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=6cIAThDyi8o">两会开启，国务院总理李强宣布，2026年养老金标准将再提高20元巨款。“史诗之怒”战火不减，伊朗女足拒唱国歌，中国网友反为伊朗极权捐献巨款。英国边境警察在帮中共监视流亡港人【雪花每日新闻】</a></td>
-<td>Mar 6, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=s7Vh0-QAg-8"><img width="200px" src="http://img.youtube.com/vi/s7Vh0-QAg-8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=s7Vh0-QAg-8">“史诗之怒”仍在继续，伊朗高层持续被动态清理，情报部门暗中寻求与美国谈判英国抓捕三名中共间谍，英国警方表示目前尚不存在对公众的直接威胁杜绝“谷爱凌”现象，美国议员尝试推动法案征税【雪花每日新闻】</a></td>
-<td>Mar 5, 2026</td></tr><!-- YOUTUBE:END -->
+<tr> <td> <a href="https://www.youtube.com/watch?v=t0s4M9QAmqE"> <img width="200px" src="http://img.youtube.com/vi/t0s4M9QAmqE/maxresdefault.jpg"> </a> </td>
+<td> <a href="https://www.youtube.com/watch?v=t0s4M9QAmqE"> 14 岁被夺走人生，19 岁再入魔窟，河南少女绝望的五年。openclaw 创始人发推证实腾讯偷取 clawhub 数据，并嫌 clawhub 限速导致腾讯偷取数据速度过慢【雪花每日新闻】</a> </td>
+<td> Mar 13, 2026 </td> </tr>
+<tr> <td> <a href="https://www.youtube.com/watch?v=9poK4wLwNqw"> <img width="200px" src="http://img.youtube.com/vi/9poK4wLwNqw/maxresdefault.jpg"> </a> </td>
+<td> <a href="https://www.youtube.com/watch?v=9poK4wLwNqw"> 广东考公惊现现实版“宫心计”，心机岗一仅领先 0.05 分却 p 图高分搞崩岗二心态。哈梅内伊之子在史诗之怒第一日就遇袭受伤，伊朗总统表示 6000 年文明古国伊朗永远屹立不倒【雪花每日新闻】</a> </td>
+<td> Mar 13, 2026 </td> </tr>
+<tr> <td> <a href="https://www.youtube.com/watch?v=A28rLj3Abfo"> <img width="200px" src="http://img.youtube.com/vi/A28rLj3Abfo/maxresdefault.jpg"> </a> </td>
+<td> <a href="https://www.youtube.com/watch?v=A28rLj3Abfo"> 习近平旧照玩梗帖遭删除封号，蔡英文被恶搞漫画大方回复“民主国家自由表达”。BBC 称中共即将通过新法鼓励汉族与其他民族通婚，人权组织警告种族灭绝风险【雪花每日新闻】</a> </td>
+<td> Mar 12, 2026 </td> </tr>
+<tr> <td> <a href="https://www.youtube.com/watch?v=WG9e2W2FFUU"> <img width="200px" src="http://img.youtube.com/vi/WG9e2W2FFUU/maxresdefault.jpg"> </a> </td>
+<td> <a href="https://www.youtube.com/watch?v=WG9e2W2FFUU"> 伊朗女足队员拒唱国歌遭威胁，上演大逃杀获澳洲全民营救终获庇护。王毅表示中国人在哪里都能感受到党和政府的温暖和牵挂，但大量中国船员船只滞留战区霍尔木兹海峡【雪花每日新闻】</a> </td>
+<td> Mar 11, 2026 </td> </tr>
+<tr> <td> <a href="https://www.youtube.com/watch?v=2rcJdFuNbZQ"> <img width="200px" src="http://img.youtube.com/vi/2rcJdFuNbZQ/maxresdefault.jpg"> </a> </td>
+<td> <a href="https://www.youtube.com/watch?v=2rcJdFuNbZQ"> 解剖小龍蝦 — 以 OpenClaw 為例介紹 AI Agent 的運作原理 </a> </td>
+<td> Mar 9, 2026 </td> </tr>
+<tr> <td> <a href="https://www.youtube.com/watch?v=ieziwfTF3jY"> <img width="200px" src="http://img.youtube.com/vi/ieziwfTF3jY/maxresdefault.jpg"> </a> </td>
+<td> <a href="https://www.youtube.com/watch?v=ieziwfTF3jY"> 中国网友假扮美国人向美使馆寻求帮助，成功逃离中东战区。赴俄参军的中国人“蟋蟀”表示伊朗和中俄是盟友。美国众议院三主席联名致函卢比奥，要求将中国学生学者联谊会认定为中国政府“外国使团”【雪花每日新闻】</a> </td>
+<td> Mar 7, 2026 </td> </tr>
+<tr> <td> <a href="https://www.youtube.com/watch?v=vYjyN7JeUyg"> <img width="200px" src="http://img.youtube.com/vi/vYjyN7JeUyg/maxresdefault.jpg"> </a> </td>
+<td> <a href="https://www.youtube.com/watch?v=vYjyN7JeUyg"> 伊朗到底有多像中国？这支影片告诉你！“伟大领袖”霍梅尼的权力之路，像，真是太像了……</a> </td>
+<td> Mar 7, 2026 </td> </tr>
+<tr> <td> <a href="https://www.youtube.com/watch?v=ABDia7JWpEc"> <img width="200px" src="http://img.youtube.com/vi/ABDia7JWpEc/maxresdefault.jpg"> </a> </td>
+<td> <a href="https://www.youtube.com/watch?v=ABDia7JWpEc"> 两会代表发视频庆祝瑞雪兆丰年，骑手在大雪中流鼻血送外卖。特朗普呼吁伊朗外交官申请政治庇护，乌克兰驻南非大使拒绝调研哈梅内伊。济南日报报道哈梅内伊在空袭前坚守岗位，让 9000 万伊朗人先走【雪花每日新闻】</a> </td>
+<td> Mar 6, 2026 </td> </tr>
+<tr> <td> <a href="https://www.youtube.com/watch?v=6cIAThDyi8o"> <img width="200px" src="http://img.youtube.com/vi/6cIAThDyi8o/maxresdefault.jpg"> </a> </td>
+<td> <a href="https://www.youtube.com/watch?v=6cIAThDyi8o"> 两会开启，国务院总理李强宣布，2026 年养老金标准将再提高 20 元巨款。“史诗之怒”战火不减，伊朗女足拒唱国歌，中国网友反为伊朗极权捐献巨款。英国边境警察在帮中共监视流亡港人【雪花每日新闻】</a> </td>
+<td> Mar 6, 2026 </td> </tr>
+<tr> <td> <a href="https://www.youtube.com/watch?v=s7Vh0-QAg-8"> <img width="200px" src="http://img.youtube.com/vi/s7Vh0-QAg-8/maxresdefault.jpg"> </a> </td>
+<td> <a href="https://www.youtube.com/watch?v=s7Vh0-QAg-8">“史诗之怒”仍在继续，伊朗高层持续被动态清理，情报部门暗中寻求与美国谈判英国抓捕三名中共间谍，英国警方表示目前尚不存在对公众的直接威胁杜绝“谷爱凌”现象，美国议员尝试推动法案征税【雪花每日新闻】</a> </td>
+<td> Mar 5, 2026 </td> </tr> <!-- YOUTUBE:END -->
 </tbody>
 </table>
 
@@ -100,7 +100,7 @@ slug: /
 ### All language
 
 * 【2026-03-12】[InsForge / InsForge](https://github.com/InsForge/InsForge) - Give agents everything they need to ship fullstack apps. The backend built for agentic development.
-* 【2026-03-12】[google / A2UI](https://github.com/google/A2UI) - 
+* 【2026-03-12】[google / A2UI](https://github.com/google/A2UI) -
 * 【2026-03-07】[agentjido / jido](https://github.com/agentjido/jido) - 🤖 Autonomous agent framework for Elixir. Built for distributed, autonomous behavior and dynamic workflows.
 * 【2026-03-07】[alibaba / page-agent](https://github.com/alibaba/page-agent) - JavaScript in-page GUI agent. Control web interfaces with natural language.
 * 【2026-03-06】[Ed1s0nZ / CyberStrikeAI](https://github.com/Ed1s0nZ/CyberStrikeAI) - CyberStrikeAI is an AI-native security testing platform built in Go. It integrates 100+ security tools, an intelligent orchestration engine, role-based testing with predefined security roles, a skills system with specialized testing skills, and comprehensive lifecycle management capabilities.
@@ -116,8 +116,8 @@ slug: /
 ### Java
 
 * 【2026-03-12】[Eaglercraft-Archive / Eaglercraftx-1.8.8-src](https://github.com/Eaglercraft-Archive/Eaglercraftx-1.8.8-src) - Mirrored source code for eaglercraftx 1.8.8(newest version)
-* 【2026-03-09】[woheller69 / FreeDroidWarn](https://github.com/woheller69/FreeDroidWarn) - 
-* 【2026-03-09】[MewX / light-novel-library_Wenku8_Android](https://github.com/MewX/light-novel-library_Wenku8_Android) - [CASUALLY MAINTAINED] 轻小说文库 (Wenku8.com) 安卓版第三方公益App，始于2014年的初版Material Design风格、非盈利、Play Store上安装包最小的轻小说阅读器 (light novel reader)。目前网站的API由于被大量滥用，已更新成我自己架的 Cloudflare Worker API 中继节点，不然的话网站关闭API就全军覆没了。
+* 【2026-03-09】[woheller69 / FreeDroidWarn](https://github.com/woheller69/FreeDroidWarn) -
+* 【2026-03-09】[MewX / light-novel-library_Wenku8_Android](https://github.com/MewX/light-novel-library_Wenku8_Android) - [CASUALLY MAINTAINED] 轻小说文库 (Wenku8.com) 安卓版第三方公益 App，始于 2014 年的初版 Material Design 风格、非盈利、Play Store 上安装包最小的轻小说阅读器 (light novel reader)。目前网站的 API 由于被大量滥用，已更新成我自己架的 Cloudflare Worker API 中继节点，不然的话网站关闭 API 就全军覆没了。
 * 【2026-03-06】[SonarSource / sonarqube-mcp-server](https://github.com/SonarSource/sonarqube-mcp-server) - SonarQube MCP Server
 * 【2026-03-03】[agentscope-ai / agentscope-java](https://github.com/agentscope-ai/agentscope-java) - AgentScope Java: Agent-Oriented Programming for Building LLM Applications
 * 【2026-03-03】[Tornaco / Thanox](https://github.com/Tornaco/Thanox) - I am thanos! 😈 👌
@@ -159,15 +159,12 @@ slug: /
 
 ### C
 
-* 【2026-03-07】[waveshareteam / e-Paper](https://github.com/waveshareteam/e-Paper) - 
+* 【2026-03-07】[waveshareteam / e-Paper](https://github.com/waveshareteam/e-Paper) -
 * 【2026-03-06】[allkern / iris](https://github.com/allkern/iris) - Sony PlayStation 2 emulator for Windows, Linux and macOS
 * 【2026-03-06】[emersion / mako](https://github.com/emersion/mako) - A lightweight Wayland notification daemon
 * 【2026-03-03】[pret / pokefirered](https://github.com/pret/pokefirered) - Decompilation of Pokémon FireRed/LeafGreen
 * 【2026-03-01】[heiher / hev-socks5-tunnel](https://github.com/heiher/hev-socks5-tunnel) - A lightweight, fast and reliable tun2socks
 * 【2026-03-01】[Unidata / netcdf-c](https://github.com/Unidata/netcdf-c) - Official GitHub repository for netCDF-C libraries and utilities.
-
-
-### CSS
 
 
 
@@ -214,7 +211,7 @@ slug: /
 
 ### Javascript
 
-* 【2026-03-13】[libaxuan / cursor2api-go](https://github.com/libaxuan/cursor2api-go) - Free claude-sonnet-4.6 | cursor不倒我不倒🙏 ❌ 不支持 tools / function calling / MCP
+* 【2026-03-13】[libaxuan / cursor2api-go](https://github.com/libaxuan/cursor2api-go) - Free claude-sonnet-4.6 | cursor 不倒我不倒 🙏 ❌ 不支持 tools / function calling / MCP
 * 【2026-03-12】[covibes / zeroshot](https://github.com/covibes/zeroshot) - Your autonomous engineering team in a CLI. Point Zeroshot at an issue, walk away, and return to production-grade code. Supports Claude Code, OpenAI Codex, OpenCode, and Gemini CLI.
 * 【2026-03-09】[technomancer702 / nodecast-tv](https://github.com/technomancer702/nodecast-tv) - A self-hosted web application that lets you stream Live TV, Movies, and Series from your Xtream Codes or M3U provider directly in your browser. It's built with performance in mind and handles large libraries smoothly.
 * 【2026-03-08】[apify / agent-skills](https://github.com/apify/agent-skills) - Collection of Apify Agent Skills
@@ -225,12 +222,14 @@ slug: /
 * 【2026-03-05】[SynkraAI / aiox-core](https://github.com/SynkraAI/aiox-core) - Synkra AIOS: AI-Orchestrated System for Full Stack Development - Core Framework v4.0
 * 【2026-03-04】[obsidianmd / obsidian-translations](https://github.com/obsidianmd/obsidian-translations) - Help translate Obsidian into your language.
 * 【2026-03-02】[tiagozip / cap](https://github.com/tiagozip/cap) - The privacy-first, self-hosted CAPTCHA for the modern web.
+
 ### Html
 
 * 【2026-03-13】[kepano / defuddle](https://github.com/kepano/defuddle) - Get the main content of any page as Markdown.
 * 【2026-03-11】[mhattingpete / claude-skills-marketplace](https://github.com/mhattingpete/claude-skills-marketplace) - Claude Code Skills for software engineering workflows - Git automation, testing, and code review
 * 【2026-03-05】[wilsonzlin / fastrender](https://github.com/wilsonzlin/fastrender) - Experimental new browser engine
 * 【2026-03-02】[PanSalut / Koffan](https://github.com/PanSalut/Koffan) - Free selfhosted groceries list for families and shared households
+
 ### Css
 
 * 【2026-03-11】[crimethinc / website](https://github.com/crimethinc/website) - Ruby on Rails app that powers crimethinc.com
