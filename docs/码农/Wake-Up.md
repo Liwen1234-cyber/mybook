@@ -31,7 +31,7 @@
 - [Vision Transformer、MAE、Swin-Transformer](./李沐/ViT.md)
 - [CLIP和改进工作](./李沐/CLIP和改进工作.md)
 - [DALL-E2](./李沐/DALL-E2.md)
-- [DETR](./李沐/DETR.md)
+- [DETR、ViLT](./李沐/DETR、ViLT.md)
 - [Two_Stream](./李沐/Two_Stream.md)
 - [视频理解论文串讲](./李沐/视频理解论文串讲.md)
 
