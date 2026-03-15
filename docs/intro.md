@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=Al82X-TfWuM"><img width="200px" src="http://img.youtube.com/vi/Al82X-TfWuM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Al82X-TfWuM">湖北一男子在家使用国产华为荣耀手机翻墙浏览国际版抖音被警方迅速定位爆破，国产手机监控后门再引争议。中国外交部副部长悼念哈梅内伊的视频下，网友却纷纷在评论区助其一路走好。【雪花每日新闻】</a></td>
+<td>Mar 14, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=OBG7oRy_iTg"><img width="200px" src="http://img.youtube.com/vi/OBG7oRy_iTg/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=OBG7oRy_iTg">垃圾的教育制度、有毒的性别文化，已经让无数孩子学“废”了！我们还要继续埋没多少人才、浪费多少聪明才智？《一直在场：为何科学界不能没有女性》[英]雅典娜·唐纳德</a></td>
 <td>Mar 14, 2026</td></tr>
@@ -88,9 +91,6 @@ slug: /
 <td>Mar 7, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ABDia7JWpEc"><img width="200px" src="http://img.youtube.com/vi/ABDia7JWpEc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ABDia7JWpEc">两会代表发视频庆祝瑞雪兆丰年，骑手在大雪中流鼻血送外卖。特朗普呼吁伊朗外交官申请政治庇护，乌克兰驻南非大使拒绝调研哈梅内伊。济南日报报道哈梅内伊在空袭前坚守岗位，让9000万伊朗人先走【雪花每日新闻】</a></td>
-<td>Mar 6, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=6cIAThDyi8o"><img width="200px" src="http://img.youtube.com/vi/6cIAThDyi8o/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=6cIAThDyi8o">两会开启，国务院总理李强宣布，2026年养老金标准将再提高20元巨款。“史诗之怒”战火不减，伊朗女足拒唱国歌，中国网友反为伊朗极权捐献巨款。英国边境警察在帮中共监视流亡港人【雪花每日新闻】</a></td>
 <td>Mar 6, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
