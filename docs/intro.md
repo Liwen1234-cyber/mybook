@@ -62,6 +62,15 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=VqB8zMujdjM"><img width="200px" src="http://img.youtube.com/vi/VqB8zMujdjM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=VqB8zMujdjM">AI Agent 對於工作帶來的衝擊 - 以學術研究為例</a></td>
+<td>Mar 15, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=mmPmNezjCi0"><img width="200px" src="http://img.youtube.com/vi/mmPmNezjCi0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=mmPmNezjCi0">AI Agent 之間可以有什麼樣的互動</a></td>
+<td>Mar 15, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=urwDLyNa9FU"><img width="200px" src="http://img.youtube.com/vi/urwDLyNa9FU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=urwDLyNa9FU">AI Agent 的核心技術：Context Engineering 基本概念解說</a></td>
+<td>Mar 15, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Al82X-TfWuM"><img width="200px" src="http://img.youtube.com/vi/Al82X-TfWuM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Al82X-TfWuM">湖北一男子在家使用国产华为荣耀手机翻墙浏览国际版抖音被警方迅速定位爆破，国产手机监控后门再引争议。中国外交部副部长悼念哈梅内伊的视频下，网友却纷纷在评论区助其一路走好。【雪花每日新闻】</a></td>
 <td>Mar 14, 2026</td></tr>
@@ -82,16 +91,7 @@ slug: /
 <td>Mar 11, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=2rcJdFuNbZQ"><img width="200px" src="http://img.youtube.com/vi/2rcJdFuNbZQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=2rcJdFuNbZQ">解剖小龍蝦 — 以 OpenClaw 為例介紹 AI Agent 的運作原理</a></td>
-<td>Mar 9, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=ieziwfTF3jY"><img width="200px" src="http://img.youtube.com/vi/ieziwfTF3jY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=ieziwfTF3jY">中国网友假扮美国人向美使馆寻求帮助，成功逃离中东战区。赴俄参军的中国人“蟋蟀”表示伊朗和中俄是盟友。美国众议院三主席联名致函卢比奥，要求将中国学生学者联谊会认定为中国政府“外国使团”【雪花每日新闻】</a></td>
-<td>Mar 7, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=vYjyN7JeUyg"><img width="200px" src="http://img.youtube.com/vi/vYjyN7JeUyg/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=vYjyN7JeUyg">伊朗到底有多像中国？这支影片告诉你！“伟大领袖”霍梅尼的权力之路，像，真是太像了……</a></td>
-<td>Mar 7, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=ABDia7JWpEc"><img width="200px" src="http://img.youtube.com/vi/ABDia7JWpEc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=ABDia7JWpEc">两会代表发视频庆祝瑞雪兆丰年，骑手在大雪中流鼻血送外卖。特朗普呼吁伊朗外交官申请政治庇护，乌克兰驻南非大使拒绝调研哈梅内伊。济南日报报道哈梅内伊在空袭前坚守岗位，让9000万伊朗人先走【雪花每日新闻】</a></td>
-<td>Mar 6, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Mar 9, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
