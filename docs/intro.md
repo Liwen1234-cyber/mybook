@@ -62,17 +62,20 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=SnO1OnswVEU"><img width="200px" src="http://img.youtube.com/vi/SnO1OnswVEU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=SnO1OnswVEU">湘雅医院再曝压榨学生事件，学生控诉自己常年被导师欺凌，反被校方送进精神病院，最终群发遗书后跳江。中共驻纽约使馆外墙再被讽刺投影，中共方试图用强光手电干扰，双方上演“光线追逐大战”【雪花每日新闻】</a></td>
+<td>Mar 17, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=VqB8zMujdjM"><img width="200px" src="http://img.youtube.com/vi/VqB8zMujdjM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=VqB8zMujdjM">AI Agent 對於工作帶來的衝擊 - 以學術研究為例</a></td>
+<td><a href="https://www.youtube.com/watch?v=VqB8zMujdjM">AI Agent &lpar;3/3&rpar;: AI Agent 對於工作帶來的衝擊 - 以學術研究為例</a></td>
 <td>Mar 15, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=mmPmNezjCi0"><img width="200px" src="http://img.youtube.com/vi/mmPmNezjCi0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=mmPmNezjCi0">AI Agent 之間可以有什麼樣的互動</a></td>
+<td><a href="https://www.youtube.com/watch?v=mmPmNezjCi0">AI Agent &lpar;2/3&rpar;: AI Agent 之間可以有什麼樣的互動</a></td>
 <td>Mar 15, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=urwDLyNa9FU"><img width="200px" src="http://img.youtube.com/vi/urwDLyNa9FU/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=urwDLyNa9FU">AI Agent 的核心技術：Context Engineering 基本概念解說</a></td>
+<td><a href="https://www.youtube.com/watch?v=urwDLyNa9FU">AI Agent &lpar;1/3&rpar;：核心技術 Context Engineering 基本概念解說</a></td>
 <td>Mar 15, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Al82X-TfWuM"><img width="200px" src="http://img.youtube.com/vi/Al82X-TfWuM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Al82X-TfWuM">湖北一男子在家使用国产华为荣耀手机翻墙浏览国际版抖音被警方迅速定位爆破，国产手机监控后门再引争议。中国外交部副部长悼念哈梅内伊的视频下，网友却纷纷在评论区助其一路走好。【雪花每日新闻】</a></td>
+<td><a href="https://www.youtube.com/watch?v=Al82X-TfWuM">湖北一男子在家使用国产华为荣耀手机翻墙浏览国际版抖音被警方迅速定位，国产手机监控后门再引争议。中国外交部副部长悼念哈梅内伊的视频下，网友却纷纷在评论区助其一路走好。【雪花每日新闻】</a></td>
 <td>Mar 14, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=OBG7oRy_iTg"><img width="200px" src="http://img.youtube.com/vi/OBG7oRy_iTg/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=OBG7oRy_iTg">垃圾的教育制度、有毒的性别文化，已经让无数孩子学“废”了！我们还要继续埋没多少人才、浪费多少聪明才智？《一直在场：为何科学界不能没有女性》[英]雅典娜·唐纳德</a></td>
@@ -88,10 +91,7 @@ slug: /
 <td>Mar 12, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=WG9e2W2FFUU"><img width="200px" src="http://img.youtube.com/vi/WG9e2W2FFUU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=WG9e2W2FFUU">伊朗女足队员拒唱国歌遭威胁，上演大逃杀获澳洲全民营救终获庇护。王毅表示中国人在哪里都能感受到党和政府的温暖和牵挂，但大量中国船员船只滞留战区霍尔木兹海峡【雪花每日新闻】</a></td>
-<td>Mar 11, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=2rcJdFuNbZQ"><img width="200px" src="http://img.youtube.com/vi/2rcJdFuNbZQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=2rcJdFuNbZQ">解剖小龍蝦 — 以 OpenClaw 為例介紹 AI Agent 的運作原理</a></td>
-<td>Mar 9, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Mar 11, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
