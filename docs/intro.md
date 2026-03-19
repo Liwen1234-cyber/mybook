@@ -16,6 +16,9 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/cai-chan-yu-jin-qian-yu-wu-yu/">如何对待财产欲，即金钱欲和物欲的总和</a>- by stephenleng - Mar 19, 2026</li>
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/19/how-bullies-are-created/">霸凌者，是如何被制造出来的？</a>- by onojyun - Mar 19, 2026</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11664">Attention Residuals 回忆录</a>- by sci_spaces - Mar 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-11">tmux enables AIs to operate servers safely</a>- by est - Mar 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/17/transitional-objects-of-humans/">人类的阿贝贝</a>- by onojyun - Mar 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/16/is-grok-really-fact-checking/">@Grok 这是真的吗？</a>- by onojyun - Mar 16, 2026</li>
@@ -38,14 +41,11 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-07">Configurable Intelligence</a>- by est - Mar 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11647">MuP之上：3. 特殊情况特殊处理</a>- by sci_spaces - Mar 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/02/%e8%a1%a8%e8%b1%a1%e7%9a%84%e9%97%ae%e9%a2%98/">表象的本质</a>- by onojyun - Mar 2, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/01/%e7%88%b9/">爹</a>- by onojyun - Mar 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-06">巴别塔，Vibe Coding和Lisp之咒</a>- by est - Feb 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/mountains-seas-forests-and-snow-journeying-into-the-heart-of-jeju/">山、海、林与雪：走进济州岛的深处</a>- by stephenleng - Feb 28, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/weekly-issue-386.html">科技爱好者周刊（第 386 期）：当外卖员接入 AI</a>- by ruanyifeng - Feb 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-06">Citrini的2028智力危机</a>- by est - Feb 26, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-05">中文不是唯一的意译语言</a>- by est - Feb 25, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-04">观星有感</a>- by est - Feb 24, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11626">MoE环游记：7、动态激活极简解</a>- by sci_spaces - Feb 23, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-05">中文不是唯一的意译语言</a>- by est - Feb 25, 2026</li><!-- BLOG:END -->
 
 </details>
 
