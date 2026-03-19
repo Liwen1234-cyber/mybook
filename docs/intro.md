@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=KdKog5ckw34"><img width="200px" src="http://img.youtube.com/vi/KdKog5ckw34/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=KdKog5ckw34">尼泊尔高校焚烧大量《习近平谈治国理政》，中方强烈抗议。广东信宜市因拟建殡仪馆引发大规模警民对峙冲突，村民于信宜市政府前与防暴警察对峙，中共发动海量水军机器人污染“广东信宜”网络搜索结果【雪花每日新闻】</a></td>
+<td>Mar 19, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=SnO1OnswVEU"><img width="200px" src="http://img.youtube.com/vi/SnO1OnswVEU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=SnO1OnswVEU">湘雅医院再曝压榨学生事件，学生控诉自己常年被导师欺凌，反被校方送进精神病院，最终群发遗书后跳江。中共驻纽约使馆外墙再被讽刺投影，中共方试图用强光手电干扰，双方上演“光线追逐大战”【雪花每日新闻】</a></td>
 <td>Mar 17, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Mar 13, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=A28rLj3Abfo"><img width="200px" src="http://img.youtube.com/vi/A28rLj3Abfo/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=A28rLj3Abfo">习近平旧照玩梗帖遭删除封号，蔡英文被恶搞漫画大方回复“民主国家自由表达”。BBC称中共即将通过新法鼓励汉族与其他民族通婚，人权组织警告种族灭绝风险【雪花每日新闻】</a></td>
-<td>Mar 12, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=WG9e2W2FFUU"><img width="200px" src="http://img.youtube.com/vi/WG9e2W2FFUU/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=WG9e2W2FFUU">伊朗女足队员拒唱国歌遭威胁，上演大逃杀获澳洲全民营救终获庇护。王毅表示中国人在哪里都能感受到党和政府的温暖和牵挂，但大量中国船员船只滞留战区霍尔木兹海峡【雪花每日新闻】</a></td>
-<td>Mar 11, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Mar 12, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
