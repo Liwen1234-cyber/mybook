@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=uQ6CsJX1Qe4"><img width="200px" src="http://img.youtube.com/vi/uQ6CsJX1Qe4/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=uQ6CsJX1Qe4">广东信宜火葬场抗争事件【雪花每日新闻】</a></td>
+<td>Mar 20, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=KdKog5ckw34"><img width="200px" src="http://img.youtube.com/vi/KdKog5ckw34/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=KdKog5ckw34">尼泊尔高校焚烧大量《习近平谈治国理政》，中方强烈抗议。广东信宜市因拟建殡仪馆引发大规模警民对峙冲突，村民于信宜市政府前与防暴警察对峙，中共发动海量水军机器人污染“广东信宜”网络搜索结果【雪花每日新闻】</a></td>
 <td>Mar 19, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Mar 13, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=9poK4wLwNqw"><img width="200px" src="http://img.youtube.com/vi/9poK4wLwNqw/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=9poK4wLwNqw">广东考公惊现现实版“宫心计”，心机岗一仅领先0.05分却p图高分搞崩岗二心态。哈梅内伊之子在史诗之怒第一日就遇袭受伤，伊朗总统表示6000年文明古国伊朗永远屹立不倒【雪花每日新闻】</a></td>
-<td>Mar 13, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=A28rLj3Abfo"><img width="200px" src="http://img.youtube.com/vi/A28rLj3Abfo/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=A28rLj3Abfo">习近平旧照玩梗帖遭删除封号，蔡英文被恶搞漫画大方回复“民主国家自由表达”。BBC称中共即将通过新法鼓励汉族与其他民族通婚，人权组织警告种族灭绝风险【雪花每日新闻】</a></td>
-<td>Mar 12, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Mar 13, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
