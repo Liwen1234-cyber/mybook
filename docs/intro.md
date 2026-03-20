@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-389.html">科技爱好者周刊（第 389 期）：未来如何招聘程序员</a>- by ruanyifeng - Mar 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/cai-chan-yu-jin-qian-yu-wu-yu/">如何对待财产欲，即金钱欲和物欲的总和</a>- by stephenleng - Mar 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/19/how-bullies-are-created/">霸凌者，是如何被制造出来的？</a>- by onojyun - Mar 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11664">Attention Residuals 回忆录</a>- by sci_spaces - Mar 19, 2026</li>
@@ -26,7 +27,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-10">chat.est.im launches at 3.14</a>- by est - Mar 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-07">2026 股灾？</a>- by est - Mar 13, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-388.html">科技爱好者周刊（第 388 期）：测试是新的护城河</a>- by ruanyifeng - Mar 12, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11654">一种基于流式幂迭代的Muon实现思路</a>- by sci_spaces - Mar 12, 2026</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11654">基于流式幂迭代的Muon实现（上）</a>- by sci_spaces - Mar 12, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/arkclaw.html">零安装的&quot;云养虾&quot;：ArkClaw 使用指南</a>- by ruanyifeng - Mar 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/11/shaving-foam-and-razors/">泡沫与剃须刀</a>- by onojyun - Mar 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/qiuhun-yiyi-shangyehua/">求婚的意义与中国人的商业化求婚</a>- by stephenleng - Mar 8, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-06">巴别塔，Vibe Coding和Lisp之咒</a>- by est - Feb 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/mountains-seas-forests-and-snow-journeying-into-the-heart-of-jeju/">山、海、林与雪：走进济州岛的深处</a>- by stephenleng - Feb 28, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/02/weekly-issue-386.html">科技爱好者周刊（第 386 期）：当外卖员接入 AI</a>- by ruanyifeng - Feb 27, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-06">Citrini的2028智力危机</a>- by est - Feb 26, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-05">中文不是唯一的意译语言</a>- by est - Feb 25, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-06">Citrini的2028智力危机</a>- by est - Feb 26, 2026</li><!-- BLOG:END -->
 
 </details>
 
