@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=TWRdbASb3To"><img width="200px" src="http://img.youtube.com/vi/TWRdbASb3To/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=TWRdbASb3To">老高被“远洋捕捞”？我是怎么活到现在的？在中国做YouTube会死吗？什么才是最聪明的生存策略？</a></td>
+<td>Mar 21, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=oL63emPWkm8"><img width="200px" src="http://img.youtube.com/vi/oL63emPWkm8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=oL63emPWkm8">中科天玑外泄文件曝涉台数据体系：建构赖清德、蔡英文等“政要图谱”疑似掌握台湾2300万户籍资料。河北石家庄公安局警督申请加拿大永久居民身份时被拒。加拿大移民部门相信其曾涉及危害人类罪【雪花每日新闻】</a></td>
 <td>Mar 20, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Mar 14, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=OBG7oRy_iTg"><img width="200px" src="http://img.youtube.com/vi/OBG7oRy_iTg/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=OBG7oRy_iTg">垃圾的教育制度、有毒的性别文化，已经让无数孩子学“废”了！我们还要继续埋没多少人才、浪费多少聪明才智？《一直在场：为何科学界不能没有女性》[英]雅典娜·唐纳德</a></td>
-<td>Mar 14, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=t0s4M9QAmqE"><img width="200px" src="http://img.youtube.com/vi/t0s4M9QAmqE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=t0s4M9QAmqE">14岁被夺走人生，19岁再入魔窟，河南少女绝望的五年。openclaw创始人发推证实腾讯偷取clawhub数据，并嫌clawhub限速导致腾讯偷取数据速度过慢【雪花每日新闻】</a></td>
-<td>Mar 13, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Mar 14, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
