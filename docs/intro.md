@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=oL63emPWkm8"><img width="200px" src="http://img.youtube.com/vi/oL63emPWkm8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=oL63emPWkm8">中科天玑外泄文件曝涉台数据体系：建构赖清德、蔡英文等“政要图谱”疑似掌握台湾2300万户籍资料。河北石家庄公安局警督申请加拿大永久居民身份时被拒。加拿大移民部门相信其曾涉及危害人类罪【雪花每日新闻】</a></td>
+<td>Mar 20, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=uQ6CsJX1Qe4"><img width="200px" src="http://img.youtube.com/vi/uQ6CsJX1Qe4/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=uQ6CsJX1Qe4">广东信宜火葬场抗争事件【雪花每日新闻】</a></td>
 <td>Mar 20, 2026</td></tr>
@@ -88,9 +91,6 @@ slug: /
 <td>Mar 14, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=t0s4M9QAmqE"><img width="200px" src="http://img.youtube.com/vi/t0s4M9QAmqE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=t0s4M9QAmqE">14岁被夺走人生，19岁再入魔窟，河南少女绝望的五年。openclaw创始人发推证实腾讯偷取clawhub数据，并嫌clawhub限速导致腾讯偷取数据速度过慢【雪花每日新闻】</a></td>
-<td>Mar 13, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=9poK4wLwNqw"><img width="200px" src="http://img.youtube.com/vi/9poK4wLwNqw/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=9poK4wLwNqw">广东考公惊现现实版“宫心计”，心机岗一仅领先0.05分却p图高分搞崩岗二心态。哈梅内伊之子在史诗之怒第一日就遇袭受伤，伊朗总统表示6000年文明古国伊朗永远屹立不倒【雪花每日新闻】</a></td>
 <td>Mar 13, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
