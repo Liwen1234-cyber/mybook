@@ -344,7 +344,7 @@ reward function 相当于帮 LLM 设计 evaluation 和 verify 模块，直接决
 Manus 的架构设计体现 Multi-Agent 系统的典型特征，其核心由三大模块构成：
 
 
-<img src="./images/manus01.avif" style="margin-left: 0px" width="800px">
+![](./images/manus01.avif)
 
 
 
@@ -418,7 +418,7 @@ class MemorySystem:
 - Manus 采用多代理架构（Multiple Agent Architecture），在独立的虚拟环境中运行。其运转逻辑可以概括为以下流程：
 
 
-<img src="./images/manus02.avif" style="margin-left: 0px" width="800px">
+![](./images/manus02.avif)
 
 
 ### 完整执行流程
@@ -644,12 +644,12 @@ Manus 具有多项技术特点，使其在 AI 代理领域脱颖而出：
 所以 agent 诞生了！不管是 deep search、deep research、manus 等，核心思路都是一样的：plan-> action-> review-> action-> review...... 如此循环下去，直到触发结束的条件！大概的流程如下：
 
 
-<img src="./images/open_manus01.png" style="margin-left: 0px" width="800px">
+![](./images/open_manus01.png)
 
 
 具体到 openManus，核心的流程是这样的：用户输入 prompt 后，有专门的 agent 调用 LLM 针对 prompt 做任务拆分，把复杂的问题拆解成一个个细分的、逻辑连贯的小问题，然后对于这些小问题，挨个调用 tool box 的工具执行，最后返回结果给用户！
 
-<img src="./images/open_manus02.png" style="margin-left: 0px" width="800px">
+![](./images/open_manus02.png)
 
 
 
@@ -663,12 +663,12 @@ Manus 具有多项技术特点，使其在 AI 代理领域脱颖而出：
 
 4 个文件夹，分别是 agent、flow、prompt、tool，只看名字就知道这个模块的功能了
 
-<img src="./images/open_manus03.png" style="margin-left: 0px" width="300px">
+![](./images/open_manus03.png)
 
 
 整个程序入口肯定是各种 agent 啦！各大 agent 之间的关系如下：
 
-<img src="./images/open_manus04.png" style="margin-left: 0px" width="600px">
+![](./images/open_manus04.png)
 
 
 （1）agent 核心的功能之一不就是 plan 么，openManus 的 prompt 是这么干的：promt 中就直接说明了是 expert plan agent，需要生成可执行的 plan！
@@ -900,19 +900,19 @@ async def run(self, request: Optional[str] = None) -> str:
 　　既然是 while 循环迭代，那每次迭代又有啥不一样的了？举个例子：查找 AI 最新的新闻，并保存到文件中。第一次 think，调用 LLM 的时候输入用户的 prompt 和相应的人设、能使用的 tool，让 LLM 自己选择一个合适的 tool，并输出到 response 中！这里的 LLM 选择了 google search 去查找新闻，并提供了 google search 的 query！
 
 
-<img src="./images/open_manus05.png" style="margin-left: 0px" width="800px">
+![](./images/open_manus05.png)
 
 
 
  　　第二次 think，给 LLM 输入的 prompt 带上了第一轮的 prompt 和 response，类似多轮对话，把多个 context 收集到一起作为这次的最新的 prompt，让 LLM 继续输出结果，也就是第三次的 action 是啥！
 
 
-<img src="./images/open_manus06.png" style="margin-left: 0px" width="800px">
+![](./images/open_manus06.png)
 
 
  　　第三次 think：同样包含前面两次的 promt！但这次 LLM 反馈已经不需要调用任何工具了，所以这个 query 至此已经完全结束！
 
-<img src="./images/open_manus07.png" style="margin-left: 0px" width="800px">
+![](./images/open_manus07.png)
 
 
  　　整个流程简单！另外，用户也可以添加自己的 tool，只要符合 MCP 协议就行！
@@ -925,7 +925,7 @@ async def run(self, request: Optional[str] = None) -> str:
 
 
 
-<img src="./images/open_manus08.png" style="margin-left: 0px" width="800px">
+![](./images/open_manus08.png)
 
 
 
@@ -957,7 +957,7 @@ OpenManus 延续了 Manus 的多智能体规划优势，将 PlanningTool 用于�
 OpenManus 的运行流程可以清晰概括为 "规划 → 分配 → 执行"，具体步骤如下：
 
 
-<img src="./images/open_manus09.png" style="margin-left: 0px" width="800px">
+![](./images/open_manus09.png)
 
 
 ### 用户需求输入
@@ -1007,7 +1007,7 @@ OpenManus 的运行流程可以清晰概括为 "规划 → 分配 → 执行"，
 
 ## 技术架构剖析
 
-<img src="./images/open_manus10.png" style="margin-left: 0px" width="800px">
+![](./images/open_manus10.png)
 
 
 ### 工程结构概览
@@ -1199,7 +1199,7 @@ PlanningFlow：实现基于规划的执行策略
 OWL 的多智能体协作机制通过分层架构和模块化设计实现高效协作。它的核心组件包括 BaseAgent、ChatAgent、RolePlaying、Workforce 以及 Task 相关 Agent 等，这些组件各司其职，共同完成任务分解、角色分配和任务执行等功能。
 
 
-<img src="./images/owl_architecture.png" style="margin-left: 0px" width="800px">
+![](./images/owl_architecture.png)
 
 
 
@@ -1285,7 +1285,7 @@ OWL Agent 作为一个开源 AI 智能体项目，不仅在性能上达到了行
 
 ## 1.裸大模型调用
 
-<img src="./images/agent01.png" style="margin-left: 0px" width="800px">
+![](./images/agent01.png)
 
 
 
@@ -1296,7 +1296,7 @@ OWL Agent 作为一个开源 AI 智能体项目，不仅在性能上达到了行
 - 要注意的是每一轮对话，都会包括 系统提示词 + 历史对话 + 最新一轮用户输入
 
 
-<img src="./images/agent02.png" style="margin-left: 0px" width="800px">
+![](./images/agent02.png)
 
 
 ## 3.智能体概念初期（Langchain）
@@ -1316,7 +1316,7 @@ OWL Agent 作为一个开源 AI 智能体项目，不仅在性能上达到了行
 
 【金融场景：搜索+知识库 rag】
 
-<img src="./images/agent03.png" style="margin-left: 0px" width="800px">
+![](./images/agent03.png)
 
 
 ## 4.多智能体 Multi-agent
@@ -1340,7 +1340,7 @@ OWL Agent 作为一个开源 AI 智能体项目，不仅在性能上达到了行
 
 【autogpt】
 
-<img src="./images/agent04.png" style="margin-left: 0px" width="800px">
+![](./images/agent04.png)
 
 
 

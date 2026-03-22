@@ -153,7 +153,7 @@ spring.servlet.multipart.max-request-size=100MB
 - 缩进的空格数目不重要，只要相同层级的元素左侧对齐即可
 - \# 表示注释，从这个字符一直到行尾，都会被解析器忽略
 
-<div align=left><img src="./images/java_web入门第6天13.png" height="260"></div>
+<div align=left>![](./images/java_web入门第6天13.png)</div>
 
 ### @ConfigurationProperties
 ![Alt text](./images/java_web入门第6天14.png)

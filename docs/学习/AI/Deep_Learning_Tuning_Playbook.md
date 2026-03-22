@@ -354,8 +354,8 @@ batch norm如何与batch size相互作用
   - 每次试验的验证目标值通常应该是它在训练过程中取得的最佳值。
 
 <p align="center" id="figure-1">
-<img src="./images/bad_search_space.png" width="49%" alt="Example of bad search space boundaries">
-<img src="./images/good_search_space.png" width="49%" alt="Example of good search space boundaries">
+![](./images/bad_search_space.png)
+![](./images/good_search_space.png)
 </p>
 
 <p align="center"><b>图 1:不良搜索空间边界和良好搜索空间边界例子</b> </p>
@@ -423,7 +423,7 @@ batch norm如何与batch size相互作用
 
 
 <p align="center" id="figure-2">
-<img src="./images/isolation_plot.png" width="49%" alt="ImageNet上训练的ResNet-50最佳权重衰减值隔离图">
+![](./images/isolation_plot.png)
 </p>
 
 <p align="center"><b>图 2:</b> ImageNet上训练的ResNet-50最佳权重衰减值隔离图</p>
@@ -801,7 +801,7 @@ batch norm如何与batch size相互作用
 <br>
 
 <p align="center">
-<img src="./images/have_we_sampled_enough.png" width="49%" alt="A box plot showing the importance of sampling enough">
+![](./images/have_we_sampled_enough.png)
 </p>
 
 <p align="center"><b>图 3:</b> 在ImageNet上用100次试验对ResNet-50进行了调参。通过bootstrapping，模拟了不同数量的调参预算。上面绘制了每个试验预算的最佳性能箱形图。
@@ -820,7 +820,7 @@ batch norm如何与batch size相互作用
 ***概述：*** *如果模型遇到了优化困难，在尝试其他事情之前，解决这些困难是很重要的。诊断和纠正训练失败是一个活跃的研究领域。*
 
 <p align="center">
-<img src="./images/stride_instability.png" width="80%" alt="Changing the strides in a single residual block in a WideResnet results in training instability.">
+![](./images/stride_instability.png)
 </p>
 
 
@@ -875,12 +875,12 @@ scale).">
 ##### 什么时候采用learning rate warmup
 
 <p align="center">
-<img src="./images/axis_model_with_instability.png" width="49%" alt="Axis plot for model with instability">
+![](./images/axis_model_with_instability.png)
 </p>
 <p align="center"><b>图 7a:</b> 一个表现出训练不稳定性的模型超参数轴图的例子。最佳的学习率是在可行的边缘。一个 "不可行 "的试验被定义为产生NaN或高损失值</p>
 
 <p align="center">
-<img src="./images/loss_model_with_instability.png" width="49%" alt="Loss curve for model with instability">
+![](./images/loss_model_with_instability.png)
 </p>
 <p align="center"><b>图 7b:</b> 使用不稳定学习率模型的训练损失</p>
 
@@ -890,7 +890,7 @@ scale).">
 ##### 如何应用learning rate warmup
 
 <p align="center">
-<img src="./images/beneficial_effect_warmup.png" width="80%" alt="Beneficial effect of warmup on training instabilities">
+![](./images/beneficial_effect_warmup.png)
 </p>
 <p align="center"><b>图 8:</b> warmup对解决训练不稳定现象有很好的效果</p>
 
@@ -909,7 +909,7 @@ scale).">
 #### 梯度裁剪
 
 <p align="center">
-<img src="./images/gradient_clipping.png" width="80%" alt="Gradient clipping on early training instabilities">
+![](./images/gradient_clipping.png)
 </p>
 <p align="center"><b>图 9:</b> 梯度剪裁纠正早期训练不稳定性的说明。</p>
 
