@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=6XqEqhOwQUk"><img width="200px" src="http://img.youtube.com/vi/6XqEqhOwQUk/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=6XqEqhOwQUk">成都“社会信用黑名单”升级，少数民族学生被重点监控，跨省也要终身追踪孙志刚逝世23周年，曾用生命终结非法收容制度【雪花每日新闻】</a></td>
+<td>Mar 22, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=TWRdbASb3To"><img width="200px" src="http://img.youtube.com/vi/TWRdbASb3To/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=TWRdbASb3To">老高被“远洋捕捞”？我是怎么活到现在的？在中国做YouTube会死吗？什么才是最聪明的生存策略？</a></td>
 <td>Mar 21, 2026</td></tr>
@@ -88,9 +91,6 @@ slug: /
 <td>Mar 15, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Al82X-TfWuM"><img width="200px" src="http://img.youtube.com/vi/Al82X-TfWuM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Al82X-TfWuM">湖北一男子在家使用国产华为荣耀手机翻墙浏览国际版抖音被警方迅速定位，国产手机监控后门再引争议。中国外交部副部长悼念哈梅内伊的视频下，网友却纷纷在评论区助其一路走好。【雪花每日新闻】</a></td>
-<td>Mar 14, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=OBG7oRy_iTg"><img width="200px" src="http://img.youtube.com/vi/OBG7oRy_iTg/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=OBG7oRy_iTg">垃圾的教育制度、有毒的性别文化，已经让无数孩子学“废”了！我们还要继续埋没多少人才、浪费多少聪明才智？《一直在场：为何科学界不能没有女性》[英]雅典娜·唐纳德</a></td>
 <td>Mar 14, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
