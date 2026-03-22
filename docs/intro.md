@@ -124,6 +124,7 @@ slug: /
 
 ### Java
 
+* 【2026-03-22】[navinreddy20 / Javacode](https://github.com/navinreddy20/Javacode) - 
 * 【2026-03-18】[mit-cml / appinventor-sources](https://github.com/mit-cml/appinventor-sources) - MIT App Inventor Public Open Source
 * 【2026-03-16】[NightscoutFoundation / xDrip](https://github.com/NightscoutFoundation/xDrip) - Nightscout version of xDrip+
 * 【2026-03-16】[tlaplus / tlaplus](https://github.com/tlaplus/tlaplus) - TLC is a model checker for specifications written in TLA+. The TLA+Toolbox is an IDE for TLA+.
@@ -139,6 +140,7 @@ slug: /
 
 ### Python
 
+* 【2026-03-22】[langchain-ai / local-deep-researcher](https://github.com/langchain-ai/local-deep-researcher) - Fully local web research and report writing assistant
 * 【2026-03-21】[opengaming / osgameclones](https://github.com/opengaming/osgameclones) - Open Source Clones of Popular Games
 * 【2026-03-21】[meta-pytorch / OpenEnv](https://github.com/meta-pytorch/OpenEnv) - An interface library for RL post training with environments.
 * 【2026-03-21】[facebookresearch / vjepa2](https://github.com/facebookresearch/vjepa2) - PyTorch code and models for VJEPA2 self-supervised learning from video.
@@ -176,6 +178,7 @@ slug: /
 
 ### Jupyter-notebook
 
+* 【2026-03-22】[unslothai / unsloth-studio](https://github.com/unslothai/unsloth-studio) - Unsloth Studio
 * 【2026-03-19】[AlibabaCloudDocs / aliyun_acp_learning](https://github.com/AlibabaCloudDocs/aliyun_acp_learning) - 
 * 【2026-03-11】[microsoft / fabric-samples](https://github.com/microsoft/fabric-samples) - Samples and data for Microsoft Fabric Learn content
 * 【2026-03-07】[GokuMohandas / Made-With-ML](https://github.com/GokuMohandas/Made-With-ML) - Learn how to develop, deploy and iterate on production-grade ML applications.
@@ -217,6 +220,7 @@ slug: /
 
 ### Go
 
+* 【2026-03-22】[modu-ai / moai-adk](https://github.com/modu-ai/moai-adk) - MoAI - Agentic Development Kit
 * 【2026-03-20】[masterking32 / MasterDnsVPN](https://github.com/masterking32/MasterDnsVPN) - Advanced DNS tunneling VPN for censorship bypass, optimized beyond DNSTT and SlipStream with low-overhead ARQ, SOCKS5 multiplexing, resolver load balancing, and high packet-loss stability.
 * 【2026-03-19】[entireio / cli](https://github.com/entireio/cli) - Entire is a new developer platform that hooks into your git workflow to capture AI agent sessions on every push, unifying your code with its context and reasoning.
 * 【2026-03-18】[9seconds / mtg](https://github.com/9seconds/mtg) - Highly opinionated MTPROTO proxy for Telegram
@@ -273,6 +277,7 @@ slug: /
 
 ### Html
 
+* 【2026-03-22】[QiuSimons / luci-app-daed](https://github.com/QiuSimons/luci-app-daed) - 
 * 【2026-03-19】[Commando-X / vuln-bank](https://github.com/Commando-X/vuln-bank) - A deliberately vulnerable banking application designed for practicing Security Testing of Web App, APIs, AI integrated App and secure code reviews. Features common vulnerabilities found in real-world applications, making it an ideal platform for security professionals, developers, and enthusiasts to learn pentesting and secure coding practices.
 * 【2026-03-18】[baojie / shiji-kb](https://github.com/baojie/shiji-kb) - 
 * 【2026-03-18】[nibzard / awesome-agentic-patterns](https://github.com/nibzard/awesome-agentic-patterns) - A curated catalogue of awesome agentic AI patterns
