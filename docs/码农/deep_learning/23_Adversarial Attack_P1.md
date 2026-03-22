@@ -146,7 +146,7 @@ Benign Image 丢到 Network 裡面,它的输出是猫,那我们期待说 Attacke
 
 有各式各样不同的算法,那為了等一下符号的方便起见呢,我们假设 **x 是一个向量**,因為它是个图片 所以它是个向量嘛,**$x^0$​​ 是另外一张图片,它也是一个向量**,这两个向量**相减 我们叫它 Δx**
 ./images/image-20210810231653104.png
-<img src="https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810231653104.png" alt="image-20210810231653104" style="zoom:50%;" />
+![](https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810231653104.png)
 
 那这个距离啊
 
@@ -165,15 +165,15 @@ Benign Image 丢到 Network 裡面,它的输出是猫,那我们期待说 Attacke
 
 第一个变化是这四个 Pixel 的顏色,都做了非常小的改变
 ./images/image-20210810232148760.png
-<img src="https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810232148760.png" alt="image-20210810232148760" style="zoom:67%;" />
+![](https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810232148760.png)
 
 第二种变化是只有右下角这个 Pixel,它的顏色被改了,而且改的是比较大的
 ./images/image-20210810232209129.png
-<img src="https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810232209129.png" alt="image-20210810232209129" style="zoom:67%;" />
+![](https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810232209129.png)
 
 如果我们今天在计算 L2 的 Norm 的时候,**上面这两张图片的 L2-Norm,和下面这两张图片的 L2-Norm 是一样的**
 ./images/image-20210810232311223.png
-<img src="https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810232311223.png" alt="image-20210810232311223" style="zoom:50%;" />
+![](https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810232311223.png)
 
 这两个变化他们的 L2 的 Norm 是一样的
 
@@ -193,7 +193,7 @@ Benign Image 丢到 Network 裡面,它的输出是猫,那我们期待说 Attacke
 
 好 那我们现在已经有了,我们的 Optimization 的问题,我们要做的事情就是,我们要去 Minimize 是一个 Loss,那现在我们要找一个 x 去 Minimize 这个 Loss,但是这个 x 我们是有限制的
 ./images/image-20210810232828937.png
-<img src="https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810232828937.png" alt="image-20210810232828937" style="zoom:67%;" />
+![](https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810232828937.png)
 
 x 跟 $x^0$​​ 它们的 Distance 要小於等於 x,那这个问题到底要怎麼解呢,我们**先把这个限制拿掉**
 
@@ -201,7 +201,7 @@ x 跟 $x^0$​​ 它们的 Distance 要小於等於 x,那这个问题到底要�
 
 我们今天只是**把参数改成Network 的 Input 而已**
 ./images/image-20210810233009320.png
-<img src="https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810233009320.png" alt="image-20210810233009320" style="zoom:50%;" />
+![](https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810233009320.png)
 
 你就**把 Input 那一张 Image,看作是 Network 参数的一部分**,然后 **Minimize 你的 Loss Function** 就结束了
 
@@ -225,7 +225,7 @@ x 跟 $x^0$​​ 它们的 Distance 要小於等於 x,那这个问题到底要�
 
 你就在你的 Gradient Descent 裡面,再加一个 Module
 ./images/image-20210810234123458.png
-<img src="https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810234123458.png" alt="image-20210810234123458" style="zoom:50%;" />
+![](https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810234123458.png)
 
 这个我们要跑 Gradient Descent 这个演算法,但是我们要同时考虑 $x^0$​​ 跟 x 之间的差距,怎麼考虑这件事情呢,这边呢,这个方法说穿了不值钱,非常地简单
 
@@ -233,7 +233,7 @@ x 跟 $x^0$​​ 它们的 Distance 要小於等於 x,那这个问题到底要�
 
 举例来说,假设我们现在用的是 L-Infinity,我们的这个 $x^0$​​ 在这个地方,那我们的 x 它可以存在的范围,就只有这个方形框框的范围
 ./images/image-20210810234321048.png
-<img src="https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810234321048.png" alt="image-20210810234321048" style="zoom:50%;" />
+![](https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810234321048.png)
 
 因為 L-Infinity 是考虑 $x^0$​​ 跟 x 之间最大的差距,所以出了这个框架的差距就会超过 ε
 
@@ -249,21 +249,21 @@ x 跟 $x^0$​​ 它们的 Distance 要小於等於 x,那这个问题到底要�
 
 这个 FGSM 它是怎麼做的呢,非常地简单,它叫做 Fast Gradient Sign Method 缩写
 ./images/image-20210810235052519.png
-<img src="https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810235052519.png" alt="image-20210810235052519" style="zoom:50%;" />
+![](https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810235052519.png)
 
 它怎麼做呢,它就像是一个一拳超人一样,它只用一击,本来一般你在做 Gradient Descent 的时候,你要 Update 参数很多次,但是 FGSM 它厉害的地方就是,它决定只 Update 一次参数,看看能不能够一击必杀,一击就找出一个可以 Attack 成功的 Image,所以首先呢,本来要 Iterative 的去 Update 参数,但是现在不用,我们只做一次的攻击,我们只做一次的 Attack
 
 然后 G 这边呢,它做了一个特别的设计,那至於為什麼做这个特别设计,大家再去看一下原始文献,可以了解当初為什麼会有这样的想法,它说我们不要直接用这个,Gradient Descent 的值,我们给它取一个 Sign
 ./images/image-20210810235129202.png
-<img src="https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810235129202.png" alt="image-20210810235129202" style="zoom:50%;" />
+![](https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810235129202.png)
 
 这个 Sign 是什麼意思,这个 Sign 的意思是说,如果括号裡面的值**大於 0,我们就输出 1,括号裡面的值小於 0,我们就输出 -1**,所以加了 Sign 以后,这个 **g 这个 Vector 啊,它裡面要嘛是 1 要嘛是 -1**
 ./images/image-20210810235200844.png
-<img src="https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810235200844.png" alt="image-20210810235200844" style="zoom:50%;" />
+![](https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810235200844.png)
 
 本来如果你是算 Gradient,它的值可以是任何的 Real Number,但现在取 Sign,它要嘛是 1 要嘛是 -1,所以 g 裡面就都是 1 或者是 -1,然后 Learning Rate 呢,Learning Rate 就设 ε,就看你这边的这个 ε 设多大,这边 Learning Rate 直接设一个一模一样的,直接设个一模一样的会得到什麼效果呢
 ./images/image-20210810235304739.png
-<img src="https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810235304739.png" alt="image-20210810235304739" style="zoom:50%;" />
+![](https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810235304739.png)
 
 会得到的效果就是,**你攻击完以后,你一定落在这个蓝色框框的四个角落的地方**,因為你想想看哦,这个 G 它要嘛是 1 要嘛是 -1,它每一维要嘛是 1 要嘛是-1,那前面会乘上 ε,所以乘完 ε 以后,你今天的 $x^0$​​,要嘛就是往右边移 ε,要嘛就是往左边移 ε,要嘛就是往上移 ε,要嘛就是往下移 ε,
 
@@ -273,7 +273,7 @@ x 跟 $x^0$​​ 它们的 Distance 要小於等於 x,那这个问题到底要�
 
 那有同学就会问说一击必杀有什麼好呢,如果我多攻击几次,**多跑几个 Iteration 结果不会更好吗,会更好**,所以多跑几个 Iteration,就过 Medium Baseline 就这样子
 ./images/image-20210810235432175.png
-<img src="https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810235432175.png" alt="image-20210810235432175" style="zoom:50%;" />
+![](https://gitee.com/unclestrong/deep-learning21_note/raw/master/imgbed/image-20210810235432175.png)
 
 所以怎麼多跑几个 Iteration,你就把本来是只跑一个 Iteration 啊,现在就多跑几个 Iteration 啊,几个 Iteration,你要跑几个 Iteration,高兴都是你自己设,就设个比如说 3 啊 5 啊 10 啊,多跑几个 Iteration
 

@@ -363,7 +363,7 @@ $(1\times1)+(-1\times0)+(-1\times0)+(-1\times0)+(1\times1)+(-1\times0)+(-1\times
 1&0&1\\
 \end{bmatrix}$  大家可以自行验证
 
-<img src="https://easy-ai.oss-cn-shanghai.aliyuncs.com/2019-06-19-juanji.gif" style="zoom:50%;" />
+![](https://easy-ai.oss-cn-shanghai.aliyuncs.com/2019-06-19-juanji.gif)
 
 接下来这个 Filter 呢,本来放在左上角,接下来就往右移一点,那这个移动的距离叫做 ==Stride==
 
