@@ -62,6 +62,12 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=fDQaadKysSA"><img width="200px" src="http://img.youtube.com/vi/fDQaadKysSA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=fDQaadKysSA">加快語言模型生成速度 &lpar;2/2&rpar;：KV Cache</a></td>
+<td>Mar 23, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=vXb2QYOUzl4"><img width="200px" src="http://img.youtube.com/vi/vXb2QYOUzl4/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=vXb2QYOUzl4">加快語言模型生成速度 &lpar;1/2&rpar;：Flash Attention</a></td>
+<td>Mar 23, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=6XqEqhOwQUk"><img width="200px" src="http://img.youtube.com/vi/6XqEqhOwQUk/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=6XqEqhOwQUk">成都“社会信用黑名单”升级，少数民族学生被重点监控，跨省也要终身追踪孙志刚逝世23周年，曾用生命终结非法收容制度【雪花每日新闻】</a></td>
 <td>Mar 22, 2026</td></tr>
@@ -85,13 +91,7 @@ slug: /
 <td>Mar 15, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=mmPmNezjCi0"><img width="200px" src="http://img.youtube.com/vi/mmPmNezjCi0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=mmPmNezjCi0">AI Agent &lpar;2/3&rpar;: AI Agent 之間可以有什麼樣的互動</a></td>
-<td>Mar 15, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=urwDLyNa9FU"><img width="200px" src="http://img.youtube.com/vi/urwDLyNa9FU/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=urwDLyNa9FU">AI Agent &lpar;1/3&rpar;：核心技術 Context Engineering 基本概念解說</a></td>
-<td>Mar 15, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=Al82X-TfWuM"><img width="200px" src="http://img.youtube.com/vi/Al82X-TfWuM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Al82X-TfWuM">湖北一男子在家使用国产华为荣耀手机翻墙浏览国际版抖音被警方迅速定位，国产手机监控后门再引争议。中国外交部副部长悼念哈梅内伊的视频下，网友却纷纷在评论区助其一路走好。【雪花每日新闻】</a></td>
-<td>Mar 14, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Mar 15, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
