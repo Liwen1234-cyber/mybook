@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/23/karma-of-man-child/">巨婴的现世报</a>- by onojyun - Mar 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-10">码奸</a>- by est - Mar 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-09">claw会代替员工？</a>- by est - Mar 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/22/%e8%80%81%e5%a4%b4/">老头</a>- by onojyun - Mar 22, 2026</li>
@@ -43,7 +44,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-17">AI 弑父</a>- by est - Mar 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/05/%e5%85%bb%e8%b7%9f%e8%82%b2/">养跟育</a>- by onojyun - Mar 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/the-accessibility-of-romantic-love-the-middle-class-advantage-over-the-wealthy/">浪漫爱情的可获得性：中产阶级相对于富人的优势</a>- by stephenleng - Mar 4, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/04/%e9%9d%9e%e6%b3%a8%e6%84%8f%e7%9b%b2%e8%a7%86%e7%9a%84%e9%9d%92%e6%98%a5/">非注意盲视的青春</a>- by onojyun - Mar 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-07">Configurable Intelligence</a>- by est - Mar 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11647">MuP之上：3. 特殊情况特殊处理</a>- by sci_spaces - Mar 2, 2026</li><!-- BLOG:END -->
 
