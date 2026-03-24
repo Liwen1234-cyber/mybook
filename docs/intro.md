@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=8A_Dxgm_u34"><img width="200px" src="http://img.youtube.com/vi/8A_Dxgm_u34/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=8A_Dxgm_u34">台湾公民课收录李文亮医生被训诫事件，称中国为“独裁共和国”。香港政府更新国安法，任何指明人士若不向港府提供设备密码或被罚款10万监禁1年。【雪花每日新闻】</a></td>
+<td>Mar 24, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=fDQaadKysSA"><img width="200px" src="http://img.youtube.com/vi/fDQaadKysSA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=fDQaadKysSA">加快語言模型生成速度 &lpar;2/2&rpar;：KV Cache</a></td>
 <td>Mar 23, 2026</td></tr>
@@ -88,9 +91,6 @@ slug: /
 <td>Mar 17, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=VqB8zMujdjM"><img width="200px" src="http://img.youtube.com/vi/VqB8zMujdjM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=VqB8zMujdjM">AI Agent &lpar;3/3&rpar;: AI Agent 對於工作帶來的衝擊 - 以學術研究為例</a></td>
-<td>Mar 15, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=mmPmNezjCi0"><img width="200px" src="http://img.youtube.com/vi/mmPmNezjCi0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=mmPmNezjCi0">AI Agent &lpar;2/3&rpar;: AI Agent 之間可以有什麼樣的互動</a></td>
 <td>Mar 15, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
