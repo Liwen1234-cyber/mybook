@@ -16,6 +16,8 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-12">发明后训练的人真是天才</a>- by est - Mar 23, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-11">看好 Taalas</a>- by est - Mar 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/23/karma-of-man-child/">巨婴的现世报</a>- by onojyun - Mar 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-10">码奸</a>- by est - Mar 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-09">claw会代替员工？</a>- by est - Mar 22, 2026</li>
@@ -43,9 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-387.html">科技爱好者周刊（第 387 期）：你是领先的</a>- by ruanyifeng - Mar 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-17">AI 弑父</a>- by est - Mar 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/05/%e5%85%bb%e8%b7%9f%e8%82%b2/">养跟育</a>- by onojyun - Mar 5, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/the-accessibility-of-romantic-love-the-middle-class-advantage-over-the-wealthy/">浪漫爱情的可获得性：中产阶级相对于富人的优势</a>- by stephenleng - Mar 4, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-07">Configurable Intelligence</a>- by est - Mar 2, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11647">MuP之上：3. 特殊情况特殊处理</a>- by sci_spaces - Mar 2, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/the-accessibility-of-romantic-love-the-middle-class-advantage-over-the-wealthy/">浪漫爱情的可获得性：中产阶级相对于富人的优势</a>- by stephenleng - Mar 4, 2026</li><!-- BLOG:END -->
 
 </details>
 
