@@ -19,6 +19,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/duidengxing-qinmi-guanxi-jichu/">对等性：亲密关系正常运转的基础</a>- by stephenleng - Mar 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11673">基于流式幂迭代的Muon实现：2. 加速</a>- by sci_spaces - Mar 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/26/the-problem-of-binary-thinking/">从张雪峰聊到认知水平</a>- by onojyun - Mar 26, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-12">首页和404更新</a>- by est - Mar 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-08">无用之用——或许LLM真的还不是AGI</a>- by est - Mar 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/24/the-standard-answer-of-good-students/">好学生的标准答案</a>- by onojyun - Mar 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-12">发明后训练的人真是天才</a>- by est - Mar 23, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11654">基于流式幂迭代的Muon实现：1. 初识</a>- by sci_spaces - Mar 12, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/arkclaw.html">零安装的&quot;云养虾&quot;：ArkClaw 使用指南</a>- by ruanyifeng - Mar 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/11/shaving-foam-and-razors/">泡沫与剃须刀</a>- by onojyun - Mar 11, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/qiuhun-yiyi-shangyehua/">求婚的意义与中国人的商业化求婚</a>- by stephenleng - Mar 8, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/07/why-i-closed-my-blog-comments/">我为什么关闭博客评论？</a>- by onojyun - Mar 7, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/qiuhun-yiyi-shangyehua/">求婚的意义与中国人的商业化求婚</a>- by stephenleng - Mar 8, 2026</li><!-- BLOG:END -->
 
 </details>
 
