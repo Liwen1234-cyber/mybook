@@ -62,6 +62,12 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=b2rUMPlakFQ"><img width="200px" src="http://img.youtube.com/vi/b2rUMPlakFQ/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=b2rUMPlakFQ">Manus创始人回国配合中共国家发改委约谈被限制出境，meta再次强调该交易与中共毫无关系。广东信宜因政府以“修路”为名疑似违法建设火葬场导致居民涌入市政府抗议，目前已有大量村民被捕【雪花每日新闻】</a></td>
+<td>Mar 27, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=PkxPyBxRfes"><img width="200px" src="http://img.youtube.com/vi/PkxPyBxRfes/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=PkxPyBxRfes">临近雄安新区设立9周年，习近平再次前往鬼城雄安发表重要讲话，强调建设雄安千年大计完全正确性 毛泽东纪念馆展出毛泽东原味泳裤和打了73处补丁的睡衣，致力展现毛泽东寓伟大于平凡的生活细节【雪花每日新闻】</a></td>
+<td>Mar 26, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=8A_Dxgm_u34"><img width="200px" src="http://img.youtube.com/vi/8A_Dxgm_u34/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=8A_Dxgm_u34">台湾公民课收录李文亮医生被训诫事件，称中国为“独裁共和国”。香港政府更新国安法，任何指明人士若不向港府提供设备密码或被罚款10万监禁1年。【雪花每日新闻】</a></td>
 <td>Mar 24, 2026</td></tr>
@@ -85,13 +91,7 @@ slug: /
 <td>Mar 20, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=KdKog5ckw34"><img width="200px" src="http://img.youtube.com/vi/KdKog5ckw34/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=KdKog5ckw34">尼泊尔高校焚烧大量《习近平谈治国理政》，中方强烈抗议。广东信宜市因拟建殡仪馆引发大规模警民对峙冲突，村民于信宜市政府前与防暴警察对峙，中共发动海量水军机器人污染“广东信宜”网络搜索结果【雪花每日新闻】</a></td>
-<td>Mar 19, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=SnO1OnswVEU"><img width="200px" src="http://img.youtube.com/vi/SnO1OnswVEU/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=SnO1OnswVEU">湘雅医院再曝压榨学生事件，学生控诉自己常年被导师欺凌，反被校方送进精神病院，最终群发遗书后跳江。中共驻纽约使馆外墙再被讽刺投影，中共方试图用强光手电干扰，双方上演“光线追逐大战”【雪花每日新闻】</a></td>
-<td>Mar 17, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=VqB8zMujdjM"><img width="200px" src="http://img.youtube.com/vi/VqB8zMujdjM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=VqB8zMujdjM">AI Agent &lpar;3/3&rpar;: AI Agent 對於工作帶來的衝擊 - 以學術研究為例</a></td>
-<td>Mar 15, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Mar 19, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
