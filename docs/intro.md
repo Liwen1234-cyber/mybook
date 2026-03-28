@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=uyk1D4fUODs"><img width="200px" src="http://img.youtube.com/vi/uyk1D4fUODs/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=uyk1D4fUODs">东亚“赢学”，不是出路，而是绝路！“地狱内卷”的根源是阶层焦虑、资源分配不公！别再贩卖焦虑、鼓吹社达了！《特权与焦虑》[韩]具海根</a></td>
+<td>Mar 28, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=b2rUMPlakFQ"><img width="200px" src="http://img.youtube.com/vi/b2rUMPlakFQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=b2rUMPlakFQ">Manus创始人回国配合中共国家发改委约谈被限制出境，meta再次强调该交易与中共毫无关系。广东信宜因政府以“修路”为名疑似违法建设火葬场导致居民涌入市政府抗议，目前已有大量村民被捕【雪花每日新闻】</a></td>
 <td>Mar 27, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Mar 20, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=uQ6CsJX1Qe4"><img width="200px" src="http://img.youtube.com/vi/uQ6CsJX1Qe4/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=uQ6CsJX1Qe4">广东信宜火葬场抗争事件【雪花每日新闻】</a></td>
-<td>Mar 20, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=KdKog5ckw34"><img width="200px" src="http://img.youtube.com/vi/KdKog5ckw34/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=KdKog5ckw34">尼泊尔高校焚烧大量《习近平谈治国理政》，中方强烈抗议。广东信宜市因拟建殡仪馆引发大规模警民对峙冲突，村民于信宜市政府前与防暴警察对峙，中共发动海量水军机器人污染“广东信宜”网络搜索结果【雪花每日新闻】</a></td>
-<td>Mar 19, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Mar 20, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
