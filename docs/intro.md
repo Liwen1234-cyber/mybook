@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-09">The Porsche Diffusion</a>- by est - Mar 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/27/i-dont-understand-is-the-real-answer/">看不懂就去问问 AI 吧！</a>- by onojyun - Mar 27, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-390.html">科技爱好者周刊（第 390 期）：没有语料，大模型就是智障</a>- by ruanyifeng - Mar 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/duidengxing-qinmi-guanxi-jichu/">对等性：亲密关系正常运转的基础</a>- by stephenleng - Mar 26, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-10">chat.est.im launches at 3.14</a>- by est - Mar 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-07">2026 股灾？</a>- by est - Mar 13, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-388.html">科技爱好者周刊（第 388 期）：测试是新的护城河</a>- by ruanyifeng - Mar 12, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11654">基于流式幂迭代的Muon实现：1. 初识</a>- by sci_spaces - Mar 12, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/arkclaw.html">零安装的&quot;云养虾&quot;：ArkClaw 使用指南</a>- by ruanyifeng - Mar 12, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11654">基于流式幂迭代的Muon实现：1. 初识</a>- by sci_spaces - Mar 12, 2026</li><!-- BLOG:END -->
 
 </details>
 
