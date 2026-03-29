@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=ocsoAMYzJtU"><img width="200px" src="http://img.youtube.com/vi/ocsoAMYzJtU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=ocsoAMYzJtU">佛罗里达不养闲人，20岁华裔姐弟自制炸弹试图袭击美空军基地。中共跨国镇压再次升级，中共间谍接近斯坦福学生监视留学生群体。网友转发“国民经济是如何被一头猪影响的”直播海报被封号【雪花每日新闻】</a></td>
+<td>Mar 29, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=uyk1D4fUODs"><img width="200px" src="http://img.youtube.com/vi/uyk1D4fUODs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=uyk1D4fUODs">东亚“赢学”，不是出路，而是绝路！“地狱内卷”的根源是阶层焦虑、资源分配不公！别再贩卖焦虑、鼓吹社达了！《特权与焦虑》[韩]具海根</a></td>
 <td>Mar 28, 2026</td></tr>
@@ -88,9 +91,6 @@ slug: /
 <td>Mar 21, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=oL63emPWkm8"><img width="200px" src="http://img.youtube.com/vi/oL63emPWkm8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=oL63emPWkm8">中科天玑外泄文件曝涉台数据体系：建构赖清德、蔡英文等“政要图谱”疑似掌握台湾2300万户籍资料。河北石家庄公安局警督申请加拿大永久居民身份时被拒。加拿大移民部门相信其曾涉及危害人类罪【雪花每日新闻】</a></td>
-<td>Mar 20, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=uQ6CsJX1Qe4"><img width="200px" src="http://img.youtube.com/vi/uQ6CsJX1Qe4/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=uQ6CsJX1Qe4">广东信宜火葬场抗争事件【雪花每日新闻】</a></td>
 <td>Mar 20, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
