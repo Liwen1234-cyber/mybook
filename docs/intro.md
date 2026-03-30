@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/30/why-cognition-feels-like-insult/">谈论「认知」就是在羞辱他人吗？</a>- by onojyun - Mar 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/29/why-hatred-becomes-self-defense/">活在厌女与恐同狭缝中的深柜们</a>- by onojyun - Mar 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-09">The Porsche Diffusion</a>- by est - Mar 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/27/i-dont-understand-is-the-real-answer/">看不懂就去问问 AI 吧！</a>- by onojyun - Mar 27, 2026</li>
@@ -41,7 +42,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11664">Attention Residuals 回忆录</a>- by sci_spaces - Mar 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-11">tmux enables AIs to operate servers safely</a>- by est - Mar 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/17/transitional-objects-of-humans/">人类的阿贝贝</a>- by onojyun - Mar 17, 2026</li>
-<li style="padding-left: 20px;"><a href="https://onojyun.com/2026/03/16/is-grok-really-fact-checking/">@Grok 这是真的吗？</a>- by onojyun - Mar 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/yayi-youhuo-zhongguo-jiaoyu/">压抑与诱惑：中国教育摧残人性和人类本性的两种方式</a>- by stephenleng - Mar 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-10">chat.est.im launches at 3.14</a>- by est - Mar 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-07">2026 股灾？</a>- by est - Mar 13, 2026</li>
