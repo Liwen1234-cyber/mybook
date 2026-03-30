@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=Ll-wk8x3G_g"><img width="200px" src="http://img.youtube.com/vi/Ll-wk8x3G_g/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Ll-wk8x3G_g">如何讓 Transformer 知道輸入 Token 的順序？Absolute、Relative、RoPE、到沒有 Positional Embedding</a></td>
+<td>Mar 30, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ocsoAMYzJtU"><img width="200px" src="http://img.youtube.com/vi/ocsoAMYzJtU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ocsoAMYzJtU">佛罗里达不养闲人，20岁华裔姐弟自制炸弹试图袭击美空军基地。中共跨国镇压再次升级，中共间谍接近斯坦福学生监视留学生群体。网友转发“国民经济是如何被一头猪影响的”直播海报被封号【雪花每日新闻】</a></td>
 <td>Mar 29, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Mar 22, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=TWRdbASb3To"><img width="200px" src="http://img.youtube.com/vi/TWRdbASb3To/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=TWRdbASb3To">老高被“远洋捕捞”？我是怎么活到现在的？在中国做YouTube会死吗？什么才是最聪明的生存策略？</a></td>
-<td>Mar 21, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=oL63emPWkm8"><img width="200px" src="http://img.youtube.com/vi/oL63emPWkm8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=oL63emPWkm8">中科天玑外泄文件曝涉台数据体系：建构赖清德、蔡英文等“政要图谱”疑似掌握台湾2300万户籍资料。河北石家庄公安局警督申请加拿大永久居民身份时被拒。加拿大移民部门相信其曾涉及危害人类罪【雪花每日新闻】</a></td>
-<td>Mar 20, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Mar 21, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
