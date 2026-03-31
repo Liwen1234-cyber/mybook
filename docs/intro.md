@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=2Vce2_Y-no8"><img width="200px" src="http://img.youtube.com/vi/2Vce2_Y-no8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=2Vce2_Y-no8">过去一周内中国频发无差别攻击事件，50岁男子开铲车冲向北京房山大韩继集市乱撞，官方全面封杀消息。【雪花每日新闻】</a></td>
+<td>Mar 30, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Ll-wk8x3G_g"><img width="200px" src="http://img.youtube.com/vi/Ll-wk8x3G_g/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Ll-wk8x3G_g">如何讓 Transformer 知道輸入 Token 的順序？Absolute、Relative、RoPE、到沒有 Positional Embedding</a></td>
 <td>Mar 30, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Mar 23, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=6XqEqhOwQUk"><img width="200px" src="http://img.youtube.com/vi/6XqEqhOwQUk/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=6XqEqhOwQUk">成都“社会信用黑名单”升级，少数民族学生被重点监控，跨省也要终身追踪孙志刚逝世23周年，曾用生命终结非法收容制度【雪花每日新闻】</a></td>
-<td>Mar 22, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=TWRdbASb3To"><img width="200px" src="http://img.youtube.com/vi/TWRdbASb3To/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=TWRdbASb3To">老高被“远洋捕捞”？我是怎么活到现在的？在中国做YouTube会死吗？什么才是最聪明的生存策略？</a></td>
-<td>Mar 21, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Mar 22, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
