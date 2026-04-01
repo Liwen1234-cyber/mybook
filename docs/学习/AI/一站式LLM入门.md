@@ -23,7 +23,7 @@
 
 * 传统的机器学习主要关注如何学习一个预测模型，一般需要首先将数据表示为一组**特征(Feature**)，特征的表示形式可以是连续的数值/离散的符号等形式。而后将这些特征输入到预测模型，并输出预测结果。这类机器学习可以看作是**浅层学习(Shallow Learning)**，其重要特点是不涉及特征学习，其特征主要靠人工经验或者特征转换方法来提取。
 
-![](images/diagram.png)
+![](./images/diagram.png)
 
 ## 1.3 机器学习的分类：根据学习范式分类
 
@@ -109,7 +109,7 @@
 
 * ***监督学习方法也常常用于推荐算法中，通过使用标记的样本数据，***用户的历史行为数据(如点击、点赞、评论等)和用户的反馈(如用户的喜好、兴趣等)，***来训练模型进行推荐预测***。
 
-![](images/image-3.png)
+![](./images/image-3.png)
 
 <上图中，哪些部分需要用到有监督学习，哪些部分要用到无监督学习，哪些部分需要人工介入呢？>
 
@@ -127,9 +127,9 @@
 
 但如果是无监督学习任务，例如完形填空，机器就可以这么做：把上面这段文字先变成`“白银说的话就像是一位癌症晚期患者说的话。他都【Masked】经这样了,你为什么【Masked】顺从他，你总得给人留一段美好的回忆吧，最后的时光里。”`输入给模型，要求模型去预测两个被遮掩的词是什么。而被遮住的这两个词是一个**Ground Truth**，它不需要任何人做判断，根据输入给机器的原文我们就知道这两个Masked标识对应的得是“已”和“不”。这样一来，机器就可以根据一个预训练任务，对输入的样本自动产生新的输入x'，自动产生标注x''，并且用于学习了。
 
-![](images/image-2.png)
+![](./images/image-2.png)
 
-![](images/image-1.png)
+![](./images/image-1.png)
 
 右图是BERT中的一个自监督学习的应用：输入“台湾大学”后，机器随机的遮住了一个词，这里遮住了“湾”。而后机器要去做“预测这个被遮住的词应该是什么”的任务，而且任务的标准答案机器当然知道，就是“湾”字。因此，机器就可以自动比较自己输出的答案和标准答案差在哪儿，从而去更正自己了。
 
@@ -239,7 +239,7 @@ Eg. 如果想要建立起一个识别财务报表是否舞弊的模型：f(财�
 
 2)***不同颜色之间的相似度都为0，因为这些向量全部正交**。*我们无法知道“红色”和“中国红”的相似度要高于“红色”和“黑色”的相似度。
 
-![](images/image.png)
+![](./images/image.png)
 
 ### 1.5.3 分布式表**(Distributed Representation)**
 
@@ -796,7 +796,7 @@ MLP可以以一定精度逼近任何函数是有数学证明的，但比较复�
 
 | **模型**         | **多层感知器 MLP**                                           |
 | ---------------- | ------------------------------------------------------------ |
-| **模型结构**     | ![](images/image-4.png)                                      |
+| **模型结构**     | ![](./images/image-4.png)                                      |
 | **类型与架构**   | MLP是最基本的神经网络，属于**前馈神经网络(Feedforward Neural Network)**。在前馈神经网络中，信息在网络中从输入层(Input Layer)经过多个中间层(Hidden Layers)传递到输出层(Output Layer)，并且信息在网络中只能向前传播，不会形成循环。前馈神经网络也被称为无记忆神经网络(Memoryless Neural Network)，因为网络中没有存储之前计算的状态。 |
 | **优缺点**       | 优点：具有较强的非线性建模能力；可以进行端到端的学习；可以并行计算缺点：容易陷入局部最优；容易过拟合；全连接的结构太过复杂(想象一张很高清的图，例如你用苹果手机拍的照片。苹果手机的像素1200万，如果还是用全连接层的结构，那参数的数量会过于爆炸)。 |
 | **可调节超参数** | Batch Size，学习率，网络结构(层数、神经元数量等)、激活函数、优化算法等。MLP可以调节的超参数非常多，因此模型的调优非常复杂。 |
@@ -947,7 +947,7 @@ CNN网络中三个关键的操作，**其一是局部感受野，其二是权值
 
 | **模型**         | **多层感知器 MLP**                                           | **卷积神经网络 CNN**                                         |
 | ---------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| **模型结构**     | ![](images/image-18.png)                                     | ![](images/image-16.png)                                     |
+| **模型结构**     | ![](./images/image-18.png)                                     | ![](./images/image-16.png)                                     |
 | **类型与架构**   | 前馈神经网络，不循环有监督学习，依赖标注数据每一层之间都以全连接的形式相连 | 前馈神经网络，不循环通常是有监督学习，依赖标注数据架构包括输入层、卷积层、池化层、全连接层。卷积层提取特征，池化层压缩特征。 |
 | **优缺点**       | 优点：具有较强的非线性建模能力；可以进行端到端的学习；可以并行计算缺点：容易陷入局部最优；容易过拟合；全连接的结构太过复杂 | 优点：卷积层通过使用局部感知性的卷积操作，可以有效地捕捉输入数据中的局部特征；在卷积层中，卷积核的参数在整个输入上是共享的，大大减少了需要学习的参数数量；高度可并行化；池化层进行下采样，减小特征图的尺寸，降低模型复杂性卷积神经网络非常适合用于图像识别，其高性能和易训练的特点是最近几年CNN流行的两个主要原因 |
 | **可调节超参数** | Batch Size，学习率，迭代次数，激活函数，网络结构(层数、神经元数量等)，正则化等。 | Batch Size；学习率，迭代次数，激活函数，网络结构，正则化，卷积核大小；卷积核数量；窗口滑动步长；边缘填充；池化层的类型、池化窗口大小和池化步长 |
@@ -983,13 +983,13 @@ The books of the famous writer \[are] all wonderful.
 | 3                     | Input3 和中间特征H2 | Output2和中间特征H3  |
 | ……                    |                |                 |
 
-![](images/image-5.png)
+![](./images/image-5.png)
 
 于是就有了如下的模型结构：
 
-![](images/image-6.png)
+![](./images/image-6.png)
 
-![](images/image-17.png)
+![](./images/image-17.png)
 
 ### 4.1.3 数学语言描述 RNN 结构的前向传播与反向传播
 
@@ -1053,14 +1053,14 @@ Native RNN存在很多问题：
 
 #### 4.1.4.3 梯度消失带来的问题的直观感受
 
-![](images/image-15.png)
+![](./images/image-15.png)
 
 > 在4.1.3.2中，我们粗略介绍了RNN反向传播算法，说明了为什么RNN很容易产生梯度爆炸。
 >
 > 核心问题就是RNN在不同时间步使用共享参数$W$，导致$t+n$时刻的损失对$t$时刻的参数的偏导数存在$W
 > $的指数形式，一旦$W$很小或很大就会导致梯度消失或梯度爆炸的问题。参考上图，梯度不断反传，梯度不断变小(箭头不断变小)。
 
-![](images/image-14.png)
+![](./images/image-14.png)
 
 > 梯度消失会带来哪些问题呢？一个很明显的问题就是参数更新更多的受到临近词的影响，那些和当前时刻t较远的词对当前的参数更新影响很小。假设我们需要预测句子The writer of the books下一个单词，由于梯度消失，books对下一个词的影响比writer对下一个词的影响更大，导致模型错误的预测成了are，但这显然是不对的。
 
@@ -1070,7 +1070,7 @@ Native RNN存在很多问题：
 
 如果把LSTM视为一个黑盒而先不去考虑其内部结构，就有下面的LSTM模型：
 
-![](images/image-13.png)
+![](./images/image-13.png)
 
 相比RNN只有一个传递状态 $h^t$ ，LSTM有两个传输状态，一个 $c^t$ (cell state)，和一个  $h^t$ (hidden state)。(Tips：RNN中的 $h^t$ 对于LSTM中的$c^t$  )，他们都是向量。
 
@@ -1080,7 +1080,7 @@ Native RNN存在很多问题：
 
 网上大多数阐述LSTM结构用的都是下面这张图。不过我不喜欢这张图！所以我们先不管它！
 
-![](images/image-12.png)
+![](./images/image-12.png)
 
 对于第一个时间步，隐状态$h^0$和细胞状态$c^0$可以是初始化为零向量，也可以使用一些预训练的权重或者其他先验知识来初始化$h$和 $c$，来更好的训练模型。
 
@@ -1094,15 +1094,15 @@ Native RNN存在很多问题：
 
 其中，只有$z$是以tanh函数激活的，它后续会被作为一个输入向量；而其他三个向量后续都是作为门控向量之用，所以是以sigmoid函数激**(所以每个门控信号都是一个元素取值在 $[0,1]$ 的向量，元素值离1越近，代表记忆下来的数据越多！！**)。
 
-![](images/image-10.png)
+![](./images/image-10.png)
 
-![](images/image-11.png)
+![](./images/image-11.png)
 
 根据当前时间步的输入$x^t$和 $h^{t-1}$计算出了四个向量$z$,$z^f$,$z^i$,$z^o$后，我们来看：
 
 ### 4.2.2 LSTM中门控机制的具体实现
 
-![](images/image-9.png)
+![](./images/image-9.png)
 
 $\odot$是Hadamard Product，也就是操作矩阵中对应的元素相乘，因此要求两个相乘矩阵是同型的。
 
@@ -1194,7 +1194,7 @@ Q：Terribly这个词在句子“Her answer was terribly exciting”中表达什
 
 
 
-![](images/image-7.png)
+![](./images/image-7.png)
 
 **双向RNN的应用：**
 
@@ -1208,7 +1208,7 @@ Q：Terribly这个词在句子“Her answer was terribly exciting”中表达什
 
 多层RNN其实也很简单，RNN Layer1的输出作为下一层RNN的输入。参考下图：
 
-![](images/image-8.png)
+![](./images/image-8.png)
 
 ### 4.4.2 Deep RNNs通常也不会很深
 
@@ -1546,7 +1546,7 @@ NER任务通常采用监督学习方法，其中标注了已知命名实体类�
 
 Dependency Parsing是指对句子进行语法分析并画出句子成分的依赖关系，比如对于句子“She saw the video lecture”，首先可以分析出主语、谓语、宾语等句子成分；其次可以分析出依赖关系，比如saw依赖于She等。这就是句法分析。
 
-![](images/image-31.png)
+![](./images/image-31.png)
 
 ### 6.2.4 语言生成 **Language Generation**
 
@@ -1678,7 +1678,7 @@ $\vec{国王}-\vec{王后}\approx\vec{男人}-\vec{女人}$
 
 还记得这张图吗？颜色用RGB来表示很天经地义，让这个例子很好理解。其实对于词语来说，也一样的！
 
-![](images/image-30.png)
+![](./images/image-30.png)
 
 ### 6.4.1 One-hot向量
 
@@ -1804,7 +1804,7 @@ n-gram语言模型存在许多局限性：
 
 4. Output Layer: 是一个Softmax层，也是与上一个隐层的输出以矩阵$U$做全连接，输出一个3000维的、每个元素都为正值的、元素之和为1的向量，即下一个词的概率分布函数了。
 
-![](images/image-29.png)
+![](./images/image-29.png)
 
 <参数集$\theta=(E,W,b_1,U,b_2)$>
 
@@ -1812,11 +1812,11 @@ n-gram语言模型存在许多局限性：
 
 ## 6.7 基于循环神经网络的语言模型
 
-![](images/image-28.png)
+![](./images/image-28.png)
 
 <参数集$\theta=(E,W_h,W_e,b_1,U,b_2)$>
 
-![](images/image-27.png)
+![](./images/image-27.png)
 
 做语言生成(LM)时，一般采用自回归的形式，上一步的输出作为下一步的输入！
 
@@ -1870,7 +1870,7 @@ seq2seq是一个很强大的模型，不但可以用来做机器翻译，还可�
 
 叫seq2seq的原因，在于其输入和输出都是一个词序列。那就是sequence to sequence，即seq2seq。
 
-![](images/image-25.png)
+![](./images/image-25.png)
 
 * **编码器 Encoder：**取输入文本，将输入的文本(词序列)整体编码成一个表示向量，而后交给Decoder进行解码。在编码器中，输入的词会变成一个one-hot向量，而后经过Embedding层投射到一个(512维的)向量空间，随后输入到RNN的结构里面去(这个RNN一般是LSTM，而且可以是双向等结构，而且可以有很多层，即把神经网络搞的很深，从而可以去提取更高级的特征)。
 
@@ -1878,7 +1878,7 @@ seq2seq是一个很强大的模型，不但可以用来做机器翻译，还可�
 
 * **解码器Decoder：**受编码器编码出的输入(以及标准答案的词序列)，自行生成文**。**NMT中，Decoder的输出是预测出的词的序列，但输入在训练和预测时有所不同。
 
-![](images/image-26.png)
+![](./images/image-26.png)
 
 Encoder RNN负责对源语言进行编码，学习源语言的隐含特征。Encoder RNN的最后一个神经元的隐状态作为Decoder RNN的初始隐状态。
 
@@ -1888,7 +1888,7 @@ Encoder RNN负责对源语言进行编码，学习源语言的隐含特征。Enc
 
 1. **预测时：**自产自销，每一步预测的结果，都送给下一步作为输入。这样的输出方法我们称为**自回归(Auto-regressive)**。参考下图，根据第一个输入\<start>符号和编码器送来的表示向量，先生成了预测结果$\hat{y_1}$。而后，根据前一步的输出$\hat{y_1}$(而不是标准答案$y_1$)，我们生成预测结果$\hat{y_2}$.后面我们会知道，GPT就是一个自回归的文本生成模型。自回归形式天然适合Generative的 场景，这不难理解，就像是我们写文章是从左往右边写边想的一样。
 
-![](images/image-21.png)
+![](./images/image-21.png)
 
 Decoder的初始隐状态是基于Encoder RNN的输出，所以我们把Decoder称为一个条件语言模型。
 
@@ -1914,7 +1914,7 @@ Decoder一上来就瞎预测自己来跑，就像是我们高中盲目刷题，�
 
 **计划采样**：我们设置一个概率p，每一步，以概率p靠自己上一步的输入来预测，以概率1-p根据标准答案来预测。
 
-![](images/image-24.png)
+![](./images/image-24.png)
 
 ### 7.2.3 贪心算法 VS Beam Search
 
@@ -1944,7 +1944,7 @@ Beam Search的思想是每一步都**多选几个可能的序列**作为候选�
 
 2. 对于每一个时间步$t$，我们会以当前概率最高的k个序列集作为输入，各自预测概率top-k的下一个词，从而产生$K^2$个候选序列。在这$K^2$个候选中，我们留下k个概率上最有可能的序列集，作为下一步的输入。<一定要注意，这里的Top-k不仅是指一个序列集的k个最高概率的$\hat{y_t}$，还指最终会从$K^2$的序列集中留下k个得分最高的序列>(参考右图，t=3的时间步时，top2是\[he hit]和\[I was]，所以下一步时是这两个序列继续预测下一个词，并且产生四个概率最大的分支；\[he stuck]和\[I got]会被剪枝，保证beam search过程的复杂性不会指数放大)
 
-![](images/image-19.png)
+![](./images/image-19.png)
 
 
 
@@ -1964,13 +1964,13 @@ Beam Search的思想是每一步都**多选几个可能的序列**作为候选�
 
 其实不妨去想一想，在Encoder的RNN中，编码完il、a、m'的时候，中间都是有隐向量$h_1$、$h_2$、$h_3$，但最后输入给解码器的只有最终的$h_4$。有没有这么一种可能，在解码器输出“hit”这个词的时候，相比于用被更新过的$h_4$，其实用原始的$h_1$或者$h_2$，效果反而会更好？
 
-![](images/image-23.png)
+![](./images/image-23.png)
 
 *注意力机制就是希望打破这个信息瓶颈。宏观来看，Attention直接把Decoder中的每一个隐层，和Encoder中的每一个隐层，都连接起来了！*
 
 ### 7.3.2 Attention机制的直观理解
 
-![](images/image-22.png)
+![](./images/image-22.png)
 
 *前面提到了，“Attention直接把Decoder中的每一个隐层，和Encoder中的每一个隐层，都连接起来了。”*样的话，Encoder RNN的最后一个隐状态就不再是“信息”瓶颈了。
 
@@ -2012,7 +2012,7 @@ $\mathbf{\alpha}^t=softmax(\mathbf{e}^t)=[\alpha_1^t,\alpha_2^t,...,\alpha_N^t]$
 
 it指的是谁呢？是street，还是animal？根据下图，我们可以看到，解码器处理it这个词的时候，注意力机制能够让it和“The animal”关联起来，并将其融入到it的编码中。
 
-![](images/image-20.png)
+![](./images/image-20.png)
 
 图源[Ann's Blog](https://lolitasian.blog.csdn.net/)
 
@@ -2058,7 +2058,7 @@ seq2seq用于神经翻译，在性能上肯定是非常优秀的，但它依然�
 
 4. Attention有很多变体，变体的关键在于注意力得分的计算机制。
 
-![](images/image-43.png)
+![](./images/image-43.png)
 
 
 
@@ -2098,7 +2098,7 @@ a_{J,1} & a_{j,2} & ... & a_{J,T}
 
 # 8.  RNN时代的BERT和GPT！Semi-Supervised Sequence Learning: 怎么用大量无标注样本去做自监督学习？(2015)
 
-![](images/image-41.png)
+![](./images/image-41.png)
 
 **自监督学习：对于样本x，自动生成一个输入x'和该输入理应对应的输出x''(往往是Ground Truth)。模型根据x'输出了y，而后y和Ground Truth x''做交叉熵损失函数，而后反向传播。**
 
@@ -2262,11 +2262,11 @@ seq2seq方法的关键是使用递归网络作为编码器，将输入序列读�
 
 # 9.  图解 ELMo：Embedding的新纪元(2018.2)
 
-![](images/image-42.png)
+![](./images/image-42.png)
 
 图中这位就是大名鼎鼎的ELMo啦！ELMo的诞生：[【arxiv】Deep contextualized word representations](https://arxiv.org/abs/1802.05365)。
 
-![](images/image-40.png)
+![](./images/image-40.png)
 
 
 
@@ -2296,7 +2296,7 @@ ELMo is short for **E**mbeddings from **L**anguage **Mo**del。这个名字看�
 
 在问ELMo，stick的词嵌入是什么的时候，ELMo是不会像word2vec一样给我们一个肯定的答案的，因为ELMo没有对每个单词使用固定的词嵌入，而是在为每个单词计算embedding之前考虑整个句子。
 
-![](images/image-37.png)
+![](./images/image-37.png)
 
 ELMo模型使用的是特定任务上训练好的双向LSTM(bi-LSTM)进行词嵌入。
 
@@ -2306,7 +2306,7 @@ ELMo模型使用的是特定任务上训练好的双向LSTM(bi-LSTM)进行词嵌
 
 [【自然语言处理】ELMo, GPT等经典模型的介绍与对比](https://blog.csdn.net/weixin_39574469/article/details/119741048?ops_request_misc=%257B%2522request%255Fid%2522%253A%2522168208647816800186569091%2522%252C%2522scm%2522%253A%252220140713.130102334..%2522%257D\&request_id=168208647816800186569091\&biz_id=0\&utm_medium=distribute.pc_search_result.none-task-blog-2~all~top_positive~default-1-119741048-null-null.142^v86^control_2,239^v2^insert_chatgpt\&utm_term=ELMo\&spm=1018.2226.3001.4187) By CSDN用户 [张小猪的家](https://blog.csdn.net/weixin_39574469)
 
-![](images/image-36.png)
+![](./images/image-36.png)
 
 > * 从上面的架构图中可以看到, 宏观上ELMo分三个主要模块：
 >
@@ -2378,11 +2378,11 @@ ELMo的本质思想就是根据当前上下文对word embedding进行动态调�
 
 Transformer模型非常非常的激进，他直接抛弃了作为模型主体的RNN，只保留了注意力机制。这就是这个标题的由来。不得不说搞NLP的研究者们还是很笨蛋的，Attention is All You Need这篇文章牛逼了之后，大家纷纷蹭热度发文XX is All You Need，发表的论文只要采取了这个格式的标题，就很容易上热榜🤯。拒绝蹭热度从我做起！
 
-![](images/image-38.png)
+![](./images/image-38.png)
 
 你就是那个解决了RNN串行训练的效率问题，在深度学习领域横扫千军的Transformer？(Google团队好像本来是想取变压器的意向。但是大家看到这词儿想到的都是变形金刚……)
 
-![](images/image-39.png)
+![](./images/image-39.png)
 
 *不好意思，打扰了，是这张！模型架构乍一看有点难懂，但是没关系，我们后面会把它给讲清楚的！*
 
@@ -2390,7 +2390,7 @@ Transformer模型非常非常的激进，他直接抛弃了作为模型主体的
 
 上面那张图展示的就是Transformer的整体结构了，但乍一看会太过复杂。让我们先看下面这张图：
 
-![](images/image-35.png)
+![](./images/image-35.png)
 
 *图源[【知乎】Transformer模型详解(图解最完整版)](https://zhuanlan.zhihu.com/p/338817680)，By 知乎用户[初识CV](https://www.zhihu.com/people/AI_team-WSF)*
 
@@ -2400,7 +2400,7 @@ Transformer模型非常非常的激进，他直接抛弃了作为模型主体的
 
 从这里开始，我们引用的图基本都来自[图解transformer | The Illustrated Transformer](http://t.csdn.cn/YFjLF) By Ann's Blog。
 
-![](images/image-33.png)
+![](./images/image-33.png)
 
 > 6个编码器组件的结构是相同的，但是他们之间的权重是不共享的，每个编码器都可以分为2个子层。
 >
@@ -2412,7 +2412,7 @@ Transformer模型非常非常的激进，他直接抛弃了作为模型主体的
 
 解码器组件也含有前面编码器中提到的两个层，区别在于这两个层之间还夹了一个注意力层，多出来的这个自注意力层的连接了编码器输出的隐状态，起到了和seq2seq中的attention一样的作用(如果忘了也不一定要回去复习，后面会图解的非常清楚滴)。
 
-![](images/Y1grbUVzBo9iNUxnyQYcwFmjnQf.png)
+![](./images/Y1grbUVzBo9iNUxnyQYcwFmjnQf.png)
 
 在解码器中，第一个Self-Attention和编码器的第一个自注意力层也是不同的。它是一个带掩码的自注意力层，带掩码的意思就是，对于一个总共有N个单词的词序列，在翻译到第K个单词时候，这个自注意力层只能注意到第1到第K个单词，而注意不到第K+1到第N个单词。后面我们会用一张图很清晰的展示什么是带掩码。
 
@@ -2426,7 +2426,7 @@ Transformer模型非常非常的激进，他直接抛弃了作为模型主体的
 >
 > 在Attention is All You Need原文中，他们采用了512维的词嵌入，这里为了方便展示，我们用4个格子来代表512维的词向量们。
 
-![](images/image-34.png)
+![](./images/image-34.png)
 
 #### 10.2.1.2 Positional Encoding，PE
 
@@ -2438,13 +2438,13 @@ Transformer中的编码器不只采用了词嵌入本身的Embedding，还为每
 
 通过Positional Encoding，模型可以确定每个单词的位置或不同单词之间的距离。
 
-![](images/image-54.png)
+![](./images/image-54.png)
 
 位置编码需要做到：每个位置对应的编码唯一；不论句子有多长，每两个相邻位置之间的距离都一样；所有的编码都要在一个有限的区间内，编码用到的数字不能爆炸上升(这其实真的很难做到！)。
 
 > 具体的，Transformer里的位置编码是这样做的：
 >
-> ![](images/image-55.png)
+> ![](./images/image-55.png)
 >
 > 它是一个和词嵌入同维的、sin和cos交替的向量。
 
@@ -2482,11 +2482,11 @@ Transformer中的编码器不只采用了词嵌入本身的Embedding，还为每
 
 在编码器的自注意力层中，我们训练三个权重不共享的512\*64的矩阵：${W}^Q$、${W}^K$、${W}^V$。对编码器的每个输入向量，都分别乘以这三个矩阵，计算出三个64维的向量：Query向量，Key向量和Value向量。
 
-![](images/image-53.png)
+![](./images/image-53.png)
 
 #### 10.2.2.2 计算注意力得分：Query和Key的点积
 
-![](images/image-52.png)
+![](./images/image-52.png)
 
 在Transformer的自注意力层里，假设输入的Embedding有N个：$[x_1,x_2,...,x_N]$，对于第k个输入$x_k$,进行点积的向量分别为：$x_k$对应的查询向量$q_k$,以及全部N个输入对应的向量：$k_1，k_2,...,k_k,...,k_N$。
 
@@ -2496,7 +2496,7 @@ Transformer中的编码器不只采用了词嵌入本身的Embedding，还为每
 
 标准的计算注意力分布的方法就是对注意力得分做一个Softmax。不过在原版的Transformer中，作者们先把注意力得分除以了一个8(Q、K、V向量的维度的根号值)。这是因为两个64维向量做点积算出来的标量还是很大的，如果不做额外的处理就直接去softmax的话，会导致Attention Distribution高度集中于当前位置的单词，但这显然不是我们想要的，我们还是想知道当前的单词和其他各种单词的联系。总之，这里的除以8更多的其实是一种基于实践的工程经验。
 
-![](images/image-51.png)
+![](./images/image-51.png)
 
 #### 10.2.2.4 将Value矩阵与注意力分布矩阵相乘，得到最后的Output
 
@@ -2504,7 +2504,7 @@ Transformer中的编码器不只采用了词嵌入本身的Embedding，还为每
 
 Transformer中的自注意力层也是一样，都是数学期望的思维。上一步我们计算出Attention Distribution为P(Thinking)=0.88、P(Machine)=0.12，在最后我们会用这个概率分布乘以对应的单词的Value向量。
 
-![](images/image-50.png)
+![](./images/image-50.png)
 
 最终单词 Thinking的输出 $v_1$等于所有单词 的值 $v_1$、$v_2$根据 attention 系数的比例加在一起得到：
 
@@ -2532,7 +2532,7 @@ Transformer中区别在于，查询矩阵$Q$和目标矩阵的转置$K^T$做了�
 
 矩阵的乘法运算并行性非常强，训练起来是非常快的！
 
-> ![](images/image-48.png)
+> ![](./images/image-48.png)
 
 ### 10.2.3 图解多头自注意力机制
 
@@ -2550,17 +2550,17 @@ Transformer中区别在于，查询矩阵$Q$和目标矩阵的转置$K^T$做了�
 
 Attention is All You Need原文中，Transformer用了8个Attention Heads。我们先用下图展示两头注意力：
 
-![](images/image-47.png)
+![](./images/image-47.png)
 
 对于同一个输入Thinking Machine，我们有8个权重矩阵组，因此最终会产生8个Z矩阵：
 
-![](images/image-46.png)
+![](./images/image-46.png)
 
 我们将这些矩阵连接起来，形成了一个2\*512维的矩阵；然后将其乘以一个产生最终输出的权重矩阵${W}^O$。
 
 下面的例子中，${W}^O$是一个512\*512的矩阵，最后我们得到了一个2\*512的Z矩阵，他的形状和最开始的输入一样。
 
-![](images/image-49.png)
+![](./images/image-49.png)
 
 ### 10.2.4 总结：自注意力层中发生了什么？
 
@@ -2572,7 +2572,7 @@ Attention is All You Need原文中，Transformer用了8个Attention Heads。我�
 
 * 多头注意力机制：多训练几个不同的权重矩阵组合，把他们最后得到的结果拼接到一起，提高信息收集维度的数量和鲁棒性。
 
-![](images/image-45.png)
+![](./images/image-45.png)
 
 自注意力层最终输出的一个N\*512的矩阵会输入给前馈神经网络。**嗯，所以它的形状和最开始的时候输入的矩阵是一样的**。即：一个多头自注意力层并不改变输入的东西的形状。
 
@@ -2588,7 +2588,7 @@ FFNN就是一个平平无奇的全连接层，和2.1.4中介绍的东西没有�
 
 既然同样是一个自回归语言模型，那么7.2.2提到的Teaching Force和计划采样、7.2.3中提到的Beam Search在Decoder中都是同样适用的。这里也不重复介绍了。
 
-![](images/image-44.png)
+![](./images/image-44.png)
 
 Decoder模型中的一些细节可能需要更多的输入才能讲清楚，所以现在我们试图去翻译I have a cat为中文。
 
@@ -2631,11 +2631,11 @@ a_{Cat,I} & a_{Cat,Have} & a_{Cat,a}& a_{Cat,Cat}
 
 编码器首先处理输入序列，输入序列经过了6个Encoder之后，第六个编码器会输出一个张量。该张量会被平等的送给每个Decoder的第二个注意力层，并通过一个共享参数的权重矩阵C转为8个Key矩阵和8个Value矩阵。
 
-![](images/image-60.png)
+![](./images/image-60.png)
 
 在这一层中，解码器组件使用自己的带掩码的第一层自注意力层产生的8个Z矩阵作为8种Query矩阵，并使用编码器传过来的8个Key和Value矩阵，来做我们前面提到过的多头自注意力的运算。
 
-![](images/image-62.png)
+![](./images/image-62.png)
 
 <因为在这一层中我们不仅用到了解码器上一层的输出，还用到了编码器的输出，所以就不能叫自注意力层了>
 
@@ -2651,7 +2651,7 @@ a_{Cat,I} & a_{Cat,Have} & a_{Cat,a}& a_{Cat,Cat}
 
 就像seq2seq一样，transformer的解码器中当前时间步的输出会作为下一个时间步的输入。
 
-![](images/image-61.png)
+![](./images/image-61.png)
 
 ## 10.4 Transformer模型总结
 
@@ -2709,7 +2709,7 @@ Transformer里可以调的参数其实并不多。
 
 * 事实上，Attention is NOT All You Need(`就像The Document is NOT All You Need一样，没有其他的参考文献还是不可能去扎实的掌握LLM的技术原理`)。后续的研究中发现，Transformer中的Resnet和MLP们都起到了很大的作用，缺一不可。如果只训练多头自注意力的话，最后的效果会非常糟糕。
 
-![](images/image-59.png)
+![](./images/image-59.png)
 
 
 
@@ -2743,7 +2743,7 @@ Transformer里可以调的参数其实并不多。
 
 > Inductive transfer learning has greatly impacted computer vision, but existing approaches in NLP still require task-specific modifications and training from scratch. **We propose Universal Language Model Fine-tuning (ULMFiT), an effective transfer learning method that can be applied to any task in NLP, and introduce techniques that are key for fine-tuning a language model.** Our method significantly outperforms the state-of-the-art on six text classification tasks, reducing the error by 18-24% on the majority of datasets. Furthermore, with only 100 labeled examples, it matches the performance of training from scratch on 100x more data. We open-source our pretrained models and code.
 
-![](images/image-57.png)
+![](./images/image-57.png)
 
 *它是Cookie Monster。ULM-FiT其实和他没有任何关系，用它来代表ULM-FiT纯粹是为了好玩儿😘！*
 
@@ -2852,7 +2852,7 @@ ULM-FiT之前，NLP领域的Fine-tuning一直存在过拟合、灾难性遗忘�
 
 GPT is short for **G**enerative **P**retrained **T**ransformer。其实GPT和BERT的区别就写在他们的脸上。GPT是Generative的，目的就是要生成。它是一个预训练的Transformer，因为目的就是要生成，所以是Decoder-Only的Auto-Regressive架构。相比之下，Bert的论文名字叫**BERT：Pre-training of Deep Bidirectional Transformers for Language Understanding。**是很深很深的、双向的Transformer编码器的堆叠，目的是自然语言理解。
 
-![](images/image-58.png)
+![](./images/image-58.png)
 
 ![](<images/截屏2023-04-20 下午5.40.50.png>)
 
@@ -2903,7 +2903,7 @@ GPT是一个Decoder-Only的结构，他根本就没有编码器，自然无从�
 
 
 
-![](images/image-56.png)
+![](./images/image-56.png)
 
 ### 12.1.2 GPT的训练范式是预训练+Fine-Tuning
 
@@ -3010,7 +3010,7 @@ $L_3(\mathcal C)=\lambda L_1(\mathcal C)+L_2(\mathcal C)$
 >
 > **A：但是我们可以Zero-Shot！**
 
-![](images/image-64.png)
+![](./images/image-64.png)
 
 ![](<images/截屏2023-04-23 下午10.15.30.png>)
 
@@ -3172,7 +3172,7 @@ OpenAI在论文中几乎没怎么透露模型训练的具体细节，对超参�
 
 ### 12.3.3 In Context Learning 上下文学习(ICL)
 
-![](images/image-63.png)
+![](./images/image-63.png)
 
 前面我们反复强调了GPT-3是不会做梯度下降、更改模型参数的。那么，它是怎么做的呢？——只做预测，不做训练！我们希望Transformer在做前向推理的时候，能够通过注意力机制，从我们给他的输入之中抽取出有用的信息，从而进行预测任务，而预测出来的结果其实也就是我们的任务指示了。**这就是上下文学习(In context learning)**。
 
@@ -3282,7 +3282,7 @@ Codex背后的论文：[【arxiv】Evaluating Large Language Models Trained on C
 
 # 13. 预训练语言模型的新范式：Prompting
 
-![](images/image-69.png)
+![](./images/image-69.png)
 
 参考*12.3*，GPT-3提出了一个重要的概念—**上下文学习(in-context learning, ICL)**。
 
@@ -3699,7 +3699,7 @@ $L_1(\mathcal U) =∑_ilogP(u_i|u_{i-k},u_{i-k+1}...,u_{i-1};\theta)$
 
 * 其次，舆论对于创业公司可能会好一些，但对于大公司真的是非常挑剔。参考文章：[Google apologises for Photos app's racist blunder](https://www.bbc.com/news/technology-33347866)，2015年Google上线了一款产品，可以去识别图像中的各种元素，例如Skycrapers、Cars等，结果把几个黑人识别成了Gorillas，即大猩猩。媒体们知道这件事后直接炸毛了，而Google也不得不疯狂道歉，后来甚至下架了产品。**好好的一款产品，就这么没了，嘻嘻**
 
-![](images/image-68.png)
+![](./images/image-68.png)
 
 * 中国和美国一样，也有很多不能碰的话题，而且一旦输出了非常不符合我们的核心价值观的内容、触痛到了一些不能碰的雷点，可能连产品带公司都给一次性封杀掉了。
 
@@ -3729,7 +3729,7 @@ $L_1(\mathcal U) =∑_ilogP(u_i|u_{i-k},u_{i-k+1}...,u_{i-1};\theta)$
 
 3. **通过第一和第二步，其实我们就得到了一个标注数据集**。利用Prompt(输入)+Labeler Demonstration(标准输出)，我们就可以用Fine-Tune的范式去微调GPT。
 
-![](images/image-65.png)
+![](./images/image-65.png)
 
 OpenAI把上述的这个微调GPT-3的流程称为**Supervised Fine-tuning，SFT**。原理上，它和微调别的东西其实没有什么区别。
 
@@ -3767,7 +3767,7 @@ OpenAI把上述的这个微调GPT-3的流程称为**Supervised Fine-tuning，SFT
 
 Step2的目的就在于此，我们想要训练出来一个好的奖励模型，让他给模型输出的结果去打分。
 
-![](images/image-66.png)
+![](./images/image-66.png)
 
 **训练出一个奖励模型(Reward Model，即RM)的步骤如下：**
 
@@ -3797,7 +3797,7 @@ Step2的目的就在于此，我们想要训练出来一个好的奖励模型，
 
 (事实上，如果细讲技术原理和工程问题的话，这一步还是很复杂的。怎么将熟悉的RL算法应用于如此大的一个模型一直是一个挑战。)
 
-![](images/image-67.png)
+![](./images/image-67.png)
 
 Step3讲的其实非常简略，只是讲了算法思想的程度。如果想要了解更多，可以参考：[ChatGPT 背后的“功臣”——RLHF 技术详解 By HuggingFace](https://mp.weixin.qq.com/s/TLQ3TdrB5gLb697AFmjEYQ)。
 
@@ -3987,7 +3987,7 @@ Self-consistency就是一个基于思维链的思想，去改变解码策略的�
 
 > 他们的怀疑基于以下观察：似乎只有在非线性或不连续地扩展任何模型的 per-token 错误率的度量下，模型才会出现涌现能力。例如，在 BIG-Bench 任务中，>92% 的涌现能力是这两个度量下出现的：
 >
-> ![](images/image-76.png)
+> ![](./images/image-76.png)
 >
 > 这就为 LLMs 的涌现能力的起源提出了另一种解释的可能性：尽管模型族的 per-token 错误率会随着模型规模的增加进行平滑、持续且可预测地变化，但**看似尖锐和不可预测的变化可能是由研究者选择的测量方法引起的**。
 > 也就是说，涌现能力可能是一种海市蜃楼，主要是由于研究者选择了一种非线性或不连续地改变 per-token 错误率的度量，部分原因是由于拥有太少的测试数据，不足以准确估计较小模型的性能(从而导致较小的模型看起来完全不能执行任务)，另一部分原因是由于评估了太少的大规模模型。
@@ -4005,7 +4005,7 @@ Self-consistency就是一个基于思维链的思想，去改变解码策略的�
 
 # 14. 为什么它诞生之初远比GPT出风头？图解芝麻街家族新员BERT！(2018.10)
 
-![](images/image-75.png)
+![](./images/image-75.png)
 
 *BERT要出来装逼了，Hold My Beer!(可是前面先把GPT讲完了诶。。。就是说装的不是很逼)*
 
@@ -4013,7 +4013,7 @@ Self-consistency就是一个基于思维链的思想，去改变解码策略的�
 
 ## 14.1 站在巨人的肩膀上：NLP封神榜
 
-![](images/image-74.png)
+![](./images/image-74.png)
 
 *<图片是[Ann's Blog](https://lolitasian.blog.csdn.net/?type=blog)画的，怪好看的，就拿来用惹！>*
 
@@ -4027,7 +4027,7 @@ BERT 是建立在NLP领域中涌现的许多聪明想法之上的，包括但不
 
 ***Bert Base：12层编码器，768维词嵌入，12个注意力头(对标GPT)***
 
-![](images/image-77.png)
+![](./images/image-77.png)
 
 这张图讲的非常简单，对比了BERT、OpenAI和ELMo，其中ELMo是相对比较落后的，因为它没有用Transformer，而是只是用了双向的LSTM模型，把一个从左到右的RNN和一个从右到左的RNN拼接起来。GPT和BERT都是用了Transformer，但GPT用的是解码器，所以在当前时间步，“注意”不到后面时间步的信息。参考第二张图·，它是没有向左的箭头的。而BERT则是用了编码器，所以可以看到全部时间步的信息。这样一来，模型的训练会变得容易很多，让他去做判别式的任务(多分类)，就容易以更小的数据集、更小的参数数量体现出更强的效果。
 
@@ -4037,7 +4037,7 @@ BERT 是建立在NLP领域中涌现的许多聪明想法之上的，包括但不
 
 后面我们会很详细的讲解如何Google具体是如何去基于大语料去做自监督学习的。
 
-![](images/image-78.png)
+![](./images/image-78.png)
 
 ## 14.4 BERT的词嵌入：是3个嵌入之和
 
@@ -4055,7 +4055,7 @@ BERT 是建立在NLP领域中涌现的许多聪明想法之上的，包括但不
 >
 > * 训练目标：当模型遇见 `[mask]` token时，则根据学习得到的上下文语义去预测该位置可能的词，因此，训练的目标是对整个词表上的分类任务，可以使用交叉信息熵作为目标函数。
 >
-> ![](images/image-73.png)
+> ![](./images/image-73.png)
 >
 > 因此以BERT为例，首先喂入一个文本`It is very cold today, we need to wear more clothes.` ，然后随机mask掉一个token，并结合一些特殊标记得到：`[cls] It is very cold today, we need to [mask] more clothes. [sep]` ，喂入到多层的Transformer结构中，则可以得到最后一层每个token的隐状态向量。MLM则通过在`[mask]`头部添加一个MLP映射到词表上，得到所有词预测的概率分布。
 
@@ -4073,7 +4073,7 @@ BERT其实还有另一个预训练任务，即下一句 at预测(Next Sentence P
 
 在BERT中，NSP任务则视为sentence-pair任务，例如输入两个句子`S1：It is very cold today.` 和 `S2：We need to wear more clothes.`，通过拼接特殊字符后，得到：`[cls] It is very cold today. [sep] We need to wear more clothes. [sep]`，然后喂入到多层Transformer中，可以得到`[cls]`token的隐状态向量，同样通过MLP映射到一个3分类上获得各个类的概率分布：
 
-![](images/FiXnbmX7jo7YqdxTnZXcsEXRnPe.png)
+![](./images/FiXnbmX7jo7YqdxTnZXcsEXRnPe.png)
 
 **然而，NSP这个任务有点过于简单了，后续的研究中学者们发现NSP对实验的效果并没有太多正向影响，因此均删除了NSP的任务，在后续的预训练语言模型中，也纷纷提出其他的预训练目标。**
 
@@ -4202,11 +4202,11 @@ BERT其实还有另一个预训练任务，即下一句 at预测(Next Sentence P
 
 语言模型的发展历程其实也是NLP的发展历程。因为NLP原先有如此多的彼此割裂子任务，我们原先搞一个对话机器人，如微软小冰，会有一些极其复杂的中间任务。
 
-![](images/image-72.png)
+![](./images/image-72.png)
 
 大道至简，这些中间任务的存在本身就是NLP发展水平不够高的一种体现。随着语言模型的发展和人们对AGI的追求，模型逐渐从只能处理某一下游任务变成了一个通才。NLP十项全能竞赛与多任务学习让我们看到了培养通才LM的曙光，ULM-FiT让类似CV领域的迁移学习在NLP也成为可能。而到了GPT之后我们就都知道了，整个模型是端到端的，就是一个12/48/96层解码器的大号Transformer，没这些中间任务，就能很好的实现和人的对答。
 
-![](images/image-71.png)
+![](./images/image-71.png)
 
 > **截止23年3月底，语言模型发展走过了三个阶段：**
 >
@@ -4218,7 +4218,7 @@ BERT其实还有另一个预训练任务，即下一句 at预测(Next Sentence P
 >
 > [原文](https://blog.csdn.net/qq_36426650/article/details/120607050)
 
-![](images/image-70.png)
+![](./images/image-70.png)
 
 
 # 从零开始LLM

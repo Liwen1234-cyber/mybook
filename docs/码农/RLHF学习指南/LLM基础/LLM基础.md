@@ -27,11 +27,11 @@
 
 * [transformer中的attention为什么scaled? - 知乎](https://www.zhihu.com/question/339723385)
 
-![](images/图片-5.png)
+![](./images/图片-5.png)
 
-![](images/图片.png)
+![](./images/图片.png)
 
-![](images/图片-1.png)
+![](./images/图片-1.png)
 
 * [拆解Transformer模型！_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV1JVf6YYEV8/?spm_id_from=333.1007.tianma.1-2-2.click\&vd_source=7c949e4a05d71c995549bb422d167212)
 
@@ -43,101 +43,101 @@
 
 # 🎛️位置编码
 
-![](images/图片-2.png)
+![](./images/图片-2.png)
 
 > **绝对位置编码 VS 相对位置编码**
 
-![](images/图片-3.png)
+![](./images/图片-3.png)
 
 ## Sinusoidal（绝对）
 
-![](images/图片-4.png)
+![](./images/图片-4.png)
 
 ## RoPE（即相对又绝对 但是相对）
 
 > **为什么需要RoPE？正余弦不够吗？**
 
-![](images/image.png)
+![](./images/image.png)
 
-![](images/image-1.png)
-
-
-
-![](images/image-2.png)
-
-![](images/image-3.png)
-
-![](images/image-4.png)
-
-![](images/image-5.png)
-
-![](images/image-6.png)
-
-![](images/image-7.png)
-
-![](images/image-8.png)
-
-![](images/image-9.png)
-
-![](images/image-10.png)
-
-![](images/image-11.png)
-
-![](images/image-12.png)
+![](./images/image-1.png)
 
 
 
-![](images/图片-15.png)
+![](./images/image-2.png)
 
-![](images/图片-16.png)
+![](./images/image-3.png)
 
-![](images/图片-11.png)
+![](./images/image-4.png)
 
-![](images/图片-9.png)
+![](./images/image-5.png)
 
-![](images/图片-10.png)
+![](./images/image-6.png)
 
-![](images/图片-13.png)
+![](./images/image-7.png)
 
-![](images/图片-8.png)
+![](./images/image-8.png)
+
+![](./images/image-9.png)
+
+![](./images/image-10.png)
+
+![](./images/image-11.png)
+
+![](./images/image-12.png)
+
+
+
+![](./images/图片-15.png)
+
+![](./images/图片-16.png)
+
+![](./images/图片-11.png)
+
+![](./images/图片-9.png)
+
+![](./images/图片-10.png)
+
+![](./images/图片-13.png)
+
+![](./images/图片-8.png)
 
 **二维**
 
-![](images/图片-14.png)
+![](./images/图片-14.png)
 
 **多维**
 
-![](images/图片-12.png)
+![](./images/图片-12.png)
 
 **离得越远，attn越低，且呈波纹**
 
-![](images/图片-7.png)
+![](./images/图片-7.png)
 
 
 
 > **RoPE特点**
 
-![](images/图片-6.png)
+![](./images/图片-6.png)
 
-![](images/图片-27.png)
+![](./images/图片-27.png)
 
 ## YaRN（调整版RoPE 相对）
 
-![](images/图片-30.png)
+![](./images/图片-30.png)
 
-![](images/图片-28.png)
+![](./images/图片-28.png)
 
 **PI**
 
-![](images/图片-25.png)
+![](./images/图片-25.png)
 
 **NTK-Aware**
 
-![](images/图片-23.png)
+![](./images/图片-23.png)
 
 ## ALiBi（相对）
 
-![](images/图片-26.png)
+![](./images/图片-26.png)
 
 # ⛓思维链（CoT）
 
@@ -145,25 +145,25 @@
 
 **A：**
 
-![](images/图片-29.png)
+![](./images/图片-29.png)
 
 **e.g.**
 
-![](images/图片-22.png)
+![](./images/图片-22.png)
 
 ## **多数投票提高CoT性能——自洽性（Self-consistency）**
 
-![](images/图片-24.png)
+![](./images/图片-24.png)
 
 ## **LtM （Least to Most prompting）提示**
 
-![](images/图片-31.png)
+![](./images/图片-31.png)
 
 ## **缺陷**
 
-![](images/图片-21.png)
+![](./images/图片-21.png)
 
-![](images/图片-20.png)
+![](./images/图片-20.png)
 
 Reference:[大模型思维链（Chain-of-Thought）技术原理](https://www.zhihu.com/tardis/zm/art/629087587?source_id=1003)
 
@@ -175,31 +175,31 @@ Reference:[大模型思维链（Chain-of-Thought）技术原理](https://www.zhi
 
 # 🪄模型量化
 
-![](images/图片-19.png)
+![](./images/图片-19.png)
 
-![](images/图片-18.png)
+![](./images/图片-18.png)
 
 > **对称量化（但有区间浪费）**
 
-![](images/图片-17.png)
+![](./images/图片-17.png)
 
 > **非对称量化（无符号数）**
 
-![](images/图片-40.png)
+![](./images/图片-40.png)
 
 > **比较**
 
-![](images/图片-45.png)
+![](./images/图片-45.png)
 
-![](images/图片-44.png)
+![](./images/图片-44.png)
 
-![](images/图片-43.png)
+![](./images/图片-43.png)
 
 # ⚖️LoRA
 
 ## 手撕
 
-![](images/lora.png)
+![](./images/lora.png)
 
 ***
 
@@ -207,11 +207,11 @@ Reference:[大模型思维链（Chain-of-Thought）技术原理](https://www.zhi
 
 * [【12】LoRA、QLoRA 讲解-K1zE-稍后再看-哔哩哔哩视频](https://www.bilibili.com/list/watchlater?oid=113949508899610\&bvid=BV1euPkerEtL\&spm_id_from=333.1007.top_right_bar_window_view_later.content.click)
 
-![](images/图片-41.png)
+![](./images/图片-41.png)
 
-![](images/图片-42.png)
+![](./images/图片-42.png)
 
-![](images/图片-36.png)
+![](./images/图片-36.png)
 
 * [三分钟学会大模型PEFT的LORA算法 lora_rank， lora_alpha_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV1wq421w7H8/?spm_id_from=333.999.0.0\&vd_source=7c949e4a05d71c995549bb422d167212)
 
@@ -225,7 +225,7 @@ Reference:[大模型思维链（Chain-of-Thought）技术原理](https://www.zhi
 
 
 
-![](images/图片-35.png)
+![](./images/图片-35.png)
 
 * [【研1基本功 （真的很简单）MoE】混合专家模型—作业：写一个MoELoRA_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV14142117Dw?spm_id_from=333.788.recommend_more_video.1\&vd_source=7c949e4a05d71c995549bb422d167212)
 
@@ -245,29 +245,29 @@ Reference:[大模型思维链（Chain-of-Thought）技术原理](https://www.zhi
 
 * [大模型推理加速：看图学KV Cache - 知乎](https://zhuanlan.zhihu.com/p/662498827)
 
-![](images/图片-39.png)
+![](./images/图片-39.png)
 
 # 😮ATTENTION
 
 ## 原始Attention
 
-![](images/图片-38.png)
+![](./images/图片-38.png)
 
 ## ⚡Flash Attention
 
-![](images/图片-37.png)
+![](./images/图片-37.png)
 
 > **解决Memo-bound**
 
-![](images/图片-33.png)
+![](./images/图片-33.png)
 
-![](images/图片-34.png)
+![](./images/图片-34.png)
 
 
 
 > **分块进入HBM，分块算**
 
-![](images/图片-32.png)
+![](./images/图片-32.png)
 
 > **但是SM是按行算的，如何SM分块计算**
 
@@ -275,77 +275,77 @@ Safe-SM， 减去最大值防止float16溢出
 
 基于Safe-SM，进行分块
 
-![](images/图片-55.png)
+![](./images/图片-55.png)
 
-![](images/图片-57.png)
+![](./images/图片-57.png)
 
 > **算法流程**
 
-![](images/图片-56.png)
+![](./images/图片-56.png)
 
 
 
-![](images/图片-58.png)
+![](./images/图片-58.png)
 
-![](images/图片-52.png)
+![](./images/图片-52.png)
 
-![](images/image-13.png)
+![](./images/image-13.png)
 
 
 
 ## ⚡Sparse Attention
 
-![](images/图片-51.png)
+![](./images/图片-51.png)
 
 ## ⚡DeepSeek Native Sparse Attention
 
 ### 整体优化部分
 
-![](images/图片-53.png)
+![](./images/图片-53.png)
 
 ### Kernel优化
 
-![](images/图片-54.png)
+![](./images/图片-54.png)
 
-![](images/图片-59.png)
+![](./images/图片-59.png)
 
-![](images/图片-50.png)
+![](./images/图片-50.png)
 
-![](images/图片-49.png)
+![](./images/图片-49.png)
 
-![](images/图片-48.png)
+![](./images/图片-48.png)
 
 * 压缩注意力：把控全局粗粒度信息
 
-![](images/图片-46.png)
+![](./images/图片-46.png)
 
 * 选择注意力：把控局部相关重要信息
 
-![](images/图片-47.png)
+![](./images/图片-47.png)
 
 * 滑窗注意力：把控临近紧密信息
 
-![](images/图片-72.png)
+![](./images/图片-72.png)
 
-![](images/图片-74.png)
+![](./images/图片-74.png)
 
-![](images/图片-73.png)
+![](./images/图片-73.png)
 
 
 
 把三种注意力输出进行合并，通过门控机制（线性变化+sigmoid）为最终注意力输出
 
-![](images/图片-71.png)
+![](./images/图片-71.png)
 
 ## ⚡(Efficient) Linear Attention
 
-![](images/图片-69.png)
+![](./images/图片-69.png)
 
-![](images/图片-67.png)
+![](./images/图片-67.png)
 
 ## ⚡Infinity Attention
 
-![](images/图片-66.png)
+![](./images/图片-66.png)
 
 # ⚡MHA/MQA/GQA/MLA
 
@@ -361,39 +361,39 @@ Safe-SM， 减去最大值防止float16溢出
 
 **三者的缓存量**
 
-![](images/图片-65.png)
+![](./images/图片-65.png)
 
 **MLA的矩阵融合**
 
-![](images/图片-70.png)
+![](./images/图片-70.png)
 
 
 
 **考虑RoPE，无法矩阵融合**
 
-![](images/图片-68.png)
+![](./images/图片-68.png)
 
 **考虑拼接，但需缓存一共享特征（此特征用于计算带位置编码的K向量）**
 
-![](images/图片-63.png)
+![](./images/图片-63.png)
 
 **再看原论文图像**
 
-![](images/图片-64.png)
+![](./images/图片-64.png)
 
 # 🔢MTP
 
 直觉理解
 
-![](images/图片-60.png)
+![](./images/图片-60.png)
 
 ## 原始MTP
 
-![](images/图片-61.png)
+![](./images/图片-61.png)
 
 ## DeepSeekMTP
 
-![](images/图片-62.png)
+![](./images/图片-62.png)
 
 #
 
