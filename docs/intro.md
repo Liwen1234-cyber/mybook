@@ -16,6 +16,8 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-13">Bonsai 在 M2 安装</a>- by est - Apr 1, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/2026/04/01/why-not-you-in-hell/">地狱十八层，为何没有你？</a>- by onojyun - Apr 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/shiqu-xuesheng-shidai/">逝去的学生时代</a>- by stephenleng - Mar 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/2026/03/31/how-so-what-now/">如何呢，又能怎？</a>- by onojyun - Mar 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11693">中位数（Median）简介</a>- by sci_spaces - Mar 31, 2026</li>
@@ -41,11 +43,9 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://mobius.blog/2026/03/20/%e9%ab%98%e8%80%83%e6%8a%bc%e9%a2%98/">高考押题</a>- by onojyun - Mar 20, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-389.html">科技爱好者周刊（第 389 期）：未来如何招聘程序员</a>- by ruanyifeng - Mar 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/cai-chan-yu-jin-qian-yu-wu-yu/">如何对待财产欲，即金钱欲和物欲的总和</a>- by stephenleng - Mar 19, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/2026/03/19/how-bullies-are-created/">霸凌者，是如何被制造出来的？</a>- by onojyun - Mar 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11664">Attention Residuals 回忆录</a>- by sci_spaces - Mar 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-11">tmux enables AIs to operate servers safely</a>- by est - Mar 17, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/yayi-youhuo-zhongguo-jiaoyu/">压抑与诱惑：中国教育摧残人性和人类本性的两种方式</a>- by stephenleng - Mar 14, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-10">chat.est.im launches at 3.14</a>- by est - Mar 14, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/yayi-youhuo-zhongguo-jiaoyu/">压抑与诱惑：中国教育摧残人性和人类本性的两种方式</a>- by stephenleng - Mar 14, 2026</li><!-- BLOG:END -->
 
 </details>
 
