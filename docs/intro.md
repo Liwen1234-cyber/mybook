@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=rFX6_4j31rs"><img width="200px" src="http://img.youtube.com/vi/rFX6_4j31rs/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=rFX6_4j31rs">清明节前两名访民祭奠杨佳，竟遭警察拦截行政拘留。 20万粉丝俄罗斯旅行博主在中国旅行被大叔骚扰，“会说中文你可以做我女朋友”，博主被吓到连连后仰，大叔对其紧追不舍【雪花每日新闻】</a></td>
+<td>Apr 2, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=2Vce2_Y-no8"><img width="200px" src="http://img.youtube.com/vi/2Vce2_Y-no8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=2Vce2_Y-no8">过去一周内中国频发无差别攻击事件，50岁男子开铲车冲向北京房山大韩继集市乱撞，官方全面封杀消息。【雪花每日新闻】</a></td>
 <td>Mar 30, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Mar 23, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=vXb2QYOUzl4"><img width="200px" src="http://img.youtube.com/vi/vXb2QYOUzl4/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=vXb2QYOUzl4">加快語言模型生成速度 &lpar;1/2&rpar;：Flash Attention</a></td>
-<td>Mar 23, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=6XqEqhOwQUk"><img width="200px" src="http://img.youtube.com/vi/6XqEqhOwQUk/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=6XqEqhOwQUk">成都“社会信用黑名单”升级，少数民族学生被重点监控，跨省也要终身追踪孙志刚逝世23周年，曾用生命终结非法收容制度【雪花每日新闻】</a></td>
-<td>Mar 22, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Mar 23, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
