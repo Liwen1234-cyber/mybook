@@ -16,6 +16,8 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/2026/04/03/one-million-six-hundred-thousand-words/">第一百六十万字</a>- by onojyun - Apr 3, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-391.html">科技爱好者周刊（第 391 期）：AI 的贫富分化</a>- by ruanyifeng - Apr 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-13">物权</a>- by est - Apr 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-13">Bonsai 在 M2 安装</a>- by est - Apr 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/2026/04/01/why-not-you-in-hell/">地狱十八层，为何没有你？</a>- by onojyun - Apr 1, 2026</li>
@@ -41,11 +43,9 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://mobius.blog/2026/03/22/%e8%80%81%e5%a4%b4/">老头</a>- by onojyun - Mar 22, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/kimi-cursor.html">套壳中国大模型撑起500亿美元估值？扒一扒 Cursor 的&quot;套壳&quot;疑云</a>- by ruanyifeng - Mar 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-08">如果拿 token 抵工资会发生什么？</a>- by est - Mar 20, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/2026/03/20/%e9%ab%98%e8%80%83%e6%8a%bc%e9%a2%98/">高考押题</a>- by onojyun - Mar 20, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-389.html">科技爱好者周刊（第 389 期）：未来如何招聘程序员</a>- by ruanyifeng - Mar 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/cai-chan-yu-jin-qian-yu-wu-yu/">如何对待财产欲，即金钱欲和物欲的总和</a>- by stephenleng - Mar 19, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11664">Attention Residuals 回忆录</a>- by sci_spaces - Mar 19, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-11">tmux enables AIs to operate servers safely</a>- by est - Mar 17, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11664">Attention Residuals 回忆录</a>- by sci_spaces - Mar 19, 2026</li><!-- BLOG:END -->
 
 </details>
 
