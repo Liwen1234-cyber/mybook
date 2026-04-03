@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=zoQaRmLter8"><img width="200px" src="http://img.youtube.com/vi/zoQaRmLter8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=zoQaRmLter8">张雪机车夺冠，称重庆政府的支持是“一个子儿也没有”，人民日报回应“政府的托举有形与无形并存，有为与无为相济”。“中国首父”徐波被特朗普发文阴阳，“前女友称其通过代孕拥有超过300个孩子【雪花每日新闻】</a></td>
+<td>Apr 3, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=rFX6_4j31rs"><img width="200px" src="http://img.youtube.com/vi/rFX6_4j31rs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=rFX6_4j31rs">清明节前两名访民祭奠杨佳，竟遭警察拦截行政拘留。 20万粉丝俄罗斯旅行博主在中国旅行被大叔骚扰，“会说中文你可以做我女朋友”，博主被吓到连连后仰，大叔对其紧追不舍【雪花每日新闻】</a></td>
 <td>Apr 2, 2026</td></tr>
@@ -88,9 +91,6 @@ slug: /
 <td>Mar 24, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=fDQaadKysSA"><img width="200px" src="http://img.youtube.com/vi/fDQaadKysSA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=fDQaadKysSA">加快語言模型生成速度 &lpar;2/2&rpar;：KV Cache</a></td>
-<td>Mar 23, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=vXb2QYOUzl4"><img width="200px" src="http://img.youtube.com/vi/vXb2QYOUzl4/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=vXb2QYOUzl4">加快語言模型生成速度 &lpar;1/2&rpar;：Flash Attention</a></td>
 <td>Mar 23, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
