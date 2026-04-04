@@ -62,36 +62,36 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
-<tr> <td> <a href="https://www.youtube.com/watch?v=7YEnLiWdnWw"> <img width="200px" src="http://img.youtube.com/vi/7YEnLiWdnWw/maxresdefault.jpg"> </a> </td>
-<td> <a href="https://www.youtube.com/watch?v=7YEnLiWdnWw"> 包帝不死，走线不止！中国人从中美洲转战巴尔干，狂奔德国申请庇护。“馆长”陈之汉抱怨国民党主席郑丽文不带自己去见习近平。俄罗斯怒拒 22 吨中国鸡肉，称抗生素超标。【雪花每日新闻】</a> </td>
-<td> Apr 3, 2026 </td> </tr>
-<tr> <td> <a href="https://www.youtube.com/watch?v=zoQaRmLter8"> <img width="200px" src="http://img.youtube.com/vi/zoQaRmLter8/maxresdefault.jpg"> </a> </td>
-<td> <a href="https://www.youtube.com/watch?v=zoQaRmLter8"> 张雪机车夺冠，称重庆政府的支持是“一个子儿也没有”，人民日报回应“政府的托举有形与无形并存，有为与无为相济”。“中国首父”徐波被特朗普发文阴阳，“前女友称其通过代孕拥有超过 300 个孩子【雪花每日新闻】</a> </td>
-<td> Apr 3, 2026 </td> </tr>
-<tr> <td> <a href="https://www.youtube.com/watch?v=rFX6_4j31rs"> <img width="200px" src="http://img.youtube.com/vi/rFX6_4j31rs/maxresdefault.jpg"> </a> </td>
-<td> <a href="https://www.youtube.com/watch?v=rFX6_4j31rs"> 清明节前两名访民祭奠杨佳，竟遭警察拦截行政拘留。 20 万粉丝俄罗斯旅行博主在中国旅行被大叔骚扰，“会说中文你可以做我女朋友”，博主被吓到连连后仰，大叔对其紧追不舍【雪花每日新闻】</a> </td>
-<td> Apr 2, 2026 </td> </tr>
-<tr> <td> <a href="https://www.youtube.com/watch?v=2Vce2_Y-no8"> <img width="200px" src="http://img.youtube.com/vi/2Vce2_Y-no8/maxresdefault.jpg"> </a> </td>
-<td> <a href="https://www.youtube.com/watch?v=2Vce2_Y-no8"> 过去一周内中国频发无差别攻击事件，50 岁男子开铲车冲向北京房山大韩继集市乱撞，官方全面封杀消息。【雪花每日新闻】</a> </td>
-<td> Mar 30, 2026 </td> </tr>
-<tr> <td> <a href="https://www.youtube.com/watch?v=Ll-wk8x3G_g"> <img width="200px" src="http://img.youtube.com/vi/Ll-wk8x3G_g/maxresdefault.jpg"> </a> </td>
-<td> <a href="https://www.youtube.com/watch?v=Ll-wk8x3G_g"> 如何讓 Transformer 知道輸入 Token 的順序？Absolute、Relative、RoPE、到沒有 Positional Embedding </a> </td>
-<td> Mar 30, 2026 </td> </tr>
-<tr> <td> <a href="https://www.youtube.com/watch?v=ocsoAMYzJtU"> <img width="200px" src="http://img.youtube.com/vi/ocsoAMYzJtU/maxresdefault.jpg"> </a> </td>
-<td> <a href="https://www.youtube.com/watch?v=ocsoAMYzJtU"> 佛罗里达不养闲人，20 岁华裔姐弟自制炸弹试图袭击美空军基地。中共跨国镇压再次升级，中共间谍接近斯坦福学生监视留学生群体。网友转发“国民经济是如何被一头猪影响的”直播海报被封号【雪花每日新闻】</a> </td>
-<td> Mar 29, 2026 </td> </tr>
-<tr> <td> <a href="https://www.youtube.com/watch?v=uyk1D4fUODs"> <img width="200px" src="http://img.youtube.com/vi/uyk1D4fUODs/maxresdefault.jpg"> </a> </td>
-<td> <a href="https://www.youtube.com/watch?v=uyk1D4fUODs"> 东亚“赢学”，不是出路，而是绝路！“地狱内卷”的根源是阶层焦虑、资源分配不公！别再贩卖焦虑、鼓吹社达了！《特权与焦虑》[韩] 具海根 </a> </td>
-<td> Mar 28, 2026 </td> </tr>
-<tr> <td> <a href="https://www.youtube.com/watch?v=b2rUMPlakFQ"> <img width="200px" src="http://img.youtube.com/vi/b2rUMPlakFQ/maxresdefault.jpg"> </a> </td>
-<td> <a href="https://www.youtube.com/watch?v=b2rUMPlakFQ"> Manus 创始人回国配合中共国家发改委约谈被限制出境，meta 再次强调该交易与中共毫无关系。广东信宜因政府以“修路”为名疑似违法建设火葬场导致居民涌入市政府抗议，目前已有大量村民被捕【雪花每日新闻】</a> </td>
-<td> Mar 27, 2026 </td> </tr>
-<tr> <td> <a href="https://www.youtube.com/watch?v=PkxPyBxRfes"> <img width="200px" src="http://img.youtube.com/vi/PkxPyBxRfes/maxresdefault.jpg"> </a> </td>
-<td> <a href="https://www.youtube.com/watch?v=PkxPyBxRfes"> 临近雄安新区设立 9 周年，习近平再次前往鬼城雄安发表重要讲话，强调建设雄安千年大计完全正确性 毛泽东纪念馆展出毛泽东原味泳裤和打了 73 处补丁的睡衣，致力展现毛泽东寓伟大于平凡的生活细节【雪花每日新闻】</a> </td>
-<td> Mar 26, 2026 </td> </tr>
-<tr> <td> <a href="https://www.youtube.com/watch?v=8A_Dxgm_u34"> <img width="200px" src="http://img.youtube.com/vi/8A_Dxgm_u34/maxresdefault.jpg"> </a> </td>
-<td> <a href="https://www.youtube.com/watch?v=8A_Dxgm_u34"> 台湾公民课收录李文亮医生被训诫事件，称中国为“独裁共和国”。香港政府更新国安法，任何指明人士若不向港府提供设备密码或被罚款 10 万监禁 1 年。【雪花每日新闻】</a> </td>
-<td> Mar 24, 2026 </td> </tr> <!-- YOUTUBE:END -->
+<tr><td><a href="https://www.youtube.com/watch?v=loUegQ5swvA"><img width="200px" src="http://img.youtube.com/vi/loUegQ5swvA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=loUegQ5swvA">国科大博士竟然也是牢A粉丝？！极端谬论为何那么有市场？有些人的认知为何总是无法提升？《坏信念》尼尔·利维（Bad Beliefs, by Neil Levy）</a></td>
+<td>Apr 4, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=7YEnLiWdnWw"><img width="200px" src="http://img.youtube.com/vi/7YEnLiWdnWw/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=7YEnLiWdnWw">包帝不死，走线不止！中国人从中美洲转战巴尔干，狂奔德国申请庇护。“馆长”陈之汉抱怨国民党主席郑丽文不带自己去见习近平。俄罗斯怒拒22吨中国鸡肉，称抗生素超标。【雪花每日新闻】</a></td>
+<td>Apr 3, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=zoQaRmLter8"><img width="200px" src="http://img.youtube.com/vi/zoQaRmLter8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=zoQaRmLter8">张雪机车夺冠，称重庆政府的支持是“一个子儿也没有”，人民日报回应“政府的托举有形与无形并存，有为与无为相济”。“中国首父”徐波被特朗普发文阴阳，“前女友称其通过代孕拥有超过300个孩子【雪花每日新闻】</a></td>
+<td>Apr 3, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=rFX6_4j31rs"><img width="200px" src="http://img.youtube.com/vi/rFX6_4j31rs/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=rFX6_4j31rs">清明节前两名访民祭奠杨佳，竟遭警察拦截行政拘留。 20万粉丝俄罗斯旅行博主在中国旅行被大叔骚扰，“会说中文你可以做我女朋友”，博主被吓到连连后仰，大叔对其紧追不舍【雪花每日新闻】</a></td>
+<td>Apr 2, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=2Vce2_Y-no8"><img width="200px" src="http://img.youtube.com/vi/2Vce2_Y-no8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=2Vce2_Y-no8">过去一周内中国频发无差别攻击事件，50岁男子开铲车冲向北京房山大韩继集市乱撞，官方全面封杀消息。【雪花每日新闻】</a></td>
+<td>Mar 30, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=Ll-wk8x3G_g"><img width="200px" src="http://img.youtube.com/vi/Ll-wk8x3G_g/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Ll-wk8x3G_g">如何讓 Transformer 知道輸入 Token 的順序？Absolute、Relative、RoPE、到沒有 Positional Embedding</a></td>
+<td>Mar 30, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=ocsoAMYzJtU"><img width="200px" src="http://img.youtube.com/vi/ocsoAMYzJtU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=ocsoAMYzJtU">佛罗里达不养闲人，20岁华裔姐弟自制炸弹试图袭击美空军基地。中共跨国镇压再次升级，中共间谍接近斯坦福学生监视留学生群体。网友转发“国民经济是如何被一头猪影响的”直播海报被封号【雪花每日新闻】</a></td>
+<td>Mar 29, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=uyk1D4fUODs"><img width="200px" src="http://img.youtube.com/vi/uyk1D4fUODs/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=uyk1D4fUODs">东亚“赢学”，不是出路，而是绝路！“地狱内卷”的根源是阶层焦虑、资源分配不公！别再贩卖焦虑、鼓吹社达了！《特权与焦虑》[韩]具海根</a></td>
+<td>Mar 28, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=b2rUMPlakFQ"><img width="200px" src="http://img.youtube.com/vi/b2rUMPlakFQ/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=b2rUMPlakFQ">Manus创始人回国配合中共国家发改委约谈被限制出境，meta再次强调该交易与中共毫无关系。广东信宜因政府以“修路”为名疑似违法建设火葬场导致居民涌入市政府抗议，目前已有大量村民被捕【雪花每日新闻】</a></td>
+<td>Mar 27, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=PkxPyBxRfes"><img width="200px" src="http://img.youtube.com/vi/PkxPyBxRfes/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=PkxPyBxRfes">临近雄安新区设立9周年，习近平再次前往鬼城雄安发表重要讲话，强调建设雄安千年大计完全正确性 毛泽东纪念馆展出毛泽东原味泳裤和打了73处补丁的睡衣，致力展现毛泽东寓伟大于平凡的生活细节【雪花每日新闻】</a></td>
+<td>Mar 26, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
