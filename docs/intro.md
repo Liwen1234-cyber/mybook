@@ -16,36 +16,36 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
-<li style="padding-left: 20px;"> <a href="https://mobius.blog/2026/04/03/one-million-six-hundred-thousand-words/"> 第一百六十万字 </a>- by onojyun - Apr 3, 2026 </li>
-<li style="padding-left: 20px;"> <a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-391.html"> 科技爱好者周刊（第 391 期）：AI 的贫富分化 </a>- by ruanyifeng - Apr 3, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stderr-13"> 物权 </a>- by est - Apr 2, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stdout-13"> Bonsai 在 M2 安装 </a>- by est - Apr 1, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://mobius.blog/2026/04/01/why-not-you-in-hell/"> 地狱十八层，为何没有你？</a>- by onojyun - Apr 1, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://stephenleng.com/cn/shiqu-xuesheng-shidai/"> 逝去的学生时代 </a>- by stephenleng - Mar 31, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://mobius.blog/2026/03/31/how-so-what-now/"> 如何呢，又能怎？</a>- by onojyun - Mar 31, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://spaces.ac.cn/archives/11693"> 中位数（Median）简介 </a>- by sci_spaces - Mar 31, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://mobius.blog/2026/03/30/why-cognition-feels-like-insult/"> 谈论「认知」就是在羞辱他人吗？</a>- by onojyun - Mar 30, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://mobius.blog/2026/03/29/why-hatred-becomes-self-defense/"> 活在厌女与恐同狭缝中的深柜们 </a>- by onojyun - Mar 29, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stdin-09"> The Porsche Diffusion </a>- by est - Mar 28, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://mobius.blog/2026/03/27/i-dont-understand-is-the-real-answer/"> 看不懂就去问问 AI 吧！</a>- by onojyun - Mar 27, 2026 </li>
-<li style="padding-left: 20px;"> <a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-390.html"> 科技爱好者周刊（第 390 期）：没有语料，大模型就是智障 </a>- by ruanyifeng - Mar 26, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://stephenleng.com/cn/duidengxing-qinmi-guanxi-jichu/"> 对等性：亲密关系正常运转的基础 </a>- by stephenleng - Mar 26, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://spaces.ac.cn/archives/11673"> 基于流式幂迭代的 Muon 实现：2. 加速 </a>- by sci_spaces - Mar 26, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://mobius.blog/2026/03/26/the-problem-of-binary-thinking/"> 从张雪峰聊到认知水平 </a>- by onojyun - Mar 26, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stdout-12"> 首页和 404 更新 </a>- by est - Mar 25, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stdin-08"> 无用之用——或许 LLM 真的还不是 AGI </a>- by est - Mar 25, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://mobius.blog/2026/03/24/the-standard-answer-of-good-students/"> 好学生的标准答案 </a>- by onojyun - Mar 24, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stderr-12"> 发明后训练的人真是天才 </a>- by est - Mar 23, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stderr-11"> 看好 Taalas </a>- by est - Mar 23, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://mobius.blog/2026/03/23/karma-of-man-child/"> 巨婴的现世报 </a>- by onojyun - Mar 23, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stderr-10"> 码奸 </a>- by est - Mar 22, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stderr-09"> claw 会代替员工？</a>- by est - Mar 22, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://mobius.blog/2026/03/22/%e8%80%81%e5%a4%b4/"> 老头 </a>- by onojyun - Mar 22, 2026 </li>
-<li style="padding-left: 20px;"> <a href="http://www.ruanyifeng.com/blog/2026/03/kimi-cursor.html"> 套壳中国大模型撑起 500 亿美元估值？扒一扒 Cursor 的&quot; 套壳&quot; 疑云 </a>- by ruanyifeng - Mar 21, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://blog.est.im/2026/stderr-08"> 如果拿 token 抵工资会发生什么？</a>- by est - Mar 20, 2026 </li>
-<li style="padding-left: 20px;"> <a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-389.html"> 科技爱好者周刊（第 389 期）：未来如何招聘程序员 </a>- by ruanyifeng - Mar 19, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://stephenleng.com/cn/cai-chan-yu-jin-qian-yu-wu-yu/"> 如何对待财产欲，即金钱欲和物欲的总和 </a>- by stephenleng - Mar 19, 2026 </li>
-<li style="padding-left: 20px;"> <a href="https://spaces.ac.cn/archives/11664"> Attention Residuals 回忆录 </a>- by sci_spaces - Mar 19, 2026 </li> <!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/2026/04/04/bird_nest/">鸟窝</a>- by onojyun - Apr 4, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/2026/04/03/one-million-six-hundred-thousand-words/">第一百六十万字</a>- by onojyun - Apr 3, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-391.html">科技爱好者周刊（第 391 期）：AI 的贫富分化</a>- by ruanyifeng - Apr 3, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-13">物权</a>- by est - Apr 2, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-13">Bonsai 在 M2 安装</a>- by est - Apr 1, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/2026/04/01/why-not-you-in-hell/">地狱十八层，为何没有你？</a>- by onojyun - Apr 1, 2026</li>
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/shiqu-xuesheng-shidai/">逝去的学生时代</a>- by stephenleng - Mar 31, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/2026/03/31/how-so-what-now/">如何呢，又能怎？</a>- by onojyun - Mar 31, 2026</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11693">中位数（Median）简介</a>- by sci_spaces - Mar 31, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/2026/03/30/why-cognition-feels-like-insult/">谈论「认知」就是在羞辱他人吗？</a>- by onojyun - Mar 30, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/2026/03/29/why-hatred-becomes-self-defense/">活在厌女与恐同狭缝中的深柜们</a>- by onojyun - Mar 29, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-09">The Porsche Diffusion</a>- by est - Mar 28, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/2026/03/27/i-dont-understand-is-the-real-answer/">看不懂就去问问 AI 吧！</a>- by onojyun - Mar 27, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-390.html">科技爱好者周刊（第 390 期）：没有语料，大模型就是智障</a>- by ruanyifeng - Mar 26, 2026</li>
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/duidengxing-qinmi-guanxi-jichu/">对等性：亲密关系正常运转的基础</a>- by stephenleng - Mar 26, 2026</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11673">基于流式幂迭代的Muon实现：2. 加速</a>- by sci_spaces - Mar 26, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/2026/03/26/the-problem-of-binary-thinking/">从张雪峰聊到认知水平</a>- by onojyun - Mar 26, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-12">首页和404更新</a>- by est - Mar 25, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-08">无用之用——或许LLM真的还不是AGI</a>- by est - Mar 25, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/2026/03/24/the-standard-answer-of-good-students/">好学生的标准答案</a>- by onojyun - Mar 24, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-12">发明后训练的人真是天才</a>- by est - Mar 23, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-11">看好 Taalas</a>- by est - Mar 23, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/2026/03/23/karma-of-man-child/">巨婴的现世报</a>- by onojyun - Mar 23, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-10">码奸</a>- by est - Mar 22, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-09">claw会代替员工？</a>- by est - Mar 22, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/kimi-cursor.html">套壳中国大模型撑起500亿美元估值？扒一扒 Cursor 的&quot;套壳&quot;疑云</a>- by ruanyifeng - Mar 21, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-08">如果拿 token 抵工资会发生什么？</a>- by est - Mar 20, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-389.html">科技爱好者周刊（第 389 期）：未来如何招聘程序员</a>- by ruanyifeng - Mar 19, 2026</li>
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/cai-chan-yu-jin-qian-yu-wu-yu/">如何对待财产欲，即金钱欲和物欲的总和</a>- by stephenleng - Mar 19, 2026</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11664">Attention Residuals 回忆录</a>- by sci_spaces - Mar 19, 2026</li><!-- BLOG:END -->
 
 </details>
 
