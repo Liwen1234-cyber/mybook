@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=7c4AY1Q61Ec"><img width="200px" src="http://img.youtube.com/vi/7c4AY1Q61Ec/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=7c4AY1Q61Ec">日本声优林鼓子新作女主角因被中国粉丝抵制被取消，企划方社长无奈道歉大山深处老人每月百元养老金扛病痛！两会刚喊“加20元巨款”，养老金全买药还不够【雪花每日新闻】</a></td>
+<td>Apr 5, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=loUegQ5swvA"><img width="200px" src="http://img.youtube.com/vi/loUegQ5swvA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=loUegQ5swvA">国科大博士竟然也是牢A粉丝？！极端谬论为何那么有市场？有些人的认知为何总是无法提升？《坏信念》尼尔·利维（Bad Beliefs, by Neil Levy）</a></td>
 <td>Apr 4, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Mar 28, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=b2rUMPlakFQ"><img width="200px" src="http://img.youtube.com/vi/b2rUMPlakFQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=b2rUMPlakFQ">Manus创始人回国配合中共国家发改委约谈被限制出境，meta再次强调该交易与中共毫无关系。广东信宜因政府以“修路”为名疑似违法建设火葬场导致居民涌入市政府抗议，目前已有大量村民被捕【雪花每日新闻】</a></td>
-<td>Mar 27, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=PkxPyBxRfes"><img width="200px" src="http://img.youtube.com/vi/PkxPyBxRfes/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=PkxPyBxRfes">临近雄安新区设立9周年，习近平再次前往鬼城雄安发表重要讲话，强调建设雄安千年大计完全正确性 毛泽东纪念馆展出毛泽东原味泳裤和打了73处补丁的睡衣，致力展现毛泽东寓伟大于平凡的生活细节【雪花每日新闻】</a></td>
-<td>Mar 26, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Mar 27, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
