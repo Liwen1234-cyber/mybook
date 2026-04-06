@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/22377.html">爱没有标准，但是不爱有</a>- by onojyun - Apr 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22117.html">落红就是无情物</a>- by onojyun - Apr 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/21951.html">鸟窝</a>- by onojyun - Apr 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/21835.html">第一百六十万字</a>- by onojyun - Apr 3, 2026</li>
@@ -36,7 +37,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://mobius.blog/21573.html">从张雪峰聊到认知水平</a>- by onojyun - Mar 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-12">首页和404更新</a>- by est - Mar 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-08">无用之用——或许LLM真的还不是AGI</a>- by est - Mar 25, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/21558.html">好学生的标准答案</a>- by onojyun - Mar 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-12">发明后训练的人真是天才</a>- by est - Mar 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-11">看好 Taalas</a>- by est - Mar 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-10">码奸</a>- by est - Mar 22, 2026</li>
