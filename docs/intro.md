@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=QuCNjn9CzEA"><img width="200px" src="http://img.youtube.com/vi/QuCNjn9CzEA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=QuCNjn9CzEA">美军战斗机在伊朗被击落后成功救回全部机组，中共官媒集体造谣“美军炸死自家飞行员”，小粉红评论区狂欢，献计献策战俘折磨酷刑攻略。特朗普两度发文威胁伊朗打开霍尔木兹海峡，“不开放就等死”【雪花每日新闻】</a></td>
+<td>Apr 7, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=7c4AY1Q61Ec"><img width="200px" src="http://img.youtube.com/vi/7c4AY1Q61Ec/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=7c4AY1Q61Ec">日本声优林鼓子新作女主角因被中国粉丝抵制被取消，企划方社长无奈道歉大山深处老人每月百元养老金扛病痛！两会刚喊“加20元巨款”，养老金全买药还不够【雪花每日新闻】</a></td>
 <td>Apr 5, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Mar 29, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=uyk1D4fUODs"><img width="200px" src="http://img.youtube.com/vi/uyk1D4fUODs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=uyk1D4fUODs">东亚“赢学”，不是出路，而是绝路！“地狱内卷”的根源是阶层焦虑、资源分配不公！别再贩卖焦虑、鼓吹社达了！《特权与焦虑》[韩]具海根</a></td>
-<td>Mar 28, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=b2rUMPlakFQ"><img width="200px" src="http://img.youtube.com/vi/b2rUMPlakFQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=b2rUMPlakFQ">Manus创始人回国配合中共国家发改委约谈被限制出境，meta再次强调该交易与中共毫无关系。广东信宜因政府以“修路”为名疑似违法建设火葬场导致居民涌入市政府抗议，目前已有大量村民被捕【雪花每日新闻】</a></td>
-<td>Mar 27, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Mar 28, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
