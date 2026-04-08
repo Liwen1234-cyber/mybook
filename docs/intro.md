@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=HKNylK8RAWo"><img width="200px" src="http://img.youtube.com/vi/HKNylK8RAWo/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=HKNylK8RAWo">中国机房收到“翻墙”整改铁令，4月专项行动直指跨境违规，机场集体涨价或凉凉。国内自媒体震惊掌握一手消息，集体宣布“特朗普死了！”【雪花每日新闻】</a></td>
+<td>Apr 8, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=QuCNjn9CzEA"><img width="200px" src="http://img.youtube.com/vi/QuCNjn9CzEA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=QuCNjn9CzEA">美军战斗机在伊朗被击落后成功救回全部机组，中共官媒集体造谣“美军炸死自家飞行员”，小粉红评论区狂欢，献计献策战俘折磨酷刑攻略。特朗普两度发文威胁伊朗打开霍尔木兹海峡，“不开放就等死”【雪花每日新闻】</a></td>
 <td>Apr 7, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Mar 30, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ocsoAMYzJtU"><img width="200px" src="http://img.youtube.com/vi/ocsoAMYzJtU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ocsoAMYzJtU">佛罗里达不养闲人，20岁华裔姐弟自制炸弹试图袭击美空军基地。中共跨国镇压再次升级，中共间谍接近斯坦福学生监视留学生群体。网友转发“国民经济是如何被一头猪影响的”直播海报被封号【雪花每日新闻】</a></td>
-<td>Mar 29, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=uyk1D4fUODs"><img width="200px" src="http://img.youtube.com/vi/uyk1D4fUODs/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=uyk1D4fUODs">东亚“赢学”，不是出路，而是绝路！“地狱内卷”的根源是阶层焦虑、资源分配不公！别再贩卖焦虑、鼓吹社达了！《特权与焦虑》[韩]具海根</a></td>
-<td>Mar 28, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Mar 29, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
