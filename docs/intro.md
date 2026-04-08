@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/22502.html">西西弗斯会想操他推的巨石吗？</a>- by onojyun - Apr 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/diyuxing-pubianren/">超越地域性与普遍人</a>- by stephenleng - Apr 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11697">基于流式幂迭代的Muon实现：3. 雕琢</a>- by sci_spaces - Apr 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22414.html">当“谁弱谁有理”遭遇“程序正义”</a>- by onojyun - Apr 7, 2026</li>
@@ -33,7 +34,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://mobius.blog/21657.html">谈论“认知”是在羞辱他人吗？</a>- by onojyun - Mar 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/21632.html">活在厌女与恐同狭缝中的深柜们</a>- by onojyun - Mar 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-09">The Porsche Diffusion</a>- by est - Mar 28, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/21582.html">看不懂就去问问 AI 吧！</a>- by onojyun - Mar 27, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-390.html">科技爱好者周刊（第 390 期）：没有语料，大模型就是智障</a>- by ruanyifeng - Mar 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/duidengxing-qinmi-guanxi-jichu/">对等性：亲密关系正常运转的基础</a>- by stephenleng - Mar 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11673">基于流式幂迭代的Muon实现：2. 加速</a>- by sci_spaces - Mar 26, 2026</li>
