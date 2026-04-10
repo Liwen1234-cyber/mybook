@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=PBdjJxQQAdc"><img width="200px" src="http://img.youtube.com/vi/PBdjJxQQAdc/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=PBdjJxQQAdc">从台独辣妹到统战兔女郎！郑丽文大陆行惊吓连连。天津超算中心遭黑客血洗，1万TB军工核武机密被贱卖暗网！币安赵长鹏自爆：2020年遭中国政府索要30%“保护费”，员工家属遭骚扰【雪花每日新闻】</a></td>
+<td>Apr 10, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=HKNylK8RAWo"><img width="200px" src="http://img.youtube.com/vi/HKNylK8RAWo/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=HKNylK8RAWo">中国机房收到“翻墙”整改铁令，4月专项行动直指跨境违规，机场集体涨价或凉凉。国内自媒体震惊掌握一手消息，集体宣布“特朗普死了！”【雪花每日新闻】</a></td>
 <td>Apr 8, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Mar 30, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Ll-wk8x3G_g"><img width="200px" src="http://img.youtube.com/vi/Ll-wk8x3G_g/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Ll-wk8x3G_g">如何讓 Transformer 知道輸入 Token 的順序？Absolute、Relative、RoPE、到沒有 Positional Embedding</a></td>
-<td>Mar 30, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=ocsoAMYzJtU"><img width="200px" src="http://img.youtube.com/vi/ocsoAMYzJtU/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=ocsoAMYzJtU">佛罗里达不养闲人，20岁华裔姐弟自制炸弹试图袭击美空军基地。中共跨国镇压再次升级，中共间谍接近斯坦福学生监视留学生群体。网友转发“国民经济是如何被一头猪影响的”直播海报被封号【雪花每日新闻】</a></td>
-<td>Mar 29, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Mar 30, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
