@@ -16,6 +16,8 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/22544.html">为什么跟巨婴讲道理一定会“输”？</a>- by onojyun - Apr 10, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-392.html">科技爱好者周刊（第 392 期）：axios 投毒与好莱坞式骗术</a>- by ruanyifeng - Apr 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/weishenme-ta-shenmi-tiyan/">为什么就是这个人？论作为神秘体验的浪漫爱情</a>- by stephenleng - Apr 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22502.html">西西弗斯会想操他推的巨石吗？</a>- by onojyun - Apr 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/diyuxing-pubianren/">超越地域性与普遍人</a>- by stephenleng - Apr 7, 2026</li>
@@ -33,7 +35,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://mobius.blog/21663.html">如何呢，又能怎？</a>- by onojyun - Mar 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11693">中位数（Median）简介</a>- by sci_spaces - Mar 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/21657.html">谈论“认知”是在羞辱他人吗？</a>- by onojyun - Mar 30, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/21632.html">活在厌女与恐同狭缝中的深柜们</a>- by onojyun - Mar 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-09">The Porsche Diffusion</a>- by est - Mar 28, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-390.html">科技爱好者周刊（第 390 期）：没有语料，大模型就是智障</a>- by ruanyifeng - Mar 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/duidengxing-qinmi-guanxi-jichu/">对等性：亲密关系正常运转的基础</a>- by stephenleng - Mar 26, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-11">看好 Taalas</a>- by est - Mar 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-10">码奸</a>- by est - Mar 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-09">claw会代替员工？</a>- by est - Mar 22, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/kimi-cursor.html">套壳中国大模型撑起500亿美元估值？扒一扒 Cursor 的&quot;套壳&quot;疑云</a>- by ruanyifeng - Mar 21, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-08">如果拿 token 抵工资会发生什么？</a>- by est - Mar 20, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/kimi-cursor.html">套壳中国大模型撑起500亿美元估值？扒一扒 Cursor 的&quot;套壳&quot;疑云</a>- by ruanyifeng - Mar 21, 2026</li><!-- BLOG:END -->
 
 </details>
 
