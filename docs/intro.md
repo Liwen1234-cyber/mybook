@@ -16,12 +16,12 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/22549.html">噪点</a>- by onojyun - Apr 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22544.html">为什么跟巨婴讲道理一定会“输”？</a>- by onojyun - Apr 10, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-392.html">科技爱好者周刊（第 392 期）：axios 投毒与好莱坞式骗术</a>- by ruanyifeng - Apr 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/weishenme-ta-shenmi-tiyan/">为什么就是这个人？论作为神秘体验的浪漫爱情</a>- by stephenleng - Apr 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22502.html">西西弗斯会想操他推的巨石吗？</a>- by onojyun - Apr 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/diyuxing-pubianren/">超越地域性与普遍人</a>- by stephenleng - Apr 7, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11697">基于流式幂迭代的Muon实现：3. 雕琢</a>- by sci_spaces - Apr 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22414.html">当“谁弱谁有理”遭遇“程序正义”</a>- by onojyun - Apr 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22377.html">爱没有标准，但是不爱有</a>- by onojyun - Apr 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22117.html">落红就是无情物</a>- by onojyun - Apr 5, 2026</li>
@@ -33,19 +33,19 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://mobius.blog/21677.html">地狱十八层，为何没有你？</a>- by onojyun - Apr 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/shiqu-xuesheng-shidai/">逝去的学生时代</a>- by stephenleng - Mar 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/21663.html">如何呢，又能怎？</a>- by onojyun - Mar 31, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11693">中位数（Median）简介</a>- by sci_spaces - Mar 31, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/21657.html">谈论“认知”是在羞辱他人吗？</a>- by onojyun - Mar 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-09">The Porsche Diffusion</a>- by est - Mar 28, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-390.html">科技爱好者周刊（第 390 期）：没有语料，大模型就是智障</a>- by ruanyifeng - Mar 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/duidengxing-qinmi-guanxi-jichu/">对等性：亲密关系正常运转的基础</a>- by stephenleng - Mar 26, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11673">基于流式幂迭代的Muon实现：2. 加速</a>- by sci_spaces - Mar 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-12">首页和404更新</a>- by est - Mar 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-08">无用之用——或许LLM真的还不是AGI</a>- by est - Mar 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-12">发明后训练的人真是天才</a>- by est - Mar 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-11">看好 Taalas</a>- by est - Mar 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-10">码奸</a>- by est - Mar 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-09">claw会代替员工？</a>- by est - Mar 22, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/kimi-cursor.html">套壳中国大模型撑起500亿美元估值？扒一扒 Cursor 的&quot;套壳&quot;疑云</a>- by ruanyifeng - Mar 21, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/kimi-cursor.html">套壳中国大模型撑起500亿美元估值？扒一扒 Cursor 的&quot;套壳&quot;疑云</a>- by ruanyifeng - Mar 21, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-08">如果拿 token 抵工资会发生什么？</a>- by est - Mar 20, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-389.html">科技爱好者周刊（第 389 期）：未来如何招聘程序员</a>- by ruanyifeng - Mar 19, 2026</li>
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/cai-chan-yu-jin-qian-yu-wu-yu/">如何对待财产欲，即金钱欲和物欲的总和</a>- by stephenleng - Mar 19, 2026</li><!-- BLOG:END -->
 
 </details>
 
