@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/22744.html">AI 打破了原本公平的蠢</a>- by onojyun - Apr 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22549.html">噪点</a>- by onojyun - Apr 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22544.html">为什么跟巨婴讲道理一定会“输”？</a>- by onojyun - Apr 10, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-392.html">科技爱好者周刊（第 392 期）：axios 投毒与好莱坞式骗术</a>- by ruanyifeng - Apr 9, 2026</li>
@@ -33,7 +34,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-13">Bonsai 在 M2 安装</a>- by est - Apr 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/21677.html">地狱十八层，为何没有你？</a>- by onojyun - Apr 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/shiqu-xuesheng-shidai/">逝去的学生时代</a>- by stephenleng - Mar 31, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/21663.html">如何呢，又能怎？</a>- by onojyun - Mar 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11693">中位数（Median）简介</a>- by sci_spaces - Mar 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-09">The Porsche Diffusion</a>- by est - Mar 28, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-390.html">科技爱好者周刊（第 390 期）：没有语料，大模型就是智障</a>- by ruanyifeng - Mar 26, 2026</li>
