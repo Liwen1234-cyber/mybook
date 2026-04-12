@@ -108,7 +108,6 @@ module.exports = {
       },
       items: [
         '周报/index',
-        '学习/我的八股',
         '学习/AI/finace',
         '学习/AI/RAG的六大难题',
         '学习/AI/LLM_pretrain',
@@ -131,6 +130,7 @@ module.exports = {
         '学习/通信笔记',
         '学习/DFT',
         '学习/信息论基础',
+        '学习/我的八股',
       ],
     },
     {
