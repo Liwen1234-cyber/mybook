@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=7gr4WH6kXXE"><img width="200px" src="http://img.youtube.com/vi/7gr4WH6kXXE/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=7gr4WH6kXXE">“美丽新香港”，曾大力支持香港占中运动的歌手张敬轩如今被招安、爽吃“爱国饭”，将出任香港保安局“正向引导”导师【雪花每日新闻】</a></td>
+<td>Apr 12, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=wYaJSBNw7rs"><img width="200px" src="http://img.youtube.com/vi/wYaJSBNw7rs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=wYaJSBNw7rs">日本动漫一年不如一年？K-pop在走下坡路？“美国斩杀线”衍生出的各种“政治正确”叙事，到底是为了给谁遮羞？</a></td>
 <td>Apr 11, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Apr 3, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=zoQaRmLter8"><img width="200px" src="http://img.youtube.com/vi/zoQaRmLter8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=zoQaRmLter8">张雪机车夺冠，称重庆政府的支持是“一个子儿也没有”，人民日报回应“政府的托举有形与无形并存，有为与无为相济”。“中国首父”徐波被特朗普发文阴阳，“前女友称其通过代孕拥有超过300个孩子【雪花每日新闻】</a></td>
-<td>Apr 3, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=rFX6_4j31rs"><img width="200px" src="http://img.youtube.com/vi/rFX6_4j31rs/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=rFX6_4j31rs">清明节前两名访民祭奠杨佳，竟遭警察拦截行政拘留。 20万粉丝俄罗斯旅行博主在中国旅行被大叔骚扰，“会说中文你可以做我女朋友”，博主被吓到连连后仰，大叔对其紧追不舍【雪花每日新闻】</a></td>
-<td>Apr 2, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Apr 3, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
