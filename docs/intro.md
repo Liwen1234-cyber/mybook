@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=R6fZR_9kmIw"><img width="200px" src="http://img.youtube.com/vi/R6fZR_9kmIw/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=R6fZR_9kmIw">Harness Engineering：有時候語言模型不是不夠聰明，只是沒有人類好好引導</a></td>
+<td>Apr 12, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=7gr4WH6kXXE"><img width="200px" src="http://img.youtube.com/vi/7gr4WH6kXXE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=7gr4WH6kXXE">“美丽新香港”，曾大力支持香港占中运动的歌手张敬轩如今被招安、爽吃“爱国饭”，将出任香港保安局“正向引导”导师【雪花每日新闻】</a></td>
 <td>Apr 12, 2026</td></tr>
@@ -88,9 +91,6 @@ slug: /
 <td>Apr 4, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=7YEnLiWdnWw"><img width="200px" src="http://img.youtube.com/vi/7YEnLiWdnWw/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=7YEnLiWdnWw">包帝不死，走线不止！中国人从中美洲转战巴尔干，狂奔德国申请庇护。“馆长”陈之汉抱怨国民党主席郑丽文不带自己去见习近平。俄罗斯怒拒22吨中国鸡肉，称抗生素超标。【雪花每日新闻】</a></td>
-<td>Apr 3, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=zoQaRmLter8"><img width="200px" src="http://img.youtube.com/vi/zoQaRmLter8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=zoQaRmLter8">张雪机车夺冠，称重庆政府的支持是“一个子儿也没有”，人民日报回应“政府的托举有形与无形并存，有为与无为相济”。“中国首父”徐波被特朗普发文阴阳，“前女友称其通过代孕拥有超过300个孩子【雪花每日新闻】</a></td>
 <td>Apr 3, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
