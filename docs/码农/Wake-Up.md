@@ -11,6 +11,8 @@
 
 ## 学习笔记
 
+- [Java笔记](./java笔记.md)
+- [Java学习路线](./Java学习路线.md)
 - [Java Web开发](./Java_Web/index.md)
 - [rag](./rag/RAG笔记.md)
 - [JDBC](./JDBC/JDBC.md)
@@ -20,7 +22,6 @@
 - [LangChain4j](./LangChain/LangChain4j笔记.md)
 - [Redis笔记](./redis/index.md)
 - [bert微调](./bert/微调BERT进行中文文本分类.md)
-- [推荐系统](./推荐系统/推荐系统学习笔记.md)
 
 ## [ArthurChiao's Blog](https://arthurchiao.art/articles-zh/)
 
