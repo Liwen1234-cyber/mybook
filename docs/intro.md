@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11710">基于流式幂迭代的Muon实现：4. 原理</a>- by sci_spaces - Apr 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22553.html">写到哪儿算哪儿——动物直觉</a>- by onojyun - Apr 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22744.html">AI 打破了原本公平的蠢</a>- by onojyun - Apr 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22549.html">噪点</a>- by onojyun - Apr 11, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-12">发明后训练的人真是天才</a>- by est - Mar 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-11">看好 Taalas</a>- by est - Mar 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-10">码奸</a>- by est - Mar 22, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-09">claw会代替员工？</a>- by est - Mar 22, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/kimi-cursor.html">套壳中国大模型撑起500亿美元估值？扒一扒 Cursor 的&quot;套壳&quot;疑云</a>- by ruanyifeng - Mar 21, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-09">claw会代替员工？</a>- by est - Mar 22, 2026</li><!-- BLOG:END -->
 
 </details>
 
