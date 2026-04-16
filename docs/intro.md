@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=CpRLpHx0aMo"><img width="200px" src="http://img.youtube.com/vi/CpRLpHx0aMo/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=CpRLpHx0aMo">樟木头收容所街头拉人够一车就走，比缅北更狠，联防队员随手撕掉暂住证，冬天睡水泥地，吃饭用手抓【雪花每日新闻】</a></td>
+<td>Apr 15, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=R6fZR_9kmIw"><img width="200px" src="http://img.youtube.com/vi/R6fZR_9kmIw/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=R6fZR_9kmIw">Harness Engineering：有時候語言模型不是不夠聰明，只是沒有人類好好引導</a></td>
 <td>Apr 12, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Apr 5, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=loUegQ5swvA"><img width="200px" src="http://img.youtube.com/vi/loUegQ5swvA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=loUegQ5swvA">国科大博士竟然也是牢A粉丝？！极端谬论为何那么有市场？有些人的认知为何总是无法提升？《坏信念》尼尔·利维（Bad Beliefs, by Neil Levy）</a></td>
-<td>Apr 4, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=7YEnLiWdnWw"><img width="200px" src="http://img.youtube.com/vi/7YEnLiWdnWw/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=7YEnLiWdnWw">包帝不死，走线不止！中国人从中美洲转战巴尔干，狂奔德国申请庇护。“馆长”陈之汉抱怨国民党主席郑丽文不带自己去见习近平。俄罗斯怒拒22吨中国鸡肉，称抗生素超标。【雪花每日新闻】</a></td>
-<td>Apr 3, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Apr 4, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
