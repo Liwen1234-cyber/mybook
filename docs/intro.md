@@ -16,6 +16,8 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xiangbiao-yanjiang-zju/">一次心理按摩：评项飙在浙江大学的演讲</a>- by stephenleng - Apr 16, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/22784.html">自卑的人在恐惧什么？</a>- by onojyun - Apr 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22841.html">我为什么关闭“友情链接”？</a>- by onojyun - Apr 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/zhixu-hundun-zhenghe-shehui/">人类社会的秩序、混沌与整合</a>- by stephenleng - Apr 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22728.html">比塔罗牌更准的，是塔罗牌的商业逻辑</a>- by onojyun - Apr 14, 2026</li>
@@ -31,7 +33,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11697">基于流式幂迭代的Muon实现：3. 雕琢</a>- by sci_spaces - Apr 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22414.html">当“谁弱谁有理”遭遇“程序正义”</a>- by onojyun - Apr 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22377.html">爱没有标准，但是不爱有</a>- by onojyun - Apr 6, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/22117.html">落红就是无情物</a>- by onojyun - Apr 5, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-391.html">科技爱好者周刊（第 391 期）：AI 的贫富分化</a>- by ruanyifeng - Apr 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-13">物权</a>- by est - Apr 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-13">Bonsai 在 M2 安装</a>- by est - Apr 1, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-12">首页和404更新</a>- by est - Mar 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-08">无用之用——或许LLM真的还不是AGI</a>- by est - Mar 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-12">发明后训练的人真是天才</a>- by est - Mar 23, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-11">看好 Taalas</a>- by est - Mar 23, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-10">码奸</a>- by est - Mar 22, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-11">看好 Taalas</a>- by est - Mar 23, 2026</li><!-- BLOG:END -->
 
 </details>
 
