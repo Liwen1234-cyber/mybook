@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=fj7r-ZCQVAQ"><img width="200px" src="http://img.youtube.com/vi/fj7r-ZCQVAQ/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=fj7r-ZCQVAQ">西安街头再现反习近平主题涂鸦，“习近平挣黑心钱，把农民工手剁了”“每辆被扣押的车都是一颗仇恨的种子”，深圳交管发力，扣押数千辆电动车堆满空地【雪花每日新闻】</a></td>
+<td>Apr 17, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=CpRLpHx0aMo"><img width="200px" src="http://img.youtube.com/vi/CpRLpHx0aMo/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=CpRLpHx0aMo">樟木头收容所街头拉人够一车就走，比缅北更狠，联防队员随手撕掉暂住证，冬天睡水泥地，吃饭用手抓【雪花每日新闻】</a></td>
 <td>Apr 15, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Apr 7, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=7c4AY1Q61Ec"><img width="200px" src="http://img.youtube.com/vi/7c4AY1Q61Ec/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=7c4AY1Q61Ec">日本声优林鼓子新作女主角因被中国粉丝抵制被取消，企划方社长无奈道歉大山深处老人每月百元养老金扛病痛！两会刚喊“加20元巨款”，养老金全买药还不够【雪花每日新闻】</a></td>
-<td>Apr 5, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=loUegQ5swvA"><img width="200px" src="http://img.youtube.com/vi/loUegQ5swvA/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=loUegQ5swvA">国科大博士竟然也是牢A粉丝？！极端谬论为何那么有市场？有些人的认知为何总是无法提升？《坏信念》尼尔·利维（Bad Beliefs, by Neil Levy）</a></td>
-<td>Apr 4, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Apr 5, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
