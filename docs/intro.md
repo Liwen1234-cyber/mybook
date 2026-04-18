@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-14">如何跟孩子讲学习的意义</a>- by est - Apr 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11719">基于流式幂迭代的Muon实现：5. 延伸</a>- by sci_spaces - Apr 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22788.html">真的会有人希望自己的父母早点死吗？</a>- by onojyun - Apr 17, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-393.html">科技爱好者周刊（第 393 期）：脑腐状态</a>- by ruanyifeng - Apr 16, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-390.html">科技爱好者周刊（第 390 期）：没有语料，大模型就是智障</a>- by ruanyifeng - Mar 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/duidengxing-qinmi-guanxi-jichu/">对等性：亲密关系正常运转的基础</a>- by stephenleng - Mar 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11673">基于流式幂迭代的Muon实现：2. 加速</a>- by sci_spaces - Mar 26, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-12">首页和404更新</a>- by est - Mar 25, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-08">无用之用——或许LLM真的还不是AGI</a>- by est - Mar 25, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-12">首页和404更新</a>- by est - Mar 25, 2026</li><!-- BLOG:END -->
 
 </details>
 
