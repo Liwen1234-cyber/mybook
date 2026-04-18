@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=79ozbz3OfzQ"><img width="200px" src="http://img.youtube.com/vi/79ozbz3OfzQ/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=79ozbz3OfzQ">生育率暴跌还有救吗？在这种环境下生孩子，到底是一种伟大，还是一种残忍？《给一个未能出生的孩子的信》[意]奥里亚娜·法拉奇（Oriana Fallaci）</a></td>
+<td>Apr 18, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=fj7r-ZCQVAQ"><img width="200px" src="http://img.youtube.com/vi/fj7r-ZCQVAQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=fj7r-ZCQVAQ">西安街头再现反习近平主题涂鸦，“习近平挣黑心钱，把农民工手剁了”“每辆被扣押的车都是一颗仇恨的种子”，深圳交管发力，扣押数千辆电动车堆满空地【雪花每日新闻】</a></td>
 <td>Apr 17, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Apr 8, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=QuCNjn9CzEA"><img width="200px" src="http://img.youtube.com/vi/QuCNjn9CzEA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=QuCNjn9CzEA">美军战斗机在伊朗被击落后成功救回全部机组，中共官媒集体造谣“美军炸死自家飞行员”，小粉红评论区狂欢，献计献策战俘折磨酷刑攻略。特朗普两度发文威胁伊朗打开霍尔木兹海峡，“不开放就等死”【雪花每日新闻】</a></td>
-<td>Apr 7, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=7c4AY1Q61Ec"><img width="200px" src="http://img.youtube.com/vi/7c4AY1Q61Ec/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=7c4AY1Q61Ec">日本声优林鼓子新作女主角因被中国粉丝抵制被取消，企划方社长无奈道歉大山深处老人每月百元养老金扛病痛！两会刚喊“加20元巨款”，养老金全买药还不够【雪花每日新闻】</a></td>
-<td>Apr 5, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Apr 7, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
