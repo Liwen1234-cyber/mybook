@@ -108,6 +108,7 @@ module.exports = {
       },
       items: [
         '周报/index',
+        '学习/五道口纳什/verl-note',
         '学习/AI/make_sense_of_AI',
         '学习/AI/Wan_学习笔记',
         '学习/AI/finace',
