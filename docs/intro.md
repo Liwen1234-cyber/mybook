@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=_NSdwDSAoHc"><img width="200px" src="http://img.youtube.com/vi/_NSdwDSAoHc/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=_NSdwDSAoHc">少年街头呐喊：杀死一只小鸟最好的办法，就是不论它在哀嚎或唱歌，你都写成小鸟在唱歌。斩杀线来了！河南男子直播卖烧烤，惨遭城管钓鱼执法【雪花每日新闻】</a></td>
+<td>Apr 18, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=79ozbz3OfzQ"><img width="200px" src="http://img.youtube.com/vi/79ozbz3OfzQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=79ozbz3OfzQ">生育率暴跌还有救吗？在这种环境下生孩子，到底是一种伟大，还是一种残忍？《给一个未能出生的孩子的信》[意]奥里亚娜·法拉奇（Oriana Fallaci）</a></td>
 <td>Apr 18, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Apr 10, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=HKNylK8RAWo"><img width="200px" src="http://img.youtube.com/vi/HKNylK8RAWo/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=HKNylK8RAWo">中国机房收到“翻墙”整改铁令，4月专项行动直指跨境违规，机场集体涨价或凉凉。国内自媒体震惊掌握一手消息，集体宣布“特朗普死了！”【雪花每日新闻】</a></td>
-<td>Apr 8, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=QuCNjn9CzEA"><img width="200px" src="http://img.youtube.com/vi/QuCNjn9CzEA/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=QuCNjn9CzEA">美军战斗机在伊朗被击落后成功救回全部机组，中共官媒集体造谣“美军炸死自家飞行员”，小粉红评论区狂欢，献计献策战俘折磨酷刑攻略。特朗普两度发文威胁伊朗打开霍尔木兹海峡，“不开放就等死”【雪花每日新闻】</a></td>
-<td>Apr 7, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Apr 8, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
