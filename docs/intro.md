@@ -16,6 +16,9 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/zhuiqiu-wending-touji-daijia-gaoang/">追求稳定是一种代价高昂的被动投机</a>- by stephenleng - Apr 20, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-10">语文学习和考试</a>- by est - Apr 20, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-15">失落的学习兴趣</a>- by est - Apr 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22854.html">不做扫兴的“妈妈”</a>- by onojyun - Apr 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22903.html">没苦硬吃大概是中国人骨子里的主旋律</a>- by onojyun - Apr 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-14">如何跟孩子讲学习的意义</a>- by est - Apr 18, 2026</li>
@@ -42,10 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/shiqu-xuesheng-shidai/">逝去的学生时代</a>- by stephenleng - Mar 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11693">中位数（Median）简介</a>- by sci_spaces - Mar 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-09">The Porsche Diffusion</a>- by est - Mar 28, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-390.html">科技爱好者周刊（第 390 期）：没有语料，大模型就是智障</a>- by ruanyifeng - Mar 26, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/duidengxing-qinmi-guanxi-jichu/">对等性：亲密关系正常运转的基础</a>- by stephenleng - Mar 26, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11673">基于流式幂迭代的Muon实现：2. 加速</a>- by sci_spaces - Mar 26, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-12">首页和404更新</a>- by est - Mar 25, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/03/weekly-issue-390.html">科技爱好者周刊（第 390 期）：没有语料，大模型就是智障</a>- by ruanyifeng - Mar 26, 2026</li><!-- BLOG:END -->
 
 </details>
 
