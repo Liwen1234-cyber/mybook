@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=IP8fUMuYZTc"><img width="200px" src="http://img.youtube.com/vi/IP8fUMuYZTc/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=IP8fUMuYZTc">美军袭击并拦截从中国前往伊朗货船，伊朗怒斥其“海盗”，习近平紧急通话呼吁开放海峡。匈牙利新总理怒怼国营媒体是‘谎言工厂’！上台第一刀：直接关停国家电视台！【雪花每日新闻】</a></td>
+<td>Apr 21, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=_NSdwDSAoHc"><img width="200px" src="http://img.youtube.com/vi/_NSdwDSAoHc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=_NSdwDSAoHc">少年街头呐喊：杀死一只小鸟最好的办法，就是不论它在哀嚎或唱歌，你都写成小鸟在唱歌。斩杀线来了！河南男子直播卖烧烤，惨遭城管钓鱼执法【雪花每日新闻】</a></td>
 <td>Apr 18, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Apr 11, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=PBdjJxQQAdc"><img width="200px" src="http://img.youtube.com/vi/PBdjJxQQAdc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=PBdjJxQQAdc">从台独辣妹到统战兔女郎！郑丽文大陆行惊吓连连。天津超算中心遭黑客血洗，1万TB军工核武机密被贱卖暗网！币安赵长鹏自爆：2020年遭中国政府索要30%“保护费”，员工家属遭骚扰【雪花每日新闻】</a></td>
-<td>Apr 10, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=HKNylK8RAWo"><img width="200px" src="http://img.youtube.com/vi/HKNylK8RAWo/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=HKNylK8RAWo">中国机房收到“翻墙”整改铁令，4月专项行动直指跨境违规，机场集体涨价或凉凉。国内自媒体震惊掌握一手消息，集体宣布“特朗普死了！”【雪花每日新闻】</a></td>
-<td>Apr 8, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Apr 10, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
