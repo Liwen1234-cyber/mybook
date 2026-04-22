@@ -62,36 +62,36 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
-<tr><td><a href="https://www.youtube.com/watch?v=IP8fUMuYZTc"><img width="200px" src="http://img.youtube.com/vi/IP8fUMuYZTc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=IP8fUMuYZTc">美军袭击并拦截从中国前往伊朗货船，伊朗怒斥其“海盗”，习近平紧急通话呼吁开放海峡。匈牙利新总理怒怼国营媒体是‘谎言工厂’！上台第一刀：直接关停国家电视台！【雪花每日新闻】</a></td>
-<td>Apr 21, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=_NSdwDSAoHc"><img width="200px" src="http://img.youtube.com/vi/_NSdwDSAoHc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=_NSdwDSAoHc">少年街头呐喊：杀死一只小鸟最好的办法，就是不论它在哀嚎或唱歌，你都写成小鸟在唱歌。斩杀线来了！河南男子直播卖烧烤，惨遭城管钓鱼执法【雪花每日新闻】</a></td>
-<td>Apr 18, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=79ozbz3OfzQ"><img width="200px" src="http://img.youtube.com/vi/79ozbz3OfzQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=79ozbz3OfzQ">生育率暴跌还有救吗？在这种环境下生孩子，到底是一种伟大，还是一种残忍？《给一个未能出生的孩子的信》[意]奥里亚娜·法拉奇（Oriana Fallaci）</a></td>
 <td>Apr 18, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=fj7r-ZCQVAQ"><img width="200px" src="http://img.youtube.com/vi/fj7r-ZCQVAQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=fj7r-ZCQVAQ">西安街头再现反习近平主题涂鸦，“习近平挣黑心钱，把农民工手剁了”“每辆被扣押的车都是一颗仇恨的种子”，深圳交管发力，扣押数千辆电动车堆满空地【雪花每日新闻】</a></td>
-<td>Apr 17, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=CpRLpHx0aMo"><img width="200px" src="http://img.youtube.com/vi/CpRLpHx0aMo/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=CpRLpHx0aMo">樟木头收容所街头拉人够一车就走，比缅北更狠，联防队员随手撕掉暂住证，冬天睡水泥地，吃饭用手抓【雪花每日新闻】</a></td>
-<td>Apr 15, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=R6fZR_9kmIw"><img width="200px" src="http://img.youtube.com/vi/R6fZR_9kmIw/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=R6fZR_9kmIw">Harness Engineering：有時候語言模型不是不夠聰明，只是沒有人類好好引導</a></td>
-<td>Apr 12, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=7gr4WH6kXXE"><img width="200px" src="http://img.youtube.com/vi/7gr4WH6kXXE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=7gr4WH6kXXE">“美丽新香港”，曾大力支持香港占中运动的歌手张敬轩如今被招安、爽吃“爱国饭”，将出任香港保安局“正向引导”导师【雪花每日新闻】</a></td>
-<td>Apr 12, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=wYaJSBNw7rs"><img width="200px" src="http://img.youtube.com/vi/wYaJSBNw7rs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=wYaJSBNw7rs">日本动漫一年不如一年？K-pop在走下坡路？“美国斩杀线”衍生出的各种“政治正确”叙事，到底是为了给谁遮羞？</a></td>
 <td>Apr 11, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=CwnWoyi0YzU"><img width="200px" src="http://img.youtube.com/vi/CwnWoyi0YzU/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=CwnWoyi0YzU">郑习会登场，习近平接见郑丽文，全程黑脸。台湾网友齐呼“郑上习下”【雪花每日新闻】</a></td>
-<td>Apr 11, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=PBdjJxQQAdc"><img width="200px" src="http://img.youtube.com/vi/PBdjJxQQAdc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=PBdjJxQQAdc">从台独辣妹到统战兔女郎！郑丽文大陆行惊吓连连。天津超算中心遭黑客血洗，1万TB军工核武机密被贱卖暗网！币安赵长鹏自爆：2020年遭中国政府索要30%“保护费”，员工家属遭骚扰【雪花每日新闻】</a></td>
-<td>Apr 10, 2026</td></tr><!-- YOUTUBE:END -->
+<tr><td><a href="https://www.youtube.com/watch?v=loUegQ5swvA"><img width="200px" src="http://img.youtube.com/vi/loUegQ5swvA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=loUegQ5swvA">国科大博士竟然也是牢A粉丝？！极端谬论为何那么有市场？有些人的认知为何总是无法提升？《坏信念》尼尔·利维（Bad Beliefs, by Neil Levy）</a></td>
+<td>Apr 4, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=uyk1D4fUODs"><img width="200px" src="http://img.youtube.com/vi/uyk1D4fUODs/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=uyk1D4fUODs">东亚“赢学”，不是出路，而是绝路！“地狱内卷”的根源是阶层焦虑、资源分配不公！别再贩卖焦虑、鼓吹社达了！《特权与焦虑》[韩]具海根</a></td>
+<td>Mar 28, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=TWRdbASb3To"><img width="200px" src="http://img.youtube.com/vi/TWRdbASb3To/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=TWRdbASb3To">老高被“远洋捕捞”？我是怎么活到现在的？在中国做YouTube会死吗？什么才是最聪明的生存策略？</a></td>
+<td>Mar 21, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=OBG7oRy_iTg"><img width="200px" src="http://img.youtube.com/vi/OBG7oRy_iTg/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=OBG7oRy_iTg">垃圾的教育制度、有毒的性别文化，已经让无数孩子学“废”了！我们还要继续埋没多少人才、浪费多少聪明才智？《一直在场：为何科学界不能没有女性》[英]雅典娜·唐纳德</a></td>
+<td>Mar 14, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=vYjyN7JeUyg"><img width="200px" src="http://img.youtube.com/vi/vYjyN7JeUyg/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=vYjyN7JeUyg">伊朗到底有多像中国？这支影片告诉你！“伟大领袖”霍梅尼的权力之路，像，真是太像了……</a></td>
+<td>Mar 7, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=Rvi4AUTQYuU"><img width="200px" src="http://img.youtube.com/vi/Rvi4AUTQYuU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Rvi4AUTQYuU">婚姻制度、传统家庭即将瓦解！机器人能取代的不只有工作，未来将是人机共生时代！《关系5.0：人机共生的情感革命》（Relationships 5.0, by Elyakim Kislev）</a></td>
+<td>Feb 28, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=rCXOykGcgyw"><img width="200px" src="http://img.youtube.com/vi/rCXOykGcgyw/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=rCXOykGcgyw">生活越苦，精力越不充沛，认知越落伍，未来越悲惨！资源匮乏的人，唯一的出路只有……</a></td>
+<td>Feb 21, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/_8YYisNLOBE"><img width="200px" src="http://img.youtube.com/vi/_8YYisNLOBE/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/_8YYisNLOBE">新年快乐！财源滚滚！马到成功！ #安争鸣</a></td>
+<td>Feb 16, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
