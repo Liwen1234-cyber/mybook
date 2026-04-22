@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xingbie-yiti-tuichu/">为什么越来越多的人退出性别议题且对此感到尴尬？</a>- by stephenleng - Apr 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22922.html">善意是最昂贵的人性皮试</a>- by onojyun - Apr 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-11">Indent Is All You Need</a>- by est - Apr 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22914.html">丑人为什么多作怪？</a>- by onojyun - Apr 21, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-13">物权</a>- by est - Apr 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-13">Bonsai 在 M2 安装</a>- by est - Apr 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/shiqu-xuesheng-shidai/">逝去的学生时代</a>- by stephenleng - Mar 31, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11693">中位数（Median）简介</a>- by sci_spaces - Mar 31, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-09">The Porsche Diffusion</a>- by est - Mar 28, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11693">中位数（Median）简介</a>- by sci_spaces - Mar 31, 2026</li><!-- BLOG:END -->
 
 </details>
 
