@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/22956.html">博客需要追求变现吗？</a>- by onojyun - Apr 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xingbie-yiti-tuichu/">为什么越来越多的人退出性别议题且对此感到尴尬？</a>- by stephenleng - Apr 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22922.html">善意是最昂贵的人性皮试</a>- by onojyun - Apr 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-11">Indent Is All You Need</a>- by est - Apr 21, 2026</li>
@@ -36,7 +37,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22728.html">比塔罗牌更准的，是塔罗牌的商业逻辑</a>- by onojyun - Apr 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11710">基于流式幂迭代的Muon实现：4. 原理</a>- by sci_spaces - Apr 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22553.html">写到哪儿算哪儿——动物直觉</a>- by onojyun - Apr 13, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/22744.html">AI 打破了原本公平的蠢</a>- by onojyun - Apr 12, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-392.html">科技爱好者周刊（第 392 期）：axios 投毒与好莱坞式骗术</a>- by ruanyifeng - Apr 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/weishenme-ta-shenmi-tiyan/">为什么就是这个人？论作为神秘体验的浪漫爱情</a>- by stephenleng - Apr 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/diyuxing-pubianren/">超越地域性与普遍人</a>- by stephenleng - Apr 7, 2026</li>
