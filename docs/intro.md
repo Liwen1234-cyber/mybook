@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=42PpYcC6saM"><img width="200px" src="http://img.youtube.com/vi/42PpYcC6saM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=42PpYcC6saM">又一雪花落下，因播报朝鲜新闻走红的著名博主李雪花被全网封禁。中共秘密对伊朗进行弹药补给，船被美军扣押，特朗普称亲密好友习近平让其大感意外，要让北京付出代价。【雪花每日新闻】</a></td>
+<td>Apr 23, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=IP8fUMuYZTc"><img width="200px" src="http://img.youtube.com/vi/IP8fUMuYZTc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=IP8fUMuYZTc">美军袭击并拦截从中国前往伊朗货船，伊朗怒斥其“海盗”，习近平紧急通话呼吁开放海峡。匈牙利新总理怒怼国营媒体是‘谎言工厂’！上台第一刀：直接关停国家电视台！【雪花每日新闻】</a></td>
 <td>Apr 21, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Apr 11, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=CwnWoyi0YzU"><img width="200px" src="http://img.youtube.com/vi/CwnWoyi0YzU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=CwnWoyi0YzU">郑习会登场，习近平接见郑丽文，全程黑脸。台湾网友齐呼“郑上习下”【雪花每日新闻】</a></td>
-<td>Apr 11, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=PBdjJxQQAdc"><img width="200px" src="http://img.youtube.com/vi/PBdjJxQQAdc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=PBdjJxQQAdc">从台独辣妹到统战兔女郎！郑丽文大陆行惊吓连连。天津超算中心遭黑客血洗，1万TB军工核武机密被贱卖暗网！币安赵长鹏自爆：2020年遭中国政府索要30%“保护费”，员工家属遭骚扰【雪花每日新闻】</a></td>
-<td>Apr 10, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Apr 11, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
