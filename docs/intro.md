@@ -16,6 +16,8 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/23145.html">因为恐惧被关系伤害，所以选择独自面对</a>- by onojyun - Apr 24, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-394.html">科技爱好者周刊（第 394 期）：第二次 API 开放浪潮</a>- by ruanyifeng - Apr 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22956.html">博客需要追求变现吗？</a>- by onojyun - Apr 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xingbie-yiti-tuichu/">为什么越来越多的人退出性别议题且对此感到尴尬？</a>- by stephenleng - Apr 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22922.html">善意是最昂贵的人性皮试</a>- by onojyun - Apr 22, 2026</li>
@@ -36,7 +38,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/zhixu-hundun-zhenghe-shehui/">人类社会的秩序、混沌与整合</a>- by stephenleng - Apr 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22728.html">比塔罗牌更准的，是塔罗牌的商业逻辑</a>- by onojyun - Apr 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11710">基于流式幂迭代的Muon实现：4. 原理</a>- by sci_spaces - Apr 13, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/22553.html">写到哪儿算哪儿——动物直觉</a>- by onojyun - Apr 13, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-392.html">科技爱好者周刊（第 392 期）：axios 投毒与好莱坞式骗术</a>- by ruanyifeng - Apr 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/weishenme-ta-shenmi-tiyan/">为什么就是这个人？论作为神秘体验的浪漫爱情</a>- by stephenleng - Apr 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/diyuxing-pubianren/">超越地域性与普遍人</a>- by stephenleng - Apr 7, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-391.html">科技爱好者周刊（第 391 期）：AI 的贫富分化</a>- by ruanyifeng - Apr 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-13">物权</a>- by est - Apr 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-13">Bonsai 在 M2 安装</a>- by est - Apr 1, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/shiqu-xuesheng-shidai/">逝去的学生时代</a>- by stephenleng - Mar 31, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11693">中位数（Median）简介</a>- by sci_spaces - Mar 31, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/shiqu-xuesheng-shidai/">逝去的学生时代</a>- by stephenleng - Mar 31, 2026</li><!-- BLOG:END -->
 
 </details>
 
