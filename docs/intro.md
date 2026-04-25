@@ -62,6 +62,12 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=pyc-Rq78kUA"><img width="200px" src="http://img.youtube.com/vi/pyc-Rq78kUA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=pyc-Rq78kUA">人血labubu，纽约时报曝光拉布布生产过程中使用未成年人及新疆棉，加班100小时狂踩缝纫机缝制。labubu华为余承东发布会上喝水有“伺候”，美女助理全程半蹲拧盖递接【雪花每日新闻】</a></td>
+<td>Apr 25, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=sMNAF3lLndc"><img width="200px" src="http://img.youtube.com/vi/sMNAF3lLndc/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=sMNAF3lLndc">当知识分子成为体制内既得利益者，就不会再说人话了！将“爱国主义”或“阶级忠诚”置于追求真理之上，为独裁者作赋，为暴政辩护——《知识分子的背叛》[法] 朱利安·班达（ Julien Benda）</a></td>
+<td>Apr 25, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=W4rmwJoj5TA"><img width="200px" src="http://img.youtube.com/vi/W4rmwJoj5TA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=W4rmwJoj5TA">“美国人敢打中国就让美国大兵没有感冒药吃！北京靠山东保护，山东失守中国就完了”，大爷东莞街头传授高层军事绝密【雪花每日新闻】</a></td>
 <td>Apr 24, 2026</td></tr>
@@ -85,13 +91,7 @@ slug: /
 <td>Apr 15, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=R6fZR_9kmIw"><img width="200px" src="http://img.youtube.com/vi/R6fZR_9kmIw/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=R6fZR_9kmIw">Harness Engineering：有時候語言模型不是不夠聰明，只是沒有人類好好引導</a></td>
-<td>Apr 12, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=7gr4WH6kXXE"><img width="200px" src="http://img.youtube.com/vi/7gr4WH6kXXE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=7gr4WH6kXXE">“美丽新香港”，曾大力支持香港占中运动的歌手张敬轩如今被招安、爽吃“爱国饭”，将出任香港保安局“正向引导”导师【雪花每日新闻】</a></td>
-<td>Apr 12, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=wYaJSBNw7rs"><img width="200px" src="http://img.youtube.com/vi/wYaJSBNw7rs/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=wYaJSBNw7rs">日本动漫一年不如一年？K-pop在走下坡路？“美国斩杀线”衍生出的各种“政治正确”叙事，到底是为了给谁遮羞？</a></td>
-<td>Apr 11, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Apr 12, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
