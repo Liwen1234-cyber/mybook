@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/23260.html">第一千篇</a>- by onojyun - Apr 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23255.html">工具人</a>- by onojyun - Apr 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11729">MuP之上：4. 坚守参数的稳定性</a>- by sci_spaces - Apr 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23145.html">因为恐惧被关系伤害，所以选择独自面对</a>- by onojyun - Apr 24, 2026</li>
@@ -36,7 +37,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-393.html">科技爱好者周刊（第 393 期）：脑腐状态</a>- by ruanyifeng - Apr 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xiangbiao-yanjiang-zju/">一次心理按摩：评项飙在浙江大学的演讲</a>- by stephenleng - Apr 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22784.html">自卑的人在恐惧什么？</a>- by onojyun - Apr 16, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/22841.html">我为什么关闭“友情链接”？</a>- by onojyun - Apr 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/zhixu-hundun-zhenghe-shehui/">人类社会的秩序、混沌与整合</a>- by stephenleng - Apr 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11710">基于流式幂迭代的Muon实现：4. 原理</a>- by sci_spaces - Apr 13, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-392.html">科技爱好者周刊（第 392 期）：axios 投毒与好莱坞式骗术</a>- by ruanyifeng - Apr 9, 2026</li>
