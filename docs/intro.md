@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=h0keeIgeOuA"><img width="200px" src="http://img.youtube.com/vi/h0keeIgeOuA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=h0keeIgeOuA">深圳女子车站浇灭男子烟头，遭遇警方裸检。六四老太用葱段摆成六四庆祝自己六四大寿，评论区被“恶意过寿”“恶意回忆”六四刷屏【雪花每日新闻】</a></td>
+<td>Apr 26, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=m3i2mk5hs8U"><img width="200px" src="http://img.youtube.com/vi/m3i2mk5hs8U/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=m3i2mk5hs8U">AI 能自我修正嗎？從 decoding、workflow 到 reasoning 的技術發展整理</a></td>
 <td>Apr 25, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Apr 18, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=fj7r-ZCQVAQ"><img width="200px" src="http://img.youtube.com/vi/fj7r-ZCQVAQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=fj7r-ZCQVAQ">西安街头再现反习近平主题涂鸦，“习近平挣黑心钱，把农民工手剁了”“每辆被扣押的车都是一颗仇恨的种子”，深圳交管发力，扣押数千辆电动车堆满空地【雪花每日新闻】</a></td>
-<td>Apr 17, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=CpRLpHx0aMo"><img width="200px" src="http://img.youtube.com/vi/CpRLpHx0aMo/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=CpRLpHx0aMo">樟木头收容所街头拉人够一车就走，比缅北更狠，联防队员随手撕掉暂住证，冬天睡水泥地，吃饭用手抓【雪花每日新闻】</a></td>
-<td>Apr 15, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Apr 17, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
