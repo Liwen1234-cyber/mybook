@@ -16,6 +16,8 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/23324.html">世界是一个巨大的 Yes/No</a>- by onojyun - Apr 29, 2026</li>
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/rensheng-miaoding-zuigao-shan/">二人对谈：有意义的人生需要锚定最高的善吗？</a>- by stephenleng - Apr 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23315.html">知识，也是有幻觉率</a>- by onojyun - Apr 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23303.html">她不是安陵容</a>- by onojyun - Apr 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-14">浏览器通过WebGPU上做AI推理</a>- by est - Apr 25, 2026</li>
@@ -33,7 +35,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-10">语文学习和考试</a>- by est - Apr 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-15">失落的学习兴趣</a>- by est - Apr 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22854.html">不做扫兴的“妈妈”</a>- by onojyun - Apr 20, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/22903.html">没苦硬吃大概是中国人骨子里的主旋律</a>- by onojyun - Apr 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-14">如何跟孩子讲学习的意义</a>- by est - Apr 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11719">基于流式幂迭代的Muon实现：5. 延伸</a>- by sci_spaces - Apr 17, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-393.html">科技爱好者周刊（第 393 期）：脑腐状态</a>- by ruanyifeng - Apr 16, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/weishenme-ta-shenmi-tiyan/">为什么就是这个人？论作为神秘体验的浪漫爱情</a>- by stephenleng - Apr 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/diyuxing-pubianren/">超越地域性与普遍人</a>- by stephenleng - Apr 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11697">基于流式幂迭代的Muon实现：3. 雕琢</a>- by sci_spaces - Apr 7, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-391.html">科技爱好者周刊（第 391 期）：AI 的贫富分化</a>- by ruanyifeng - Apr 3, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-13">物权</a>- by est - Apr 2, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-391.html">科技爱好者周刊（第 391 期）：AI 的贫富分化</a>- by ruanyifeng - Apr 3, 2026</li><!-- BLOG:END -->
 
 </details>
 
