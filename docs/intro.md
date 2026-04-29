@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=gynXRsJPuFs"><img width="200px" src="http://img.youtube.com/vi/gynXRsJPuFs/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=gynXRsJPuFs">成都反996女侠在街头发放反加班要双休传单。小红书网友将讽刺警方的图片设为头像被光速封号。北京为阻止河北人润到北京，在北京拉上“美墨边境线”铁丝网【雪花每日新闻】</a></td>
+<td>Apr 27, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=h0keeIgeOuA"><img width="200px" src="http://img.youtube.com/vi/h0keeIgeOuA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=h0keeIgeOuA">深圳女子车站浇灭男子烟头，遭遇警方裸检。六四老太用葱段摆成六四庆祝自己六四大寿，评论区被“恶意过寿”“恶意回忆”六四刷屏【雪花每日新闻】</a></td>
 <td>Apr 26, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Apr 18, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=79ozbz3OfzQ"><img width="200px" src="http://img.youtube.com/vi/79ozbz3OfzQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=79ozbz3OfzQ">生育率暴跌还有救吗？在这种环境下生孩子，到底是一种伟大，还是一种残忍？《给一个未能出生的孩子的信》[意]奥里亚娜·法拉奇（Oriana Fallaci）</a></td>
-<td>Apr 18, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=fj7r-ZCQVAQ"><img width="200px" src="http://img.youtube.com/vi/fj7r-ZCQVAQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=fj7r-ZCQVAQ">西安街头再现反习近平主题涂鸦，“习近平挣黑心钱，把农民工手剁了”“每辆被扣押的车都是一颗仇恨的种子”，深圳交管发力，扣押数千辆电动车堆满空地【雪花每日新闻】</a></td>
-<td>Apr 17, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Apr 18, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
