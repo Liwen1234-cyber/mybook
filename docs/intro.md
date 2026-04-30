@@ -62,36 +62,36 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
-<tr><td><a href="https://www.youtube.com/watch?v=gynXRsJPuFs"><img width="200px" src="http://img.youtube.com/vi/gynXRsJPuFs/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=gynXRsJPuFs">成都反996女侠在街头发放反加班要双休传单。小红书网友将讽刺警方的图片设为头像被光速封号。北京为阻止河北人润到北京，在北京拉上“美墨边境线”铁丝网【雪花每日新闻】</a></td>
-<td>Apr 27, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=h0keeIgeOuA"><img width="200px" src="http://img.youtube.com/vi/h0keeIgeOuA/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=h0keeIgeOuA">深圳女子车站浇灭男子烟头，遭遇警方裸检。六四老太用葱段摆成六四庆祝自己六四大寿，评论区被“恶意过寿”“恶意回忆”六四刷屏【雪花每日新闻】</a></td>
-<td>Apr 26, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=m3i2mk5hs8U"><img width="200px" src="http://img.youtube.com/vi/m3i2mk5hs8U/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=m3i2mk5hs8U">AI 能自我修正嗎？從 decoding、workflow 到 reasoning 的技術發展整理</a></td>
 <td>Apr 25, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=pyc-Rq78kUA"><img width="200px" src="http://img.youtube.com/vi/pyc-Rq78kUA/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=pyc-Rq78kUA">人血labubu，纽约时报曝光拉布布生产过程中使用未成年人及新疆棉，加班100小时狂踩缝纫机缝制。labubu华为余承东发布会上喝水有“伺候”，美女助理全程半蹲拧盖递接【雪花每日新闻】</a></td>
-<td>Apr 25, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=sMNAF3lLndc"><img width="200px" src="http://img.youtube.com/vi/sMNAF3lLndc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=sMNAF3lLndc">当知识分子成为体制内既得利益者，就不会再说人话了！将“爱国主义”或“阶级忠诚”置于追求真理之上，为独裁者作赋，为暴政辩护——《知识分子的背叛》[法] 朱利安·班达（ Julien Benda）</a></td>
-<td>Apr 25, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=W4rmwJoj5TA"><img width="200px" src="http://img.youtube.com/vi/W4rmwJoj5TA/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=W4rmwJoj5TA">“美国人敢打中国就让美国大兵没有感冒药吃！北京靠山东保护，山东失守中国就完了”，大爷东莞街头传授高层军事绝密【雪花每日新闻】</a></td>
-<td>Apr 24, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=42PpYcC6saM"><img width="200px" src="http://img.youtube.com/vi/42PpYcC6saM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=42PpYcC6saM">又一雪花落下，因播报朝鲜新闻走红的著名博主李雪花被全网封禁。中共秘密对伊朗进行弹药补给，船被美军扣押，特朗普称亲密好友习近平让其大感意外，要让北京付出代价。【雪花每日新闻】</a></td>
-<td>Apr 23, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=IP8fUMuYZTc"><img width="200px" src="http://img.youtube.com/vi/IP8fUMuYZTc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=IP8fUMuYZTc">美军袭击并拦截从中国前往伊朗货船，伊朗怒斥其“海盗”，习近平紧急通话呼吁开放海峡。匈牙利新总理怒怼国营媒体是‘谎言工厂’！上台第一刀：直接关停国家电视台！【雪花每日新闻】</a></td>
-<td>Apr 21, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=_NSdwDSAoHc"><img width="200px" src="http://img.youtube.com/vi/_NSdwDSAoHc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=_NSdwDSAoHc">少年街头呐喊：杀死一只小鸟最好的办法，就是不论它在哀嚎或唱歌，你都写成小鸟在唱歌。斩杀线来了！河南男子直播卖烧烤，惨遭城管钓鱼执法【雪花每日新闻】</a></td>
-<td>Apr 18, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=79ozbz3OfzQ"><img width="200px" src="http://img.youtube.com/vi/79ozbz3OfzQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=79ozbz3OfzQ">生育率暴跌还有救吗？在这种环境下生孩子，到底是一种伟大，还是一种残忍？《给一个未能出生的孩子的信》[意]奥里亚娜·法拉奇（Oriana Fallaci）</a></td>
-<td>Apr 18, 2026</td></tr><!-- YOUTUBE:END -->
+<tr><td><a href="https://www.youtube.com/watch?v=R6fZR_9kmIw"><img width="200px" src="http://img.youtube.com/vi/R6fZR_9kmIw/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=R6fZR_9kmIw">Harness Engineering：有時候語言模型不是不夠聰明，只是沒有人類好好引導</a></td>
+<td>Apr 12, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=Ll-wk8x3G_g"><img width="200px" src="http://img.youtube.com/vi/Ll-wk8x3G_g/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Ll-wk8x3G_g">如何讓 Transformer 知道輸入 Token 的順序？Absolute、Relative、RoPE、到沒有 Positional Embedding</a></td>
+<td>Mar 30, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=fDQaadKysSA"><img width="200px" src="http://img.youtube.com/vi/fDQaadKysSA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=fDQaadKysSA">加快語言模型生成速度 &lpar;2/2&rpar;：KV Cache</a></td>
+<td>Mar 23, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=vXb2QYOUzl4"><img width="200px" src="http://img.youtube.com/vi/vXb2QYOUzl4/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=vXb2QYOUzl4">加快語言模型生成速度 &lpar;1/2&rpar;：Flash Attention</a></td>
+<td>Mar 23, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=VqB8zMujdjM"><img width="200px" src="http://img.youtube.com/vi/VqB8zMujdjM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=VqB8zMujdjM">AI Agent &lpar;3/3&rpar;: AI Agent 對於工作帶來的衝擊 - 以學術研究為例</a></td>
+<td>Mar 15, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=mmPmNezjCi0"><img width="200px" src="http://img.youtube.com/vi/mmPmNezjCi0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=mmPmNezjCi0">AI Agent &lpar;2/3&rpar;: AI Agent 之間可以有什麼樣的互動</a></td>
+<td>Mar 15, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=urwDLyNa9FU"><img width="200px" src="http://img.youtube.com/vi/urwDLyNa9FU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=urwDLyNa9FU">AI Agent &lpar;1/3&rpar;：核心技術 Context Engineering 基本概念解說</a></td>
+<td>Mar 15, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=2rcJdFuNbZQ"><img width="200px" src="http://img.youtube.com/vi/2rcJdFuNbZQ/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=2rcJdFuNbZQ">解剖小龍蝦 — 以 OpenClaw 為例介紹 AI Agent 的運作原理</a></td>
+<td>Mar 9, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=CbIPjrOj2Tc"><img width="200px" src="http://img.youtube.com/vi/CbIPjrOj2Tc/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=CbIPjrOj2Tc">【生成式人工智慧與機器學習導論2025】第 10 講：語音語言模型發展史 &lpar;本課程前段內容為歷史回顧，2025 年的技術從 1:42:00 開始&rpar;</a></td>
+<td>Dec 22, 2025</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
