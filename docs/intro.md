@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=4T70Gda6aw4"><img width="200px" src="http://img.youtube.com/vi/4T70Gda6aw4/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=4T70Gda6aw4">国安部震撼宣布，境外势力资助“躺平博主”蛊惑中国人。永远能连上的VPN”快连宣布退出中国市场，国内银行app检测到vpn环境直接自动退出【雪花每日新闻】</a></td>
+<td>Apr 30, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=gynXRsJPuFs"><img width="200px" src="http://img.youtube.com/vi/gynXRsJPuFs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=gynXRsJPuFs">成都反996女侠在街头发放反加班要双休传单。小红书网友将讽刺警方的图片设为头像被光速封号。北京为阻止河北人润到北京，在北京拉上“美墨边境线”铁丝网【雪花每日新闻】</a></td>
 <td>Apr 27, 2026</td></tr>
@@ -88,9 +91,6 @@ slug: /
 <td>Apr 21, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=_NSdwDSAoHc"><img width="200px" src="http://img.youtube.com/vi/_NSdwDSAoHc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=_NSdwDSAoHc">少年街头呐喊：杀死一只小鸟最好的办法，就是不论它在哀嚎或唱歌，你都写成小鸟在唱歌。斩杀线来了！河南男子直播卖烧烤，惨遭城管钓鱼执法【雪花每日新闻】</a></td>
-<td>Apr 18, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=79ozbz3OfzQ"><img width="200px" src="http://img.youtube.com/vi/79ozbz3OfzQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=79ozbz3OfzQ">生育率暴跌还有救吗？在这种环境下生孩子，到底是一种伟大，还是一种残忍？《给一个未能出生的孩子的信》[意]奥里亚娜·法拉奇（Oriana Fallaci）</a></td>
 <td>Apr 18, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
