@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/23376.html">无法消失的现代人</a>- by onojyun - May 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23338.html">怎样才算是不惮以最坏的恶意来推测中国人？</a>- by onojyun - Apr 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23324.html">世界是一个巨大的 Yes/No</a>- by onojyun - Apr 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/rensheng-miaoding-zuigao-shan/">二人对谈：有意义的人生需要锚定最高的善吗？</a>- by stephenleng - Apr 28, 2026</li>
@@ -31,7 +32,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xingbie-yiti-tuichu/">为什么越来越多的人退出性别议题且对此感到尴尬？</a>- by stephenleng - Apr 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/22922.html">善意是最昂贵的人性皮试</a>- by onojyun - Apr 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-11">Indent Is All You Need</a>- by est - Apr 21, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/22914.html">丑人为什么多作怪？</a>- by onojyun - Apr 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/zhuiqiu-wending-touji-daijia-gaoang/">追求稳定是一种代价高昂的被动投机</a>- by stephenleng - Apr 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-10">语文学习和考试</a>- by est - Apr 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-15">失落的学习兴趣</a>- by est - Apr 20, 2026</li>
