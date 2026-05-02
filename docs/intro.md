@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=0c6Ty_vVd1Q"><img width="200px" src="http://img.youtube.com/vi/0c6Ty_vVd1Q/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=0c6Ty_vVd1Q">AI时代，全民躺赢？错！你根本无权分享科技进步的果实！当国家机器不再需要“韭菜”供养，“韭菜”就无法再得到任何资源！</a></td>
+<td>May 2, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=4T70Gda6aw4"><img width="200px" src="http://img.youtube.com/vi/4T70Gda6aw4/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=4T70Gda6aw4">国安部震撼宣布，境外势力资助“躺平博主”蛊惑中国人。永远能连上的VPN”快连宣布退出中国市场，国内银行app检测到vpn环境直接自动退出【雪花每日新闻】</a></td>
 <td>Apr 30, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Apr 23, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=IP8fUMuYZTc"><img width="200px" src="http://img.youtube.com/vi/IP8fUMuYZTc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=IP8fUMuYZTc">美军袭击并拦截从中国前往伊朗货船，伊朗怒斥其“海盗”，习近平紧急通话呼吁开放海峡。匈牙利新总理怒怼国营媒体是‘谎言工厂’！上台第一刀：直接关停国家电视台！【雪花每日新闻】</a></td>
-<td>Apr 21, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=_NSdwDSAoHc"><img width="200px" src="http://img.youtube.com/vi/_NSdwDSAoHc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=_NSdwDSAoHc">少年街头呐喊：杀死一只小鸟最好的办法，就是不论它在哀嚎或唱歌，你都写成小鸟在唱歌。斩杀线来了！河南男子直播卖烧烤，惨遭城管钓鱼执法【雪花每日新闻】</a></td>
-<td>Apr 18, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Apr 21, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
