@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=bf6mtYOMrgQ"><img width="200px" src="http://img.youtube.com/vi/bf6mtYOMrgQ/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=bf6mtYOMrgQ">国外生孩子市长上门送礼物，网友警告警惕资本主义炮弹不要上当雷军疑似被境外势力资助，自曝曾经躺平，一躺就是半年多【雪花每日新闻】</a></td>
+<td>May 2, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=0c6Ty_vVd1Q"><img width="200px" src="http://img.youtube.com/vi/0c6Ty_vVd1Q/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=0c6Ty_vVd1Q">AI时代，全民躺赢？错！你根本无权分享科技进步的果实！当国家机器不再需要“韭菜”供养，“韭菜”就无法再得到任何资源！</a></td>
 <td>May 2, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Apr 24, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=42PpYcC6saM"><img width="200px" src="http://img.youtube.com/vi/42PpYcC6saM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=42PpYcC6saM">又一雪花落下，因播报朝鲜新闻走红的著名博主李雪花被全网封禁。中共秘密对伊朗进行弹药补给，船被美军扣押，特朗普称亲密好友习近平让其大感意外，要让北京付出代价。【雪花每日新闻】</a></td>
-<td>Apr 23, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=IP8fUMuYZTc"><img width="200px" src="http://img.youtube.com/vi/IP8fUMuYZTc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=IP8fUMuYZTc">美军袭击并拦截从中国前往伊朗货船，伊朗怒斥其“海盗”，习近平紧急通话呼吁开放海峡。匈牙利新总理怒怼国营媒体是‘谎言工厂’！上台第一刀：直接关停国家电视台！【雪花每日新闻】</a></td>
-<td>Apr 21, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Apr 23, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
