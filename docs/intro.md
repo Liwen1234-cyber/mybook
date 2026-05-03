@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=o0MzscF9aHs"><img width="200px" src="http://img.youtube.com/vi/o0MzscF9aHs/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=o0MzscF9aHs">山东一渔民因长相与习近平相似，导致账号被平台限制。无国界记者组织发布2026全球新闻自由度调查，中国大陆勇夺倒数第三，叙利亚自由度即将赶超香港【雪花每日新闻】</a></td>
+<td>May 3, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=bf6mtYOMrgQ"><img width="200px" src="http://img.youtube.com/vi/bf6mtYOMrgQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=bf6mtYOMrgQ">国外生孩子市长上门送礼物，网友警告警惕资本主义炮弹不要上当雷军疑似被境外势力资助，自曝曾经躺平，一躺就是半年多【雪花每日新闻】</a></td>
 <td>May 2, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Apr 25, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=W4rmwJoj5TA"><img width="200px" src="http://img.youtube.com/vi/W4rmwJoj5TA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=W4rmwJoj5TA">“美国人敢打中国就让美国大兵没有感冒药吃！北京靠山东保护，山东失守中国就完了”，大爷东莞街头传授高层军事绝密【雪花每日新闻】</a></td>
-<td>Apr 24, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=42PpYcC6saM"><img width="200px" src="http://img.youtube.com/vi/42PpYcC6saM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=42PpYcC6saM">又一雪花落下，因播报朝鲜新闻走红的著名博主李雪花被全网封禁。中共秘密对伊朗进行弹药补给，船被美军扣押，特朗普称亲密好友习近平让其大感意外，要让北京付出代价。【雪花每日新闻】</a></td>
-<td>Apr 23, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Apr 24, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
