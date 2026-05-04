@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11736">如何更科学地估计矩阵的谱范数？</a>- by sci_spaces - May 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23409.html">消失的现代人</a>- by onojyun - May 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/2026/05/03/23391/">彻底失去了看电影的乐趣</a>- by onojyun - May 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23376.html">无法消失的现代人</a>- by onojyun - May 1, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-392.html">科技爱好者周刊（第 392 期）：axios 投毒与好莱坞式骗术</a>- by ruanyifeng - Apr 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/weishenme-ta-shenmi-tiyan/">为什么就是这个人？论作为神秘体验的浪漫爱情</a>- by stephenleng - Apr 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/diyuxing-pubianren/">超越地域性与普遍人</a>- by stephenleng - Apr 7, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11697">基于流式幂迭代的Muon实现：3. 雕琢</a>- by sci_spaces - Apr 7, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-391.html">科技爱好者周刊（第 391 期）：AI 的贫富分化</a>- by ruanyifeng - Apr 3, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11697">基于流式幂迭代的Muon实现：3. 雕琢</a>- by sci_spaces - Apr 7, 2026</li><!-- BLOG:END -->
 
 </details>
 
