@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/23409.html">消失的现代人</a>- by onojyun - May 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/2026/05/03/23391/">彻底失去了看电影的乐趣</a>- by onojyun - May 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23376.html">无法消失的现代人</a>- by onojyun - May 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23338.html">怎样才算是不惮以最坏的恶意来推测中国人？</a>- by onojyun - Apr 30, 2026</li>
@@ -29,7 +30,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11729">MuP之上：4. 坚守参数的稳定性</a>- by sci_spaces - Apr 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23145.html">因为恐惧被关系伤害，所以选择独自面对</a>- by onojyun - Apr 24, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-394.html">科技爱好者周刊（第 394 期）：第二次 API 开放浪潮</a>- by ruanyifeng - Apr 23, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/22956.html">博客需要追求变现吗？</a>- by onojyun - Apr 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xingbie-yiti-tuichu/">为什么越来越多的人退出性别议题且对此感到尴尬？</a>- by stephenleng - Apr 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-11">Indent Is All You Need</a>- by est - Apr 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/zhuiqiu-wending-touji-daijia-gaoang/">追求稳定是一种代价高昂的被动投机</a>- by stephenleng - Apr 20, 2026</li>
