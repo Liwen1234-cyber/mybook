@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=s-jAZUvUSTE"><img width="200px" src="http://img.youtube.com/vi/s-jAZUvUSTE/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=s-jAZUvUSTE">成都再次发生严重无差别撞人事件，成都官方通报却称为道路交通事故。躺平的小麦最难割，知名粉红地瓜熊老六罕见与中共官方唱反调，质疑境外势力资助躺平风潮阴谋论【雪花每日新闻】</a></td>
+<td>May 3, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=o0MzscF9aHs"><img width="200px" src="http://img.youtube.com/vi/o0MzscF9aHs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=o0MzscF9aHs">山东一渔民因长相与习近平相似，导致账号被平台限制。无国界记者组织发布2026全球新闻自由度调查，中国大陆勇夺倒数第三，叙利亚自由度即将赶超香港【雪花每日新闻】</a></td>
 <td>May 3, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Apr 25, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=sMNAF3lLndc"><img width="200px" src="http://img.youtube.com/vi/sMNAF3lLndc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=sMNAF3lLndc">当知识分子成为体制内既得利益者，就不会再说人话了！将“爱国主义”或“阶级忠诚”置于追求真理之上，为独裁者作赋，为暴政辩护——《知识分子的背叛》[法] 朱利安·班达（ Julien Benda）</a></td>
-<td>Apr 25, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=W4rmwJoj5TA"><img width="200px" src="http://img.youtube.com/vi/W4rmwJoj5TA/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=W4rmwJoj5TA">“美国人敢打中国就让美国大兵没有感冒药吃！北京靠山东保护，山东失守中国就完了”，大爷东莞街头传授高层军事绝密【雪花每日新闻】</a></td>
-<td>Apr 24, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Apr 25, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
