@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=NXv2nrxtm8w"><img width="200px" src="http://img.youtube.com/vi/NXv2nrxtm8w/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=NXv2nrxtm8w">“父慈子孝”浙江小学组织小学生参加海参崴胜利游行。福建三明一中女副校长运动会当众暴骂女学生，被爆曾多次狠毒侮辱女生。网友被封号后站阳台怒吼狂骂习近平和彭丽媛【雪花每日新闻】</a></td>
+<td>May 4, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=s-jAZUvUSTE"><img width="200px" src="http://img.youtube.com/vi/s-jAZUvUSTE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=s-jAZUvUSTE">成都再次发生严重无差别撞人事件，成都官方通报却称为道路交通事故。躺平的小麦最难割，知名粉红地瓜熊老六罕见与中共官方唱反调，质疑境外势力资助躺平风潮阴谋论【雪花每日新闻】</a></td>
 <td>May 3, 2026</td></tr>
@@ -88,9 +91,6 @@ slug: /
 <td>Apr 25, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=pyc-Rq78kUA"><img width="200px" src="http://img.youtube.com/vi/pyc-Rq78kUA/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=pyc-Rq78kUA">人血labubu，纽约时报曝光拉布布生产过程中使用未成年人及新疆棉，加班100小时狂踩缝纫机缝制。labubu华为余承东发布会上喝水有“伺候”，美女助理全程半蹲拧盖递接【雪花每日新闻】</a></td>
-<td>Apr 25, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=sMNAF3lLndc"><img width="200px" src="http://img.youtube.com/vi/sMNAF3lLndc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=sMNAF3lLndc">当知识分子成为体制内既得利益者，就不会再说人话了！将“爱国主义”或“阶级忠诚”置于追求真理之上，为独裁者作赋，为暴政辩护——《知识分子的背叛》[法] 朱利安·班达（ Julien Benda）</a></td>
 <td>Apr 25, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
