@@ -16,10 +16,11 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/23448.html">玩俄罗斯轮盘的幸存者要为死者负责吗？</a>- by onojyun - May 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23424.html">性癖纵横观 VIII</a>- by onojyun - May 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11736">如何更科学地估计矩阵的谱范数？</a>- by sci_spaces - May 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23409.html">消失的现代人</a>- by onojyun - May 4, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/2026/05/03/23391/">彻底失去了看电影的乐趣</a>- by onojyun - May 3, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/23391.html">彻底失去了看电影的乐趣</a>- by onojyun - May 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23376.html">无法消失的现代人</a>- by onojyun - May 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23338.html">怎样才算是不惮以最坏的恶意来推测中国人？</a>- by onojyun - Apr 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23324.html">世界是一个巨大的 Yes/No</a>- by onojyun - Apr 29, 2026</li>
@@ -28,7 +29,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23303.html">她不是安陵容</a>- by onojyun - Apr 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-14">浏览器通过WebGPU上做AI推理</a>- by est - Apr 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23260.html">第一千篇</a>- by onojyun - Apr 25, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/23255.html">工具人</a>- by onojyun - Apr 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11729">MuP之上：4. 坚守参数的稳定性</a>- by sci_spaces - Apr 24, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-394.html">科技爱好者周刊（第 394 期）：第二次 API 开放浪潮</a>- by ruanyifeng - Apr 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xingbie-yiti-tuichu/">为什么越来越多的人退出性别议题且对此感到尴尬？</a>- by stephenleng - Apr 22, 2026</li>
