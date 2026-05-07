@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=a16O4l6jDwU"><img width="200px" src="http://img.youtube.com/vi/a16O4l6jDwU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=a16O4l6jDwU">因习近平不愿接收走线客，美国或对中国施加签证制裁。中共‘纸墙行动’统战全球30国，15家假日本媒体堂而皇之散布虚假信息和阴谋论【雪花每日新闻】</a></td>
+<td>May 6, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=NXv2nrxtm8w"><img width="200px" src="http://img.youtube.com/vi/NXv2nrxtm8w/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=NXv2nrxtm8w">“父慈子孝”浙江小学组织小学生参加海参崴胜利游行。福建三明一中女副校长运动会当众暴骂女学生，被爆曾多次狠毒侮辱女生。网友被封号后站阳台怒吼狂骂习近平和彭丽媛【雪花每日新闻】</a></td>
 <td>May 4, 2026</td></tr>
@@ -88,9 +91,6 @@ slug: /
 <td>Apr 26, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=m3i2mk5hs8U"><img width="200px" src="http://img.youtube.com/vi/m3i2mk5hs8U/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=m3i2mk5hs8U">AI 能自我修正嗎？從 decoding、workflow 到 reasoning 的技術發展整理</a></td>
-<td>Apr 25, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=pyc-Rq78kUA"><img width="200px" src="http://img.youtube.com/vi/pyc-Rq78kUA/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=pyc-Rq78kUA">人血labubu，纽约时报曝光拉布布生产过程中使用未成年人及新疆棉，加班100小时狂踩缝纫机缝制。labubu华为余承东发布会上喝水有“伺候”，美女助理全程半蹲拧盖递接【雪花每日新闻】</a></td>
 <td>Apr 25, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
