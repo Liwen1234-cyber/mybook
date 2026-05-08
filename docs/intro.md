@@ -16,6 +16,12 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/da-huanjing-bu-hao-weishenme/">为什么人人都知道“大环境不好”，但只有很少人对原因感兴趣？</a>- by stephenleng - May 8, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-12">Instruct 的意义</a>- by est - May 8, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/23477.html">急救电话</a>- by onojyun - May 8, 2026</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11738">直接以FID为Loss：从梯度计算到流式训练</a>- by sci_spaces - May 8, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/23484.html">如何篡改集体记忆？</a>- by onojyun - May 8, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/05/weekly-issue-395.html">科技爱好者周刊（第 395 期）：软件开发的第三种方式</a>- by ruanyifeng - May 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23473.html">代码</a>- by onojyun - May 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23469.html">善于发现生活中的冲突</a>- by onojyun - May 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-15">Sentry 替代品 Bugsink 安装配置</a>- by est - May 6, 2026</li>
@@ -26,9 +32,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23391.html">彻底失去了看电影的乐趣</a>- by onojyun - May 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23376.html">无法消失的现代人</a>- by onojyun - May 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23338.html">怎样才算是不惮以最坏的恶意来推测中国人？</a>- by onojyun - Apr 30, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/23324.html">世界是一个巨大的 Yes/No</a>- by onojyun - Apr 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/rensheng-miaoding-zuigao-shan/">二人对谈：有意义的人生需要锚定最高的善吗？</a>- by stephenleng - Apr 28, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/23315.html">知识，也是有幻觉率</a>- by onojyun - Apr 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-14">浏览器通过WebGPU上做AI推理</a>- by est - Apr 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11729">MuP之上：4. 坚守参数的稳定性</a>- by sci_spaces - Apr 24, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-394.html">科技爱好者周刊（第 394 期）：第二次 API 开放浪潮</a>- by ruanyifeng - Apr 23, 2026</li>
@@ -41,11 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11719">基于流式幂迭代的Muon实现：5. 延伸</a>- by sci_spaces - Apr 17, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-393.html">科技爱好者周刊（第 393 期）：脑腐状态</a>- by ruanyifeng - Apr 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xiangbiao-yanjiang-zju/">一次心理按摩：评项飙在浙江大学的演讲</a>- by stephenleng - Apr 16, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/zhixu-hundun-zhenghe-shehui/">人类社会的秩序、混沌与整合</a>- by stephenleng - Apr 15, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11710">基于流式幂迭代的Muon实现：4. 原理</a>- by sci_spaces - Apr 13, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-392.html">科技爱好者周刊（第 392 期）：axios 投毒与好莱坞式骗术</a>- by ruanyifeng - Apr 9, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/weishenme-ta-shenmi-tiyan/">为什么就是这个人？论作为神秘体验的浪漫爱情</a>- by stephenleng - Apr 9, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/diyuxing-pubianren/">超越地域性与普遍人</a>- by stephenleng - Apr 7, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/zhixu-hundun-zhenghe-shehui/">人类社会的秩序、混沌与整合</a>- by stephenleng - Apr 15, 2026</li><!-- BLOG:END -->
 
 </details>
 
