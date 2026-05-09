@@ -62,6 +62,12 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=Erx7TTyJ13o"><img width="200px" src="http://img.youtube.com/vi/Erx7TTyJ13o/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Erx7TTyJ13o">应该悲观，但不应该寻死；人生不值得活，但活着才是对虚无的反抗！什么才是“完整的一生”？《大雪将至》[奥地利] 罗伯特·泽塔勒（Robert Seethaler）</a></td>
+<td>May 9, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=16bx04x4Cq0"><img width="200px" src="http://img.youtube.com/vi/16bx04x4Cq0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=16bx04x4Cq0">德国版n号房？除了负责侦办的警察是德国人，犯罪分子和绝大多数受害人都是中国人长得像也是原罪！牡丹江东哥抖音破万粉庆祝视频，评论瞬间清零+账号秒删，包帝不要碧莲，但要避脸【雪花每日新闻】</a></td>
+<td>May 9, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=a16O4l6jDwU"><img width="200px" src="http://img.youtube.com/vi/a16O4l6jDwU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=a16O4l6jDwU">因习近平不愿接收走线客，美国或对中国施加签证制裁。中共‘纸墙行动’统战全球30国，15家假日本媒体堂而皇之散布虚假信息和阴谋论【雪花每日新闻】</a></td>
 <td>May 6, 2026</td></tr>
@@ -85,13 +91,7 @@ slug: /
 <td>Apr 30, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=gynXRsJPuFs"><img width="200px" src="http://img.youtube.com/vi/gynXRsJPuFs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=gynXRsJPuFs">成都反996女侠在街头发放反加班要双休传单。小红书网友将讽刺警方的图片设为头像被光速封号。北京为阻止河北人润到北京，在北京拉上“美墨边境线”铁丝网【雪花每日新闻】</a></td>
-<td>Apr 27, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=h0keeIgeOuA"><img width="200px" src="http://img.youtube.com/vi/h0keeIgeOuA/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=h0keeIgeOuA">深圳女子车站浇灭男子烟头，遭遇警方裸检。六四老太用葱段摆成六四庆祝自己六四大寿，评论区被“恶意过寿”“恶意回忆”六四刷屏【雪花每日新闻】</a></td>
-<td>Apr 26, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=m3i2mk5hs8U"><img width="200px" src="http://img.youtube.com/vi/m3i2mk5hs8U/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=m3i2mk5hs8U">AI 能自我修正嗎？從 decoding、workflow 到 reasoning 的技術發展整理</a></td>
-<td>Apr 25, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Apr 27, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
