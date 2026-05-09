@@ -162,7 +162,7 @@ module.exports = {
       collapsed: true,
       link: {
         type: 'generated-index',
-        slug: '/agentic-design-patterns',
+        slug: '/agentic-design-patterns/Agentic%20Design%20Patterns',
         title: 'agentic-design-patterns',
         description: 'Agentic Design Patterns.',
       },
