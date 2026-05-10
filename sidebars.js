@@ -8,7 +8,7 @@ module.exports = {
       collapsed: true,
       link: {
         type: 'generated-index',
-        slug: '/分享',
+        slug: '/share',
         title: 'Sharing',
         description: 'Sharing.',
       },
@@ -36,7 +36,7 @@ module.exports = {
       collapsed: true,
       link: {
         type: 'generated-index',
-        slug: '/读书笔记',
+        slug: '/reading-notes',
         title: '读书笔记',
         description: 'Reading notes.',
       },
@@ -62,7 +62,7 @@ module.exports = {
       collapsed: true,
       link: {
         type: 'generated-index',
-        slug: '/数学',
+        slug: '/math',
         title: '数学',
         description: 'Mathematics.',
       },
@@ -82,7 +82,7 @@ module.exports = {
       collapsed: true,
       link: {
         type: 'generated-index',
-        slug: '/思考',
+        slug: '/thinking',
         title: '思考',
         description: 'Thinking.',
       },
@@ -102,7 +102,7 @@ module.exports = {
       collapsed: true,
       link: {
         type: 'generated-index',
-        slug: '/学习',
+        slug: '/study',
         title: '学习',
         description: 'Learning.',
       },
@@ -142,7 +142,7 @@ module.exports = {
       collapsed: true,
       link: {
         type: 'generated-index',
-        slug: '/码农',
+        slug: '/coder',
         title: '码农',
         description: 'Coding.',
       },
@@ -162,11 +162,12 @@ module.exports = {
       collapsed: true,
       link: {
         type: 'generated-index',
-        slug: '/agentic-design-patterns/Agentic%20Design%20Patterns',
+        slug: '/agentic-design-patterns',
         title: 'agentic-design-patterns',
         description: 'Agentic Design Patterns.',
       },
       items: [
+        'agentic-design-patterns/Agentic%20Design%20Patterns',
         'agentic-design-patterns/Chapter%201_%20Prompt%20Chaining',
         'agentic-design-patterns/Chapter%202_%20Routing',
         'agentic-design-patterns/Chapter%203_%20Parallelization',
@@ -205,7 +206,7 @@ module.exports = {
       collapsed: true,
       link: {
         type: 'generated-index',
-        slug: '/毛选',
+        slug: '/mao',
         title: '毛选',
         description: 'Selection.',
       },
@@ -213,4 +214,3 @@ module.exports = {
     },
   ],
 };
-
