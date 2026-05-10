@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-13">Predict Next Word</a>- by est - May 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23506.html">玩游戏玩出的结论</a>- by onojyun - May 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/da-huanjing-bu-hao-weishenme/">为什么人人都知道“大环境不好”，但只有很少人对原因感兴趣？</a>- by stephenleng - May 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-12">Instruct 的意义</a>- by est - May 8, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-14">如何跟孩子讲学习的意义</a>- by est - Apr 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11719">基于流式幂迭代的Muon实现：5. 延伸</a>- by sci_spaces - Apr 17, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-393.html">科技爱好者周刊（第 393 期）：脑腐状态</a>- by ruanyifeng - Apr 16, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xiangbiao-yanjiang-zju/">一次心理按摩：评项飙在浙江大学的演讲</a>- by stephenleng - Apr 16, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/zhixu-hundun-zhenghe-shehui/">人类社会的秩序、混沌与整合</a>- by stephenleng - Apr 15, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xiangbiao-yanjiang-zju/">一次心理按摩：评项飙在浙江大学的演讲</a>- by stephenleng - Apr 16, 2026</li><!-- BLOG:END -->
 
 </details>
 
