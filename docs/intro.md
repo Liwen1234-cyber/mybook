@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=s06mSAGN4gM"><img width="200px" src="http://img.youtube.com/vi/s06mSAGN4gM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=s06mSAGN4gM">人工智慧能否自我成長</a></td>
+<td>May 10, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Erx7TTyJ13o"><img width="200px" src="http://img.youtube.com/vi/Erx7TTyJ13o/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Erx7TTyJ13o">应该悲观，但不应该寻死；人生不值得活，但活着才是对虚无的反抗！什么才是“完整的一生”？《大雪将至》[奥地利] 罗伯特·泽塔勒（Robert Seethaler）</a></td>
 <td>May 9, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>May 2, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=4T70Gda6aw4"><img width="200px" src="http://img.youtube.com/vi/4T70Gda6aw4/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=4T70Gda6aw4">国安部震撼宣布，境外势力资助“躺平博主”蛊惑中国人。永远能连上的VPN”快连宣布退出中国市场，国内银行app检测到vpn环境直接自动退出【雪花每日新闻】</a></td>
-<td>Apr 30, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=gynXRsJPuFs"><img width="200px" src="http://img.youtube.com/vi/gynXRsJPuFs/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=gynXRsJPuFs">成都反996女侠在街头发放反加班要双休传单。小红书网友将讽刺警方的图片设为头像被光速封号。北京为阻止河北人润到北京，在北京拉上“美墨边境线”铁丝网【雪花每日新闻】</a></td>
-<td>Apr 27, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Apr 30, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
