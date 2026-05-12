@@ -16,6 +16,8 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/23542.html">每个人都有想要逃往的星露谷</a>- by onojyun - May 12, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-14">Louis Alexander 谈英语学习</a>- by est - May 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23556.html">车祸 XI</a>- by onojyun - May 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23517.html">真的存在过保就坏的“定时自毁功能”吗？</a>- by onojyun - May 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-13">Predict Next Word</a>- by est - May 10, 2026</li>
@@ -32,7 +34,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23448.html">玩俄罗斯轮盘的幸存者要为死者负责吗？</a>- by onojyun - May 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23424.html">性癖纵横观 VIII</a>- by onojyun - May 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11736">如何更科学地估计矩阵的谱范数？</a>- by sci_spaces - May 4, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/23409.html">消失的现代人</a>- by onojyun - May 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/rensheng-miaoding-zuigao-shan/">二人对谈：有意义的人生需要锚定最高的善吗？</a>- by stephenleng - Apr 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-14">浏览器通过WebGPU上做AI推理</a>- by est - Apr 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11729">MuP之上：4. 坚守参数的稳定性</a>- by sci_spaces - Apr 24, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-15">失落的学习兴趣</a>- by est - Apr 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-14">如何跟孩子讲学习的意义</a>- by est - Apr 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11719">基于流式幂迭代的Muon实现：5. 延伸</a>- by sci_spaces - Apr 17, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-393.html">科技爱好者周刊（第 393 期）：脑腐状态</a>- by ruanyifeng - Apr 16, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xiangbiao-yanjiang-zju/">一次心理按摩：评项飙在浙江大学的演讲</a>- by stephenleng - Apr 16, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-393.html">科技爱好者周刊（第 393 期）：脑腐状态</a>- by ruanyifeng - Apr 16, 2026</li><!-- BLOG:END -->
 
 </details>
 
