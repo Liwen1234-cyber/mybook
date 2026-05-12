@@ -62,9 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
-<tr><td><a href="https://www.youtube.com/watch?v=s06mSAGN4gM"><img width="200px" src="http://img.youtube.com/vi/s06mSAGN4gM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=s06mSAGN4gM">人工智慧能否自我成長</a></td>
-<td>May 10, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=KiHo7mnQiIs"><img width="200px" src="http://img.youtube.com/vi/KiHo7mnQiIs/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=KiHo7mnQiIs">1300万外卖骑手，3块钱接一单，骑手把命卖给平台，却连体面都买不起。习近平军中大清洗再升级，两任国防部长同判死缓，14年军改过后军队竟成习近平最大不信任之地【雪花每日新闻】</a></td>
+<td>May 11, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Erx7TTyJ13o"><img width="200px" src="http://img.youtube.com/vi/Erx7TTyJ13o/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Erx7TTyJ13o">应该悲观，但不应该寻死；人生不值得活，但活着才是对虚无的反抗！什么才是“完整的一生”？《大雪将至》[奥地利] 罗伯特·泽塔勒（Robert Seethaler）</a></td>
 <td>May 9, 2026</td></tr>
