@@ -65,6 +65,9 @@ slug: /
 <tr><td><a href="https://www.youtube.com/watch?v=KiHo7mnQiIs"><img width="200px" src="http://img.youtube.com/vi/KiHo7mnQiIs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=KiHo7mnQiIs">1300万外卖骑手，3块钱接一单，骑手把命卖给平台，却连体面都买不起。习近平军中大清洗再升级，两任国防部长同判死缓，14年军改过后军队竟成习近平最大不信任之地【雪花每日新闻】</a></td>
 <td>May 11, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=s06mSAGN4gM"><img width="200px" src="http://img.youtube.com/vi/s06mSAGN4gM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=s06mSAGN4gM">AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠？</a></td>
+<td>May 10, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Erx7TTyJ13o"><img width="200px" src="http://img.youtube.com/vi/Erx7TTyJ13o/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Erx7TTyJ13o">应该悲观，但不应该寻死；人生不值得活，但活着才是对虚无的反抗！什么才是“完整的一生”？《大雪将至》[奥地利] 罗伯特·泽塔勒（Robert Seethaler）</a></td>
 <td>May 9, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>May 2, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=0c6Ty_vVd1Q"><img width="200px" src="http://img.youtube.com/vi/0c6Ty_vVd1Q/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=0c6Ty_vVd1Q">AI时代，全民躺赢？错！你根本无权分享科技进步的果实！当国家机器不再需要“韭菜”供养，“韭菜”就无法再得到任何资源！</a></td>
-<td>May 2, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=4T70Gda6aw4"><img width="200px" src="http://img.youtube.com/vi/4T70Gda6aw4/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=4T70Gda6aw4">国安部震撼宣布，境外势力资助“躺平博主”蛊惑中国人。永远能连上的VPN”快连宣布退出中国市场，国内银行app检测到vpn环境直接自动退出【雪花每日新闻】</a></td>
-<td>Apr 30, 2026</td></tr><!-- YOUTUBE:END -->
+<td>May 2, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
