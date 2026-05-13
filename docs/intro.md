@@ -62,36 +62,36 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=KiHo7mnQiIs"><img width="200px" src="http://img.youtube.com/vi/KiHo7mnQiIs/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=KiHo7mnQiIs">1300万外卖骑手，3块钱接一单，骑手把命卖给平台，却连体面都买不起。习近平军中大清洗再升级，两任国防部长同判死缓，14年军改过后军队竟成习近平最大不信任之地【雪花每日新闻】</a></td>
+<td>May 11, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=s06mSAGN4gM"><img width="200px" src="http://img.youtube.com/vi/s06mSAGN4gM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=s06mSAGN4gM">AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠？</a></td>
 <td>May 10, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Erx7TTyJ13o"><img width="200px" src="http://img.youtube.com/vi/Erx7TTyJ13o/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Erx7TTyJ13o">应该悲观，但不应该寻死；人生不值得活，但活着才是对虚无的反抗！什么才是“完整的一生”？《大雪将至》[奥地利] 罗伯特·泽塔勒（Robert Seethaler）</a></td>
 <td>May 9, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=16bx04x4Cq0"><img width="200px" src="http://img.youtube.com/vi/16bx04x4Cq0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=16bx04x4Cq0">德国版n号房？除了负责侦办的警察是德国人，犯罪分子和绝大多数受害人都是中国人长得像也是原罪！牡丹江东哥抖音破万粉庆祝视频，评论瞬间清零+账号秒删，包帝不要碧莲，但要避脸【雪花每日新闻】</a></td>
+<td>May 9, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=a16O4l6jDwU"><img width="200px" src="http://img.youtube.com/vi/a16O4l6jDwU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=a16O4l6jDwU">因习近平不愿接收走线客，美国或对中国施加签证制裁。中共‘纸墙行动’统战全球30国，15家假日本媒体堂而皇之散布虚假信息和阴谋论【雪花每日新闻】</a></td>
+<td>May 6, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=NXv2nrxtm8w"><img width="200px" src="http://img.youtube.com/vi/NXv2nrxtm8w/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=NXv2nrxtm8w">“父慈子孝”浙江小学组织小学生参加海参崴胜利游行。福建三明一中女副校长运动会当众暴骂女学生，被爆曾多次狠毒侮辱女生。网友被封号后站阳台怒吼狂骂习近平和彭丽媛【雪花每日新闻】</a></td>
+<td>May 4, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=s-jAZUvUSTE"><img width="200px" src="http://img.youtube.com/vi/s-jAZUvUSTE/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=s-jAZUvUSTE">成都再次发生严重无差别撞人事件，成都官方通报却称为道路交通事故。躺平的小麦最难割，知名粉红地瓜熊老六罕见与中共官方唱反调，质疑境外势力资助躺平风潮阴谋论【雪花每日新闻】</a></td>
+<td>May 3, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=o0MzscF9aHs"><img width="200px" src="http://img.youtube.com/vi/o0MzscF9aHs/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=o0MzscF9aHs">山东一渔民因长相与习近平相似，导致账号被平台限制。无国界记者组织发布2026全球新闻自由度调查，中国大陆勇夺倒数第三，叙利亚自由度即将赶超香港【雪花每日新闻】</a></td>
+<td>May 3, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=bf6mtYOMrgQ"><img width="200px" src="http://img.youtube.com/vi/bf6mtYOMrgQ/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=bf6mtYOMrgQ">国外生孩子市长上门送礼物，网友警告警惕资本主义炮弹不要上当雷军疑似被境外势力资助，自曝曾经躺平，一躺就是半年多【雪花每日新闻】</a></td>
+<td>May 2, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=0c6Ty_vVd1Q"><img width="200px" src="http://img.youtube.com/vi/0c6Ty_vVd1Q/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=0c6Ty_vVd1Q">AI时代，全民躺赢？错！你根本无权分享科技进步的果实！当国家机器不再需要“韭菜”供养，“韭菜”就无法再得到任何资源！</a></td>
-<td>May 2, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=m3i2mk5hs8U"><img width="200px" src="http://img.youtube.com/vi/m3i2mk5hs8U/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=m3i2mk5hs8U">AI 能自我修正嗎？從 decoding、workflow 到 reasoning 的技術發展整理</a></td>
-<td>Apr 25, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=sMNAF3lLndc"><img width="200px" src="http://img.youtube.com/vi/sMNAF3lLndc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=sMNAF3lLndc">当知识分子成为体制内既得利益者，就不会再说人话了！将“爱国主义”或“阶级忠诚”置于追求真理之上，为独裁者作赋，为暴政辩护——《知识分子的背叛》[法] 朱利安·班达（ Julien Benda）</a></td>
-<td>Apr 25, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=79ozbz3OfzQ"><img width="200px" src="http://img.youtube.com/vi/79ozbz3OfzQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=79ozbz3OfzQ">生育率暴跌还有救吗？在这种环境下生孩子，到底是一种伟大，还是一种残忍？《给一个未能出生的孩子的信》[意]奥里亚娜·法拉奇（Oriana Fallaci）</a></td>
-<td>Apr 18, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=R6fZR_9kmIw"><img width="200px" src="http://img.youtube.com/vi/R6fZR_9kmIw/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=R6fZR_9kmIw">Harness Engineering：有時候語言模型不是不夠聰明，只是沒有人類好好引導</a></td>
-<td>Apr 12, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=wYaJSBNw7rs"><img width="200px" src="http://img.youtube.com/vi/wYaJSBNw7rs/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=wYaJSBNw7rs">日本动漫一年不如一年？K-pop在走下坡路？“美国斩杀线”衍生出的各种“政治正确”叙事，到底是为了给谁遮羞？</a></td>
-<td>Apr 11, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=loUegQ5swvA"><img width="200px" src="http://img.youtube.com/vi/loUegQ5swvA/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=loUegQ5swvA">国科大博士竟然也是牢A粉丝？！极端谬论为何那么有市场？有些人的认知为何总是无法提升？《坏信念》尼尔·利维（Bad Beliefs, by Neil Levy）</a></td>
-<td>Apr 4, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=Ll-wk8x3G_g"><img width="200px" src="http://img.youtube.com/vi/Ll-wk8x3G_g/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Ll-wk8x3G_g">如何讓 Transformer 知道輸入 Token 的順序？Absolute、Relative、RoPE、到沒有 Positional Embedding</a></td>
-<td>Mar 30, 2026</td></tr><!-- YOUTUBE:END -->
+<td>May 2, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
