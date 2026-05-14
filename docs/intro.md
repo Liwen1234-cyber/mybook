@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=2tJ1-PfiLK0"><img width="200px" src="http://img.youtube.com/vi/2tJ1-PfiLK0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=2tJ1-PfiLK0">特朗普时隔九年再度访华，超规模安保车队引发北京市民围观直呼“卧槽”【雪花每日新闻】</a></td>
+<td>May 14, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=KiHo7mnQiIs"><img width="200px" src="http://img.youtube.com/vi/KiHo7mnQiIs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=KiHo7mnQiIs">1300万外卖骑手，3块钱接一单，骑手把命卖给平台，却连体面都买不起。习近平军中大清洗再升级，两任国防部长同判死缓，14年军改过后军队竟成习近平最大不信任之地【雪花每日新闻】</a></td>
 <td>May 11, 2026</td></tr>
@@ -88,9 +91,6 @@ slug: /
 <td>May 3, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=bf6mtYOMrgQ"><img width="200px" src="http://img.youtube.com/vi/bf6mtYOMrgQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=bf6mtYOMrgQ">国外生孩子市长上门送礼物，网友警告警惕资本主义炮弹不要上当雷军疑似被境外势力资助，自曝曾经躺平，一躺就是半年多【雪花每日新闻】</a></td>
-<td>May 2, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=0c6Ty_vVd1Q"><img width="200px" src="http://img.youtube.com/vi/0c6Ty_vVd1Q/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=0c6Ty_vVd1Q">AI时代，全民躺赢？错！你根本无权分享科技进步的果实！当国家机器不再需要“韭菜”供养，“韭菜”就无法再得到任何资源！</a></td>
 <td>May 2, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
