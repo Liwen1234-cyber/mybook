@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/23592.html">种子</a>- by onojyun - May 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-16">唐宋之变</a>- by est - May 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23587.html">那些令人反感的“我不提供观点”</a>- by onojyun - May 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23542.html">每个人都有想要逃往的星露谷</a>- by onojyun - May 12, 2026</li>
@@ -33,7 +34,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23473.html">代码</a>- by onojyun - May 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23469.html">善于发现生活中的冲突</a>- by onojyun - May 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-15">Sentry 替代品 Bugsink 安装配置</a>- by est - May 6, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/23448.html">玩俄罗斯轮盘的幸存者要为死者负责吗？</a>- by onojyun - May 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11736">如何更科学地估计矩阵的谱范数？</a>- by sci_spaces - May 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/rensheng-miaoding-zuigao-shan/">二人对谈：有意义的人生需要锚定最高的善吗？</a>- by stephenleng - Apr 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-14">浏览器通过WebGPU上做AI推理</a>- by est - Apr 25, 2026</li>
