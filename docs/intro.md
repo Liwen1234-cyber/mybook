@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=xk4YHV69HUg"><img width="200px" src="http://img.youtube.com/vi/xk4YHV69HUg/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=xk4YHV69HUg">川习会全记录！鲁比奥被制裁后首度与习近平握手。川普称赞习近平是伟大领袖。为保护习近平安全，全体记者在天坛被关小黑屋一小时【雪花每日新闻】</a></td>
+<td>May 14, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=2tJ1-PfiLK0"><img width="200px" src="http://img.youtube.com/vi/2tJ1-PfiLK0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=2tJ1-PfiLK0">特朗普时隔九年再度访华，超规模安保车队引发北京市民围观直呼“卧槽”【雪花每日新闻】</a></td>
 <td>May 14, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>May 3, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=o0MzscF9aHs"><img width="200px" src="http://img.youtube.com/vi/o0MzscF9aHs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=o0MzscF9aHs">山东一渔民因长相与习近平相似，导致账号被平台限制。无国界记者组织发布2026全球新闻自由度调查，中国大陆勇夺倒数第三，叙利亚自由度即将赶超香港【雪花每日新闻】</a></td>
-<td>May 3, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=bf6mtYOMrgQ"><img width="200px" src="http://img.youtube.com/vi/bf6mtYOMrgQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=bf6mtYOMrgQ">国外生孩子市长上门送礼物，网友警告警惕资本主义炮弹不要上当雷军疑似被境外势力资助，自曝曾经躺平，一躺就是半年多【雪花每日新闻】</a></td>
-<td>May 2, 2026</td></tr><!-- YOUTUBE:END -->
+<td>May 3, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
