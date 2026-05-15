@@ -16,6 +16,8 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/23607.html">花钱买来的权利是“特权”吗？</a>- by onojyun - May 15, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-18">AI的自我觉醒是必然</a>- by est - May 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23592.html">种子</a>- by onojyun - May 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-16">唐宋之变</a>- by est - May 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23587.html">那些令人反感的“我不提供观点”</a>- by onojyun - May 13, 2026</li>
@@ -32,7 +34,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23484.html">如何篡改集体记忆？</a>- by onojyun - May 8, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/05/weekly-issue-395.html">科技爱好者周刊（第 395 期）：软件开发的第三种方式</a>- by ruanyifeng - May 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23473.html">代码</a>- by onojyun - May 7, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/23469.html">善于发现生活中的冲突</a>- by onojyun - May 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-15">Sentry 替代品 Bugsink 安装配置</a>- by est - May 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11736">如何更科学地估计矩阵的谱范数？</a>- by sci_spaces - May 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/rensheng-miaoding-zuigao-shan/">二人对谈：有意义的人生需要锚定最高的善吗？</a>- by stephenleng - Apr 28, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/zhuiqiu-wending-touji-daijia-gaoang/">追求稳定是一种代价高昂的被动投机</a>- by stephenleng - Apr 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-10">语文学习和考试</a>- by est - Apr 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-15">失落的学习兴趣</a>- by est - Apr 20, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-14">如何跟孩子讲学习的意义</a>- by est - Apr 18, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11719">基于流式幂迭代的Muon实现：5. 延伸</a>- by sci_spaces - Apr 17, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-14">如何跟孩子讲学习的意义</a>- by est - Apr 18, 2026</li><!-- BLOG:END -->
 
 </details>
 
