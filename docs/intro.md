@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=z9Z6bxo_M-M"><img width="200px" src="http://img.youtube.com/vi/z9Z6bxo_M-M/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=z9Z6bxo_M-M">美国并非在特朗普上台后才突然“右转”，保守主义一直都是美国的底色，美国和欧洲根本不是一回事……《右派国家》[英] 约翰•米克尔思韦特，阿德里安·伍尔德里奇（The Right Nation）</a></td>
+<td>May 16, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=CV6M08ERi-o"><img width="200px" src="http://img.youtube.com/vi/CV6M08ERi-o/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=CV6M08ERi-o">马斯克当习近平面回复李老师推文，冲上中国热搜。特朗普走入中南海，谈及台湾问题与释放中国政治犯。美国代表团离开中国前，将所有中方官员赠送的礼物扔进垃圾桶。【雪花每日新闻】</a></td>
 <td>May 15, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>May 6, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=NXv2nrxtm8w"><img width="200px" src="http://img.youtube.com/vi/NXv2nrxtm8w/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=NXv2nrxtm8w">“父慈子孝”浙江小学组织小学生参加海参崴胜利游行。福建三明一中女副校长运动会当众暴骂女学生，被爆曾多次狠毒侮辱女生。网友被封号后站阳台怒吼狂骂习近平和彭丽媛【雪花每日新闻】</a></td>
-<td>May 4, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=s-jAZUvUSTE"><img width="200px" src="http://img.youtube.com/vi/s-jAZUvUSTE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=s-jAZUvUSTE">成都再次发生严重无差别撞人事件，成都官方通报却称为道路交通事故。躺平的小麦最难割，知名粉红地瓜熊老六罕见与中共官方唱反调，质疑境外势力资助躺平风潮阴谋论【雪花每日新闻】</a></td>
-<td>May 3, 2026</td></tr><!-- YOUTUBE:END -->
+<td>May 4, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
