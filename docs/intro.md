@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=CV6M08ERi-o"><img width="200px" src="http://img.youtube.com/vi/CV6M08ERi-o/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=CV6M08ERi-o">马斯克当习近平面回复李老师推文，冲上中国热搜。特朗普走入中南海，谈及台湾问题与释放中国政治犯。美国代表团离开中国前，将所有中方官员赠送的礼物扔进垃圾桶。【雪花每日新闻】</a></td>
+<td>May 15, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=xk4YHV69HUg"><img width="200px" src="http://img.youtube.com/vi/xk4YHV69HUg/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=xk4YHV69HUg">川习会全记录！鲁比奥被制裁后首度与习近平握手。川普称赞习近平是伟大领袖。为保护习近平安全，全体记者在天坛被关小黑屋一小时【雪花每日新闻】</a></td>
 <td>May 14, 2026</td></tr>
@@ -88,9 +91,6 @@ slug: /
 <td>May 4, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=s-jAZUvUSTE"><img width="200px" src="http://img.youtube.com/vi/s-jAZUvUSTE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=s-jAZUvUSTE">成都再次发生严重无差别撞人事件，成都官方通报却称为道路交通事故。躺平的小麦最难割，知名粉红地瓜熊老六罕见与中共官方唱反调，质疑境外势力资助躺平风潮阴谋论【雪花每日新闻】</a></td>
-<td>May 3, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=o0MzscF9aHs"><img width="200px" src="http://img.youtube.com/vi/o0MzscF9aHs/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=o0MzscF9aHs">山东一渔民因长相与习近平相似，导致账号被平台限制。无国界记者组织发布2026全球新闻自由度调查，中国大陆勇夺倒数第三，叙利亚自由度即将赶超香港【雪花每日新闻】</a></td>
 <td>May 3, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
