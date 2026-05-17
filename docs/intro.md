@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=i3eXiuF1RE8"><img width="200px" src="http://img.youtube.com/vi/i3eXiuF1RE8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=i3eXiuF1RE8">“外争主权，内除国贼”！山东汶上一中学生集体抗议延迟放假。一个月干翻3所985院长！“耿同学讲故事”接到河南神秘电话。网传深海一号大爆炸？平台燃起熊熊大火，中海油至今零回应。【雪花每日新闻】</a></td>
+<td>May 16, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=z9Z6bxo_M-M"><img width="200px" src="http://img.youtube.com/vi/z9Z6bxo_M-M/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=z9Z6bxo_M-M">美国并非在特朗普上台后才突然“右转”，保守主义一直都是美国的底色，美国和欧洲根本不是一回事……《右派国家》[英] 约翰•米克尔思韦特，阿德里安·伍尔德里奇（The Right Nation）</a></td>
 <td>May 16, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>May 9, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=a16O4l6jDwU"><img width="200px" src="http://img.youtube.com/vi/a16O4l6jDwU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=a16O4l6jDwU">因习近平不愿接收走线客，美国或对中国施加签证制裁。中共‘纸墙行动’统战全球30国，15家假日本媒体堂而皇之散布虚假信息和阴谋论【雪花每日新闻】</a></td>
-<td>May 6, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=NXv2nrxtm8w"><img width="200px" src="http://img.youtube.com/vi/NXv2nrxtm8w/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=NXv2nrxtm8w">“父慈子孝”浙江小学组织小学生参加海参崴胜利游行。福建三明一中女副校长运动会当众暴骂女学生，被爆曾多次狠毒侮辱女生。网友被封号后站阳台怒吼狂骂习近平和彭丽媛【雪花每日新闻】</a></td>
-<td>May 4, 2026</td></tr><!-- YOUTUBE:END -->
+<td>May 6, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
