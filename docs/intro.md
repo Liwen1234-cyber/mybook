@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/23645.html">我就是想证明一下自己</a>- by onojyun - May 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-17">FSRS核心字段</a>- by est - May 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-16">SVG 时钟</a>- by est - May 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/er-ci-yuan-ji-suan-ji-buchang/">二次元是对计算机科学的补偿：一个荣格主义的诠释</a>- by stephenleng - May 15, 2026</li>
@@ -39,7 +40,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11738">直接以FID为Loss：从梯度计算到流式训练</a>- by sci_spaces - May 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23484.html">如何篡改集体记忆？</a>- by onojyun - May 8, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/05/weekly-issue-395.html">科技爱好者周刊（第 395 期）：软件开发的第三种方式</a>- by ruanyifeng - May 7, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/23473.html">代码</a>- by onojyun - May 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-15">Sentry 替代品 Bugsink 安装配置</a>- by est - May 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11736">如何更科学地估计矩阵的谱范数？</a>- by sci_spaces - May 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/rensheng-miaoding-zuigao-shan/">二人对谈：有意义的人生需要锚定最高的善吗？</a>- by stephenleng - Apr 28, 2026</li>
