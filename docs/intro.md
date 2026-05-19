@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-18">AI 流式接口的pattern</a>- by est - May 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23660.html">我就是想证明一下自己 II</a>- by onojyun - May 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23665.html">车祸 XII</a>- by onojyun - May 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23645.html">我就是想证明一下自己</a>- by onojyun - May 18, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11736">如何更科学地估计矩阵的谱范数？</a>- by sci_spaces - May 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/rensheng-miaoding-zuigao-shan/">二人对谈：有意义的人生需要锚定最高的善吗？</a>- by stephenleng - Apr 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-14">浏览器通过WebGPU上做AI推理</a>- by est - Apr 25, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11729">MuP之上：4. 坚守参数的稳定性</a>- by sci_spaces - Apr 24, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-394.html">科技爱好者周刊（第 394 期）：第二次 API 开放浪潮</a>- by ruanyifeng - Apr 23, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11729">MuP之上：4. 坚守参数的稳定性</a>- by sci_spaces - Apr 24, 2026</li><!-- BLOG:END -->
 
 </details>
 
