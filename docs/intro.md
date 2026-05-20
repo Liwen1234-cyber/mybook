@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/23860.html">少即是多</a>- by onojyun - May 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-18">AI 流式接口的pattern</a>- by est - May 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23660.html">我就是想证明一下自己 II</a>- by onojyun - May 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23665.html">车祸 XII</a>- by onojyun - May 18, 2026</li>
@@ -36,7 +37,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23556.html">车祸 XI</a>- by onojyun - May 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23517.html">真的存在过保就坏的“定时自毁功能”吗？</a>- by onojyun - May 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-13">Predict Next Word</a>- by est - May 10, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/23506.html">玩游戏玩出的结论</a>- by onojyun - May 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/da-huanjing-bu-hao-weishenme/">为什么人人都知道“大环境不好”，但只有很少人对原因感兴趣？</a>- by stephenleng - May 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-12">Instruct 的意义</a>- by est - May 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11738">直接以FID为Loss：从梯度计算到流式训练</a>- by sci_spaces - May 8, 2026</li>
