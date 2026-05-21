@@ -16,6 +16,9 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24211.html">对不牵绳的狗最好的处理方式</a>- by onojyun - May 21, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-19">路径依赖</a>- by est - May 21, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24125.html">能不能好好说话？</a>- by onojyun - May 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23860.html">少即是多</a>- by onojyun - May 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-18">AI 流式接口的pattern</a>- by est - May 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23660.html">我就是想证明一下自己 II</a>- by onojyun - May 19, 2026</li>
@@ -34,8 +37,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23587.html">那些令人反感的“我不提供观点”</a>- by onojyun - May 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23542.html">每个人都有想要逃往的星露谷</a>- by onojyun - May 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-14">Louis Alexander 谈英语学习</a>- by est - May 11, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/23556.html">车祸 XI</a>- by onojyun - May 11, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/23517.html">真的存在过保就坏的“定时自毁功能”吗？</a>- by onojyun - May 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-13">Predict Next Word</a>- by est - May 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/da-huanjing-bu-hao-weishenme/">为什么人人都知道“大环境不好”，但只有很少人对原因感兴趣？</a>- by stephenleng - May 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-12">Instruct 的意义</a>- by est - May 8, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-15">Sentry 替代品 Bugsink 安装配置</a>- by est - May 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11736">如何更科学地估计矩阵的谱范数？</a>- by sci_spaces - May 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/rensheng-miaoding-zuigao-shan/">二人对谈：有意义的人生需要锚定最高的善吗？</a>- by stephenleng - Apr 28, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-14">浏览器通过WebGPU上做AI推理</a>- by est - Apr 25, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11729">MuP之上：4. 坚守参数的稳定性</a>- by sci_spaces - Apr 24, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-14">浏览器通过WebGPU上做AI推理</a>- by est - Apr 25, 2026</li><!-- BLOG:END -->
 
 </details>
 
