@@ -62,14 +62,14 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=QefddqwhI1Y"><img width="200px" src="http://img.youtube.com/vi/QefddqwhI1Y/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=QefddqwhI1Y">中国“境外人员动态管控平台”曝光：7亿摄像头实时盯梢，系统性监控在华外国人。“一日不见，如隔三秋”，普京五二零访华金句不断，俄代表团规模创历史之最【雪花每日新闻】</a></td>
+<td>May 21, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=-3xTYv9Uxj8"><img width="200px" src="http://img.youtube.com/vi/-3xTYv9Uxj8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=-3xTYv9Uxj8">六四军人变边境烈士，陆工大祭奠“共和国卫士”却全程不敢提六四。德国迷奸犯罪链曝光：德国n号房群主被判14年，英国留学生案牵出更多受害者。赖清德表示：“没有’国家’主权就没有民主”。【雪花每日新闻】</a></td>
 <td>May 19, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=i3eXiuF1RE8"><img width="200px" src="http://img.youtube.com/vi/i3eXiuF1RE8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=i3eXiuF1RE8">“外争主权，内除国贼”！山东汶上一中学生集体抗议延迟放假。一个月干翻3所985院长！“耿同学讲故事”接到河南神秘电话。网传深海一号大爆炸？平台燃起熊熊大火，中海油至今零回应。【雪花每日新闻】</a></td>
-<td>May 16, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=z9Z6bxo_M-M"><img width="200px" src="http://img.youtube.com/vi/z9Z6bxo_M-M/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=z9Z6bxo_M-M">美国并非在特朗普上台后才突然“右转”，保守主义一直都是美国的底色，美国和欧洲根本不是一回事……《右派国家》[英] 约翰•米克尔思韦特，阿德里安·伍尔德里奇（The Right Nation）</a></td>
 <td>May 16, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=CV6M08ERi-o"><img width="200px" src="http://img.youtube.com/vi/CV6M08ERi-o/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=CV6M08ERi-o">马斯克当习近平面回复李老师推文，冲上中国热搜。特朗普走入中南海，谈及台湾问题与释放中国政治犯。美国代表团离开中国前，将所有中方官员赠送的礼物扔进垃圾桶。【雪花每日新闻】</a></td>
@@ -83,15 +83,15 @@ slug: /
 <tr><td><a href="https://www.youtube.com/watch?v=KiHo7mnQiIs"><img width="200px" src="http://img.youtube.com/vi/KiHo7mnQiIs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=KiHo7mnQiIs">1300万外卖骑手，3块钱接一单，骑手把命卖给平台，却连体面都买不起。习近平军中大清洗再升级，两任国防部长同判死缓，14年军改过后军队竟成习近平最大不信任之地【雪花每日新闻】</a></td>
 <td>May 11, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=s06mSAGN4gM"><img width="200px" src="http://img.youtube.com/vi/s06mSAGN4gM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=s06mSAGN4gM">AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠？</a></td>
-<td>May 10, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=Erx7TTyJ13o"><img width="200px" src="http://img.youtube.com/vi/Erx7TTyJ13o/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Erx7TTyJ13o">应该悲观，但不应该寻死；人生不值得活，但活着才是对虚无的反抗！什么才是“完整的一生”？《大雪将至》[奥地利] 罗伯特·泽塔勒（Robert Seethaler）</a></td>
-<td>May 9, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=16bx04x4Cq0"><img width="200px" src="http://img.youtube.com/vi/16bx04x4Cq0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=16bx04x4Cq0">德国版n号房？除了负责侦办的警察是德国人，犯罪分子和绝大多数受害人都是中国人长得像也是原罪！牡丹江东哥抖音破万粉庆祝视频，评论瞬间清零+账号秒删，包帝不要碧莲，但要避脸【雪花每日新闻】</a></td>
-<td>May 9, 2026</td></tr><!-- YOUTUBE:END -->
+<td>May 9, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=a16O4l6jDwU"><img width="200px" src="http://img.youtube.com/vi/a16O4l6jDwU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=a16O4l6jDwU">因习近平不愿接收走线客，美国或对中国施加签证制裁。中共‘纸墙行动’统战全球30国，15家假日本媒体堂而皇之散布虚假信息和阴谋论【雪花每日新闻】</a></td>
+<td>May 6, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=NXv2nrxtm8w"><img width="200px" src="http://img.youtube.com/vi/NXv2nrxtm8w/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=NXv2nrxtm8w">“父慈子孝”浙江小学组织小学生参加海参崴胜利游行。福建三明一中女副校长运动会当众暴骂女学生，被爆曾多次狠毒侮辱女生。网友被封号后站阳台怒吼狂骂习近平和彭丽媛【雪花每日新闻】</a></td>
+<td>May 4, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
