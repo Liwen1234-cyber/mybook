@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=aFOL4ZlzVT0"><img width="200px" src="http://img.youtube.com/vi/aFOL4ZlzVT0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=aFOL4ZlzVT0">亚洲周刊称，小粉红是中国伟大复兴路上的绊脚石，“多读书别丢中国人的脸！”。韩国三星工人不满230万人民币奖金发起史上最大罢工，中国宁德时代722亿利润只给工人涨1507元‘巨款’【雪花每日新闻】</a></td>
+<td>May 22, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=QefddqwhI1Y"><img width="200px" src="http://img.youtube.com/vi/QefddqwhI1Y/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=QefddqwhI1Y">中国“境外人员动态管控平台”曝光：7亿摄像头实时盯梢，系统性监控在华外国人。“一日不见，如隔三秋”，普京五二零访华金句不断，俄代表团规模创历史之最【雪花每日新闻】</a></td>
 <td>May 21, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>May 11, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=s06mSAGN4gM"><img width="200px" src="http://img.youtube.com/vi/s06mSAGN4gM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=s06mSAGN4gM">AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠？</a></td>
-<td>May 10, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=Erx7TTyJ13o"><img width="200px" src="http://img.youtube.com/vi/Erx7TTyJ13o/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Erx7TTyJ13o">应该悲观，但不应该寻死；人生不值得活，但活着才是对虚无的反抗！什么才是“完整的一生”？《大雪将至》[奥地利] 罗伯特·泽塔勒（Robert Seethaler）</a></td>
-<td>May 9, 2026</td></tr><!-- YOUTUBE:END -->
+<td>May 10, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
