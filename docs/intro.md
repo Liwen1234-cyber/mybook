@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24283.html">小丑</a>- by onojyun - May 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11760">MoE环游记：8、强制序列级均衡</a>- by sci_spaces - May 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24191.html">成全杀意</a>- by onojyun - May 22, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/05/weekly-issue-397.html">科技爱好者周刊（第 397 期）：财富正在向 AI 集中</a>- by ruanyifeng - May 21, 2026</li>
@@ -29,23 +30,22 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23645.html">我就是想证明一下自己</a>- by onojyun - May 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-17">FSRS核心字段</a>- by est - May 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-16">SVG 时钟</a>- by est - May 15, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/er-ci-yuan-ji-suan-ji-buchang/">二次元是对计算机科学的补偿：一个荣格主义的诠释</a>- by stephenleng - May 15, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/fei-daode-bu-daode-zhongguo-dachang/">从非道德到不道德：中国大厂的道德溃败</a>- by stephenleng - May 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11750">DeepSeek V4的tid2eid是怎么来的？</a>- by sci_spaces - May 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23607.html">花钱买来的权利是“特权”吗？</a>- by onojyun - May 15, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/05/weekly-issue-396.html">科技爱好者周刊（第 396 期）：互联网通信的替代方案</a>- by ruanyifeng - May 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-18">AI的自我觉醒是必然</a>- by est - May 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23592.html">种子</a>- by onojyun - May 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-16">唐宋之变</a>- by est - May 13, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/23587.html">那些令人反感的“我不提供观点”</a>- by onojyun - May 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-14">Louis Alexander 谈英语学习</a>- by est - May 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-13">Predict Next Word</a>- by est - May 10, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/da-huanjing-bu-hao-weishenme/">为什么人人都知道“大环境不好”，但只有很少人对原因感兴趣？</a>- by stephenleng - May 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-12">Instruct 的意义</a>- by est - May 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11738">直接以FID为Loss：从梯度计算到流式训练</a>- by sci_spaces - May 8, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/05/weekly-issue-395.html">科技爱好者周刊（第 395 期）：软件开发的第三种方式</a>- by ruanyifeng - May 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-15">Sentry 替代品 Bugsink 安装配置</a>- by est - May 6, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11736">如何更科学地估计矩阵的谱范数？</a>- by sci_spaces - May 4, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11736">如何更科学地估计矩阵的谱范数？</a>- by sci_spaces - May 4, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-14">浏览器通过WebGPU上做AI推理</a>- by est - Apr 25, 2026</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11729">MuP之上：4. 坚守参数的稳定性</a>- by sci_spaces - Apr 24, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/04/weekly-issue-394.html">科技爱好者周刊（第 394 期）：第二次 API 开放浪潮</a>- by ruanyifeng - Apr 23, 2026</li><!-- BLOG:END -->
 
 </details>
 
