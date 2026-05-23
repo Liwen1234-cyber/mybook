@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=Bk6LNPgE8Cc"><img width="200px" src="http://img.youtube.com/vi/Bk6LNPgE8Cc/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Bk6LNPgE8Cc">证监会重拳出击！老虎证券、富途、长桥全部非法所得被没收，股价暴跌45%。特朗普宣布暂停140亿对台军售，美国为打伊朗抛弃台湾，对台军售变对华政治筹码【雪花每日新闻】</a></td>
+<td>May 23, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=aFOL4ZlzVT0"><img width="200px" src="http://img.youtube.com/vi/aFOL4ZlzVT0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=aFOL4ZlzVT0">亚洲周刊称，小粉红是中国伟大复兴路上的绊脚石，“多读书别丢中国人的脸！”。韩国三星工人不满230万人民币奖金发起史上最大罢工，中国宁德时代722亿利润只给工人涨1507元‘巨款’【雪花每日新闻】</a></td>
 <td>May 22, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>May 14, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=KiHo7mnQiIs"><img width="200px" src="http://img.youtube.com/vi/KiHo7mnQiIs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=KiHo7mnQiIs">1300万外卖骑手，3块钱接一单，骑手把命卖给平台，却连体面都买不起。习近平军中大清洗再升级，两任国防部长同判死缓，14年军改过后军队竟成习近平最大不信任之地【雪花每日新闻】</a></td>
-<td>May 11, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=s06mSAGN4gM"><img width="200px" src="http://img.youtube.com/vi/s06mSAGN4gM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=s06mSAGN4gM">AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠？</a></td>
-<td>May 10, 2026</td></tr><!-- YOUTUBE:END -->
+<td>May 11, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
