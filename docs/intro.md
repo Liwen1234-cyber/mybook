@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=pt2Ih1u2zws"><img width="200px" src="http://img.youtube.com/vi/pt2Ih1u2zws/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=pt2Ih1u2zws">我知道发声有代价，但不代表有些人可以没底线。</a></td>
+<td>May 23, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Bk6LNPgE8Cc"><img width="200px" src="http://img.youtube.com/vi/Bk6LNPgE8Cc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Bk6LNPgE8Cc">证监会重拳出击！老虎证券、富途、长桥全部非法所得被没收，股价暴跌45%。特朗普宣布暂停140亿对台军售，美国为打伊朗抛弃台湾，对台军售变对华政治筹码【雪花每日新闻】</a></td>
 <td>May 23, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>May 14, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=2tJ1-PfiLK0"><img width="200px" src="http://img.youtube.com/vi/2tJ1-PfiLK0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=2tJ1-PfiLK0">特朗普时隔九年再度访华，超规模安保车队引发北京市民围观直呼“卧槽”【雪花每日新闻】</a></td>
-<td>May 14, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=KiHo7mnQiIs"><img width="200px" src="http://img.youtube.com/vi/KiHo7mnQiIs/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=KiHo7mnQiIs">1300万外卖骑手，3块钱接一单，骑手把命卖给平台，却连体面都买不起。习近平军中大清洗再升级，两任国防部长同判死缓，14年军改过后军队竟成习近平最大不信任之地【雪花每日新闻】</a></td>
-<td>May 11, 2026</td></tr><!-- YOUTUBE:END -->
+<td>May 14, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
