@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24352.html">死猫</a>- by onojyun - May 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24283.html">小丑</a>- by onojyun - May 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11760">MoE环游记：8、强制序列级均衡</a>- by sci_spaces - May 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24191.html">成全杀意</a>- by onojyun - May 22, 2026</li>
@@ -36,7 +37,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23607.html">花钱买来的权利是“特权”吗？</a>- by onojyun - May 15, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/05/weekly-issue-396.html">科技爱好者周刊（第 396 期）：互联网通信的替代方案</a>- by ruanyifeng - May 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-18">AI的自我觉醒是必然</a>- by est - May 14, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/23592.html">种子</a>- by onojyun - May 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-16">唐宋之变</a>- by est - May 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-14">Louis Alexander 谈英语学习</a>- by est - May 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-13">Predict Next Word</a>- by est - May 10, 2026</li>
