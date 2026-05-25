@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24359.html">百位数内加减法</a>- by onojyun - May 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24201.html">人的贪婪，始于被给得太多？</a>- by onojyun - May 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24352.html">死猫</a>- by onojyun - May 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24283.html">小丑</a>- by onojyun - May 23, 2026</li>
@@ -29,7 +30,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-18">AI 流式接口的pattern</a>- by est - May 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23660.html">我就是想证明一下自己 II</a>- by onojyun - May 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/23665.html">车祸 XII</a>- by onojyun - May 18, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/23645.html">我就是想证明一下自己</a>- by onojyun - May 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-17">FSRS核心字段</a>- by est - May 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-16">SVG 时钟</a>- by est - May 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/er-ci-yuan-ji-suan-ji-buchang/">二次元是对计算机科学的补偿：一个荣格主义的诠释</a>- by stephenleng - May 15, 2026</li>
