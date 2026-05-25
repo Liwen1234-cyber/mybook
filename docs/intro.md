@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=cQLKVzbwN7I"><img width="200px" src="http://img.youtube.com/vi/cQLKVzbwN7I/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=cQLKVzbwN7I">AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠 &lpar;下集&rpar;</a></td>
+<td>May 24, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Df__gAZaxt8"><img width="200px" src="http://img.youtube.com/vi/Df__gAZaxt8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Df__gAZaxt8">山西长治煤矿爆炸！遇难人数从8人狂飙至90人。特朗普核弹级严苛移民新政！H-1B、留学生必须回国重新排队。台湾插画网红啾啾妹遭临时封杀！甜甜恋爱漫画疑踩国安红线【雪花每日新闻】</a></td>
 <td>May 24, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>May 16, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=CV6M08ERi-o"><img width="200px" src="http://img.youtube.com/vi/CV6M08ERi-o/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=CV6M08ERi-o">马斯克当习近平面回复李老师推文，冲上中国热搜。特朗普走入中南海，谈及台湾问题与释放中国政治犯。美国代表团离开中国前，将所有中方官员赠送的礼物扔进垃圾桶。【雪花每日新闻】</a></td>
-<td>May 15, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=xk4YHV69HUg"><img width="200px" src="http://img.youtube.com/vi/xk4YHV69HUg/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=xk4YHV69HUg">川习会全记录！鲁比奥被制裁后首度与习近平握手。川普称赞习近平是伟大领袖。为保护习近平安全，全体记者在天坛被关小黑屋一小时【雪花每日新闻】</a></td>
-<td>May 14, 2026</td></tr><!-- YOUTUBE:END -->
+<td>May 15, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
