@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=l-L4_bah-Ns"><img width="200px" src="http://img.youtube.com/vi/l-L4_bah-Ns/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=l-L4_bah-Ns">247名矿工下井只上报124人，提交假图纸致82人死亡，三年级男孩画矿工父亲“最黑的我，最亮的家”。“一个伟大的国家应该容得下一个说真话的人”，演员袁立病中发文引热议【雪花每日新闻】</a></td>
+<td>May 25, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=cQLKVzbwN7I"><img width="200px" src="http://img.youtube.com/vi/cQLKVzbwN7I/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=cQLKVzbwN7I">AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠 &lpar;下集&rpar;</a></td>
 <td>May 24, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>May 16, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=z9Z6bxo_M-M"><img width="200px" src="http://img.youtube.com/vi/z9Z6bxo_M-M/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=z9Z6bxo_M-M">美国并非在特朗普上台后才突然“右转”，保守主义一直都是美国的底色，美国和欧洲根本不是一回事……《右派国家》[英] 约翰•米克尔思韦特，阿德里安·伍尔德里奇（The Right Nation）</a></td>
-<td>May 16, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=CV6M08ERi-o"><img width="200px" src="http://img.youtube.com/vi/CV6M08ERi-o/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=CV6M08ERi-o">马斯克当习近平面回复李老师推文，冲上中国热搜。特朗普走入中南海，谈及台湾问题与释放中国政治犯。美国代表团离开中国前，将所有中方官员赠送的礼物扔进垃圾桶。【雪花每日新闻】</a></td>
-<td>May 15, 2026</td></tr><!-- YOUTUBE:END -->
+<td>May 16, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
