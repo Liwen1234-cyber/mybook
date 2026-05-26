@@ -18,6 +18,7 @@ slug: /
 <!-- BLOG:START -->
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24225.html">认知遮羞布：循环论证三段论</a>- by onojyun - May 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24359.html">百位数内加减法</a>- by onojyun - May 25, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-20">理解LLM的范式——它就是个差分机？</a>- by est - May 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24201.html">人的贪婪，始于被给得太多？</a>- by onojyun - May 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24352.html">死猫</a>- by onojyun - May 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24283.html">小丑</a>- by onojyun - May 23, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-12">Instruct 的意义</a>- by est - May 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11738">直接以FID为Loss：从梯度计算到流式训练</a>- by sci_spaces - May 8, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/05/weekly-issue-395.html">科技爱好者周刊（第 395 期）：软件开发的第三种方式</a>- by ruanyifeng - May 7, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-15">Sentry 替代品 Bugsink 安装配置</a>- by est - May 6, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11736">如何更科学地估计矩阵的谱范数？</a>- by sci_spaces - May 4, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-15">Sentry 替代品 Bugsink 安装配置</a>- by est - May 6, 2026</li><!-- BLOG:END -->
 
 </details>
 
