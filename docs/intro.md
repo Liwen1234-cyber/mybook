@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=rrJHxC1OmI0"><img width="200px" src="http://img.youtube.com/vi/rrJHxC1OmI0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=rrJHxC1OmI0">机车大赛冠军张雪：消费者没有义务为了民族情绪买单。“私自赈灾，等同于谋反”，蓝天救援队未经审批至灾区救灾被书面警告，前外卖骑手开店免费为底层群体提供服务被官方盯上【雪花每日新闻】</a></td>
+<td>May 27, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=l-L4_bah-Ns"><img width="200px" src="http://img.youtube.com/vi/l-L4_bah-Ns/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=l-L4_bah-Ns">247名矿工下井只上报124人，提交假图纸致82人死亡，三年级男孩画矿工父亲“最黑的我，最亮的家”。“一个伟大的国家应该容得下一个说真话的人”，演员袁立病中发文引热议【雪花每日新闻】</a></td>
 <td>May 25, 2026</td></tr>
@@ -88,9 +91,6 @@ slug: /
 <td>May 19, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=i3eXiuF1RE8"><img width="200px" src="http://img.youtube.com/vi/i3eXiuF1RE8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=i3eXiuF1RE8">“外争主权，内除国贼”！山东汶上一中学生集体抗议延迟放假。一个月干翻3所985院长！“耿同学讲故事”接到河南神秘电话。网传深海一号大爆炸？平台燃起熊熊大火，中海油至今零回应。【雪花每日新闻】</a></td>
-<td>May 16, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=z9Z6bxo_M-M"><img width="200px" src="http://img.youtube.com/vi/z9Z6bxo_M-M/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=z9Z6bxo_M-M">美国并非在特朗普上台后才突然“右转”，保守主义一直都是美国的底色，美国和欧洲根本不是一回事……《右派国家》[英] 约翰•米克尔思韦特，阿德里安·伍尔德里奇（The Right Nation）</a></td>
 <td>May 16, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
