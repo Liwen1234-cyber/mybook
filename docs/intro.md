@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24346.html">在一个午夜梦回时刻的毒发</a>- by onojyun - May 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24297.html">真正的人生奥数应用题 II</a>- by onojyun - May 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24225.html">认知遮羞布：循环论证三段论</a>- by onojyun - May 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24359.html">百位数内加减法</a>- by onojyun - May 25, 2026</li>
@@ -29,7 +30,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24211.html">对不牵绳的狗最好的处理方式</a>- by onojyun - May 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-19">路径依赖</a>- by est - May 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24125.html">能不能好好说话？</a>- by onojyun - May 21, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/23860.html">少即是多</a>- by onojyun - May 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-18">AI 流式接口的pattern</a>- by est - May 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-17">FSRS核心字段</a>- by est - May 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-16">SVG 时钟</a>- by est - May 15, 2026</li>
