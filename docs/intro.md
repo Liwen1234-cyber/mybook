@@ -16,6 +16,8 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24499.html">回到现在</a>- by onojyun - May 29, 2026</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11767">矩阵参数的奇异值熵越高越好吗？</a>- by sci_spaces - May 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24365.html">人为什么总在切换赛道？</a>- by onojyun - May 29, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/05/weekly-issue-398.html">科技爱好者周刊（第 398 期）：Token 费用难以负担</a>- by ruanyifeng - May 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-20">不修改nginx接收websocket</a>- by est - May 28, 2026</li>
@@ -31,7 +33,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11760">MoE环游记：8、强制序列级均衡</a>- by sci_spaces - May 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24191.html">成全杀意</a>- by onojyun - May 22, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/05/weekly-issue-397.html">科技爱好者周刊（第 397 期）：财富正在向 AI 集中</a>- by ruanyifeng - May 21, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/24211.html">对不牵绳的狗最好的处理方式</a>- by onojyun - May 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-19">路径依赖</a>- by est - May 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-18">AI 流式接口的pattern</a>- by est - May 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-17">FSRS核心字段</a>- by est - May 17, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-16">唐宋之变</a>- by est - May 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-14">Louis Alexander 谈英语学习</a>- by est - May 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-13">Predict Next Word</a>- by est - May 10, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/da-huanjing-bu-hao-weishenme/">为什么人人都知道“大环境不好”，但只有很少人对原因感兴趣？</a>- by stephenleng - May 8, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-12">Instruct 的意义</a>- by est - May 8, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/da-huanjing-bu-hao-weishenme/">为什么人人都知道“大环境不好”，但只有很少人对原因感兴趣？</a>- by stephenleng - May 8, 2026</li><!-- BLOG:END -->
 
 </details>
 
