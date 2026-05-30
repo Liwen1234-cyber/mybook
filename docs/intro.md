@@ -23,6 +23,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-20">不修改nginx接收websocket</a>- by est - May 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/cheng-zhang-jiao-lv/">成长焦虑</a>- by stephenleng - May 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24346.html">在一个午夜梦回时刻的毒发</a>- by onojyun - May 28, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-19">AI 硬伤</a>- by est - May 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24297.html">真正的人生奥数应用题 II</a>- by onojyun - May 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24225.html">认知遮羞布：循环论证三段论</a>- by onojyun - May 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24359.html">百位数内加减法</a>- by onojyun - May 25, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-18">AI的自我觉醒是必然</a>- by est - May 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-16">唐宋之变</a>- by est - May 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-14">Louis Alexander 谈英语学习</a>- by est - May 11, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-13">Predict Next Word</a>- by est - May 10, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/da-huanjing-bu-hao-weishenme/">为什么人人都知道“大环境不好”，但只有很少人对原因感兴趣？</a>- by stephenleng - May 8, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-13">Predict Next Word</a>- by est - May 10, 2026</li><!-- BLOG:END -->
 
 </details>
 
