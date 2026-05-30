@@ -8,7 +8,7 @@ module.exports = {
     locales: ['zh-CN'],
   },
   title: 'Coisini',
-  tagline: 'Developing with Coisini',
+  tagline: '个人知识库 - 技术学习、读书笔记与思考',
   url: 'https://doc.minddiy.top',
   baseUrl: '/',
   onBrokenLinks: 'throw',
@@ -25,6 +25,17 @@ module.exports = {
       return fileContent.replaceAll('{{MY_VAR}}', 'MY_VALUE');
     },
   },
+  metadata: [
+    { name: 'description', content: 'Coisini 的个人知识库，涵盖技术学习、读书笔记、数学、编程与哲学思考' },
+    { name: 'keywords', content: '知识库, 技术博客, 读书笔记, 编程, AI, 深度学习, 数学, Coisini' },
+    { name: 'author', content: 'Coisini' },
+    { property: 'og:type', content: 'website' },
+    { property: 'og:locale', content: 'zh_CN' },
+    { property: 'og:site_name', content: 'Coisini 知识库' },
+    { property: 'og:image', content: 'https://doc.minddiy.top/img/logo.svg' },
+    { name: 'twitter:card', content: 'summary' },
+  ],
+
   headTags: [
     {
       tagName: 'meta',
@@ -32,6 +43,27 @@ module.exports = {
         name: 'google-site-verification',
         content: '1FUPX6Qo4y3ecU623ShEurhgnjhSTjK49rRMhEDlzFA',
       },
+    },
+    {
+      tagName: 'script',
+      attributes: { type: 'application/ld+json' },
+      innerHTML: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'WebSite',
+        name: 'Coisini 知识库',
+        url: 'https://doc.minddiy.top',
+        description: '个人知识库，涵盖技术学习、读书笔记、数学与哲学思考',
+        author: {
+          '@type': 'Person',
+          name: 'Coisini',
+          url: 'https://minddiy.top',
+        },
+        potentialAction: {
+          '@type': 'SearchAction',
+          target: 'https://doc.minddiy.top/search?q={search_term_string}',
+          'query-input': 'required name=search_term_string',
+        },
+      }),
     },
   ],
   themeConfig: {
@@ -46,7 +78,7 @@ module.exports = {
     navbar: {
       title: 'Coisini',
       logo: {
-        alt: 'Chialisp Logo',
+        alt: 'Coisini 知识库',
         src: 'img/logo.svg',
       },
       items: [
@@ -58,7 +90,7 @@ module.exports = {
       ],
     },
     mermaid: {
-      theme: { light: 'neutral', dark: 'forest' }, // Optional theme settings for Mermaid
+      theme: { light: 'neutral', dark: 'forest' },
     },
   },
   presets: [
@@ -68,6 +100,7 @@ module.exports = {
         sitemap: {
           changefreq: 'daily',
           priority: 0.5,
+          ignorePatterns: ['/tags/**', '/search/**'],
         },
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
@@ -81,6 +114,7 @@ module.exports = {
             trust: true,
             output: 'html'
           }]],
+          showLastUpdateTime: true,
         },
       },
     ],
@@ -95,17 +129,18 @@ module.exports = {
         highlightSearchTermsOnTargetPage: true,
         explicitSearchResultPath: true,
         docsRouteBasePath: '/',
+        searchResultLimits: 10,              // 搜索结果数量
+        searchResultContextMaxLength: 60,    // 结果上下文长度（中文建议稍长）
+        indexDocs: true,                     // 确保索引文档
+        indexPages: true,                    // 索引自定义页面
+        // ✅ 新增：排除不需要搜索的路径
+        ignoreFiles: [/node_modules/],
       }),
     ],
-    '@docusaurus/theme-mermaid', // 正确添加 Mermaid 主题
+    '@docusaurus/theme-mermaid',
   ],
   stylesheets: [
     {
-      // href: 'https://cdn.jsdelivr.net/npm/katex@0.13.24/dist/katex.min.css',
-      // type: 'text/css',
-      // integrity:
-      //   'sha384-odtC+0UGzzFL/6PNoE8rX/SPcQDXBJ+uRepguP4QkPCm2LBxH3FA3y+fKSiJ+AmM',
-      // crossorigin: 'anonymous',
       href: '/katex/katex.min.css',
       type: 'text/css',
     },
