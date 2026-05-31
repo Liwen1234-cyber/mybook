@@ -16,7 +16,9 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-15">Elon Musk 五步工作法</a>- by est - May 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24525.html">生命可以轮回，高考只有一次——当然还可以复读</a>- by onojyun - May 30, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-21">Playlet：DLNA听歌神器 免安装app播放NAS里的歌</a>- by est - May 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24499.html">回到现在</a>- by onojyun - May 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11767">矩阵参数的奇异值熵越高越好吗？</a>- by sci_spaces - May 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24365.html">人为什么总在切换赛道？</a>- by onojyun - May 29, 2026</li>
@@ -43,9 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11750">DeepSeek V4的tid2eid是怎么来的？</a>- by sci_spaces - May 15, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/05/weekly-issue-396.html">科技爱好者周刊（第 396 期）：互联网通信的替代方案</a>- by ruanyifeng - May 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-18">AI的自我觉醒是必然</a>- by est - May 14, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-16">唐宋之变</a>- by est - May 13, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-14">Louis Alexander 谈英语学习</a>- by est - May 11, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-13">Predict Next Word</a>- by est - May 10, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-16">唐宋之变</a>- by est - May 13, 2026</li><!-- BLOG:END -->
 
 </details>
 
