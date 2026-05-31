@@ -99,6 +99,8 @@ slug: /
 
 ### All language
 
+* 【2026-05-31】[nesquena / hermes-webui](https://github.com/nesquena/hermes-webui) - Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!
+* 【2026-05-31】[nicobailon / pi-subagents](https://github.com/nicobailon/pi-subagents) - Pi extension for async subagent delegation with truncation, artifacts, and session sharing
 
 
 ### Java
@@ -119,6 +121,7 @@ slug: /
 
 ### Jupyter-notebook
 
+* 【2026-05-31】[Roblox / cube](https://github.com/Roblox/cube) - Roblox Foundation Model for 3D Intelligence
 
 
 ### C
@@ -131,6 +134,8 @@ slug: /
 
 ### Go
 
+* 【2026-05-31】[Panonim / dynacat](https://github.com/Panonim/dynacat) - Dynacat is a dashboard focused on dynamic reloading and easy integrity with external applications.
+* 【2026-05-31】[superplanehq / superplane](https://github.com/superplanehq/superplane) - The open source control plane for platform engineering.
 
 
 ### C++
@@ -142,6 +147,7 @@ slug: /
 
 ### Javascript
 
+* 【2026-05-31】[SandeepVashishtha / Eventra](https://github.com/SandeepVashishtha/Eventra) - Eventra is a comprehensive event management system that empowers organizers to create, manage, and track events seamlessly. Built with a modern tech stack featuring React frontend and Spring Boot backend, Eventra provides everything needed to run successful events from creation to post-event analytics.
 
 
 ### Html
@@ -150,4 +156,5 @@ slug: /
 
 ### Css
 
+* 【2026-05-31】[SAPTARSHI-coder / EaseMotion-css](https://github.com/SAPTARSHI-coder/EaseMotion-css) - Animation-first CSS framework with reusable UI components, modern effects, and zero dependencies. Lightweight, beginner-friendly, and open-source.
 
