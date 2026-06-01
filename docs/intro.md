@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=UQXD_jLkqsI"><img width="200px" src="http://img.youtube.com/vi/UQXD_jLkqsI/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=UQXD_jLkqsI">“如果后面彻底没了，请记得俺不是孬种”，退学博士生耿同学实名举报多位长江学者论文造假后，抖音账号突被变相封禁。继“李雪花”后又有网红因评论朝鲜被封禁，只因评论“朝鲜修宪”【雪花每日新闻】</a></td>
+<td>May 31, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=AYQ20QG_9iI"><img width="200px" src="http://img.youtube.com/vi/AYQ20QG_9iI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=AYQ20QG_9iI">我真是无话可说了……这才是真正的性压抑啊……</a></td>
 <td>May 30, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>May 23, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=aFOL4ZlzVT0"><img width="200px" src="http://img.youtube.com/vi/aFOL4ZlzVT0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=aFOL4ZlzVT0">亚洲周刊称，小粉红是中国伟大复兴路上的绊脚石，“多读书别丢中国人的脸！”。韩国三星工人不满230万人民币奖金发起史上最大罢工，中国宁德时代722亿利润只给工人涨1507元‘巨款’【雪花每日新闻】</a></td>
-<td>May 22, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=QefddqwhI1Y"><img width="200px" src="http://img.youtube.com/vi/QefddqwhI1Y/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=QefddqwhI1Y">中国“境外人员动态管控平台”曝光：7亿摄像头实时盯梢，系统性监控在华外国人。“一日不见，如隔三秋”，普京五二零访华金句不断，俄代表团规模创历史之最【雪花每日新闻】</a></td>
-<td>May 21, 2026</td></tr><!-- YOUTUBE:END -->
+<td>May 22, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
