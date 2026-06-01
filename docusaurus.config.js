@@ -25,16 +25,6 @@ module.exports = {
       return fileContent.replaceAll('{{MY_VAR}}', 'MY_VALUE');
     },
   },
-  metadata: [
-    { name: 'description', content: 'Coisini 的个人知识库，涵盖技术学习、读书笔记、数学、编程与哲学思考' },
-    { name: 'keywords', content: '知识库, 技术博客, 读书笔记, 编程, AI, 深度学习, 数学, Coisini' },
-    { name: 'author', content: 'Coisini' },
-    { property: 'og:type', content: 'website' },
-    { property: 'og:locale', content: 'zh_CN' },
-    { property: 'og:site_name', content: 'Coisini 知识库' },
-    { property: 'og:image', content: 'https://doc.minddiy.top/img/logo.svg' },
-    { name: 'twitter:card', content: 'summary' },
-  ],
 
   headTags: [
     {
