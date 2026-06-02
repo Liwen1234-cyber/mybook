@@ -62,36 +62,36 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
-<tr><td><a href="https://www.youtube.com/watch?v=UQXD_jLkqsI"><img width="200px" src="http://img.youtube.com/vi/UQXD_jLkqsI/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=UQXD_jLkqsI">“如果后面彻底没了，请记得俺不是孬种”，退学博士生耿同学实名举报多位长江学者论文造假后，抖音账号突被变相封禁。继“李雪花”后又有网红因评论朝鲜被封禁，只因评论“朝鲜修宪”【雪花每日新闻】</a></td>
-<td>May 31, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=AYQ20QG_9iI"><img width="200px" src="http://img.youtube.com/vi/AYQ20QG_9iI/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=AYQ20QG_9iI">我真是无话可说了……这才是真正的性压抑啊……</a></td>
-<td>May 30, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=DH-EZVlLLHg"><img width="200px" src="http://img.youtube.com/vi/DH-EZVlLLHg/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=DH-EZVlLLHg">“这样的国家还怎么能搞的好啊”，清华35名精英集体千问美国！大爷痛批：国内专利归导师，领导一句话就能把你踩死。陕西货车司机搭载英美两大百万知名博主，全程偷录+余光监视：我怕他们是间谍！【雪花每日新闻】</a></td>
-<td>May 29, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=rrJHxC1OmI0"><img width="200px" src="http://img.youtube.com/vi/rrJHxC1OmI0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=rrJHxC1OmI0">机车大赛冠军张雪：消费者没有义务为了民族情绪买单。“私自赈灾，等同于谋反”，蓝天救援队未经审批至灾区救灾被书面警告，前外卖骑手开店免费为底层群体提供服务被官方盯上【雪花每日新闻】</a></td>
-<td>May 27, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=l-L4_bah-Ns"><img width="200px" src="http://img.youtube.com/vi/l-L4_bah-Ns/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=l-L4_bah-Ns">247名矿工下井只上报124人，提交假图纸致82人死亡，三年级男孩画矿工父亲“最黑的我，最亮的家”。“一个伟大的国家应该容得下一个说真话的人”，演员袁立病中发文引热议【雪花每日新闻】</a></td>
-<td>May 25, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=cQLKVzbwN7I"><img width="200px" src="http://img.youtube.com/vi/cQLKVzbwN7I/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=cQLKVzbwN7I">AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠 &lpar;下集&rpar;</a></td>
 <td>May 24, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=Df__gAZaxt8"><img width="200px" src="http://img.youtube.com/vi/Df__gAZaxt8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Df__gAZaxt8">山西长治煤矿爆炸！遇难人数从8人狂飙至90人。特朗普核弹级严苛移民新政！H-1B、留学生必须回国重新排队。台湾插画网红啾啾妹遭临时封杀！甜甜恋爱漫画疑踩国安红线【雪花每日新闻】</a></td>
-<td>May 24, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=pt2Ih1u2zws"><img width="200px" src="http://img.youtube.com/vi/pt2Ih1u2zws/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=pt2Ih1u2zws">我知道发声有代价，但不代表有些人可以没底线。</a></td>
-<td>May 23, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=Bk6LNPgE8Cc"><img width="200px" src="http://img.youtube.com/vi/Bk6LNPgE8Cc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Bk6LNPgE8Cc">证监会重拳出击！老虎证券、富途、长桥全部非法所得被没收，股价暴跌45%。特朗普宣布暂停140亿对台军售，美国为打伊朗抛弃台湾，对台军售变对华政治筹码【雪花每日新闻】</a></td>
-<td>May 23, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=aFOL4ZlzVT0"><img width="200px" src="http://img.youtube.com/vi/aFOL4ZlzVT0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=aFOL4ZlzVT0">亚洲周刊称，小粉红是中国伟大复兴路上的绊脚石，“多读书别丢中国人的脸！”。韩国三星工人不满230万人民币奖金发起史上最大罢工，中国宁德时代722亿利润只给工人涨1507元‘巨款’【雪花每日新闻】</a></td>
-<td>May 22, 2026</td></tr><!-- YOUTUBE:END -->
+<tr><td><a href="https://www.youtube.com/watch?v=s06mSAGN4gM"><img width="200px" src="http://img.youtube.com/vi/s06mSAGN4gM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=s06mSAGN4gM">AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠 &lpar;上集&rpar;</a></td>
+<td>May 10, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=m3i2mk5hs8U"><img width="200px" src="http://img.youtube.com/vi/m3i2mk5hs8U/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=m3i2mk5hs8U">AI 能自我修正嗎？從 decoding、workflow 到 reasoning 的技術發展整理</a></td>
+<td>Apr 25, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=R6fZR_9kmIw"><img width="200px" src="http://img.youtube.com/vi/R6fZR_9kmIw/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=R6fZR_9kmIw">Harness Engineering：有時候語言模型不是不夠聰明，只是沒有人類好好引導</a></td>
+<td>Apr 12, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=Ll-wk8x3G_g"><img width="200px" src="http://img.youtube.com/vi/Ll-wk8x3G_g/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Ll-wk8x3G_g">如何讓 Transformer 知道輸入 Token 的順序？Absolute、Relative、RoPE、到沒有 Positional Embedding</a></td>
+<td>Mar 30, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=fDQaadKysSA"><img width="200px" src="http://img.youtube.com/vi/fDQaadKysSA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=fDQaadKysSA">加快語言模型生成速度 &lpar;2/2&rpar;：KV Cache</a></td>
+<td>Mar 23, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=vXb2QYOUzl4"><img width="200px" src="http://img.youtube.com/vi/vXb2QYOUzl4/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=vXb2QYOUzl4">加快語言模型生成速度 &lpar;1/2&rpar;：Flash Attention</a></td>
+<td>Mar 23, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=VqB8zMujdjM"><img width="200px" src="http://img.youtube.com/vi/VqB8zMujdjM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=VqB8zMujdjM">AI Agent &lpar;3/3&rpar;: AI Agent 對於工作帶來的衝擊 - 以學術研究為例</a></td>
+<td>Mar 15, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=mmPmNezjCi0"><img width="200px" src="http://img.youtube.com/vi/mmPmNezjCi0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=mmPmNezjCi0">AI Agent &lpar;2/3&rpar;: AI Agent 之間可以有什麼樣的互動</a></td>
+<td>Mar 15, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=urwDLyNa9FU"><img width="200px" src="http://img.youtube.com/vi/urwDLyNa9FU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=urwDLyNa9FU">AI Agent &lpar;1/3&rpar;：核心技術 Context Engineering 基本概念解說</a></td>
+<td>Mar 15, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
