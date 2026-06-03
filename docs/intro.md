@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=9n0qcy2GB4Q"><img width="200px" src="http://img.youtube.com/vi/9n0qcy2GB4Q/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=9n0qcy2GB4Q">资产限期剥离、核心人才禁足：中国AI与资本出海迎来“最严”管控风暴！中共加剧脱钩与封闭。贫困高中生拒交补课费被针对，学生自制短篇动画视频“人民的18块”揭露学校隐藏多年的黑色补课产业链【雪花每日新闻】</a></td>
+<td>Jun 3, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=UQXD_jLkqsI"><img width="200px" src="http://img.youtube.com/vi/UQXD_jLkqsI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=UQXD_jLkqsI">“如果后面彻底没了，请记得俺不是孬种”，退学博士生耿同学实名举报多位长江学者论文造假后，抖音账号突被变相封禁。继“李雪花”后又有网红因评论朝鲜被封禁，只因评论“朝鲜修宪”【雪花每日新闻】</a></td>
 <td>May 31, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>May 23, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Bk6LNPgE8Cc"><img width="200px" src="http://img.youtube.com/vi/Bk6LNPgE8Cc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Bk6LNPgE8Cc">证监会重拳出击！老虎证券、富途、长桥全部非法所得被没收，股价暴跌45%。特朗普宣布暂停140亿对台军售，美国为打伊朗抛弃台湾，对台军售变对华政治筹码【雪花每日新闻】</a></td>
-<td>May 23, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=aFOL4ZlzVT0"><img width="200px" src="http://img.youtube.com/vi/aFOL4ZlzVT0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=aFOL4ZlzVT0">亚洲周刊称，小粉红是中国伟大复兴路上的绊脚石，“多读书别丢中国人的脸！”。韩国三星工人不满230万人民币奖金发起史上最大罢工，中国宁德时代722亿利润只给工人涨1507元‘巨款’【雪花每日新闻】</a></td>
-<td>May 22, 2026</td></tr><!-- YOUTUBE:END -->
+<td>May 23, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
