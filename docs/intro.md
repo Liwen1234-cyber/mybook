@@ -16,6 +16,8 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24404.html">与 AI 如何保持“社交安全距离”？ II</a>- by onojyun - Jun 3, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-16">Sutton 论 discovery</a>- by est - Jun 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24395.html">与 AI 如何保持“社交安全距离”？ I</a>- by onojyun - Jun 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24549.html">放飞梦想</a>- by onojyun - Jun 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24381.html">咖啡厅里的绝对领域</a>- by onojyun - Jun 1, 2026</li>
@@ -32,7 +34,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-19">AI 硬伤</a>- by est - May 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24297.html">真正的人生奥数应用题 II</a>- by onojyun - May 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24225.html">认知遮羞布：循环论证三段论</a>- by onojyun - May 26, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/24359.html">百位数内加减法</a>- by onojyun - May 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-20">理解LLM的范式——它就是个差分机？</a>- by est - May 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11760">MoE环游记：8、强制序列级均衡</a>- by sci_spaces - May 22, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/05/weekly-issue-397.html">科技爱好者周刊（第 397 期）：财富正在向 AI 集中</a>- by ruanyifeng - May 21, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/fei-daode-bu-daode-zhongguo-dachang/">从非道德到不道德：中国大厂的道德溃败</a>- by stephenleng - May 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11750">DeepSeek V4的tid2eid是怎么来的？</a>- by sci_spaces - May 15, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/05/weekly-issue-396.html">科技爱好者周刊（第 396 期）：互联网通信的替代方案</a>- by ruanyifeng - May 15, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-18">AI的自我觉醒是必然</a>- by est - May 14, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-16">唐宋之变</a>- by est - May 13, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-18">AI的自我觉醒是必然</a>- by est - May 14, 2026</li><!-- BLOG:END -->
 
 </details>
 
