@@ -62,36 +62,36 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=9G5tcqRDQb8"><img width="200px" src="http://img.youtube.com/vi/9G5tcqRDQb8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=9G5tcqRDQb8">六四撞车“疯狂星期四”，导致肯德基促销活动被微博封禁。反对共产党=反华汉奸？中共绑架中国14亿人，真正的卖国贼到底是谁？【雪花每日新闻】</a></td>
+<td>Jun 4, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=9n0qcy2GB4Q"><img width="200px" src="http://img.youtube.com/vi/9n0qcy2GB4Q/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=9n0qcy2GB4Q">资产限期剥离、核心人才禁足：中国AI与资本出海迎来“最严”管控风暴！中共加剧脱钩与封闭。贫困高中生拒交补课费被针对，学生自制短篇动画视频“人民的18块”揭露学校隐藏多年的黑色补课产业链【雪花每日新闻】</a></td>
+<td>Jun 3, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=UQXD_jLkqsI"><img width="200px" src="http://img.youtube.com/vi/UQXD_jLkqsI/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=UQXD_jLkqsI">“如果后面彻底没了，请记得俺不是孬种”，退学博士生耿同学实名举报多位长江学者论文造假后，抖音账号突被变相封禁。继“李雪花”后又有网红因评论朝鲜被封禁，只因评论“朝鲜修宪”【雪花每日新闻】</a></td>
+<td>May 31, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=AYQ20QG_9iI"><img width="200px" src="http://img.youtube.com/vi/AYQ20QG_9iI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=AYQ20QG_9iI">我真是无话可说了……这才是真正的性压抑啊……</a></td>
 <td>May 30, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=DH-EZVlLLHg"><img width="200px" src="http://img.youtube.com/vi/DH-EZVlLLHg/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=DH-EZVlLLHg">“这样的国家还怎么能搞的好啊”，清华35名精英集体千问美国！大爷痛批：国内专利归导师，领导一句话就能把你踩死。陕西货车司机搭载英美两大百万知名博主，全程偷录+余光监视：我怕他们是间谍！【雪花每日新闻】</a></td>
+<td>May 29, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=rrJHxC1OmI0"><img width="200px" src="http://img.youtube.com/vi/rrJHxC1OmI0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=rrJHxC1OmI0">机车大赛冠军张雪：消费者没有义务为了民族情绪买单。“私自赈灾，等同于谋反”，蓝天救援队未经审批至灾区救灾被书面警告，前外卖骑手开店免费为底层群体提供服务被官方盯上【雪花每日新闻】</a></td>
+<td>May 27, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=l-L4_bah-Ns"><img width="200px" src="http://img.youtube.com/vi/l-L4_bah-Ns/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=l-L4_bah-Ns">247名矿工下井只上报124人，提交假图纸致82人死亡，三年级男孩画矿工父亲“最黑的我，最亮的家”。“一个伟大的国家应该容得下一个说真话的人”，演员袁立病中发文引热议【雪花每日新闻】</a></td>
+<td>May 25, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=cQLKVzbwN7I"><img width="200px" src="http://img.youtube.com/vi/cQLKVzbwN7I/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=cQLKVzbwN7I">AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠 &lpar;下集&rpar;</a></td>
+<td>May 24, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=Df__gAZaxt8"><img width="200px" src="http://img.youtube.com/vi/Df__gAZaxt8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Df__gAZaxt8">山西长治煤矿爆炸！遇难人数从8人狂飙至90人。特朗普核弹级严苛移民新政！H-1B、留学生必须回国重新排队。台湾插画网红啾啾妹遭临时封杀！甜甜恋爱漫画疑踩国安红线【雪花每日新闻】</a></td>
+<td>May 24, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=pt2Ih1u2zws"><img width="200px" src="http://img.youtube.com/vi/pt2Ih1u2zws/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=pt2Ih1u2zws">我知道发声有代价，但不代表有些人可以没底线。</a></td>
-<td>May 23, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=z9Z6bxo_M-M"><img width="200px" src="http://img.youtube.com/vi/z9Z6bxo_M-M/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=z9Z6bxo_M-M">美国并非在特朗普上台后才突然“右转”，保守主义一直都是美国的底色，美国和欧洲根本不是一回事……《右派国家》[英] 约翰•米克尔思韦特，阿德里安·伍尔德里奇（The Right Nation）</a></td>
-<td>May 16, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=Erx7TTyJ13o"><img width="200px" src="http://img.youtube.com/vi/Erx7TTyJ13o/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Erx7TTyJ13o">应该悲观，但不应该寻死；人生不值得活，但活着才是对虚无的反抗！什么才是“完整的一生”？《大雪将至》[奥地利] 罗伯特·泽塔勒（Robert Seethaler）</a></td>
-<td>May 9, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=0c6Ty_vVd1Q"><img width="200px" src="http://img.youtube.com/vi/0c6Ty_vVd1Q/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=0c6Ty_vVd1Q">AI时代，全民躺赢？错！你根本无权分享科技进步的果实！当国家机器不再需要“韭菜”供养，“韭菜”就无法再得到任何资源！</a></td>
-<td>May 2, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=sMNAF3lLndc"><img width="200px" src="http://img.youtube.com/vi/sMNAF3lLndc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=sMNAF3lLndc">当知识分子成为体制内既得利益者，就不会再说人话了！将“爱国主义”或“阶级忠诚”置于追求真理之上，为独裁者作赋，为暴政辩护——《知识分子的背叛》[法] 朱利安·班达（ Julien Benda）</a></td>
-<td>Apr 25, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=79ozbz3OfzQ"><img width="200px" src="http://img.youtube.com/vi/79ozbz3OfzQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=79ozbz3OfzQ">生育率暴跌还有救吗？在这种环境下生孩子，到底是一种伟大，还是一种残忍？《给一个未能出生的孩子的信》[意]奥里亚娜·法拉奇（Oriana Fallaci）</a></td>
-<td>Apr 18, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=wYaJSBNw7rs"><img width="200px" src="http://img.youtube.com/vi/wYaJSBNw7rs/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=wYaJSBNw7rs">日本动漫一年不如一年？K-pop在走下坡路？“美国斩杀线”衍生出的各种“政治正确”叙事，到底是为了给谁遮羞？</a></td>
-<td>Apr 11, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=loUegQ5swvA"><img width="200px" src="http://img.youtube.com/vi/loUegQ5swvA/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=loUegQ5swvA">国科大博士竟然也是牢A粉丝？！极端谬论为何那么有市场？有些人的认知为何总是无法提升？《坏信念》尼尔·利维（Bad Beliefs, by Neil Levy）</a></td>
-<td>Apr 4, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=uyk1D4fUODs"><img width="200px" src="http://img.youtube.com/vi/uyk1D4fUODs/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=uyk1D4fUODs">东亚“赢学”，不是出路，而是绝路！“地狱内卷”的根源是阶层焦虑、资源分配不公！别再贩卖焦虑、鼓吹社达了！《特权与焦虑》[韩]具海根</a></td>
-<td>Mar 28, 2026</td></tr><!-- YOUTUBE:END -->
+<td>May 23, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
