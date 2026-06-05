@@ -16,6 +16,8 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24427.html">食客、背包与自助餐</a>- by onojyun - Jun 5, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/06/weekly-issue-399.html">科技爱好者周刊（第 399 期）：中国 AI 大厂访问记</a>- by ruanyifeng - Jun 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24567.html">花生</a>- by onojyun - Jun 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24414.html">与 AI 如何保持“社交安全距离”？ III</a>- by onojyun - Jun 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11772">为什么官方版Muon比MuP版多出一个max&lpar;1, ⋅&rpar;？</a>- by sci_spaces - Jun 3, 2026</li>
@@ -33,7 +35,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/05/weekly-issue-398.html">科技爱好者周刊（第 398 期）：Token 费用难以负担</a>- by ruanyifeng - May 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-20">不修改nginx接收websocket</a>- by est - May 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/cheng-zhang-jiao-lv/">成长焦虑</a>- by stephenleng - May 28, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/24346.html">在一个午夜梦回时刻的毒发</a>- by onojyun - May 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-19">AI 硬伤</a>- by est - May 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-20">理解LLM的范式——它就是个差分机？</a>- by est - May 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11760">MoE环游记：8、强制序列级均衡</a>- by sci_spaces - May 22, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-16">SVG 时钟</a>- by est - May 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/er-ci-yuan-ji-suan-ji-buchang/">二次元是对计算机科学的补偿：一个荣格主义的诠释</a>- by stephenleng - May 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/fei-daode-bu-daode-zhongguo-dachang/">从非道德到不道德：中国大厂的道德溃败</a>- by stephenleng - May 15, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11750">DeepSeek V4的tid2eid是怎么来的？</a>- by sci_spaces - May 15, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/05/weekly-issue-396.html">科技爱好者周刊（第 396 期）：互联网通信的替代方案</a>- by ruanyifeng - May 15, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11750">DeepSeek V4的tid2eid是怎么来的？</a>- by sci_spaces - May 15, 2026</li><!-- BLOG:END -->
 
 </details>
 
