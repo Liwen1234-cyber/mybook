@@ -72,7 +72,7 @@ slug: /
 <td><a href="https://www.youtube.com/watch?v=UQXD_jLkqsI">“如果后面彻底没了，请记得俺不是孬种”，退学博士生耿同学实名举报多位长江学者论文造假后，抖音账号突被变相封禁。继“李雪花”后又有网红因评论朝鲜被封禁，只因评论“朝鲜修宪”【雪花每日新闻】</a></td>
 <td>May 31, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=AYQ20QG_9iI"><img width="200px" src="http://img.youtube.com/vi/AYQ20QG_9iI/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=AYQ20QG_9iI">我真是无话可说了……这才是真正的性压抑啊……</a></td>
+<td><a href="https://www.youtube.com/watch?v=AYQ20QG_9iI">这才是真正的“性压抑”！一个男人正常的欲望，却被社会否定为不该有——《乔瓦尼的房间》[美] 詹姆斯·鲍德温（Giovanni’s Room by James Baldwin）</a></td>
 <td>May 30, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=DH-EZVlLLHg"><img width="200px" src="http://img.youtube.com/vi/DH-EZVlLLHg/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=DH-EZVlLLHg">“这样的国家还怎么能搞的好啊”，清华35名精英集体千问美国！大爷痛批：国内专利归导师，领导一句话就能把你踩死。陕西货车司机搭载英美两大百万知名博主，全程偷录+余光监视：我怕他们是间谍！【雪花每日新闻】</a></td>
