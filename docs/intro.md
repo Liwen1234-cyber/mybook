@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=AAFW9gtSYW0"><img width="200px" src="http://img.youtube.com/vi/AAFW9gtSYW0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=AAFW9gtSYW0">什么是“格局太小”？如何“打开格局”？物理学家告诉你，什么才叫真正的“格局”！《星际信使》[美]尼尔·德格拉斯·泰森（Starry Messenger, by Neil deGrasse Tyson）</a></td>
+<td>Jun 6, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=3if7d7yZut8"><img width="200px" src="http://img.youtube.com/vi/3if7d7yZut8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=3if7d7yZut8">六四审查癫狂到离谱：不能说数字、不能说“呦呦”、不能声音太大声，王者荣耀都不让语音转文字？AI豆包回应竟是为防高考作弊！【雪花每日新闻】</a></td>
 <td>Jun 6, 2026</td></tr>
@@ -88,9 +91,6 @@ slug: /
 <td>May 25, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=cQLKVzbwN7I"><img width="200px" src="http://img.youtube.com/vi/cQLKVzbwN7I/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=cQLKVzbwN7I">AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠 &lpar;下集&rpar;</a></td>
-<td>May 24, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=Df__gAZaxt8"><img width="200px" src="http://img.youtube.com/vi/Df__gAZaxt8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Df__gAZaxt8">山西长治煤矿爆炸！遇难人数从8人狂飙至90人。特朗普核弹级严苛移民新政！H-1B、留学生必须回国重新排队。台湾插画网红啾啾妹遭临时封杀！甜甜恋爱漫画疑踩国安红线【雪花每日新闻】</a></td>
 <td>May 24, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
