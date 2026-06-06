@@ -99,6 +99,7 @@ slug: /
 
 ### All language
 
+* 【2026-06-06】[microsoft / mxc](https://github.com/microsoft/mxc) - Policy-driven, layered isolation and containment
 * 【2026-06-05】[Panniantong / Agent-Reach](https://github.com/Panniantong/Agent-Reach) - Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
 * 【2026-06-05】[MemPalace / mempalace](https://github.com/MemPalace/mempalace) - The best-benchmarked open-source AI memory system. And it's free.
 * 【2026-06-05】[withastro / flue](https://github.com/withastro/flue) - The sandbox agent framework.
@@ -117,6 +118,7 @@ slug: /
 
 ### Python
 
+* 【2026-06-06】[NKUCS-ICU / NKUCS.ICU](https://github.com/NKUCS-ICU/NKUCS.ICU) - 南开大学计网经验指北 | A website for courses of Major Computer Science | NKUCS DOCX | Since 2021
 * 【2026-06-04】[unilabsim / UniLab](https://github.com/unilabsim/UniLab) - UniLab: A Heterogeneous Architecture for Robot RL Beyond GPU-Dominant Paradigms
 * 【2026-06-04】[interviewstreet / hiring-agent](https://github.com/interviewstreet/hiring-agent) - AI agent to evaluate and score resumes.
 * 【2026-06-03】[datalab-to / surya](https://github.com/datalab-to/surya) - OCR, layout analysis, reading order, table recognition in 90+ languages
@@ -132,6 +134,7 @@ slug: /
 
 ### Jupyter-notebook
 
+* 【2026-06-06】[nerdai / llm-agents-from-scratch](https://github.com/nerdai/llm-agents-from-scratch) - Build LLM agents and multi-agent systems from scratch, with MCP, Skills, and A2A
 * 【2026-06-04】[NVIDIA / cosmos](https://github.com/NVIDIA/cosmos) - NVIDIA Cosmos is an open platform of world models, datasets, and tools that enables developers to build Physical AI for robots, autonomous vehicles, smart infrastructure, and more.
 * 【2026-05-31】[Roblox / cube](https://github.com/Roblox/cube) - Roblox Foundation Model for 3D Intelligence
 
@@ -148,6 +151,7 @@ slug: /
 
 ### Unknown
 
+* 【2026-06-06】[phuryn / pm-skills](https://github.com/phuryn/pm-skills) - PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.
 * 【2026-06-05】[Orsoniks / scavgame-locale](https://github.com/Orsoniks/scavgame-locale) - Locale stuff for the scav game
 * 【2026-06-05】[VoltAgent / awesome-design-md](https://github.com/VoltAgent/awesome-design-md) - A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
 * 【2026-06-03】[eeeeeeeeee-code / POC](https://github.com/eeeeeeeeee-code/POC) - 备份的漏洞库，3月开始我们来维护
@@ -167,6 +171,7 @@ slug: /
 
 ### C++
 
+* 【2026-06-06】[MuShibo / Micro-Wheeled_leg-Robot](https://github.com/MuShibo/Micro-Wheeled_leg-Robot) - 全球最小的桌面级双轮腿机器人！
 * 【2026-06-05】[ElyPrismLauncher / Launcher](https://github.com/ElyPrismLauncher/Launcher) - This fork of Prism Launcher adds integrated support for Ely.by accounts.
 * 【2026-06-03】[CopterExpress / clover](https://github.com/CopterExpress/clover) - ROS-based framework and RPi image to control PX4-powered drones 🍀
 * 【2026-06-03】[aenu1 / aps3e](https://github.com/aenu1/aps3e) - An experimental Android PS3 emulator, ported and optimized based on RPCS3.
@@ -177,6 +182,8 @@ slug: /
 
 ### Javascript
 
+* 【2026-06-06】[Gracker / SmartPerfetto](https://github.com/Gracker/SmartPerfetto) - use ai analysis Performance issue with perfetto
+* 【2026-06-06】[ritesh-1918 / HELPDESK.AI](https://github.com/ritesh-1918/HELPDESK.AI) - A full-stack AI helpdesk platform that uses machine learning, NLP, and OCR to automatically analyze support requests, detect similar incidents, and help teams resolve technical issues faster.
 * 【2026-06-05】[santifer / career-ops](https://github.com/santifer/career-ops) - AI-powered job search system built on Claude Code. 14 skill modes, Go dashboard, PDF generation, batch processing.
 * 【2026-06-05】[eze-is / web-access](https://github.com/eze-is/web-access) - 给 Claude Code 装上完整联网能力的 skill：三层通道调度 + 浏览器 CDP + 并行分治
 * 【2026-06-04】[JuliusBrussee / caveman](https://github.com/JuliusBrussee/caveman) - 🪨 why use many token when few token do trick — Claude Code skill that cuts 65% of tokens by talking like caveman
