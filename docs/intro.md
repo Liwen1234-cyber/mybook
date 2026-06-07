@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=ffGe1r8UUqQ"><img width="200px" src="http://img.youtube.com/vi/ffGe1r8UUqQ/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=ffGe1r8UUqQ">韩国地方选举“选票短缺门”：民主信任危机大爆发。中共怕的，是一束光：“光覆之路”六四夜首投纽约，中国领馆安保试图阻止投影【雪花每日新闻】</a></td>
+<td>Jun 7, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=AAFW9gtSYW0"><img width="200px" src="http://img.youtube.com/vi/AAFW9gtSYW0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=AAFW9gtSYW0">什么是“格局太小”？如何“打开格局”？物理学家告诉你，什么才叫真正的“格局”！《星际信使》[美]尼尔·德格拉斯·泰森（Starry Messenger, by Neil deGrasse Tyson）</a></td>
 <td>Jun 6, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>May 27, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=l-L4_bah-Ns"><img width="200px" src="http://img.youtube.com/vi/l-L4_bah-Ns/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=l-L4_bah-Ns">247名矿工下井只上报124人，提交假图纸致82人死亡，三年级男孩画矿工父亲“最黑的我，最亮的家”。“一个伟大的国家应该容得下一个说真话的人”，演员袁立病中发文引热议【雪花每日新闻】</a></td>
-<td>May 25, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=cQLKVzbwN7I"><img width="200px" src="http://img.youtube.com/vi/cQLKVzbwN7I/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=cQLKVzbwN7I">AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠 &lpar;下集&rpar;</a></td>
-<td>May 24, 2026</td></tr><!-- YOUTUBE:END -->
+<td>May 25, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
