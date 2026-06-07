@@ -42,7 +42,7 @@ $$
 
 #### 2.1常规表示
 
-不同的列用符号 **&** 分隔，行用 **\\ \\ ** 分隔。
+不同的列用符号 **&** 分隔，行用 **\\ \\** 分隔。
 
 ```
 A =
@@ -56,8 +56,8 @@ A =
 $$
 A =
   \begin{pmatrix}
-  a_{11} & a_{12} & a_{13} \\ 
-  0 & a_{22} & a_{23} \\ 
+  a_{11} & a_{12} & a_{13} \\
+  0 & a_{22} & a_{23} \\
   0 & 0 & a_{33}
   \end{pmatrix}
 $$
@@ -76,8 +76,8 @@ a_{11} & \dots & a_{1n} \\
 $$
 A =
 \begin{bmatrix}
-a_{11} & \dots & a_{1n} \\ 
- & \ddots & \vdots \\ 
+a_{11} & \dots & a_{1n} \\
+ & \ddots & \vdots \\
 0 &  & a_{nn}
 \end{bmatrix}_{n \times n}
 $$
@@ -104,13 +104,13 @@ $$
 $$
 \begin{pmatrix}
   \begin{matrix}
-  1 & 0\\ 
+  1 & 0\\
   0 & 1
   \end{matrix}
-  & \text{\Large 0}\\ 
+  & \text{\Large 0}\\
   \text{\Large 0} &
   \begin{matrix}
-  1 & 0\\ 
+  1 & 0\\
   0 & -1
   \end{matrix}
 \end{pmatrix}
@@ -131,7 +131,7 @@ $，但是没有括号。
 
 矩阵在行内表示 $
   \begin{smallmatrix}
-  x & -y \\ 
+  x & -y \\
   y & x
   \end{smallmatrix}
 $，但是没有括号。
@@ -161,8 +161,8 @@ $$
 $$
 \sum_{
   \begin{subarray}{l}
-  i<10 \\ 
-  j<100 \\ 
+  i<10 \\
+  j<100 \\
   k<1000
   \end{subarray}
 } X(i,j,k)
