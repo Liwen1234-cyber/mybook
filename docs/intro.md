@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11777">流形上的最速下降：6. Muon + 双旋转</a>- by sci_spaces - Jun 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24440.html">香水</a>- by onojyun - Jun 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24434.html">芒种 III</a>- by onojyun - Jun 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xing-lang-man-ai-qing-chong-gao/">性和浪漫爱情可以都是崇高的</a>- by stephenleng - Jun 5, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-19">路径依赖</a>- by est - May 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-18">AI 流式接口的pattern</a>- by est - May 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-17">FSRS核心字段</a>- by est - May 17, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-16">SVG 时钟</a>- by est - May 15, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/er-ci-yuan-ji-suan-ji-buchang/">二次元是对计算机科学的补偿：一个荣格主义的诠释</a>- by stephenleng - May 15, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-16">SVG 时钟</a>- by est - May 15, 2026</li><!-- BLOG:END -->
 
 </details>
 
