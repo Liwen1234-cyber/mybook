@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24440.html">香水</a>- by onojyun - Jun 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24434.html">芒种 III</a>- by onojyun - Jun 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xing-lang-man-ai-qing-chong-gao/">性和浪漫爱情可以都是崇高的</a>- by stephenleng - Jun 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-21">AI和柜台费</a>- by est - Jun 5, 2026</li>
@@ -32,7 +33,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-15">Elon Musk 五步工作法</a>- by est - May 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24525.html">生命可以轮回，高考只有一次——当然还可以复读</a>- by onojyun - May 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-21">Playlet：DLNA听歌神器 免安装app播放NAS里的歌</a>- by est - May 30, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/24499.html">回到现在</a>- by onojyun - May 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11767">矩阵参数的奇异值熵越高越好吗？</a>- by sci_spaces - May 29, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/05/weekly-issue-398.html">科技爱好者周刊（第 398 期）：Token 费用难以负担</a>- by ruanyifeng - May 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-20">不修改nginx接收websocket</a>- by est - May 28, 2026</li>
