@@ -16,6 +16,8 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24599.html">流行</a>- by onojyun - Jun 10, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24590.html">为什么法律作为复仇工具时必然会失效？</a>- by onojyun - Jun 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24577.html">关于人设的自证悖论</a>- by onojyun - Jun 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11777">流形上的最速下降：6. Muon + 双旋转</a>- by sci_spaces - Jun 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24440.html">香水</a>- by onojyun - Jun 8, 2026</li>
@@ -30,8 +32,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24404.html">与 AI 如何保持“社交安全距离”？ II</a>- by onojyun - Jun 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-16">Sutton 论 discovery</a>- by est - Jun 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24395.html">与 AI 如何保持“社交安全距离”？ I</a>- by onojyun - Jun 2, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/24549.html">放飞梦想</a>- by onojyun - Jun 1, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/24381.html">咖啡厅里的绝对领域</a>- by onojyun - Jun 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-15">Elon Musk 五步工作法</a>- by est - May 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-21">Playlet：DLNA听歌神器 免安装app播放NAS里的歌</a>- by est - May 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11767">矩阵参数的奇异值熵越高越好吗？</a>- by sci_spaces - May 29, 2026</li>
