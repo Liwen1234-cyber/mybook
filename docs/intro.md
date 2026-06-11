@@ -16,6 +16,8 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/mai-fang-zhi-nian/">拥有一套只属于自己的房屋？放弃这个执念吧</a>- by stephenleng - Jun 11, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-22">基于 git 的零拷贝静态web服务器</a>- by est - Jun 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24599.html">流行</a>- by onojyun - Jun 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24590.html">为什么法律作为复仇工具时必然会失效？</a>- by onojyun - Jun 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24577.html">关于人设的自证悖论</a>- by onojyun - Jun 9, 2026</li>
@@ -43,9 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11760">MoE环游记：8、强制序列级均衡</a>- by sci_spaces - May 22, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/05/weekly-issue-397.html">科技爱好者周刊（第 397 期）：财富正在向 AI 集中</a>- by ruanyifeng - May 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-19">路径依赖</a>- by est - May 21, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-18">AI 流式接口的pattern</a>- by est - May 19, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-17">FSRS核心字段</a>- by est - May 17, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-16">SVG 时钟</a>- by est - May 15, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-18">AI 流式接口的pattern</a>- by est - May 19, 2026</li><!-- BLOG:END -->
 
 </details>
 
