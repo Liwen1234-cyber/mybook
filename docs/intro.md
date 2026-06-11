@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24612.html">高考结束后的小剧场</a>- by onojyun - Jun 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/mai-fang-zhi-nian/">拥有一套只属于自己的房屋？放弃这个执念吧</a>- by stephenleng - Jun 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-22">基于 git 的零拷贝静态web服务器</a>- by est - Jun 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24599.html">流行</a>- by onojyun - Jun 10, 2026</li>
@@ -33,7 +34,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11772">为什么官方版Muon比MuP版多出一个max&lpar;1, ⋅&rpar;？</a>- by sci_spaces - Jun 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24404.html">与 AI 如何保持“社交安全距离”？ II</a>- by onojyun - Jun 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-16">Sutton 论 discovery</a>- by est - Jun 2, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/24395.html">与 AI 如何保持“社交安全距离”？ I</a>- by onojyun - Jun 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-15">Elon Musk 五步工作法</a>- by est - May 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-21">Playlet：DLNA听歌神器 免安装app播放NAS里的歌</a>- by est - May 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11767">矩阵参数的奇异值熵越高越好吗？</a>- by sci_spaces - May 29, 2026</li>
