@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=li-CLYEYE3U"><img width="200px" src="http://img.youtube.com/vi/li-CLYEYE3U/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=li-CLYEYE3U">重庆“山姆打包哥”假领养事件引发数百人小区楼下抗议【雪花每日新闻】</a></td>
+<td>Jun 12, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ffGe1r8UUqQ"><img width="200px" src="http://img.youtube.com/vi/ffGe1r8UUqQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ffGe1r8UUqQ">韩国地方选举“选票短缺门”：民主信任危机大爆发。中共怕的，是一束光：“光覆之路”六四夜首投纽约，中国领馆安保试图阻止投影【雪花每日新闻】</a></td>
 <td>Jun 7, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>May 29, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=rrJHxC1OmI0"><img width="200px" src="http://img.youtube.com/vi/rrJHxC1OmI0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=rrJHxC1OmI0">机车大赛冠军张雪：消费者没有义务为了民族情绪买单。“私自赈灾，等同于谋反”，蓝天救援队未经审批至灾区救灾被书面警告，前外卖骑手开店免费为底层群体提供服务被官方盯上【雪花每日新闻】</a></td>
-<td>May 27, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=l-L4_bah-Ns"><img width="200px" src="http://img.youtube.com/vi/l-L4_bah-Ns/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=l-L4_bah-Ns">247名矿工下井只上报124人，提交假图纸致82人死亡，三年级男孩画矿工父亲“最黑的我，最亮的家”。“一个伟大的国家应该容得下一个说真话的人”，演员袁立病中发文引热议【雪花每日新闻】</a></td>
-<td>May 25, 2026</td></tr><!-- YOUTUBE:END -->
+<td>May 27, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
