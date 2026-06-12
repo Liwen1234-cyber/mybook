@@ -16,6 +16,8 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24607.html">车祸 XIII</a>- by onojyun - Jun 12, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24619.html">如何高雅地扣帽子？ I</a>- by onojyun - Jun 12, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/06/weekly-issue-400.html">科技爱好者周刊（第 400 期）：rsync 的争论</a>- by ruanyifeng - Jun 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24612.html">高考结束后的小剧场</a>- by onojyun - Jun 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/mai-fang-zhi-nian/">拥有一套只属于自己的房屋？放弃这个执念吧</a>- by stephenleng - Jun 11, 2026</li>
@@ -31,9 +33,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24427.html">食客、背包与自助餐</a>- by onojyun - Jun 5, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/06/weekly-issue-399.html">科技爱好者周刊（第 399 期）：中国 AI 大厂访问记</a>- by ruanyifeng - Jun 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24567.html">花生</a>- by onojyun - Jun 4, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/24414.html">与 AI 如何保持“社交安全距离”？ III</a>- by onojyun - Jun 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11772">为什么官方版Muon比MuP版多出一个max&lpar;1, ⋅&rpar;？</a>- by sci_spaces - Jun 3, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/24404.html">与 AI 如何保持“社交安全距离”？ II</a>- by onojyun - Jun 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-16">Sutton 论 discovery</a>- by est - Jun 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-15">Elon Musk 五步工作法</a>- by est - May 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-21">Playlet：DLNA听歌神器 免安装app播放NAS里的歌</a>- by est - May 30, 2026</li>
