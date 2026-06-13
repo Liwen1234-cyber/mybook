@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=HM0_69iff_A"><img width="200px" src="http://img.youtube.com/vi/HM0_69iff_A/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=HM0_69iff_A">对不起，今天情绪激动了……让我们言简意赅地，把动物保护这个事讲明白。</a></td>
+<td>Jun 13, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=li-CLYEYE3U"><img width="200px" src="http://img.youtube.com/vi/li-CLYEYE3U/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=li-CLYEYE3U">重庆“山姆打包哥”假领养事件引发数百人小区楼下抗议【雪花每日新闻】</a></td>
 <td>Jun 12, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>May 30, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=DH-EZVlLLHg"><img width="200px" src="http://img.youtube.com/vi/DH-EZVlLLHg/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=DH-EZVlLLHg">“这样的国家还怎么能搞的好啊”，清华35名精英集体千问美国！大爷痛批：国内专利归导师，领导一句话就能把你踩死。陕西货车司机搭载英美两大百万知名博主，全程偷录+余光监视：我怕他们是间谍！【雪花每日新闻】</a></td>
-<td>May 29, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=rrJHxC1OmI0"><img width="200px" src="http://img.youtube.com/vi/rrJHxC1OmI0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=rrJHxC1OmI0">机车大赛冠军张雪：消费者没有义务为了民族情绪买单。“私自赈灾，等同于谋反”，蓝天救援队未经审批至灾区救灾被书面警告，前外卖骑手开店免费为底层群体提供服务被官方盯上【雪花每日新闻】</a></td>
-<td>May 27, 2026</td></tr><!-- YOUTUBE:END -->
+<td>May 29, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
