@@ -129,6 +129,34 @@ module.exports = {
     ],
     '@docusaurus/theme-mermaid',
   ],
+  plugins: [
+    function () {
+      return {
+        name: 'webpack-polyfill',
+        configureWebpack() {
+          return {
+            resolve: {
+              fallback: {
+                process: require.resolve('process/browser'),
+              },
+            },
+          };
+        },
+      };
+    },
+    [
+      '@datalayer/jupyter-docusaurus-plugin',
+      {
+        jupyterLite: {
+          enabled: true,
+          version: '0.1.0-alpha.14',
+        },
+        jupyterLab: {
+          enabled: false,
+        },
+      },
+    ],
+  ],
   stylesheets: [
     {
       href: '/katex/katex.min.css',
