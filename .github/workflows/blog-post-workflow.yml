@@ -23,3 +23,10 @@ jobs:
           readme_path: "./docs/intro.md"
           max_post_count: 30
           template: '$newline<li style="padding-left: 20px;"><a href="$url">$title</a>- by $feedName - $date</li>'
+          commit_message: "Auto: blog posts"
+      - name: Amend auto commit
+        run: |
+          if git log -1 --pretty=%B | grep -q "^Auto: blog posts"; then
+            git commit --amend -m "Auto: blog posts $(date '+%Y-%m-%d')" --date "$(date -R)"
+            git push --force-with-lease
+          fi
