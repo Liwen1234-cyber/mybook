@@ -16,6 +16,8 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-17">locate cost</a>- by est - Jun 13, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24637.html">如何高雅地扣帽子？II</a>- by onojyun - Jun 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24607.html">车祸 XIII</a>- by onojyun - Jun 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24619.html">如何高雅地扣帽子？ I</a>- by onojyun - Jun 12, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/06/weekly-issue-400.html">科技爱好者周刊（第 400 期）：rsync 的争论</a>- by ruanyifeng - Jun 11, 2026</li>
@@ -32,7 +34,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-21">AI和柜台费</a>- by est - Jun 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24427.html">食客、背包与自助餐</a>- by onojyun - Jun 5, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/06/weekly-issue-399.html">科技爱好者周刊（第 399 期）：中国 AI 大厂访问记</a>- by ruanyifeng - Jun 5, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/24567.html">花生</a>- by onojyun - Jun 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11772">为什么官方版Muon比MuP版多出一个max&lpar;1, ⋅&rpar;？</a>- by sci_spaces - Jun 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-16">Sutton 论 discovery</a>- by est - Jun 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-15">Elon Musk 五步工作法</a>- by est - May 31, 2026</li>
@@ -44,8 +45,7 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-19">AI 硬伤</a>- by est - May 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-20">理解LLM的范式——它就是个差分机？</a>- by est - May 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11760">MoE环游记：8、强制序列级均衡</a>- by sci_spaces - May 22, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/05/weekly-issue-397.html">科技爱好者周刊（第 397 期）：财富正在向 AI 集中</a>- by ruanyifeng - May 21, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-19">路径依赖</a>- by est - May 21, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/05/weekly-issue-397.html">科技爱好者周刊（第 397 期）：财富正在向 AI 集中</a>- by ruanyifeng - May 21, 2026</li><!-- BLOG:END -->
 
 </details>
 
