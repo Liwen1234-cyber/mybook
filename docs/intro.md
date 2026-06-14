@@ -62,8 +62,11 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=o2tJjDsmlTY"><img width="200px" src="http://img.youtube.com/vi/o2tJjDsmlTY/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=o2tJjDsmlTY">习金蜜月重启，中朝通稿彻底删除‘无核化’，北京态度大转向【雪花每日新闻】</a></td>
+<td>Jun 13, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=HM0_69iff_A"><img width="200px" src="http://img.youtube.com/vi/HM0_69iff_A/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=HM0_69iff_A">对不起，今天情绪激动了……让我们言简意赅地，把动物保护这个事讲明白。</a></td>
+<td><a href="https://www.youtube.com/watch?v=HM0_69iff_A">对不起，今天情绪激动了……让我们言简意赅地，把动物权利这个事讲明白。</a></td>
 <td>Jun 13, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=li-CLYEYE3U"><img width="200px" src="http://img.youtube.com/vi/li-CLYEYE3U/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=li-CLYEYE3U">重庆“山姆打包哥”假领养事件引发数百人小区楼下抗议【雪花每日新闻】</a></td>
@@ -88,10 +91,7 @@ slug: /
 <td>May 31, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=AYQ20QG_9iI"><img width="200px" src="http://img.youtube.com/vi/AYQ20QG_9iI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=AYQ20QG_9iI">这才是真正的“性压抑”！一个男人正常的欲望，却被社会否定为不该有——《乔瓦尼的房间》[美] 詹姆斯·鲍德温（Giovanni’s Room by James Baldwin）</a></td>
-<td>May 30, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=DH-EZVlLLHg"><img width="200px" src="http://img.youtube.com/vi/DH-EZVlLLHg/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=DH-EZVlLLHg">“这样的国家还怎么能搞的好啊”，清华35名精英集体千问美国！大爷痛批：国内专利归导师，领导一句话就能把你踩死。陕西货车司机搭载英美两大百万知名博主，全程偷录+余光监视：我怕他们是间谍！【雪花每日新闻】</a></td>
-<td>May 29, 2026</td></tr><!-- YOUTUBE:END -->
+<td>May 30, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
