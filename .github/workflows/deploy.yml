@@ -37,7 +37,7 @@ jobs:
 
       # 策略3：新增分层缓存，缓存构建输出
       - name: Cache build artifacts
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: |
             .docusaurus
