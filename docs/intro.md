@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=1tgLsUGVYhk"><img width="200px" src="http://img.youtube.com/vi/1tgLsUGVYhk/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=1tgLsUGVYhk">习近平73岁大寿，各地网友纷纷献上诚恳祝福台湾跟进CIA！国安局AI视频招中国官员呼吁叛逃，军中清洗成最大突破口【雪花每日新闻】</a></td>
+<td>Jun 16, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=WgTO2Lwlt7k"><img width="200px" src="http://img.youtube.com/vi/WgTO2Lwlt7k/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=WgTO2Lwlt7k">高数课教授diss男生“找对象要实用能干活”，学生直接情绪崩溃怒吼全班。豆包力挺朝鲜自由度，称朝鲜民主制度拳打美帝，脚踢灯塔国【雪花每日新闻】</a></td>
 <td>Jun 14, 2026</td></tr>
@@ -69,7 +72,7 @@ slug: /
 <td><a href="https://www.youtube.com/watch?v=o2tJjDsmlTY">习金蜜月重启，中朝通稿彻底删除‘无核化’，北京态度大转向【雪花每日新闻】</a></td>
 <td>Jun 13, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=HM0_69iff_A"><img width="200px" src="http://img.youtube.com/vi/HM0_69iff_A/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=HM0_69iff_A">对不起，今天情绪激动了……让我们言简意赅地，把动物权利这个事讲明白。</a></td>
+<td><a href="https://www.youtube.com/watch?v=HM0_69iff_A">我们为何不能放任“山姆打包哥”？一个对动物如同地狱的社会，也将会变成人类的地狱！《伴生：我们与动物的故事》[美] 阿伊莎·阿赫塔</a></td>
 <td>Jun 13, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=li-CLYEYE3U"><img width="200px" src="http://img.youtube.com/vi/li-CLYEYE3U/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=li-CLYEYE3U">重庆“山姆打包哥”假领养事件引发数百人小区楼下抗议【雪花每日新闻】</a></td>
@@ -88,10 +91,7 @@ slug: /
 <td>Jun 4, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=9n0qcy2GB4Q"><img width="200px" src="http://img.youtube.com/vi/9n0qcy2GB4Q/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=9n0qcy2GB4Q">资产限期剥离、核心人才禁足：中国AI与资本出海迎来“最严”管控风暴！中共加剧脱钩与封闭。贫困高中生拒交补课费被针对，学生自制短篇动画视频“人民的18块”揭露学校隐藏多年的黑色补课产业链【雪花每日新闻】</a></td>
-<td>Jun 3, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=UQXD_jLkqsI"><img width="200px" src="http://img.youtube.com/vi/UQXD_jLkqsI/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=UQXD_jLkqsI">“如果后面彻底没了，请记得俺不是孬种”，退学博士生耿同学实名举报多位长江学者论文造假后，抖音账号突被变相封禁。继“李雪花”后又有网红因评论朝鲜被封禁，只因评论“朝鲜修宪”【雪花每日新闻】</a></td>
-<td>May 31, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jun 3, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
