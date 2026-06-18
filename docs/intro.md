@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=XHqc4hWX4Eg"><img width="200px" src="http://img.youtube.com/vi/XHqc4hWX4Eg/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=XHqc4hWX4Eg">小洛熙事件升级！父母被警方传唤“喝茶”后失联，各地网友声援，三百万粉丝网红被便衣精准接机。“雨衣人”梁凌杰7周年忌日便衣警察狂搜市民。美国参议院习近平献上“生日贺礼”【雪花每日新闻】</a></td>
+<td>Jun 18, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=1tgLsUGVYhk"><img width="200px" src="http://img.youtube.com/vi/1tgLsUGVYhk/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=1tgLsUGVYhk">习近平73岁大寿，各地网友纷纷献上诚恳祝福台湾跟进CIA！国安局AI视频招中国官员呼吁叛逃，军中清洗成最大突破口【雪花每日新闻】</a></td>
 <td>Jun 16, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Jun 6, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=9G5tcqRDQb8"><img width="200px" src="http://img.youtube.com/vi/9G5tcqRDQb8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=9G5tcqRDQb8">六四撞车“疯狂星期四”，导致肯德基促销活动被微博封禁。反对共产党=反华汉奸？中共绑架中国14亿人，真正的卖国贼到底是谁？【雪花每日新闻】</a></td>
-<td>Jun 4, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=9n0qcy2GB4Q"><img width="200px" src="http://img.youtube.com/vi/9n0qcy2GB4Q/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=9n0qcy2GB4Q">资产限期剥离、核心人才禁足：中国AI与资本出海迎来“最严”管控风暴！中共加剧脱钩与封闭。贫困高中生拒交补课费被针对，学生自制短篇动画视频“人民的18块”揭露学校隐藏多年的黑色补课产业链【雪花每日新闻】</a></td>
-<td>Jun 3, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jun 4, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
