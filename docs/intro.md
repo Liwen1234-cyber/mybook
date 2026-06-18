@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24661.html">越来越多的 ADHD 是现代社交媒体制造的吗？</a>- by onojyun - Jun 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11782">MoE环游记：9、门控归一化之争</a>- by sci_spaces - Jun 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24729.html">“日本人在世界杯作秀”这个结论是如何被制造出来的？</a>- by onojyun - Jun 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24656.html">ADHD 究竟是疾病还是一种“标签”？</a>- by onojyun - Jun 17, 2026</li>
@@ -30,7 +31,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24612.html">高考结束后的小剧场</a>- by onojyun - Jun 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/mai-fang-zhi-nian/">拥有一套只属于自己的房屋？放弃这个执念吧</a>- by stephenleng - Jun 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-22">基于 git 的零拷贝静态web服务器</a>- by est - Jun 10, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/24599.html">流行</a>- by onojyun - Jun 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11777">流形上的最速下降：6. Muon + 双旋转</a>- by sci_spaces - Jun 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xing-lang-man-ai-qing-chong-gao/">性和浪漫爱情可以都是崇高的</a>- by stephenleng - Jun 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-21">AI和柜台费</a>- by est - Jun 5, 2026</li>
