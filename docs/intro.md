@@ -62,6 +62,12 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=cWFpXA6mN-c"><img width="200px" src="http://img.youtube.com/vi/cWFpXA6mN-c/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=cWFpXA6mN-c">“哎哟，你总算要结婚了？” 资源匮乏与贫穷，造就了中国人的丑陋——单身者为何有罪？因为他们有选择！</a></td>
+<td>Jun 20, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=pB3DO9qImNM"><img width="200px" src="http://img.youtube.com/vi/pB3DO9qImNM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=pB3DO9qImNM">1亿中国人深陷债务泥潭！消费贷款坏账暴增21%达2.22万亿，蚂蚁字节美团极速放款年化超24%买京东自营硬盘等于买定时炸弹？博主7家自营全中招：内部2013年老盘，数据随时归零！【雪花每日新闻】</a></td>
+<td>Jun 19, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=XHqc4hWX4Eg"><img width="200px" src="http://img.youtube.com/vi/XHqc4hWX4Eg/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=XHqc4hWX4Eg">小洛熙事件升级！父母被警方传唤“喝茶”后失联，各地网友声援，三百万粉丝网红被便衣精准接机。“雨衣人”梁凌杰7周年忌日便衣警察狂搜市民。美国参议院习近平献上“生日贺礼”【雪花每日新闻】</a></td>
 <td>Jun 18, 2026</td></tr>
@@ -85,13 +91,7 @@ slug: /
 <td>Jun 7, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=AAFW9gtSYW0"><img width="200px" src="http://img.youtube.com/vi/AAFW9gtSYW0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=AAFW9gtSYW0">什么是“格局太小”？如何“打开格局”？物理学家告诉你，什么才叫真正的“格局”！《星际信使》[美]尼尔·德格拉斯·泰森（Starry Messenger, by Neil deGrasse Tyson）</a></td>
-<td>Jun 6, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=3if7d7yZut8"><img width="200px" src="http://img.youtube.com/vi/3if7d7yZut8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=3if7d7yZut8">六四审查癫狂到离谱：不能说数字、不能说“呦呦”、不能声音太大声，王者荣耀都不让语音转文字？AI豆包回应竟是为防高考作弊！【雪花每日新闻】</a></td>
-<td>Jun 6, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=9G5tcqRDQb8"><img width="200px" src="http://img.youtube.com/vi/9G5tcqRDQb8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=9G5tcqRDQb8">六四撞车“疯狂星期四”，导致肯德基促销活动被微博封禁。反对共产党=反华汉奸？中共绑架中国14亿人，真正的卖国贼到底是谁？【雪花每日新闻】</a></td>
-<td>Jun 4, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jun 6, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
