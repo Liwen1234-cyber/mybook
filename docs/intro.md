@@ -16,6 +16,7 @@ slug: /
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24805.html">快乐份子</a>- by onojyun - Jun 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11784">强制间隔投影（Margin-Enforcing Projection）</a>- by sci_spaces - Jun 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24666.html">是谁在夺走现代人的注意力？</a>- by onojyun - Jun 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24661.html">越来越多的 ADHD 是现代社交媒体制造的吗？</a>- by onojyun - Jun 18, 2026</li>
@@ -28,7 +29,6 @@ slug: /
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-17">locate cost</a>- by est - Jun 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24637.html">如何高雅地扣帽子？II</a>- by onojyun - Jun 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24607.html">车祸 XIII</a>- by onojyun - Jun 12, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/24619.html">如何高雅地扣帽子？ I</a>- by onojyun - Jun 12, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/06/weekly-issue-400.html">科技爱好者周刊（第 400 期）：rsync 的争论</a>- by ruanyifeng - Jun 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/mai-fang-zhi-nian/">拥有一套只属于自己的房屋？放弃这个执念吧</a>- by stephenleng - Jun 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-22">基于 git 的零拷贝静态web服务器</a>- by est - Jun 10, 2026</li>
