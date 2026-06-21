@@ -1,3 +1,19 @@
+---
+id: deepspeed-distributed-training
+title: DeepSpeed 分布式训练完全指南
+description: '详解大模型分布式训练技术 - 从数据并行到张量并行，深入理解 DeepSpeed ZeRO、Pipeline Parallelism 及显存优化策略'
+keywords:
+  - DeepSpeed
+  - 分布式训练
+  - 大模型
+  - 数据并行
+  - 张量并行
+  - 显存优化
+  - ZeRO
+  - GPU 训练
+slug: /学习/AI/DeepSpeed
+---
+
 # DeepSpeed
 
 ## 为什么需要分布式训练？
@@ -379,4 +395,3 @@ ZeRO-Infinity的设计分为几个关键点，这里定性展开下，定量建�
 本章需要了解：
 
 - 3D Parallelism是如何结合模型并行、管线并行和数据并行的
-

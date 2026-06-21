@@ -3,6 +3,14 @@ id: intro
 sidebar_label: Introduction
 title: About document
 slug: /
+description: 'Coisini 个人知识库首页 - 汇聚 AI/LLM 技术学习、数学基础、读书笔记与编程教程的综合性技术文档站点'
+keywords:
+  - AI 学习
+  - LLM 教程
+  - 深度学习
+  - 技术博客
+  - 知识管理
+image: /img/logo.svg
 ---
 
 # [An Awesome Document](https://doc.minddiy.top/search/)
@@ -326,5 +334,3 @@ slug: /
 * 【2026-06-16】[zhuozhiyongde / Advanced-Mathematics-B-2022-PKU](https://github.com/zhuozhiyongde/Advanced-Mathematics-B-2022-PKU) - 北京大学 2022 年高等数学 B 课程资料、笔记、经验
 * 【2026-06-16】[saucelabs / sauce-docs](https://github.com/saucelabs/sauce-docs) - Documentation for the Sauce Labs Platform
 * 【2026-06-08】[plausible / docs](https://github.com/plausible/docs) - Documentation for Plausible Analytics
-
-

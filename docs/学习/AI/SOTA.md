@@ -1,3 +1,20 @@
+---
+id: ai-sota-models-2025
+title: 2025 AI SOTA 最先进模型汇总
+description: '2025 年人工智能领域最前沿的 SOTA 模型清单 - 包含大语言模型、多模态、文生图、视频生成、数字人等最新技术成果'
+keywords:
+  - SOTA
+  - AI 模型
+  - 大语言模型
+  - GPT
+  - Qwen
+  - DeepSeek
+  - 多模态
+  - AIGC
+  - 2025
+slug: /学习/AI/SOTA
+---
+
 # 我心中的SOTA
 
 ## 一、AIGC
@@ -96,5 +113,3 @@
 1. [AI底层算法](./frameworker.md)
 2. [大模型应用开发](./tools.md)
 2. [常用开发框架](./llm_app_dev.md)
-
-

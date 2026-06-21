@@ -1,3 +1,19 @@
+---
+id: llm-guide
+title: LLM 大语言模型学习指南
+description: '从机器学习基础到大语言模型的完整学习路径 - 涵盖 NLP 预处理、Tokenization、Transformer 架构、GPT 系列模型原理与训练技巧'
+keywords:
+  - LLM
+  - 大语言模型
+  - GPT
+  - Transformer
+  - NLP
+  - 深度学习
+  - 机器学习
+  - Tokenization
+slug: /学习/AI/LLM
+---
+
 # LLM
 
 ## [ML](https://zhuanlan.zhihu.com/p/74673610)

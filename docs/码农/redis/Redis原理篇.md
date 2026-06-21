@@ -1,3 +1,18 @@
+---
+id: redis-principles-complete
+title: Redis 原理完全指南
+description: '深入 Redis 底层原理 - 从 SDS 数据结构到六大数据类型实现，涵盖持久化、集群、缓存策略等核心技术'
+keywords:
+  - Redis
+  - 缓存
+  - NoSQL
+  - 数据结构
+  - 持久化
+  - 集群
+  - 高性能
+slug: /码农/redis/Redis原理篇
+---
+
 #  Redis原理篇
 
 # 1、原理篇-Redis六 种数据结构和五种数据类型

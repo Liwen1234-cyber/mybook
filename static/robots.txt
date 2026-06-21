@@ -1,4 +1,25 @@
 User-agent: *
 Allow: /
 Sitemap: https://doc.minddiy.top/sitemap.xml
+
+# 禁止爬取的路径
 Disallow: /search/
+Disallow: /__/
+Disallow: /archived/
+Disallow: /**/images/
+
+# 爬取延迟（秒）
+Crawl-delay: 1
+
+# 特殊搜索引擎规则
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 1

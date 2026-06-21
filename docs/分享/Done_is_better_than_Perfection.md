@@ -1,3 +1,18 @@
+---
+id: done-better-than-perfection
+title: Done is better than Perfection - 完成优于完美
+description: '克服完美主义陷阱 - 为什么在软件开发和个人成长中，完成比完美更重要，以及如何建立健康的决策框架'
+keywords:
+  - 完美主义
+  - 效率
+  - 决策框架
+  - 个人成长
+  - 工程实践
+  - 敏捷开发
+  - 心态调整
+slug: /分享/Done_is_better_than_Perfection
+---
+
 ## Done is better than Perfection
 
 Perfectionism means setting extremely high standards for yourself and ace in everything you are doing. You won’t stop until you are completely satisfied with your end results.

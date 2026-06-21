@@ -1,3 +1,19 @@
+---
+id: rlhf-complete-guide
+title: RLHF 强化学习人类反馈完全指南
+description: '从零掌握 RLHF 技术栈 - 包含 PPO、GRPO、DPO 算法实现，医学大模型实战项目经验分享与面试准备策略'
+keywords:
+  - RLHF
+  - 强化学习
+  - PPO
+  - GRPO
+  - DPO
+  - LLM 对齐
+  - 医学大模型
+  - 面试准备
+slug: /码农/RLHF学习指南/RLHF学习指南
+---
+
 # RLHF指南
 
 ## 个人总结
@@ -167,4 +183,3 @@ R.Z 小红书博主 帖子
 [PPO、GRPO、DAPO、GSPO、DCPO 对比](./notes/PPO、GRPO、DAPO、GSPO、DCPO对比.md)
 
 [DAPO源码](./notes/dapo.md)
-

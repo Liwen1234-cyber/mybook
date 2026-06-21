@@ -1,3 +1,19 @@
+---
+id: http-complete-guide
+title: HTTP 协议完全指南
+description: 'HTTP/HTTPS 协议深入解析 - 从请求响应模型到状态码、缓存机制、安全策略及性能优化，Web 开发必备基础知识'
+keywords:
+  - HTTP
+  - HTTPS
+  - Web 协议
+  - RESTful
+  - 缓存
+  - 安全
+  - 性能优化
+  - 前端基础
+slug: /码农/计算机基础/HTTP
+---
+
 # HTTP
 
 ## 一 、基础概念

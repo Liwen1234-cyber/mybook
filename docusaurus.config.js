@@ -15,9 +15,28 @@ module.exports = {
   onBrokenMarkdownLinks: 'throw',
   favicon: 'img/favicon.ico',
   organizationName: 'Liwen1234-cyber',
-  deploymentBranch: 'gh-pages', // 部署的分支，默认 gh-pages
+  deploymentBranch: 'gh-pages',
   projectName: 'mybook',
   trailingSlash: true,
+
+  // SEO 优化：添加全局描述
+  themeConfig: {
+    metadata: [{
+      name: 'description',
+      content: 'Coisini 个人知识库 - 涵盖 AI/LLM 技术学习、数学基础、读书笔记、编程教程与个人思考的综合性技术文档站点'
+    }, {
+      name: 'keywords',
+      content: 'AI, LLM, GPT, Transformer, 深度学习, 机器学习, Python, 编程, 技术博客, 知识库, 学习笔记'
+    }],
+
+    // Open Graph 社交分享优化
+    image: 'img/logo.svg',
+    ogImage: 'img/full_logo_white.svg',
+
+    // Twitter Card 配置
+    twitterImage: 'img/full_logo_white.svg',
+  },
+
   markdown: {
     format: 'detect',
     mermaid: true,
@@ -39,6 +58,28 @@ module.exports = {
       attributes: {
         name: 'algolia-site-verification',
         content: '6DC1D1D2C8583DD1',
+      },
+    },
+    // Twitter Card 配置
+    {
+      tagName: 'meta',
+      attributes: {
+        name: 'twitter:card',
+        content: 'summary_large_image',
+      },
+    },
+    {
+      tagName: 'meta',
+      attributes: {
+        name: 'twitter:site',
+        content: '@coisini_dev',
+      },
+    },
+    {
+      tagName: 'meta',
+      attributes: {
+        name: 'twitter:creator',
+        content: '@coisini_dev',
       },
     },
     {
@@ -101,9 +142,10 @@ module.exports = {
       '@docusaurus/preset-classic',
       {
         sitemap: {
-          changefreq: 'daily',
-          priority: 0.5,
-          ignorePatterns: ['/tags/**', '/search/**'],
+          changefreq: 'weekly',
+          priority: 0.7,
+          ignorePatterns: ['/tags/**', '/search/**', '/**/images/**', '/archived/**'],
+          filename: 'sitemap.xml',
         },
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
