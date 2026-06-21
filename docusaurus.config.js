@@ -64,6 +64,12 @@ module.exports = {
     },
   ],
   themeConfig: {
+    algolia: {
+      appId: 'AH4UO4O2XR',
+      apiKey: '9dd75ec821ec2b17df2032dcd16a6a78',
+      indexName: 'Documentation Website',
+      contextualSearch: true,
+    },
     colorMode: {
       respectPrefersColorScheme: true,
     },
@@ -117,23 +123,6 @@ module.exports = {
     ],
   ],
   themes: [
-    [
-      '@easyops-cn/docusaurus-search-local',
-      /** @type {import("@easyops-cn/docusaurus-search-local").PluginOptions} */
-      ({
-        hashed: true,
-        language: ['en', 'zh'],
-        highlightSearchTermsOnTargetPage: true,
-        explicitSearchResultPath: true,
-        docsRouteBasePath: '/',
-        searchResultLimits: 10,              // 搜索结果数量
-        searchResultContextMaxLength: 60,    // 结果上下文长度（中文建议稍长）
-        indexDocs: true,                     // 确保索引文档
-        indexPages: true,                    // 索引自定义页面
-        // ✅ 新增：排除不需要搜索的路径
-        ignoreFiles: [/node_modules/],
-      }),
-    ],
     '@docusaurus/theme-mermaid',
   ],
   plugins: [
