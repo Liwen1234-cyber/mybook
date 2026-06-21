@@ -62,6 +62,9 @@ slug: /
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=YdjUpXnbVK0"><img width="200px" src="http://img.youtube.com/vi/YdjUpXnbVK0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=YdjUpXnbVK0">香港前警司勾结英边境官员被重判10年，港人现场播放《喜气洋洋》。学术打假博主耿同学再开大招！大义灭亲举报北航杰青副院长常凌乾Nature论文低级造假 一月连挑多位院士杰青后直捅母校【雪花每日新闻】</a></td>
+<td>Jun 20, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=cWFpXA6mN-c"><img width="200px" src="http://img.youtube.com/vi/cWFpXA6mN-c/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=cWFpXA6mN-c">“哎哟，你总算要结婚了？” 资源匮乏与贫穷，造就了中国人的丑陋——单身者为何有罪？因为他们有选择！</a></td>
 <td>Jun 20, 2026</td></tr>
@@ -88,10 +91,7 @@ slug: /
 <td>Jun 12, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=ffGe1r8UUqQ"><img width="200px" src="http://img.youtube.com/vi/ffGe1r8UUqQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ffGe1r8UUqQ">韩国地方选举“选票短缺门”：民主信任危机大爆发。中共怕的，是一束光：“光覆之路”六四夜首投纽约，中国领馆安保试图阻止投影【雪花每日新闻】</a></td>
-<td>Jun 7, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=AAFW9gtSYW0"><img width="200px" src="http://img.youtube.com/vi/AAFW9gtSYW0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=AAFW9gtSYW0">什么是“格局太小”？如何“打开格局”？物理学家告诉你，什么才叫真正的“格局”！《星际信使》[美]尼尔·德格拉斯·泰森（Starry Messenger, by Neil deGrasse Tyson）</a></td>
-<td>Jun 6, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jun 7, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
