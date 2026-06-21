@@ -5,7 +5,7 @@ module.exports = {
       type: 'category',
       label: 'LLM 笔记',
       collapsible: true,
-      collapsed: false,
+      collapsed: true,
       link: {
         type: 'generated-index',
         slug: '/llm-notebooks',
@@ -17,7 +17,7 @@ module.exports = {
           type: 'category',
           label: 'Part 1 · 基础',
           collapsible: true,
-          collapsed: false,
+          collapsed: true,
           items: [
             'notebooks/part1-foundation/tokenizer-basics',
             'notebooks/part1-foundation/bpe-tokenizer',
@@ -85,7 +85,7 @@ module.exports = {
       type: 'category',
       label: '学习',
       collapsible: true,
-      collapsed: false,
+      collapsed: true,
       link: {
         type: 'generated-index',
         slug: '/study',
@@ -97,7 +97,7 @@ module.exports = {
           type: 'category',
           label: 'AI & LLM',
           collapsible: true,
-          collapsed: false,
+          collapsed: true,
           items: [
             '学习/AI/qwen进化史',
             '学习/AI/make_sense_of_AI',
@@ -148,7 +148,7 @@ module.exports = {
       type: 'category',
       label: '码农',
       collapsible: true,
-      collapsed: false,
+      collapsed: true,
       link: {
         type: 'generated-index',
         slug: '/coder',
