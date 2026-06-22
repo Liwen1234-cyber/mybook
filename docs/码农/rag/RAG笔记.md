@@ -1,5 +1,4 @@
 ---
-id: rag-complete-notes
 title: RAG 检索增强生成技术完全指南
 description: 'RAG 技术从入门到实践的完整笔记 - 包含向量检索、Embedding、Chunking 策略、知识库构建与大模型应用架构设计'
 keywords:

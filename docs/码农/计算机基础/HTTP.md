@@ -1,5 +1,4 @@
 ---
-id: http-complete-guide
 title: HTTP 协议完全指南
 description: 'HTTP/HTTPS 协议深入解析 - 从请求响应模型到状态码、缓存机制、安全策略及性能优化，Web 开发必备基础知识'
 keywords:

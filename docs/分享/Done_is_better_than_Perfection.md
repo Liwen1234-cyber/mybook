@@ -1,5 +1,4 @@
 ---
-id: done-better-than-perfection
 title: Done is better than Perfection - 完成优于完美
 description: '克服完美主义陷阱 - 为什么在软件开发和个人成长中，完成比完美更重要，以及如何建立健康的决策框架'
 keywords:

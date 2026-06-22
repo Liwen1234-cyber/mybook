@@ -1,5 +1,4 @@
 ---
-id: rag-six-challenges
 title: RAG 检索增强生成的六大实战难题
 description: '深度剖析 RAG 系统在工程落地中的六大核心挑战 - Embedding 模型选择、领域词汇敏感性、Rerank 性能代价、上下文碎片化等问题及解决方案'
 keywords:

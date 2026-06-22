@@ -1,5 +1,4 @@
 ---
-id: java-interview-preparation
 title: Java 面试完全准备指南（必看）
 description: 'Java 后端面试全方位准备攻略 - 包含简历编写、项目经验、算法准备、八股文复习、大厂面经等核心内容'
 keywords:

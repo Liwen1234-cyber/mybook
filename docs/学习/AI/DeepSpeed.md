@@ -1,5 +1,4 @@
 ---
-id: deepspeed-distributed-training
 title: DeepSpeed 分布式训练完全指南
 description: '详解大模型分布式训练技术 - 从数据并行到张量并行，深入理解 DeepSpeed ZeRO、Pipeline Parallelism 及显存优化策略'
 keywords:

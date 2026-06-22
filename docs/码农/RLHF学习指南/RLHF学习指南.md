@@ -1,5 +1,4 @@
 ---
-id: rlhf-complete-guide
 title: RLHF 强化学习人类反馈完全指南
 description: '从零掌握 RLHF 技术栈 - 包含 PPO、GRPO、DPO 算法实现，医学大模型实战项目经验分享与面试准备策略'
 keywords:

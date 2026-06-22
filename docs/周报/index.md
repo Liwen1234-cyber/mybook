@@ -1,5 +1,4 @@
 ---
-id: weekly-reports
 title: 技术周报与论文阅读记录
 description: '个人技术学习周报汇总 - 包含低空经济、信道估计、信号处理等前沿技术论文解读与研究笔记'
 keywords:

@@ -1,5 +1,4 @@
 ---
-id: mamba-ssm-model
 title: Mamba 状态空间模型学习笔记
 description: '深入理解 Mamba 架构与状态空间模型 (SSM) 原理 - 从 Transformer 局限性到线性时间复杂度的序列建模新范式'
 keywords:

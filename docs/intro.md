@@ -1,5 +1,4 @@
 ---
-id: intro
 sidebar_label: Introduction
 title: About document
 slug: /

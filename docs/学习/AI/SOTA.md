@@ -1,5 +1,4 @@
 ---
-id: ai-sota-models-2025
 title: 2025 AI SOTA 最先进模型汇总
 description: '2025 年人工智能领域最前沿的 SOTA 模型清单 - 包含大语言模型、多模态、文生图、视频生成、数字人等最新技术成果'
 keywords:
