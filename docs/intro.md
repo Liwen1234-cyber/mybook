@@ -23,8 +23,10 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24705.html">如何最快地驯化认知？</a>- by onojyun - Jun 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xian-xia-duo-shao-xu-yao/">一个人每周需要多少闲暇？</a>- by stephenleng - Jun 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24700.html">把手机图标改成黑白真的能避免手机成瘾吗？</a>- by onojyun - Jun 22, 2026</li>
+<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E6%89%98%E5%B0%94%E6%96%AF%E6%B3%B0%E8%AF%BB%E5%AE%89%E5%A8%9C%E5%8D%A1%E5%88%97%E5%B0%BC%E5%A8%9C%E5%88%AB%E5%A4%AA%E6%B5%AA%E6%BC%AB%E4%B9%9F%E5%88%AB%E5%A4%AA%E7%BB%9D%E6%9C%9B/">托尔斯泰：读《安娜卡列尼娜》：别太浪漫，也别太绝望</a>- by bltx - Jun 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24674.html">这一周莫比乌斯环转到了哪里？</a>- by onojyun - Jun 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%B8%83%E7%BD%97%E4%BB%A3%E5%B0%94%E7%9A%84%E4%B8%89%E6%AE%B5%E8%AE%BA%E7%A9%B6%E7%AB%9F%E4%BB%80%E4%B9%88%E6%98%AF%E5%8E%86%E5%8F%B2%E5%8E%86%E5%8F%B2%E4%B8%8D%E6%98%AF%E4%B8%80%E6%9D%A1%E7%9B%B4%E7%BA%BF/">布罗代尔的三段论：究竟什么是历史？历史不是一条直线</a>- by bltx - Jun 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-23">MacOS 快速插入当前时间</a>- by est - Jun 20, 2026</li>
@@ -43,7 +45,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24656.html">ADHD 究竟是疾病还是一种“标签”？</a>- by onojyun - Jun 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24693.html">第一百八十万字</a>- by onojyun - Jun 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24649.html">我的吸尘器哪儿去了？</a>- by onojyun - Jun 16, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/24643.html">鸭骗战争</a>- by onojyun - Jun 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-17">locate cost</a>- by est - Jun 13, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/06/weekly-issue-400.html">科技爱好者周刊（第 400 期）：rsync 的争论</a>- by ruanyifeng - Jun 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/mai-fang-zhi-nian/">拥有一套只属于自己的房屋？放弃这个执念吧</a>- by stephenleng - Jun 11, 2026</li>
@@ -61,8 +62,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-20">不修改nginx接收websocket</a>- by est - May 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/cheng-zhang-jiao-lv/">成长焦虑</a>- by stephenleng - May 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-19">AI 硬伤</a>- by est - May 27, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-20">理解LLM的范式——它就是个差分机？</a>- by est - May 25, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11760">MoE环游记：8、强制序列级均衡</a>- by sci_spaces - May 22, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-20">理解LLM的范式——它就是个差分机？</a>- by est - May 25, 2026</li><!-- BLOG:END -->
 
 </details>
 
