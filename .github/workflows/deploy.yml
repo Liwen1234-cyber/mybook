@@ -54,14 +54,6 @@ jobs:
           # 策略4：在安装依赖时也确保足够内存
           NODE_OPTIONS: --max-old-space-size=4096
 
-      - name: Setup Python and Jupyter (for ipynb conversion)
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-
-      - name: Install jupyter nbconvert
-        run: pip install jupyter nbconvert
-
       - name: Build website
         run: |
           # 策略5：尝试增量构建，若失败则回退至全新构建
