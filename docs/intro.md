@@ -24,6 +24,7 @@ image: /img/logo.svg
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24711.html">大脑对手机上瘾，或许是一种惯性</a>- by onojyun - Jun 24, 2026</li>
+<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E6%96%AF%E8%92%82%E8%8A%AC%E9%87%91-%E8%A2%AB%E6%81%90%E6%80%96%E5%B0%8F%E8%AF%B4%E6%A0%87%E7%AD%BE%E9%81%AE%E8%94%BD%E7%9A%84%E7%BE%8E%E5%9B%BD%E7%8E%B0%E5%AE%9E%E4%B8%BB%E4%B9%89/">斯蒂芬·金：被恐怖小说标签遮蔽的美国现实主义</a>- by bltx - Jun 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24705.html">如何最快地驯化认知？</a>- by onojyun - Jun 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E8%89%BE%E7%95%A5%E7%89%B9%E5%9B%9B%E6%9C%88%E6%98%AF%E6%9C%80%E4%B8%BA%E6%AE%8B%E9%85%B7%E7%9A%84%E6%9C%88%E4%BB%BD%E8%8D%92%E5%8E%9F%E6%98%AF%E7%8E%B0%E4%BB%A3%E4%BA%BA%E7%9A%84%E7%B2%BE%E7%A5%9E%E5%BA%9F%E5%A2%9F/">艾略特：荒原是现代人的精神废墟</a>- by bltx - Jun 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xian-xia-duo-shao-xu-yao/">一个人每周需要多少闲暇？</a>- by stephenleng - Jun 22, 2026</li>
@@ -61,8 +62,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11767">矩阵参数的奇异值熵越高越好吗？</a>- by sci_spaces - May 29, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/05/weekly-issue-398.html">科技爱好者周刊（第 398 期）：Token 费用难以负担</a>- by ruanyifeng - May 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-20">不修改nginx接收websocket</a>- by est - May 28, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/cheng-zhang-jiao-lv/">成长焦虑</a>- by stephenleng - May 28, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-19">AI 硬伤</a>- by est - May 27, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/cheng-zhang-jiao-lv/">成长焦虑</a>- by stephenleng - May 28, 2026</li><!-- BLOG:END -->
 
 </details>
 
