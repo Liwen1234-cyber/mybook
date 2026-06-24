@@ -79,6 +79,9 @@ image: /img/logo.svg
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=x53Z0EvRk8s"><img width="200px" src="http://img.youtube.com/vi/x53Z0EvRk8s/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=x53Z0EvRk8s">安徽广德一司机撞倒母子三人引发当地民众悼念。父亲节官媒集体吹“人民勤务员”习近平吃苦耐劳，能扛二百斤麦子走十里山路不换肩的包帝2004年采访中却自爆：“我是什么上工干活都不去的”【雪花每日新闻】</a></td>
+<td>Jun 23, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=YdjUpXnbVK0"><img width="200px" src="http://img.youtube.com/vi/YdjUpXnbVK0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=YdjUpXnbVK0">香港前警司勾结英边境官员被重判10年，港人现场播放《喜气洋洋》。学术打假博主耿同学再开大招！大义灭亲举报北航杰青副院长常凌乾Nature论文低级造假 一月连挑多位院士杰青后直捅母校【雪花每日新闻】</a></td>
 <td>Jun 20, 2026</td></tr>
@@ -105,10 +108,7 @@ image: /img/logo.svg
 <td>Jun 13, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=li-CLYEYE3U"><img width="200px" src="http://img.youtube.com/vi/li-CLYEYE3U/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=li-CLYEYE3U">重庆“山姆打包哥”假领养事件引发数百人小区楼下抗议【雪花每日新闻】</a></td>
-<td>Jun 12, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=ffGe1r8UUqQ"><img width="200px" src="http://img.youtube.com/vi/ffGe1r8UUqQ/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=ffGe1r8UUqQ">韩国地方选举“选票短缺门”：民主信任危机大爆发。中共怕的，是一束光：“光覆之路”六四夜首投纽约，中国领馆安保试图阻止投影【雪花每日新闻】</a></td>
-<td>Jun 7, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jun 12, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
