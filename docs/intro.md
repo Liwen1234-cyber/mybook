@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24717.html">自由意志其实只有 0.5 秒？</a>- by onojyun - Jun 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24711.html">大脑对手机上瘾，或许是一种惯性</a>- by onojyun - Jun 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E6%96%AF%E8%92%82%E8%8A%AC%E9%87%91-%E8%A2%AB%E6%81%90%E6%80%96%E5%B0%8F%E8%AF%B4%E6%A0%87%E7%AD%BE%E9%81%AE%E8%94%BD%E7%9A%84%E7%BE%8E%E5%9B%BD%E7%8E%B0%E5%AE%9E%E4%B8%BB%E4%B9%89/">斯蒂芬·金：被恐怖小说标签遮蔽的美国现实主义</a>- by bltx - Jun 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24705.html">如何最快地驯化认知？</a>- by onojyun - Jun 23, 2026</li>
@@ -46,7 +47,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11782">MoE环游记：9、门控归一化之争</a>- by sci_spaces - Jun 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24729.html">“日本人在世界杯作秀”这个结论是如何被制造出来的？</a>- by onojyun - Jun 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24656.html">ADHD 究竟是疾病还是一种“标签”？</a>- by onojyun - Jun 17, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/24693.html">第一百八十万字</a>- by onojyun - Jun 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-17">locate cost</a>- by est - Jun 13, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/06/weekly-issue-400.html">科技爱好者周刊（第 400 期）：rsync 的争论</a>- by ruanyifeng - Jun 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/mai-fang-zhi-nian/">拥有一套只属于自己的房屋？放弃这个执念吧</a>- by stephenleng - Jun 11, 2026</li>
