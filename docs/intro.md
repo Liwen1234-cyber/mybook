@@ -23,7 +23,11 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11787">矩阵函数近似中的暴力美学</a>- by sci_spaces - Jun 25, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24837.html">我们的博客是花园，花园里的花儿吵翻天</a>- by onojyun - Jun 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24717.html">自由意志其实只有 0.5 秒？</a>- by onojyun - Jun 25, 2026</li>
+<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%9C%B0%E7%BC%98%E7%90%86%E8%AE%BA%E8%BF%AD%E4%BB%A3%E4%B8%8E%E5%85%A8%E7%90%83%E9%9C%B8%E6%9D%83%E5%85%B4%E8%A1%B0%E4%BB%8E%E5%8D%95%E4%B8%80%E6%B5%B7%E6%9D%83%E9%99%86%E6%9D%83%E5%88%B0%E7%BE%8E%E5%9B%BD%E6%B5%B7%E9%99%86%E5%A4%8D%E5%90%88%E9%9C%B8%E6%9D%83%E4%B8%8B/">地缘理论迭代与全球霸权兴衰：从单一海权、陆权到美国海陆复合霸权（下）</a>- by bltx - Jun 25, 2026</li>
+<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%9C%B0%E7%BC%98%E7%90%86%E8%AE%BA%E8%BF%AD%E4%BB%A3%E4%B8%8E%E5%85%A8%E7%90%83%E9%9C%B8%E6%9D%83%E5%85%B4%E8%A1%B0%E4%BB%8E%E5%8D%95%E4%B8%80%E6%B5%B7%E6%9D%83%E9%99%86%E6%9D%83%E5%88%B0%E7%BE%8E%E5%9B%BD%E6%B5%B7%E9%99%86%E5%A4%8D%E5%90%88%E9%9C%B8%E6%9D%83%E4%B8%8A/">地缘理论迭代与全球霸权兴衰：从单一海权、陆权到美国海陆复合霸权（上）</a>- by bltx - Jun 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24711.html">大脑对手机上瘾，或许是一种惯性</a>- by onojyun - Jun 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E6%96%AF%E8%92%82%E8%8A%AC%E9%87%91-%E8%A2%AB%E6%81%90%E6%80%96%E5%B0%8F%E8%AF%B4%E6%A0%87%E7%AD%BE%E9%81%AE%E8%94%BD%E7%9A%84%E7%BE%8E%E5%9B%BD%E7%8E%B0%E5%AE%9E%E4%B8%BB%E4%B9%89/">斯蒂芬·金：被恐怖小说标签遮蔽的美国现实主义</a>- by bltx - Jun 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24705.html">如何最快地驯化认知？</a>- by onojyun - Jun 23, 2026</li>
@@ -46,7 +50,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%8A%A0%E7%BC%AA-%E5%B1%80%E5%A4%96%E4%BA%BA-%E5%88%B0%E5%BA%95%E5%9C%A8%E8%AE%B2%E4%BB%80%E4%B9%88/">加缪：《局外人》到底在讲什么？</a>- by bltx - Jun 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11782">MoE环游记：9、门控归一化之争</a>- by sci_spaces - Jun 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24729.html">“日本人在世界杯作秀”这个结论是如何被制造出来的？</a>- by onojyun - Jun 17, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/24656.html">ADHD 究竟是疾病还是一种“标签”？</a>- by onojyun - Jun 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-17">locate cost</a>- by est - Jun 13, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/06/weekly-issue-400.html">科技爱好者周刊（第 400 期）：rsync 的争论</a>- by ruanyifeng - Jun 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/mai-fang-zhi-nian/">拥有一套只属于自己的房屋？放弃这个执念吧</a>- by stephenleng - Jun 11, 2026</li>
@@ -59,10 +62,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-16">Sutton 论 discovery</a>- by est - Jun 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-15">Elon Musk 五步工作法</a>- by est - May 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-21">Playlet：DLNA听歌神器 免安装app播放NAS里的歌</a>- by est - May 30, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11767">矩阵参数的奇异值熵越高越好吗？</a>- by sci_spaces - May 29, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/05/weekly-issue-398.html">科技爱好者周刊（第 398 期）：Token 费用难以负担</a>- by ruanyifeng - May 29, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-20">不修改nginx接收websocket</a>- by est - May 28, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/cheng-zhang-jiao-lv/">成长焦虑</a>- by stephenleng - May 28, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11767">矩阵参数的奇异值熵越高越好吗？</a>- by sci_spaces - May 29, 2026</li><!-- BLOG:END -->
 
 </details>
 
