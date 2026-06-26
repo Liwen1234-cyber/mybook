@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/06/weekly-issue-401.html">科技爱好者周刊（第 401 期）：如何赚到10亿美元</a>- by ruanyifeng - Jun 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11787">矩阵函数近似中的暴力美学</a>- by sci_spaces - Jun 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24837.html">我们的博客是花园，花园里的花儿吵翻天</a>- by onojyun - Jun 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24717.html">自由意志其实只有 0.5 秒？</a>- by onojyun - Jun 25, 2026</li>
@@ -61,8 +62,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11772">为什么官方版Muon比MuP版多出一个max&lpar;1, ⋅&rpar;？</a>- by sci_spaces - Jun 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-16">Sutton 论 discovery</a>- by est - Jun 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-15">Elon Musk 五步工作法</a>- by est - May 31, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-21">Playlet：DLNA听歌神器 免安装app播放NAS里的歌</a>- by est - May 30, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11767">矩阵参数的奇异值熵越高越好吗？</a>- by sci_spaces - May 29, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-21">Playlet：DLNA听歌神器 免安装app播放NAS里的歌</a>- by est - May 30, 2026</li><!-- BLOG:END -->
 
 </details>
 
