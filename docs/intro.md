@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24866.html">您受累，搞个大新闻儿！</a>- by onojyun - Jun 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xian-dai-ying-xiong-hao-lai-wu/">论现代英雄：来自好莱坞的一些例子</a>- by stephenleng - Jun 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24845.html">时间管理或许是伪命题 V</a>- by onojyun - Jun 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-24">我的 Vibe Coding 最佳实践——ADR文档</a>- by est - Jun 26, 2026</li>
@@ -48,7 +49,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24666.html">是谁在夺走现代人的注意力？</a>- by onojyun - Jun 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E6%80%BB%E8%AE%BA%E7%A9%B6%E7%AB%9F%E4%BB%80%E4%B9%88%E6%98%AF%E5%93%B2%E5%AD%A6/">总论：究竟什么是哲学？</a>- by bltx - Jun 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%BA%B7%E5%BE%B7-%E4%B8%89%E5%A4%A7%E6%89%B9%E5%88%A4%E5%88%B0%E5%BA%95%E5%9C%A8%E8%AE%B2%E4%BB%80%E4%B9%88/">康德：三大批判到底在讲什么？</a>- by bltx - Jun 19, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/24661.html">越来越多的 ADHD 是现代社交媒体制造的吗？</a>- by onojyun - Jun 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E9%A9%AC%E5%B0%94%E5%85%8B%E6%96%AF-%E9%9C%8D%E4%B9%B1%E6%97%B6%E6%9C%9F%E7%9A%84%E7%88%B1%E6%83%85-%E4%B8%BA%E4%BB%80%E4%B9%88%E8%83%BD%E8%AE%B2%E9%80%8F%E7%88%B1%E6%83%85%E7%9A%84%E6%9C%AC%E8%B4%A8/">马尔克斯：《霍乱时期的爱情》为什么能讲透爱情的本质？</a>- by bltx - Jun 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E6%B5%B7%E6%98%8E%E5%A8%81-%E8%80%81%E4%BA%BA%E4%B8%8E%E6%B5%B7-%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%90%E4%B8%BA%E7%BB%8F%E5%85%B8/">海明威：《老人与海》为什么成为经典？</a>- by bltx - Jun 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%B0%8F%E4%BB%B2%E9%A9%AC-%E8%8C%B6%E8%8A%B1%E5%A5%B3-%E7%8E%9B%E6%A0%BC%E4%B8%BD%E7%89%B9%E7%9A%84%E5%80%BA%E5%8A%A1/">小仲马：玛格丽特的债务，读懂《茶花女》真正的残酷</a>- by bltx - Jun 18, 2026</li>
