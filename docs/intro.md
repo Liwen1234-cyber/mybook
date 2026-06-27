@@ -79,6 +79,9 @@ image: /img/logo.svg
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=bhlJPNur8JI"><img width="200px" src="http://img.youtube.com/vi/bhlJPNur8JI/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=bhlJPNur8JI">日本年轻人的苦，和中国年轻人的苦，根本不是一回事……《社会为什么对年轻人冷酷无情》[日]山田昌弘</a></td>
+<td>Jun 27, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=x53Z0EvRk8s"><img width="200px" src="http://img.youtube.com/vi/x53Z0EvRk8s/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=x53Z0EvRk8s">安徽广德一司机撞倒母子三人引发当地民众悼念。父亲节官媒集体吹“人民勤务员”习近平吃苦耐劳，能扛二百斤麦子走十里山路不换肩的包帝2004年采访中却自爆：“我是什么上工干活都不去的”【雪花每日新闻】</a></td>
 <td>Jun 23, 2026</td></tr>
@@ -105,10 +108,7 @@ image: /img/logo.svg
 <td>Jun 13, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=HM0_69iff_A"><img width="200px" src="http://img.youtube.com/vi/HM0_69iff_A/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=HM0_69iff_A">我们为何不能放任“山姆打包哥”？一个对动物如同地狱的社会，也将会变成人类的地狱！《伴生：我们与动物的故事》[美] 阿伊莎·阿赫塔</a></td>
-<td>Jun 13, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=li-CLYEYE3U"><img width="200px" src="http://img.youtube.com/vi/li-CLYEYE3U/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=li-CLYEYE3U">重庆“山姆打包哥”假领养事件引发数百人小区楼下抗议【雪花每日新闻】</a></td>
-<td>Jun 12, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jun 13, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
