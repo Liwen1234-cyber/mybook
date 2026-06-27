@@ -79,6 +79,9 @@ image: /img/logo.svg
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=J8FDzzQ7qRg"><img width="200px" src="http://img.youtube.com/vi/J8FDzzQ7qRg/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=J8FDzzQ7qRg">抖音博主倒放香港街头“集体后退”，配罗大佑禁歌《皇后大道东》，账号直接被封！一次得罪三国，中国博主埃及“烧钱”炫耀！假冒日本人用冥币骗小孩买零食，还发评论嘲笑“他们真不认识”【雪花每日新闻】</a></td>
+<td>Jun 27, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=bhlJPNur8JI"><img width="200px" src="http://img.youtube.com/vi/bhlJPNur8JI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=bhlJPNur8JI">日本年轻人的苦，和中国年轻人的苦，根本不是一回事……《社会为什么对年轻人冷酷无情》[日]山田昌弘</a></td>
 <td>Jun 27, 2026</td></tr>
@@ -105,9 +108,6 @@ image: /img/logo.svg
 <td>Jun 14, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=o2tJjDsmlTY"><img width="200px" src="http://img.youtube.com/vi/o2tJjDsmlTY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=o2tJjDsmlTY">习金蜜月重启，中朝通稿彻底删除‘无核化’，北京态度大转向【雪花每日新闻】</a></td>
-<td>Jun 13, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=HM0_69iff_A"><img width="200px" src="http://img.youtube.com/vi/HM0_69iff_A/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=HM0_69iff_A">我们为何不能放任“山姆打包哥”？一个对动物如同地狱的社会，也将会变成人类的地狱！《伴生：我们与动物的故事》[美] 阿伊莎·阿赫塔</a></td>
 <td>Jun 13, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
