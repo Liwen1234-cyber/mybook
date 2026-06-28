@@ -112,7 +112,8 @@ image: /img/logo.svg
 </tbody>
 </table>
 
-## GitHub Trending
+<details>
+<summary>GitHub Trending</summary>
 
 ### All language
 
@@ -392,3 +393,5 @@ image: /img/logo.svg
 * 【2026-06-16】[zhuozhiyongde / Advanced-Mathematics-B-2022-PKU](https://github.com/zhuozhiyongde/Advanced-Mathematics-B-2022-PKU) - 北京大学 2022 年高等数学 B 课程资料、笔记、经验
 * 【2026-06-16】[saucelabs / sauce-docs](https://github.com/saucelabs/sauce-docs) - Documentation for the Sauce Labs Platform
 * 【2026-06-08】[plausible / docs](https://github.com/plausible/docs) - Documentation for Plausible Analytics
+
+</details>
