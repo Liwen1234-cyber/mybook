@@ -79,6 +79,9 @@ image: /img/logo.svg
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=_h_qpASXgEM"><img width="200px" src="http://img.youtube.com/vi/_h_qpASXgEM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=_h_qpASXgEM">北京中信大厦“中国尊”遭小飞机撞击，距离 官方通报驾驶员死亡13人受伤【雪花每日新闻】</a></td>
+<td>Jun 28, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=J8FDzzQ7qRg"><img width="200px" src="http://img.youtube.com/vi/J8FDzzQ7qRg/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=J8FDzzQ7qRg">抖音博主倒放香港街头“集体后退”，配罗大佑禁歌《皇后大道东》，账号直接被封！一次得罪三国，中国博主埃及“烧钱”炫耀！假冒日本人用冥币骗小孩买零食，还发评论嘲笑“他们真不认识”【雪花每日新闻】</a></td>
 <td>Jun 27, 2026</td></tr>
@@ -105,10 +108,7 @@ image: /img/logo.svg
 <td>Jun 16, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=WgTO2Lwlt7k"><img width="200px" src="http://img.youtube.com/vi/WgTO2Lwlt7k/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=WgTO2Lwlt7k">高数课教授diss男生“找对象要实用能干活”，学生直接情绪崩溃怒吼全班。豆包力挺朝鲜自由度，称朝鲜民主制度拳打美帝，脚踢灯塔国【雪花每日新闻】</a></td>
-<td>Jun 14, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=o2tJjDsmlTY"><img width="200px" src="http://img.youtube.com/vi/o2tJjDsmlTY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=o2tJjDsmlTY">习金蜜月重启，中朝通稿彻底删除‘无核化’，北京态度大转向【雪花每日新闻】</a></td>
-<td>Jun 13, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jun 14, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
