@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24881.html">男性有资格认为自己被“歧视”了吗？</a>- by mobius - Jun 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24875.html">男性同样也遭受性别歧视？</a>- by mobius - Jun 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24853.html">这一周莫比乌斯环转到了哪里？</a>- by mobius - Jun 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24866.html">您受累，搞个大新闻儿！</a>- by mobius - Jun 27, 2026</li>
@@ -43,7 +44,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xian-xia-duo-shao-xu-yao/">一个人每周需要多少闲暇？</a>- by stephenleng - Jun 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24700.html">把手机图标改成黑白真的能避免手机成瘾吗？</a>- by mobius - Jun 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E6%89%98%E5%B0%94%E6%96%AF%E6%B3%B0%E5%88%AB%E5%A4%AA%E6%B5%AA%E6%BC%AB%E4%B9%9F%E5%88%AB%E5%A4%AA%E7%BB%9D%E6%9C%9B/">托尔斯泰：好的爱情，不会让人处境艰难</a>- by bltx - Jun 22, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/24674.html">这一周莫比乌斯环转到了哪里？</a>- by mobius - Jun 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%B8%83%E7%BD%97%E4%BB%A3%E5%B0%94%E7%9A%84%E4%B8%89%E6%AE%B5%E8%AE%BA%E7%A9%B6%E7%AB%9F%E4%BB%80%E4%B9%88%E6%98%AF%E5%8E%86%E5%8F%B2%E5%8E%86%E5%8F%B2%E4%B8%8D%E6%98%AF%E4%B8%80%E6%9D%A1%E7%9B%B4%E7%BA%BF/">布罗代尔的三段论：究竟什么是历史？历史不是一条直线</a>- by bltx - Jun 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-23">MacOS 快速插入当前时间</a>- by est - Jun 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11784">强制间隔投影（Margin-Enforcing Projection）</a>- by sci_spaces - Jun 19, 2026</li>
