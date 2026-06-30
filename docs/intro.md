@@ -85,11 +85,17 @@ image: /img/logo.svg
 <tr><td><a href="https://www.youtube.com/watch?v=J8FDzzQ7qRg"><img width="200px" src="http://img.youtube.com/vi/J8FDzzQ7qRg/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=J8FDzzQ7qRg">抖音博主倒放香港街头“集体后退”，配罗大佑禁歌《皇后大道东》，账号直接被封！一次得罪三国，中国博主埃及“烧钱”炫耀！假冒日本人用冥币骗小孩买零食，还发评论嘲笑“他们真不认识”【雪花每日新闻】</a></td>
 <td>Jun 27, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=bhlJPNur8JI"><img width="200px" src="http://img.youtube.com/vi/bhlJPNur8JI/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=bhlJPNur8JI">日本年轻人的苦，和中国年轻人的苦，根本不是一回事……《社会为什么对年轻人冷酷无情》[日]山田昌弘</a></td>
+<td>Jun 27, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=x53Z0EvRk8s"><img width="200px" src="http://img.youtube.com/vi/x53Z0EvRk8s/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=x53Z0EvRk8s">安徽广德一司机撞倒母子三人引发当地民众悼念。父亲节官媒集体吹“人民勤务员”习近平吃苦耐劳，能扛二百斤麦子走十里山路不换肩的包帝2004年采访中却自爆：“我是什么上工干活都不去的”【雪花每日新闻】</a></td>
 <td>Jun 23, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=YdjUpXnbVK0"><img width="200px" src="http://img.youtube.com/vi/YdjUpXnbVK0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=YdjUpXnbVK0">香港前警司勾结英边境官员被重判10年，港人现场播放《喜气洋洋》。学术打假博主耿同学再开大招！大义灭亲举报北航杰青副院长常凌乾Nature论文低级造假 一月连挑多位院士杰青后直捅母校【雪花每日新闻】</a></td>
+<td>Jun 20, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=cWFpXA6mN-c"><img width="200px" src="http://img.youtube.com/vi/cWFpXA6mN-c/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=cWFpXA6mN-c">“哎哟，你总算要结婚了？” 资源匮乏与贫穷，造就了中国人的丑陋——单身者为何有罪？因为他们有选择！</a></td>
 <td>Jun 20, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=pB3DO9qImNM"><img width="200px" src="http://img.youtube.com/vi/pB3DO9qImNM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=pB3DO9qImNM">1亿中国人深陷债务泥潭！消费贷款坏账暴增21%达2.22万亿，蚂蚁字节美团极速放款年化超24%买京东自营硬盘等于买定时炸弹？博主7家自营全中招：内部2013年老盘，数据随时归零！【雪花每日新闻】</a></td>
@@ -102,13 +108,7 @@ image: /img/logo.svg
 <td>Jun 16, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=WgTO2Lwlt7k"><img width="200px" src="http://img.youtube.com/vi/WgTO2Lwlt7k/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=WgTO2Lwlt7k">高数课教授diss男生“找对象要实用能干活”，学生直接情绪崩溃怒吼全班。豆包力挺朝鲜自由度，称朝鲜民主制度拳打美帝，脚踢灯塔国【雪花每日新闻】</a></td>
-<td>Jun 14, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=o2tJjDsmlTY"><img width="200px" src="http://img.youtube.com/vi/o2tJjDsmlTY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=o2tJjDsmlTY">习金蜜月重启，中朝通稿彻底删除‘无核化’，北京态度大转向【雪花每日新闻】</a></td>
-<td>Jun 13, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=li-CLYEYE3U"><img width="200px" src="http://img.youtube.com/vi/li-CLYEYE3U/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=li-CLYEYE3U">重庆“山姆打包哥”假领养事件引发数百人小区楼下抗议【雪花每日新闻】</a></td>
-<td>Jun 12, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jun 14, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
