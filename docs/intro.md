@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24886.html">男性正在遭遇的“系统性”歧视</a>- by mobius - Jul 1, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/06/anthropic.html">Dario Amodei：AI 开源是伪命题</a>- by ruanyifeng - Jun 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24881.html">男性有资格认为自己被“歧视”了吗？</a>- by mobius - Jun 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24875.html">男性同样也遭受性别歧视？</a>- by mobius - Jun 29, 2026</li>
@@ -43,7 +44,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24705.html">如何最快地驯化认知？</a>- by mobius - Jun 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E8%89%BE%E7%95%A5%E7%89%B9%E5%9B%9B%E6%9C%88%E6%98%AF%E6%9C%80%E4%B8%BA%E6%AE%8B%E9%85%B7%E7%9A%84%E6%9C%88%E4%BB%BD%E8%8D%92%E5%8E%9F%E6%98%AF%E7%8E%B0%E4%BB%A3%E4%BA%BA%E7%9A%84%E7%B2%BE%E7%A5%9E%E5%BA%9F%E5%A2%9F/">艾略特：荒原是现代人的精神废墟</a>- by bltx - Jun 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xian-xia-duo-shao-xu-yao/">一个人每周需要多少闲暇？</a>- by stephenleng - Jun 22, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/24700.html">把手机图标改成黑白真的能避免手机成瘾吗？</a>- by mobius - Jun 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E6%89%98%E5%B0%94%E6%96%AF%E6%B3%B0%E5%88%AB%E5%A4%AA%E6%B5%AA%E6%BC%AB%E4%B9%9F%E5%88%AB%E5%A4%AA%E7%BB%9D%E6%9C%9B/">托尔斯泰：好的爱情，不会让人处境艰难</a>- by bltx - Jun 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%B8%83%E7%BD%97%E4%BB%A3%E5%B0%94%E7%9A%84%E4%B8%89%E6%AE%B5%E8%AE%BA%E7%A9%B6%E7%AB%9F%E4%BB%80%E4%B9%88%E6%98%AF%E5%8E%86%E5%8F%B2%E5%8E%86%E5%8F%B2%E4%B8%8D%E6%98%AF%E4%B8%80%E6%9D%A1%E7%9B%B4%E7%BA%BF/">布罗代尔的三段论：究竟什么是历史？历史不是一条直线</a>- by bltx - Jun 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-23">MacOS 快速插入当前时间</a>- by est - Jun 20, 2026</li>
