@@ -117,6 +117,8 @@ image: /img/logo.svg
 
 ### All language
 
+* 【2026-07-01】[togatoga / karukan](https://github.com/togatoga/karukan) - Japanese Input Method System for Linux, macOS, Neural Kana-Kanji Conversion Engine
+* 【2026-07-01】[TencentCloud / CubeSandbox](https://github.com/TencentCloud/CubeSandbox) - Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.
 
 
 
@@ -126,6 +128,8 @@ image: /img/logo.svg
 
 ### Python
 
+* 【2026-07-01】[virgiliojr94 / book-to-skill](https://github.com/virgiliojr94/book-to-skill) - Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work.
+* 【2026-07-01】[HKUDS / VideoAgent](https://github.com/HKUDS/VideoAgent) - "VideoAgent: All-in-One Agentic Framework for Video Understanding, Editing, and Remaking"
 
 
 
@@ -152,10 +156,12 @@ image: /img/logo.svg
 
 ### Unknown
 
+* 【2026-07-01】[yetone / voice-input-src](https://github.com/yetone/voice-input-src) - 
 
 
 ### Go
 
+* 【2026-07-01】[leookun / cursor-byok](https://github.com/leookun/cursor-byok) - Infinite BYOK in Cursor https://github.com/leookun/cursor-byok/releases
 
 
 
@@ -167,13 +173,16 @@ image: /img/logo.svg
 
 ### Javascript
 
+* 【2026-07-01】[nadimtuhin / claude-token-optimizer](https://github.com/nadimtuhin/claude-token-optimizer) - Optimize token usage for Claude API calls
 
 
 ### Html
 
+* 【2026-07-01】[cncf / toc](https://github.com/cncf/toc) - ⚖️ The CNCF Technical Oversight Committee (TOC) is the technical governing body of the CNCF Foundation.
 
 
 ### Css
 
+* 【2026-07-01】[Nutlope / hallmark](https://github.com/Nutlope/hallmark) - Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
 
 </details>
