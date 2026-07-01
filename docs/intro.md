@@ -24,6 +24,7 @@ image: /img/logo.svg
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24886.html">男性正在遭遇的“系统性”歧视</a>- by mobius - Jul 1, 2026</li>
+<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%9B%9B%E6%B8%A1%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E5%BD%A2%E6%97%A0%E9%AD%82/">《四渡》为什么那么难看，因为有形无魂</a>- by bltx - Jul 1, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/06/anthropic.html">Dario Amodei：AI 开源是伪命题</a>- by ruanyifeng - Jun 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24881.html">男性有资格认为自己被“歧视”了吗？</a>- by mobius - Jun 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24875.html">男性同样也遭受性别歧视？</a>- by mobius - Jun 29, 2026</li>
@@ -61,8 +62,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-22">基于 git 的零拷贝静态web服务器</a>- by est - Jun 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11777">流形上的最速下降：6. Muon + 双旋转</a>- by sci_spaces - Jun 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xing-lang-man-ai-qing-chong-gao/">性和浪漫爱情可以都是崇高的</a>- by stephenleng - Jun 5, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-21">AI和柜台费</a>- by est - Jun 5, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/06/weekly-issue-399.html">科技爱好者周刊（第 399 期）：中国 AI 大厂访问记</a>- by ruanyifeng - Jun 5, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-21">AI和柜台费</a>- by est - Jun 5, 2026</li><!-- BLOG:END -->
 
 </details>
 
