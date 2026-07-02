@@ -117,6 +117,7 @@ image: /img/logo.svg
 
 ### All language
 
+* 【2026-07-02】[agentskills / agentskills](https://github.com/agentskills/agentskills) - Specification and documentation for Agent Skills
 * 【2026-07-01】[togatoga / karukan](https://github.com/togatoga/karukan) - Japanese Input Method System for Linux, macOS, Neural Kana-Kanji Conversion Engine
 * 【2026-07-01】[TencentCloud / CubeSandbox](https://github.com/TencentCloud/CubeSandbox) - Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.
 
@@ -150,12 +151,16 @@ image: /img/logo.svg
 
 ### Jupyter-notebook
 
+* 【2026-07-02】[giswqs / intro-gispro](https://github.com/giswqs/intro-gispro) - Code examples for the book titled Introduction to GIS Programming
 ### C
 
+* 【2026-07-02】[ducalex / retro-go](https://github.com/ducalex/retro-go) - Retro emulation for the ODROID-GO and other ESP32 devices
+* 【2026-07-02】[polhenarejos / pico-fido](https://github.com/polhenarejos/pico-fido) - FIDO Passkey for Raspberry Pico and ESP32
 
 
 ### Unknown
 
+* 【2026-07-02】[ombharatiya / ai-system-design-guide](https://github.com/ombharatiya/ai-system-design-guide) - AI system design guide for engineers building production AI systems and evals.
 * 【2026-07-01】[yetone / voice-input-src](https://github.com/yetone/voice-input-src) - 
 
 
@@ -167,12 +172,14 @@ image: /img/logo.svg
 
 ### C++
 
+* 【2026-07-02】[fasiondog / hikyuu](https://github.com/fasiondog/hikyuu) - Hikyuu Quant Framework 基于C++/Python的超高速开源量化交易研究框架，同时可基于策略部件进行资产重用，快速累积策略资产。
 
 ### HTML
 
 
 ### Javascript
 
+* 【2026-07-02】[elder-plinius / P4RS3LT0NGV3](https://github.com/elder-plinius/P4RS3LT0NGV3) - universal text transformation, translation, mutation, encoding/decoding, and promptcrafting
 * 【2026-07-01】[nadimtuhin / claude-token-optimizer](https://github.com/nadimtuhin/claude-token-optimizer) - Optimize token usage for Claude API calls
 
 
@@ -183,6 +190,7 @@ image: /img/logo.svg
 
 ### Css
 
+* 【2026-07-02】[FlutterFlow / flutterflow-documentation](https://github.com/FlutterFlow/flutterflow-documentation) - 
 * 【2026-07-01】[Nutlope / hallmark](https://github.com/Nutlope/hallmark) - Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
 
 </details>
