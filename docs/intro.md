@@ -14,9 +14,9 @@ image: /img/logo.svg
 
 # [An Awesome Document](https://doc.minddiy.top/search/)
 
-[![](/img/68747470733a2f2f692e696d6775722e636f6d2f5a64686174626a2e6a7067.jpg)](./分享/好玩的网站、工具)
+<a href="./分享/好玩的网站、工具"><img src="/img/68747470733a2f2f692e696d6775722e636f6d2f5a64686174626a2e6a7067.jpg" width="320px" /></a>
 
-[![](/img/imgi_111_81c970685bb24001a4b6f5933076ba22.jpg)](./码农/Wake-Up.md)
+<a href="./码农/Wake-Up.md"><img src="/img/imgi_111_81c970685bb24001a4b6f5933076ba22.jpg" width="320px" /></a>
 
 ## 🎯Latest ARTICLES
 
