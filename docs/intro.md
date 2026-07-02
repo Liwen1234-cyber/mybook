@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-22">唯物主义「天命」论</a>- by est - Jul 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24892.html">谁在惩戒那些偏离预期性别角色的人？</a>- by mobius - Jul 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24886.html">男性正在遭遇的“系统性”歧视</a>- by mobius - Jul 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%9B%9B%E6%B8%A1%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E5%BD%A2%E6%97%A0%E9%AD%82/">《四渡》为什么那么难看，因为有形无魂</a>- by bltx - Jul 1, 2026</li>
@@ -61,8 +62,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/mai-fang-zhi-nian/">拥有一套只属于自己的房屋？放弃这个执念吧</a>- by stephenleng - Jun 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-22">基于 git 的零拷贝静态web服务器</a>- by est - Jun 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11777">流形上的最速下降：6. Muon + 双旋转</a>- by sci_spaces - Jun 8, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xing-lang-man-ai-qing-chong-gao/">性和浪漫爱情可以都是崇高的</a>- by stephenleng - Jun 5, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-21">AI和柜台费</a>- by est - Jun 5, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xing-lang-man-ai-qing-chong-gao/">性和浪漫爱情可以都是崇高的</a>- by stephenleng - Jun 5, 2026</li><!-- BLOG:END -->
 
 </details>
 
