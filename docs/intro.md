@@ -23,10 +23,13 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24922.html">视角、立场与新闻业</a>- by mobius - Jul 3, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/07/weekly-issue-402.html">科技爱好者周刊（第 402 期）：我在智念 AI 的日子（小说）</a>- by ruanyifeng - Jul 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-22">唯物主义「天命」论</a>- by est - Jul 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24892.html">谁在惩戒那些偏离预期性别角色的人？</a>- by mobius - Jul 2, 2026</li>
+<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E8%A5%BF%E6%96%B9%E5%93%B2%E5%AD%A6%E5%8F%B2%E5%85%B6%E5%AE%9E%E6%98%AF%E4%B8%80%E9%83%A8%E4%BA%BA%E7%B1%BB%E4%B8%8D%E6%96%AD%E5%A4%B1%E5%8E%BB%E7%A1%AE%E5%AE%9A%E6%80%A7%E7%9A%84%E5%8E%86%E5%8F%B2/">总序：西方哲学史，其实是一部人类不断失去确定性的历史</a>- by bltx - Jul 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24886.html">男性正在遭遇的“系统性”歧视</a>- by mobius - Jul 1, 2026</li>
-<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%9B%9B%E6%B8%A1%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E5%BD%A2%E6%97%A0%E9%AD%82/">《四渡》为什么那么难看，因为有形无魂</a>- by bltx - Jul 1, 2026</li>
+<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%9B%9B%E6%B8%A1%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E5%BD%A2%E6%97%A0%E9%AD%82/">电影《四渡》为什么那么难看，因为有形无魂</a>- by bltx - Jul 1, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/06/anthropic.html">Dario Amodei：AI 开源是伪命题</a>- by ruanyifeng - Jun 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24881.html">男性有资格认为自己被“歧视”了吗？</a>- by mobius - Jun 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24875.html">男性同样也遭受性别歧视？</a>- by mobius - Jun 29, 2026</li>
@@ -42,7 +45,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24717.html">自由意志其实只有 0.5 秒？</a>- by mobius - Jun 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%9C%B0%E7%BC%98%E7%90%86%E8%AE%BA%E8%BF%AD%E4%BB%A3%E4%B8%8E%E5%85%A8%E7%90%83%E9%9C%B8%E6%9D%83%E5%85%B4%E8%A1%B0%E4%BB%8E%E5%8D%95%E4%B8%80%E6%B5%B7%E6%9D%83%E9%99%86%E6%9D%83%E5%88%B0%E7%BE%8E%E5%9B%BD%E6%B5%B7%E9%99%86%E5%A4%8D%E5%90%88%E9%9C%B8%E6%9D%83%E4%B8%8B/">地缘理论迭代与全球霸权兴衰：从单一海权、陆权到美国海陆复合霸权（下）</a>- by bltx - Jun 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%9C%B0%E7%BC%98%E7%90%86%E8%AE%BA%E8%BF%AD%E4%BB%A3%E4%B8%8E%E5%85%A8%E7%90%83%E9%9C%B8%E6%9D%83%E5%85%B4%E8%A1%B0%E4%BB%8E%E5%8D%95%E4%B8%80%E6%B5%B7%E6%9D%83%E9%99%86%E6%9D%83%E5%88%B0%E7%BE%8E%E5%9B%BD%E6%B5%B7%E9%99%86%E5%A4%8D%E5%90%88%E9%9C%B8%E6%9D%83%E4%B8%8A/">地缘理论迭代与全球霸权兴衰：从单一海权、陆权到美国海陆复合霸权（上）</a>- by bltx - Jun 25, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/24711.html">大脑对手机上瘾，或许是一种惯性</a>- by mobius - Jun 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E6%96%AF%E8%92%82%E8%8A%AC%E9%87%91-%E8%A2%AB%E6%81%90%E6%80%96%E5%B0%8F%E8%AF%B4%E6%A0%87%E7%AD%BE%E9%81%AE%E8%94%BD%E7%9A%84%E7%BE%8E%E5%9B%BD%E7%8E%B0%E5%AE%9E%E4%B8%BB%E4%B9%89/">斯蒂芬·金：被恐怖小说标签遮蔽的美国现实主义</a>- by bltx - Jun 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E8%89%BE%E7%95%A5%E7%89%B9%E5%9B%9B%E6%9C%88%E6%98%AF%E6%9C%80%E4%B8%BA%E6%AE%8B%E9%85%B7%E7%9A%84%E6%9C%88%E4%BB%BD%E8%8D%92%E5%8E%9F%E6%98%AF%E7%8E%B0%E4%BB%A3%E4%BA%BA%E7%9A%84%E7%B2%BE%E7%A5%9E%E5%BA%9F%E5%A2%9F/">艾略特：荒原是现代人的精神废墟</a>- by bltx - Jun 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xian-xia-duo-shao-xu-yao/">一个人每周需要多少闲暇？</a>- by stephenleng - Jun 22, 2026</li>
@@ -60,9 +62,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-17">locate cost</a>- by est - Jun 13, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/06/weekly-issue-400.html">科技爱好者周刊（第 400 期）：rsync 的争论</a>- by ruanyifeng - Jun 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/mai-fang-zhi-nian/">拥有一套只属于自己的房屋？放弃这个执念吧</a>- by stephenleng - Jun 11, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-22">基于 git 的零拷贝静态web服务器</a>- by est - Jun 10, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11777">流形上的最速下降：6. Muon + 双旋转</a>- by sci_spaces - Jun 8, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xing-lang-man-ai-qing-chong-gao/">性和浪漫爱情可以都是崇高的</a>- by stephenleng - Jun 5, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-22">基于 git 的零拷贝静态web服务器</a>- by est - Jun 10, 2026</li><!-- BLOG:END -->
 
 </details>
 
