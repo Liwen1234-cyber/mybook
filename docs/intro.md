@@ -35,7 +35,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/06/anthropic.html">Dario Amodei：AI 开源是伪命题</a>- by ruanyifeng - Jun 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24881.html">男性有资格认为自己被“歧视”了吗？</a>- by mobius - Jun 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24875.html">男性同样也遭受性别歧视？</a>- by mobius - Jun 29, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/24853.html">这一周莫比乌斯环转到了哪里？</a>- by mobius - Jun 28, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24853.html">≡ 002｜这一周莫比乌斯环转到了哪里？</a>- by mobius - Jun 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24866.html">您受累，搞个大新闻儿！</a>- by mobius - Jun 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xian-dai-ying-xiong-hao-lai-wu/">论现代英雄：来自好莱坞的一些例子</a>- by stephenleng - Jun 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24845.html">时间管理或许是伪命题 V</a>- by mobius - Jun 26, 2026</li>
