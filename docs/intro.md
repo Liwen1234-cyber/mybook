@@ -79,6 +79,9 @@ image: /img/logo.svg
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=sQSn6vptj-o"><img width="200px" src="http://img.youtube.com/vi/sQSn6vptj-o/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=sQSn6vptj-o">为什么在中国长大的孩子，一生再也无法感受到幸福？功利教育制造的创伤，远超任何人的想象！揭开心灵伤疤，直面教育之恶——《人生中不可不想的事》[印度] 克里希那穆提（ Krishnamurti）</a></td>
+<td>Jul 4, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=_h_qpASXgEM"><img width="200px" src="http://img.youtube.com/vi/_h_qpASXgEM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=_h_qpASXgEM">北京中信大厦“中国尊”遭小飞机撞击，距离 官方通报驾驶员死亡13人受伤【雪花每日新闻】</a></td>
 <td>Jun 28, 2026</td></tr>
@@ -105,10 +108,7 @@ image: /img/logo.svg
 <td>Jun 18, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=1tgLsUGVYhk"><img width="200px" src="http://img.youtube.com/vi/1tgLsUGVYhk/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=1tgLsUGVYhk">习近平73岁大寿，各地网友纷纷献上诚恳祝福台湾跟进CIA！国安局AI视频招中国官员呼吁叛逃，军中清洗成最大突破口【雪花每日新闻】</a></td>
-<td>Jun 16, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=WgTO2Lwlt7k"><img width="200px" src="http://img.youtube.com/vi/WgTO2Lwlt7k/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=WgTO2Lwlt7k">高数课教授diss男生“找对象要实用能干活”，学生直接情绪崩溃怒吼全班。豆包力挺朝鲜自由度，称朝鲜民主制度拳打美帝，脚踢灯塔国【雪花每日新闻】</a></td>
-<td>Jun 14, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jun 16, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
