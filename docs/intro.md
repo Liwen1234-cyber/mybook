@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24963.html">≡ 003｜这一周莫比乌斯环转到了哪里？</a>- by mobius - Jul 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24974.html">野狗</a>- by mobius - Jul 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24922.html">视角、立场与新闻业</a>- by mobius - Jul 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E4%BB%8E%E7%A5%9E%E8%AF%9D%E5%88%B0%E7%90%86%E6%80%A7%E5%93%B2%E5%AD%A6%E5%A6%82%E4%BD%95%E5%9C%A8%E5%8F%A4%E5%B8%8C%E8%85%8A%E8%AF%9E%E7%94%9F/">第一讲丨希腊哲学的诞生：人第一次不再用神话解释世界</a>- by bltx - Jul 3, 2026</li>
@@ -43,7 +44,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/06/weekly-issue-401.html">科技爱好者周刊（第 401 期）：如何赚到10亿美元</a>- by ruanyifeng - Jun 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E8%83%A1%E5%A1%9E%E5%B0%94%E7%9A%84%E7%8E%B0%E8%B1%A1%E5%AD%A6%E5%88%B0%E5%BA%95%E5%9C%A8%E8%AE%B2%E4%BB%80%E4%B9%88/">胡塞尔：现象学到底在讲什么？</a>- by bltx - Jun 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11787">矩阵函数近似中的暴力美学</a>- by sci_spaces - Jun 25, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/24837.html">我们的博客是花园，花园里的花儿吵翻天</a>- by mobius - Jun 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%9C%B0%E7%BC%98%E7%90%86%E8%AE%BA%E8%BF%AD%E4%BB%A3%E4%B8%8E%E5%85%A8%E7%90%83%E9%9C%B8%E6%9D%83%E5%85%B4%E8%A1%B0%E4%BB%8E%E5%8D%95%E4%B8%80%E6%B5%B7%E6%9D%83%E9%99%86%E6%9D%83%E5%88%B0%E7%BE%8E%E5%9B%BD%E6%B5%B7%E9%99%86%E5%A4%8D%E5%90%88%E9%9C%B8%E6%9D%83%E4%B8%8B/">地缘理论迭代与全球霸权兴衰：从单一海权、陆权到美国海陆复合霸权（下）</a>- by bltx - Jun 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%9C%B0%E7%BC%98%E7%90%86%E8%AE%BA%E8%BF%AD%E4%BB%A3%E4%B8%8E%E5%85%A8%E7%90%83%E9%9C%B8%E6%9D%83%E5%85%B4%E8%A1%B0%E4%BB%8E%E5%8D%95%E4%B8%80%E6%B5%B7%E6%9D%83%E9%99%86%E6%9D%83%E5%88%B0%E7%BE%8E%E5%9B%BD%E6%B5%B7%E9%99%86%E5%A4%8D%E5%90%88%E9%9C%B8%E6%9D%83%E4%B8%8A/">地缘理论迭代与全球霸权兴衰：从单一海权、陆权到美国海陆复合霸权（上）</a>- by bltx - Jun 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E6%96%AF%E8%92%82%E8%8A%AC%E9%87%91-%E8%A2%AB%E6%81%90%E6%80%96%E5%B0%8F%E8%AF%B4%E6%A0%87%E7%AD%BE%E9%81%AE%E8%94%BD%E7%9A%84%E7%BE%8E%E5%9B%BD%E7%8E%B0%E5%AE%9E%E4%B8%BB%E4%B9%89/">斯蒂芬·金：被恐怖小说标签遮蔽的美国现实主义</a>- by bltx - Jun 24, 2026</li>
