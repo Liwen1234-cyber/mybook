@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-23">或许「数羊」真是个有效的入睡法</a>- by est - Jul 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11804">让炼丹更科学一些（七）：步长调度与权重平均</a>- by sci_spaces - Jul 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24945.html">一扇罗生门</a>- by mobius - Jul 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24963.html">≡ 003｜这一周莫比乌斯环转到了哪里？</a>- by mobius - Jul 5, 2026</li>
@@ -61,8 +62,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%B0%8F%E4%BB%B2%E9%A9%AC-%E8%8C%B6%E8%8A%B1%E5%A5%B3-%E7%8E%9B%E6%A0%BC%E4%B8%BD%E7%89%B9%E7%9A%84%E5%80%BA%E5%8A%A1/">小仲马：玛格丽特的债务，读懂《茶花女》真正的残酷</a>- by bltx - Jun 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%8A%A0%E7%BC%AA-%E5%B1%80%E5%A4%96%E4%BA%BA-%E5%88%B0%E5%BA%95%E5%9C%A8%E8%AE%B2%E4%BB%80%E4%B9%88/">加缪：《局外人》到底在讲什么？</a>- by bltx - Jun 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11782">MoE环游记：9、门控归一化之争</a>- by sci_spaces - Jun 17, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-17">locate cost</a>- by est - Jun 13, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/06/weekly-issue-400.html">科技爱好者周刊（第 400 期）：rsync 的争论</a>- by ruanyifeng - Jun 11, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-17">locate cost</a>- by est - Jun 13, 2026</li><!-- BLOG:END -->
 
 </details>
 
