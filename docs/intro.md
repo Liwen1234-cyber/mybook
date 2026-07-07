@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/24998.html">知了</a>- by mobius - Jul 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-23">或许「数羊」真是个有效的入睡法</a>- by est - Jul 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11804">让炼丹更科学一些（七）：步长调度与权重平均</a>- by sci_spaces - Jul 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24945.html">一扇罗生门</a>- by mobius - Jul 6, 2026</li>
@@ -40,7 +41,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24881.html">男性有资格认为自己被“歧视”了吗？</a>- by mobius - Jun 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24875.html">男性同样也遭受性别歧视？</a>- by mobius - Jun 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24853.html">≡ 002｜这一周莫比乌斯环转到了哪里？</a>- by mobius - Jun 28, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/24866.html">您受累，搞个大新闻儿！</a>- by mobius - Jun 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xian-dai-ying-xiong-hao-lai-wu/">论现代英雄：来自好莱坞的一些例子</a>- by stephenleng - Jun 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-24">我的 Vibe Coding 最佳实践——ADR文档</a>- by est - Jun 26, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/06/weekly-issue-401.html">科技爱好者周刊（第 401 期）：如何赚到10亿美元</a>- by ruanyifeng - Jun 26, 2026</li>
