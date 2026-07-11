@@ -79,6 +79,9 @@ image: /img/logo.svg
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=wddTMyl9Dmo"><img width="200px" src="http://img.youtube.com/vi/wddTMyl9Dmo/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=wddTMyl9Dmo">有种的人都去哪了？大家都跪得舒服吗？21世纪的今天，我们为何再也无力锐意改革、实现愿景，而是屈服于制度强制？《妥协社会：今日之痛》[德]韩炳哲</a></td>
+<td>Jul 11, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=sQSn6vptj-o"><img width="200px" src="http://img.youtube.com/vi/sQSn6vptj-o/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=sQSn6vptj-o">为什么在中国长大的孩子，一生再也无法感受到幸福？功利教育制造的创伤，远超任何人的想象！揭开心灵伤疤，直面教育之恶——《人生中不可不想的事》[印度] 克里希那穆提（ Krishnamurti）</a></td>
 <td>Jul 4, 2026</td></tr>
@@ -105,10 +108,7 @@ image: /img/logo.svg
 <td>Jun 19, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=XHqc4hWX4Eg"><img width="200px" src="http://img.youtube.com/vi/XHqc4hWX4Eg/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=XHqc4hWX4Eg">小洛熙事件升级！父母被警方传唤“喝茶”后失联，各地网友声援，三百万粉丝网红被便衣精准接机。“雨衣人”梁凌杰7周年忌日便衣警察狂搜市民。美国参议院习近平献上“生日贺礼”【雪花每日新闻】</a></td>
-<td>Jun 18, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=1tgLsUGVYhk"><img width="200px" src="http://img.youtube.com/vi/1tgLsUGVYhk/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=1tgLsUGVYhk">习近平73岁大寿，各地网友纷纷献上诚恳祝福台湾跟进CIA！国安局AI视频招中国官员呼吁叛逃，军中清洗成最大突破口【雪花每日新闻】</a></td>
-<td>Jun 16, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jun 18, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
