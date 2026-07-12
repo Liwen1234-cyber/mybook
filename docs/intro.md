@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-28">gitweets改版，复刻微信「朋友圈」</a>- by est - Jul 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25043.html">≡ 004｜这一周莫比乌斯环转到了哪里？</a>- by mobius - Jul 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-27">MiMoCode 干完活儿发通知</a>- by est - Jul 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25033.html">谁他妈在乎你啊</a>- by mobius - Jul 11, 2026</li>
@@ -61,8 +62,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-23">MacOS 快速插入当前时间</a>- by est - Jun 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11784">强制间隔投影（Margin-Enforcing Projection）</a>- by sci_spaces - Jun 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E6%80%BB%E8%AE%BA%E7%A9%B6%E7%AB%9F%E4%BB%80%E4%B9%88%E6%98%AF%E5%93%B2%E5%AD%A6/">总论：究竟什么是哲学？</a>- by bltx - Jun 19, 2026</li>
-<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%BA%B7%E5%BE%B7-%E4%B8%89%E5%A4%A7%E6%89%B9%E5%88%A4%E5%88%B0%E5%BA%95%E5%9C%A8%E8%AE%B2%E4%BB%80%E4%B9%88/">康德：三大批判到底在讲什么？</a>- by bltx - Jun 19, 2026</li>
-<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E9%A9%AC%E5%B0%94%E5%85%8B%E6%96%AF-%E9%9C%8D%E4%B9%B1%E6%97%B6%E6%9C%9F%E7%9A%84%E7%88%B1%E6%83%85-%E4%B8%BA%E4%BB%80%E4%B9%88%E8%83%BD%E8%AE%B2%E9%80%8F%E7%88%B1%E6%83%85%E7%9A%84%E6%9C%AC%E8%B4%A8/">马尔克斯：《霍乱时期的爱情》为什么能讲透爱情的本质？</a>- by bltx - Jun 18, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%BA%B7%E5%BE%B7-%E4%B8%89%E5%A4%A7%E6%89%B9%E5%88%A4%E5%88%B0%E5%BA%95%E5%9C%A8%E8%AE%B2%E4%BB%80%E4%B9%88/">康德：三大批判到底在讲什么？</a>- by bltx - Jun 19, 2026</li><!-- BLOG:END -->
 
 </details>
 
