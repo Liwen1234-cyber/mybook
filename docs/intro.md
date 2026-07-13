@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11814">LogSumExp和Softmax的泰勒展开</a>- by sci_spaces - Jul 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25059.html">梦女又没有伤害谁，凭什么批评她们？</a>- by mobius - Jul 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-28">gitweets改版，复刻微信「朋友圈」</a>- by est - Jul 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25043.html">≡ 004｜这一周莫比乌斯环转到了哪里？</a>- by mobius - Jul 12, 2026</li>
@@ -61,8 +62,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%B8%83%E7%BD%97%E4%BB%A3%E5%B0%94%E7%9A%84%E4%B8%89%E6%AE%B5%E8%AE%BA%E7%A9%B6%E7%AB%9F%E4%BB%80%E4%B9%88%E6%98%AF%E5%8E%86%E5%8F%B2%E5%8E%86%E5%8F%B2%E4%B8%8D%E6%98%AF%E4%B8%80%E6%9D%A1%E7%9B%B4%E7%BA%BF/">布罗代尔的三段论：究竟什么是历史？历史不是一条直线</a>- by bltx - Jun 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-23">MacOS 快速插入当前时间</a>- by est - Jun 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11784">强制间隔投影（Margin-Enforcing Projection）</a>- by sci_spaces - Jun 19, 2026</li>
-<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E6%80%BB%E8%AE%BA%E7%A9%B6%E7%AB%9F%E4%BB%80%E4%B9%88%E6%98%AF%E5%93%B2%E5%AD%A6/">总论：究竟什么是哲学？</a>- by bltx - Jun 19, 2026</li>
-<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%BA%B7%E5%BE%B7-%E4%B8%89%E5%A4%A7%E6%89%B9%E5%88%A4%E5%88%B0%E5%BA%95%E5%9C%A8%E8%AE%B2%E4%BB%80%E4%B9%88/">康德：三大批判到底在讲什么？</a>- by bltx - Jun 19, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E6%80%BB%E8%AE%BA%E7%A9%B6%E7%AB%9F%E4%BB%80%E4%B9%88%E6%98%AF%E5%93%B2%E5%AD%A6/">总论：究竟什么是哲学？</a>- by bltx - Jun 19, 2026</li><!-- BLOG:END -->
 
 </details>
 
