@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25071.html">手腕悬空，真的会影响输入速度吗？</a>- by mobius - Jul 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11814">LogSumExp和Softmax的泰勒展开</a>- by sci_spaces - Jul 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25059.html">梦女又没有伤害谁，凭什么批评她们？</a>- by mobius - Jul 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-28">gitweets改版，复刻微信「朋友圈」</a>- by est - Jul 12, 2026</li>
@@ -41,7 +42,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11804">让炼丹更科学一些（七）：步长调度与权重平均</a>- by sci_spaces - Jul 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24945.html">一扇罗生门</a>- by mobius - Jul 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24963.html">≡ 003｜这一周莫比乌斯环转到了哪里？</a>- by mobius - Jul 5, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/24974.html">野狗</a>- by mobius - Jul 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E4%BB%8E%E7%A5%9E%E8%AF%9D%E5%88%B0%E7%90%86%E6%80%A7%E5%93%B2%E5%AD%A6%E5%A6%82%E4%BD%95%E5%9C%A8%E5%8F%A4%E5%B8%8C%E8%85%8A%E8%AF%9E%E7%94%9F/">第一讲丨希腊哲学的诞生：人第一次不再用神话解释世界</a>- by bltx - Jul 3, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/07/weekly-issue-402.html">科技爱好者周刊（第 402 期）：我在智念 AI 的日子（小说）</a>- by ruanyifeng - Jul 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-22">唯物主义「天命」论</a>- by est - Jul 2, 2026</li>
