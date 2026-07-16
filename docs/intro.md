@@ -23,6 +23,8 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25093.html">诚实的代价</a>- by mobius - Jul 16, 2026</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11818">基于排序不等式的相似度指标</a>- by sci_spaces - Jul 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25080.html">求医不如求神</a>- by mobius - Jul 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25071.html">手腕悬空，真的会影响输入速度吗？</a>- by mobius - Jul 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11814">LogSumExp和Softmax的泰勒展开</a>- by sci_spaces - Jul 13, 2026</li>
@@ -41,7 +43,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/24998.html">知了</a>- by mobius - Jul 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-23">或许「数羊」真是个有效的入睡法</a>- by est - Jul 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11804">让炼丹更科学一些（七）：步长调度与权重平均</a>- by sci_spaces - Jul 6, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/24945.html">一扇罗生门</a>- by mobius - Jul 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E4%BB%8E%E7%A5%9E%E8%AF%9D%E5%88%B0%E7%90%86%E6%80%A7%E5%93%B2%E5%AD%A6%E5%A6%82%E4%BD%95%E5%9C%A8%E5%8F%A4%E5%B8%8C%E8%85%8A%E8%AF%9E%E7%94%9F/">第一讲丨希腊哲学的诞生：人第一次不再用神话解释世界</a>- by bltx - Jul 3, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/07/weekly-issue-402.html">科技爱好者周刊（第 402 期）：我在智念 AI 的日子（小说）</a>- by ruanyifeng - Jul 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-22">唯物主义「天命」论</a>- by est - Jul 2, 2026</li>
@@ -61,8 +62,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E6%89%98%E5%B0%94%E6%96%AF%E6%B3%B0%E5%88%AB%E5%A4%AA%E6%B5%AA%E6%BC%AB%E4%B9%9F%E5%88%AB%E5%A4%AA%E7%BB%9D%E6%9C%9B/">托尔斯泰：好的爱情，不会让人处境艰难</a>- by bltx - Jun 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%B8%83%E7%BD%97%E4%BB%A3%E5%B0%94%E7%9A%84%E4%B8%89%E6%AE%B5%E8%AE%BA%E7%A9%B6%E7%AB%9F%E4%BB%80%E4%B9%88%E6%98%AF%E5%8E%86%E5%8F%B2%E5%8E%86%E5%8F%B2%E4%B8%8D%E6%98%AF%E4%B8%80%E6%9D%A1%E7%9B%B4%E7%BA%BF/">布罗代尔的三段论：究竟什么是历史？历史不是一条直线</a>- by bltx - Jun 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-23">MacOS 快速插入当前时间</a>- by est - Jun 20, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11784">强制间隔投影（Margin-Enforcing Projection）</a>- by sci_spaces - Jun 19, 2026</li>
-<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E6%80%BB%E8%AE%BA%E7%A9%B6%E7%AB%9F%E4%BB%80%E4%B9%88%E6%98%AF%E5%93%B2%E5%AD%A6/">总论：究竟什么是哲学？</a>- by bltx - Jun 19, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11784">强制间隔投影（Margin-Enforcing Projection）</a>- by sci_spaces - Jun 19, 2026</li><!-- BLOG:END -->
 
 </details>
 
