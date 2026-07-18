@@ -79,6 +79,9 @@ image: /img/logo.svg
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=5SDCkPLGVAM"><img width="200px" src="http://img.youtube.com/vi/5SDCkPLGVAM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=5SDCkPLGVAM">比起《奥德赛》的选角争议，诺兰的《星际穿越》问题其实更大！“锐评”一下当代科幻，嘴比较毒，科幻迷慎入！</a></td>
+<td>Jul 18, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=UxbJJ2b3Wd0"><img width="200px" src="http://img.youtube.com/vi/UxbJJ2b3Wd0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=UxbJJ2b3Wd0">【雪花新闻】湖北安陆一中学生起义事件</a></td>
 <td>Jul 12, 2026</td></tr>
@@ -105,10 +108,7 @@ image: /img/logo.svg
 <td>Jun 20, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=cWFpXA6mN-c"><img width="200px" src="http://img.youtube.com/vi/cWFpXA6mN-c/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=cWFpXA6mN-c">“哎哟，你总算要结婚了？” 单身者为何有罪？因为他们有选择！</a></td>
-<td>Jun 20, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=pB3DO9qImNM"><img width="200px" src="http://img.youtube.com/vi/pB3DO9qImNM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=pB3DO9qImNM">1亿中国人深陷债务泥潭！消费贷款坏账暴增21%达2.22万亿，蚂蚁字节美团极速放款年化超24%买京东自营硬盘等于买定时炸弹？博主7家自营全中招：内部2013年老盘，数据随时归零！【雪花每日新闻】</a></td>
-<td>Jun 19, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jun 20, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
