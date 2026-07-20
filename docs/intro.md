@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25111.html">现实没有正确答案，只有错题集</a>- by mobius - Jul 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25103.html">学会用擅长的事让自己偷懒</a>- by mobius - Jul 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-29">为什么 Github OAuth 故意拦截 CORS</a>- by est - Jul 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25098.html">社交关系里的“话筒”</a>- by mobius - Jul 17, 2026</li>
@@ -40,7 +41,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25028.html">公开目标，可能会让人更难开始</a>- by mobius - Jul 10, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/07/weekly-issue-403.html">科技爱好者周刊（第 403 期）：为什么 Dropbox 不成功</a>- by ruanyifeng - Jul 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-24">写作能力和 locate cost</a>- by est - Jul 9, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25016.html">野猫与公鸡</a>- by mobius - Jul 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-26">grep vs sqlite 谁更适合微信聊天记录？</a>- by est - Jul 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-25">[AI] curl -NT. 导致100% CPU原因</a>- by est - Jul 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-23">或许「数羊」真是个有效的入睡法</a>- by est - Jul 6, 2026</li>
