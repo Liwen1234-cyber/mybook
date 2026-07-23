@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25130.html">AI 还原已故亲人，也制造精神病人？II</a>- by mobius - Jul 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25126.html">AI 还原已故亲人，也制造精神病人？I</a>- by mobius - Jul 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25118.html">被强行拖入的 SOP</a>- by mobius - Jul 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25111.html">现实没有正确答案，只有错题集</a>- by mobius - Jul 20, 2026</li>
@@ -37,7 +38,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11814">LogSumExp和Softmax的泰勒展开</a>- by sci_spaces - Jul 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25059.html">梦女又没有伤害谁，凭什么批评她们？</a>- by mobius - Jul 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-28">gitweets改版，复刻微信「朋友圈」</a>- by est - Jul 12, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25043.html">≡ 004｜这一周莫比乌斯环转到了哪里？</a>- by mobius - Jul 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-27">MiMoCode 干完活儿发通知</a>- by est - Jul 11, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/07/weekly-issue-403.html">科技爱好者周刊（第 403 期）：为什么 Dropbox 不成功</a>- by ruanyifeng - Jul 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-24">写作能力和 locate cost</a>- by est - Jul 9, 2026</li>
