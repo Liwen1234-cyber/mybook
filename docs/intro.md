@@ -23,8 +23,10 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-30">iosevka字体让中文 ASCII diagram 图表对齐</a>- by est - Jul 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25130.html">AI 还原已故亲人，也制造精神病人？II</a>- by mobius - Jul 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25126.html">AI 还原已故亲人，也制造精神病人？I</a>- by mobius - Jul 22, 2026</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11823">将Softmax Attention线性化为Gated DeltaNet</a>- by sci_spaces - Jul 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25118.html">被强行拖入的 SOP</a>- by mobius - Jul 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25111.html">现实没有正确答案，只有错题集</a>- by mobius - Jul 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25103.html">学会用擅长的事让自己偷懒</a>- by mobius - Jul 19, 2026</li>
@@ -60,9 +62,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%9C%B0%E7%BC%98%E7%90%86%E8%AE%BA%E8%BF%AD%E4%BB%A3%E4%B8%8E%E5%85%A8%E7%90%83%E9%9C%B8%E6%9D%83%E5%85%B4%E8%A1%B0%E4%BB%8E%E5%8D%95%E4%B8%80%E6%B5%B7%E6%9D%83%E9%99%86%E6%9D%83%E5%88%B0%E7%BE%8E%E5%9B%BD%E6%B5%B7%E9%99%86%E5%A4%8D%E5%90%88%E9%9C%B8%E6%9D%83%E4%B8%8A/">地缘理论迭代与全球霸权兴衰：从单一海权、陆权到美国海陆复合霸权（上）</a>- by bltx - Jun 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E6%96%AF%E8%92%82%E8%8A%AC%E9%87%91-%E8%A2%AB%E6%81%90%E6%80%96%E5%B0%8F%E8%AF%B4%E6%A0%87%E7%AD%BE%E9%81%AE%E8%94%BD%E7%9A%84%E7%BE%8E%E5%9B%BD%E7%8E%B0%E5%AE%9E%E4%B8%BB%E4%B9%89/">斯蒂芬·金：被恐怖小说标签遮蔽的美国现实主义</a>- by bltx - Jun 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E8%89%BE%E7%95%A5%E7%89%B9%E5%9B%9B%E6%9C%88%E6%98%AF%E6%9C%80%E4%B8%BA%E6%AE%8B%E9%85%B7%E7%9A%84%E6%9C%88%E4%BB%BD%E8%8D%92%E5%8E%9F%E6%98%AF%E7%8E%B0%E4%BB%A3%E4%BA%BA%E7%9A%84%E7%B2%BE%E7%A5%9E%E5%BA%9F%E5%A2%9F/">艾略特：荒原是现代人的精神废墟</a>- by bltx - Jun 23, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xian-xia-duo-shao-xu-yao/">一个人每周需要多少闲暇？</a>- by stephenleng - Jun 22, 2026</li>
-<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E6%89%98%E5%B0%94%E6%96%AF%E6%B3%B0%E5%88%AB%E5%A4%AA%E6%B5%AA%E6%BC%AB%E4%B9%9F%E5%88%AB%E5%A4%AA%E7%BB%9D%E6%9C%9B/">托尔斯泰：好的爱情，不会让人处境艰难</a>- by bltx - Jun 22, 2026</li>
-<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%B8%83%E7%BD%97%E4%BB%A3%E5%B0%94%E7%9A%84%E4%B8%89%E6%AE%B5%E8%AE%BA%E7%A9%B6%E7%AB%9F%E4%BB%80%E4%B9%88%E6%98%AF%E5%8E%86%E5%8F%B2%E5%8E%86%E5%8F%B2%E4%B8%8D%E6%98%AF%E4%B8%80%E6%9D%A1%E7%9B%B4%E7%BA%BF/">布罗代尔的三段论：究竟什么是历史？历史不是一条直线</a>- by bltx - Jun 21, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xian-xia-duo-shao-xu-yao/">一个人每周需要多少闲暇？</a>- by stephenleng - Jun 22, 2026</li><!-- BLOG:END -->
 
 </details>
 
