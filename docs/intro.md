@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25145.html">为了反对而反对的人，如何反对为了反对而反对他们的人？</a>- by mobius - Jul 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-30">iosevka字体让中文 ASCII diagram 图表对齐</a>- by est - Jul 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25130.html">AI 还原已故亲人，也制造精神病人？II</a>- by mobius - Jul 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25126.html">AI 还原已故亲人，也制造精神病人？I</a>- by mobius - Jul 22, 2026</li>
@@ -38,7 +39,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25080.html">求医不如求神</a>- by mobius - Jul 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25071.html">手腕悬空，真的会影响输入速度吗？</a>- by mobius - Jul 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11814">LogSumExp和Softmax的泰勒展开</a>- by sci_spaces - Jul 13, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25059.html">梦女又没有伤害谁，凭什么批评她们？</a>- by mobius - Jul 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-28">gitweets改版，复刻微信「朋友圈」</a>- by est - Jul 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-27">MiMoCode 干完活儿发通知</a>- by est - Jul 11, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/07/weekly-issue-403.html">科技爱好者周刊（第 403 期）：为什么 Dropbox 不成功</a>- by ruanyifeng - Jul 10, 2026</li>
