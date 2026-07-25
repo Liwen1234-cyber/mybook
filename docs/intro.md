@@ -79,6 +79,9 @@ image: /img/logo.svg
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=wq9hBES7Bq0"><img width="200px" src="http://img.youtube.com/vi/wq9hBES7Bq0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=wq9hBES7Bq0">中国人想变富，必须先给大脑“排毒”！功利式教育给了你饭碗，也夺走了你财务自由的机会；寒窗苦读二十年，一生活在温饱线……《金钱心理学》[美]摩根·豪泽尔（Morgan Housel）</a></td>
+<td>Jul 25, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=5SDCkPLGVAM"><img width="200px" src="http://img.youtube.com/vi/5SDCkPLGVAM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=5SDCkPLGVAM">比起《奥德赛》的选角争议，诺兰的《星际穿越》问题其实更大！“锐评”一下当代科幻，嘴比较毒，科幻迷慎入！</a></td>
 <td>Jul 18, 2026</td></tr>
@@ -105,9 +108,6 @@ image: /img/logo.svg
 <td>Jun 23, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=YdjUpXnbVK0"><img width="200px" src="http://img.youtube.com/vi/YdjUpXnbVK0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=YdjUpXnbVK0">香港前警司勾结英边境官员被重判10年，港人现场播放《喜气洋洋》。学术打假博主耿同学再开大招！大义灭亲举报北航杰青副院长常凌乾Nature论文低级造假 一月连挑多位院士杰青后直捅母校【雪花每日新闻】</a></td>
-<td>Jun 20, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=cWFpXA6mN-c"><img width="200px" src="http://img.youtube.com/vi/cWFpXA6mN-c/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=cWFpXA6mN-c">“哎哟，你总算要结婚了？” 单身者为何有罪？因为他们有选择！</a></td>
 <td>Jun 20, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
