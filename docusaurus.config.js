@@ -19,24 +19,6 @@ module.exports = {
   projectName: 'mybook',
   trailingSlash: true,
 
-  // SEO 优化：添加全局描述
-  themeConfig: {
-    metadata: [{
-      name: 'description',
-      content: 'Coisini 个人知识库 - 涵盖 AI/LLM 技术学习、数学基础、读书笔记、编程教程与个人思考的综合性技术文档站点'
-    }, {
-      name: 'keywords',
-      content: 'AI, LLM, GPT, Transformer, 深度学习, 机器学习, Python, 编程, 技术博客, 知识库, 学习笔记'
-    }],
-
-    // Open Graph 社交分享优化
-    image: 'img/logo.svg',
-    ogImage: 'img/full_logo_white.svg',
-
-    // Twitter Card 配置
-    twitterImage: 'img/full_logo_white.svg',
-  },
-
   markdown: {
     format: 'detect',
     mermaid: true,
@@ -105,6 +87,16 @@ module.exports = {
     },
   ],
   themeConfig: {
+    metadata: [{
+      name: 'description',
+      content: 'Coisini 个人知识库 - 涵盖 AI/LLM 技术学习、数学基础、读书笔记、编程教程与个人思考的综合性技术文档站点'
+    }, {
+      name: 'keywords',
+      content: 'AI, LLM, GPT, Transformer, 深度学习, 机器学习, Python, 编程, 技术博客, 知识库, 学习笔记'
+    }],
+    image: 'img/logo.svg',
+    ogImage: 'img/full_logo_white.svg',
+    twitterImage: 'img/full_logo_white.svg',
     algolia: {
       appId: 'AH4UO4O2XR',
       apiKey: '9dd75ec821ec2b17df2032dcd16a6a78',
@@ -182,18 +174,6 @@ module.exports = {
         },
       };
     },
-    [
-      '@datalayer/jupyter-docusaurus-plugin',
-      {
-        jupyterLite: {
-          enabled: true,
-          version: '0.1.0-alpha.14',
-        },
-        jupyterLab: {
-          enabled: false,
-        },
-      },
-    ],
   ],
   stylesheets: [
     {
@@ -204,7 +184,6 @@ module.exports = {
   scripts: [
     {
       src: '/js/matomo.js',
-      async: true,
       defer: true,
     },
   ],

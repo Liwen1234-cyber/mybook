@@ -1,0 +1,31 @@
+# ===== 依赖与构建缓存（体积巨大，镜像用不到） =====
+node_modules
+.docusaurus
+.cache-loader
+search-index.json
+
+# ===== 源码与文档（产物 build/ 由 CI 预先生成，无需进上下文） =====
+docs
+src
+scripts
+
+# ===== 本地配置 / 元数据 =====
+.trae
+.idea
+.vscode
+.git
+.github
+*.log
+
+# ===== 项目文件（仅保留 build/、nginx.conf、Dockerfile 供 COPY 使用） =====
+package.json
+package-lock.json
+babel.config.js
+docusaurus.config.js
+sidebars.js
+README.md
+requirements.txt
+download_images.py
+scraper.py
+CNAME
+LICENSE
