@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25160.html">≡ 005｜这两周莫比乌斯环转到了哪里？</a>- by mobius - Jul 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25199.html">厕所</a>- by mobius - Jul 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25145.html">为了反对而反对的人，如何反对为了反对而反对他们的人？</a>- by mobius - Jul 24, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/07/weekly-issue-405.html">科技爱好者周刊（第 405 期）：资源，社会公平与算力</a>- by ruanyifeng - Jul 24, 2026</li>
@@ -38,7 +39,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/07/weekly-issue-404.html">科技爱好者周刊（第 404 期）：你需要知道的 AI 内存知识</a>- by ruanyifeng - Jul 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25093.html">诚实的代价</a>- by mobius - Jul 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11818">基于排序不等式的相似度指标</a>- by sci_spaces - Jul 16, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25080.html">求医不如求神</a>- by mobius - Jul 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11814">LogSumExp和Softmax的泰勒展开</a>- by sci_spaces - Jul 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-28">gitweets改版，复刻微信「朋友圈」</a>- by est - Jul 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-27">MiMoCode 干完活儿发通知</a>- by est - Jul 11, 2026</li>
