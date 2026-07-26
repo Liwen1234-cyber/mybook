@@ -11,8 +11,9 @@ module.exports = {
   tagline: '个人知识库 - 技术学习、读书笔记与思考',
   url: 'https://doc.minddiy.top',
   baseUrl: '/',
-  onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'throw',
+  // CI 中严格（任意坏链即失败，保证线上质量）；本地放宽到 warn，避免一次 typo 卡住整个构建
+  onBrokenLinks: process.env.CI ? 'throw' : 'warn',
+  onBrokenMarkdownLinks: process.env.CI ? 'throw' : 'warn',
   favicon: 'img/favicon.ico',
   organizationName: 'Liwen1234-cyber',
   deploymentBranch: 'gh-pages',
