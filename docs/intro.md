@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11833">解构Scaling Law：优化、架构、数据的三重奏</a>- by sci_spaces - Jul 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25183.html">博客一定要为读者负责吗？III</a>- by mobius - Jul 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25179.html">博客一定要为读者负责吗？II</a>- by mobius - Jul 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-25">从菲尔兹奖谈「包养」</a>- by est - Jul 27, 2026</li>
@@ -61,8 +62,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/06/weekly-issue-401.html">科技爱好者周刊（第 401 期）：如何赚到10亿美元</a>- by ruanyifeng - Jun 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E8%83%A1%E5%A1%9E%E5%B0%94%E7%9A%84%E7%8E%B0%E8%B1%A1%E5%AD%A6%E5%88%B0%E5%BA%95%E5%9C%A8%E8%AE%B2%E4%BB%80%E4%B9%88/">胡塞尔：现象学到底在讲什么？</a>- by bltx - Jun 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11787">矩阵函数近似中的暴力美学</a>- by sci_spaces - Jun 25, 2026</li>
-<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%9C%B0%E7%BC%98%E7%90%86%E8%AE%BA%E8%BF%AD%E4%BB%A3%E4%B8%8E%E5%85%A8%E7%90%83%E9%9C%B8%E6%9D%83%E5%85%B4%E8%A1%B0%E4%BB%8E%E5%8D%95%E4%B8%80%E6%B5%B7%E6%9D%83%E9%99%86%E6%9D%83%E5%88%B0%E7%BE%8E%E5%9B%BD%E6%B5%B7%E9%99%86%E5%A4%8D%E5%90%88%E9%9C%B8%E6%9D%83%E4%B8%8B/">地缘理论迭代与全球霸权兴衰：从单一海权、陆权到美国海陆复合霸权（下）</a>- by bltx - Jun 25, 2026</li>
-<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%9C%B0%E7%BC%98%E7%90%86%E8%AE%BA%E8%BF%AD%E4%BB%A3%E4%B8%8E%E5%85%A8%E7%90%83%E9%9C%B8%E6%9D%83%E5%85%B4%E8%A1%B0%E4%BB%8E%E5%8D%95%E4%B8%80%E6%B5%B7%E6%9D%83%E9%99%86%E6%9D%83%E5%88%B0%E7%BE%8E%E5%9B%BD%E6%B5%B7%E9%99%86%E5%A4%8D%E5%90%88%E9%9C%B8%E6%9D%83%E4%B8%8A/">地缘理论迭代与全球霸权兴衰：从单一海权、陆权到美国海陆复合霸权（上）</a>- by bltx - Jun 25, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%9C%B0%E7%BC%98%E7%90%86%E8%AE%BA%E8%BF%AD%E4%BB%A3%E4%B8%8E%E5%85%A8%E7%90%83%E9%9C%B8%E6%9D%83%E5%85%B4%E8%A1%B0%E4%BB%8E%E5%8D%95%E4%B8%80%E6%B5%B7%E6%9D%83%E9%99%86%E6%9D%83%E5%88%B0%E7%BE%8E%E5%9B%BD%E6%B5%B7%E9%99%86%E5%A4%8D%E5%90%88%E9%9C%B8%E6%9D%83%E4%B8%8B/">地缘理论迭代与全球霸权兴衰：从单一海权、陆权到美国海陆复合霸权（下）</a>- by bltx - Jun 25, 2026</li><!-- BLOG:END -->
 
 </details>
 
