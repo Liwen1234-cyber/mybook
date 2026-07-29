@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25183.html">博客一定要为读者负责吗？III</a>- by mobius - Jul 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25179.html">博客一定要为读者负责吗？II</a>- by mobius - Jul 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-25">从菲尔兹奖谈「包养」</a>- by est - Jul 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25175.html">博客一定要为读者负责吗？I</a>- by mobius - Jul 27, 2026</li>
@@ -37,7 +38,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11823">将Softmax Attention线性化为Gated DeltaNet</a>- by sci_spaces - Jul 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25118.html">被强行拖入的 SOP</a>- by mobius - Jul 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25111.html">现实没有正确答案，只有错题集</a>- by mobius - Jul 20, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25103.html">学会用擅长的事让自己偷懒</a>- by mobius - Jul 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-29">为什么 Github OAuth 故意拦截 CORS</a>- by est - Jul 18, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/07/weekly-issue-404.html">科技爱好者周刊（第 404 期）：你需要知道的 AI 内存知识</a>- by ruanyifeng - Jul 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11818">基于排序不等式的相似度指标</a>- by sci_spaces - Jul 16, 2026</li>
