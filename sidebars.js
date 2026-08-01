@@ -139,7 +139,6 @@ module.exports = {
           collapsed: true,
           items: [
             '学习/工程矩阵/工程矩阵笔记',
-            '学习/我的八股',
           ],
         },
       ],
