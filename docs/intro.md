@@ -79,6 +79,9 @@ image: /img/logo.svg
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=YogkysHgFmE"><img width="200px" src="http://img.youtube.com/vi/YogkysHgFmE/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=YogkysHgFmE">中国现在为什么出不来大作家？当批判成为“寻衅滋事”，当苦难被禁止讲述，文学还剩下什么？《呼吸秋千》[德] 家赫塔·米勒（Herta Müller）</a></td>
+<td>Aug 1, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=wq9hBES7Bq0"><img width="200px" src="http://img.youtube.com/vi/wq9hBES7Bq0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=wq9hBES7Bq0">中国人想变富，必须先给大脑“排毒”！功利式教育给了你饭碗，也夺走了你财务自由的机会；寒窗苦读二十年，一生活在温饱线……《金钱心理学》[美]摩根·豪泽尔（Morgan Housel）</a></td>
 <td>Jul 25, 2026</td></tr>
@@ -105,10 +108,7 @@ image: /img/logo.svg
 <td>Jun 27, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=x53Z0EvRk8s"><img width="200px" src="http://img.youtube.com/vi/x53Z0EvRk8s/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=x53Z0EvRk8s">安徽广德一司机撞倒母子三人引发当地民众悼念。父亲节官媒集体吹“人民勤务员”习近平吃苦耐劳，能扛二百斤麦子走十里山路不换肩的包帝2004年采访中却自爆：“我是什么上工干活都不去的”【雪花每日新闻】</a></td>
-<td>Jun 23, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=YdjUpXnbVK0"><img width="200px" src="http://img.youtube.com/vi/YdjUpXnbVK0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=YdjUpXnbVK0">香港前警司勾结英边境官员被重判10年，港人现场播放《喜气洋洋》。学术打假博主耿同学再开大招！大义灭亲举报北航杰青副院长常凌乾Nature论文低级造假 一月连挑多位院士杰青后直捅母校【雪花每日新闻】</a></td>
-<td>Jun 20, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jun 23, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
