@@ -80,6 +80,7 @@ h4 {
   overflow-y: hidden;
   -webkit-overflow-scrolling: touch;
   padding: 0.5rem 0;
+  max-width: 100%;
 }
 
 .katex-display > .katex {
@@ -98,4 +99,159 @@ img {
 figure img {
   display: block;
   margin: 0 auto;
+}
+
+/* ---------- Mobile: keep priority navbar links visible ---------- */
+@media (max-width: 996px) {
+  /*
+   * Docusaurus 默认把搜索做成 absolute 贴右，会和右侧导航文字重叠。
+   * 改回文档流，与「知识图谱 / 主站」并排排布。
+   */
+  .navbar__items--right {
+    flex-shrink: 0;
+    gap: 0.15rem;
+  }
+
+  .navbar__items--right [class*='navbarSearchContainer'] {
+    position: static;
+    right: auto;
+  }
+
+  .navbar__item.navbar-link-priority {
+    display: inline-flex !important;
+    align-items: center;
+    padding: 0 0.2rem;
+  }
+
+  .navbar__item.navbar-link-priority.navbar__link,
+  .navbar__link.navbar-link-priority {
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.25rem 0.35rem;
+    white-space: nowrap;
+  }
+
+  .navbar__title {
+    max-width: 4.5rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  /* Quick links pinned at top of mobile docs sidebar */
+  .mobile-quick-links {
+    margin: 0 0 0.35rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid var(--ifm-color-emphasis-200);
+  }
+
+  .mobile-quick-link {
+    font-weight: 700;
+    color: var(--ifm-color-primary) !important;
+  }
+
+  /* Content / layout breathing room */
+  .main-wrapper {
+    overflow-x: hidden;
+  }
+
+  article,
+  .markdown {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  figure {
+    margin-inline-start: 0;
+    margin-inline-end: 0;
+  }
+
+  .markdown table {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .markdown pre,
+  .theme-code-block,
+  div[class*='codeBlockContainer'] {
+    max-width: 100%;
+  }
+
+  .markdown pre {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    font-size: 0.85rem;
+  }
+
+  .markdown img,
+  .markdown video,
+  .markdown iframe {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .markdown .mermaid,
+  div[class*='docusaurus-mermaid'] {
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .theme-doc-markdown {
+    font-size: 0.95rem;
+  }
+
+  .pagination-nav {
+    gap: 0.5rem;
+  }
+
+  .pagination-nav__link {
+    padding: 0.75rem;
+  }
+
+  .theme-doc-footer {
+    font-size: 0.85rem;
+  }
+
+  .theme-doc-breadcrumbs,
+  .breadcrumbs {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    white-space: nowrap;
+  }
+
+  .katex {
+    font-size: 1em !important;
+  }
+
+  h1 {
+    font-size: 1.55rem;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+  }
+
+  h3 {
+    font-size: 1.15rem;
+  }
+
+  h4 {
+    font-size: 1.05rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar__item.navbar-link-priority.navbar__link,
+  .navbar__link.navbar-link-priority {
+    font-size: 0.75rem;
+    padding: 0.2rem 0.28rem;
+  }
+
+  .navbar__title {
+    max-width: 3.6rem;
+  }
 }

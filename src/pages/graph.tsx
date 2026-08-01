@@ -83,6 +83,7 @@ export default function KnowledgeGraphPage() {
     pan: false,
     moved: false,
     lastMouse: { x: 0, y: 0 },
+    pinchDist: 0,
     raf: 0 as number,
     W: 0,
     H: 0,
@@ -315,30 +316,7 @@ export default function KnowledgeGraphPage() {
     return () => window.removeEventListener('resize', onResize);
   }, []);
 
-  useEffect(() => {
-    const canvas = canvasRef.current;
-    if (!canvas) return;
-    const onWheelNative = (e: WheelEvent) => {
-      e.preventDefault();
-      const sim = simRef.current;
-      const wx = (sim as any)._wx as ((x: number) => number) | undefined;
-      const wy = (sim as any)._wy as ((y: number) => number) | undefined;
-      if (!wx || !wy) return;
-      const rect = canvas.getBoundingClientRect();
-      const px = e.clientX - rect.left;
-      const py = e.clientY - rect.top;
-      const wx0 = wx(px);
-      const wy0 = wy(py);
-      const factor = e.deltaY < 0 ? 1.12 : 1 / 1.12;
-      sim.scale = Math.min(3.2, Math.max(0.12, sim.scale * factor));
-      sim.offsetX = px - wx0 * sim.scale;
-      sim.offsetY = py - wy0 * sim.scale;
-    };
-    canvas.addEventListener('wheel', onWheelNative, { passive: false });
-    return () => canvas.removeEventListener('wheel', onWheelNative);
-  }, [data]);
-
-  const nodeAt = (px: number, py: number) => {
+  const nodeAt = useCallback((px: number, py: number, pad = 4) => {
     const sim = simRef.current;
     const sx = (sim as any)._sx as (x: number) => number;
     const sy = (sim as any)._sy as (y: number) => number;
@@ -346,17 +324,151 @@ export default function KnowledgeGraphPage() {
     if (!sx) return null;
     for (let i = sim.nodes.length - 1; i >= 0; i--) {
       const nd = sim.nodes[i];
-      const r = radiusOf(nd) * Math.max(0.45, sim.scale) + 4;
+      const r = radiusOf(nd) * Math.max(0.45, sim.scale) + pad;
       const dx = px - sx(nd.x);
       const dy = py - sy(nd.y);
       if (dx * dx + dy * dy <= r * r) return nd;
     }
     return null;
+  }, []);
+
+  const kick = useCallback(() => {
+    simRef.current.alpha = Math.max(simRef.current.alpha, 0.55);
+  }, []);
+
+  const zoomAt = useCallback((px: number, py: number, factor: number) => {
+    const sim = simRef.current;
+    const wx = (sim as any)._wx as ((x: number) => number) | undefined;
+    const wy = (sim as any)._wy as ((y: number) => number) | undefined;
+    if (!wx || !wy) {
+      sim.scale = Math.min(3.2, Math.max(0.12, sim.scale * factor));
+      return;
+    }
+    const wx0 = wx(px);
+    const wy0 = wy(py);
+    sim.scale = Math.min(3.2, Math.max(0.12, sim.scale * factor));
+    sim.offsetX = px - wx0 * sim.scale;
+    sim.offsetY = py - wy0 * sim.scale;
+  }, []);
+
+  const zoomByButton = (factor: number) => {
+    const sim = simRef.current;
+    zoomAt(sim.W / 2, sim.H / 2, factor);
   };
 
-  const kick = () => {
-    simRef.current.alpha = Math.max(simRef.current.alpha, 0.55);
-  };
+  useEffect(() => {
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+    const onWheelNative = (e: WheelEvent) => {
+      e.preventDefault();
+      const rect = canvas.getBoundingClientRect();
+      zoomAt(e.clientX - rect.left, e.clientY - rect.top, e.deltaY < 0 ? 1.12 : 1 / 1.12);
+    };
+    canvas.addEventListener('wheel', onWheelNative, { passive: false });
+    return () => canvas.removeEventListener('wheel', onWheelNative);
+  }, [data, zoomAt]);
+
+  useEffect(() => {
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+
+    const point = (t: Touch) => {
+      const rect = canvas.getBoundingClientRect();
+      return { x: t.clientX - rect.left, y: t.clientY - rect.top };
+    };
+
+    const onTouchStart = (e: TouchEvent) => {
+      const sim = simRef.current;
+      sim.moved = false;
+      if (e.touches.length === 2) {
+        const a = point(e.touches[0]);
+        const b = point(e.touches[1]);
+        sim.pinchDist = Math.hypot(a.x - b.x, a.y - b.y);
+        sim.dragNode = null;
+        sim.pan = false;
+        setTip(null);
+        return;
+      }
+      if (e.touches.length !== 1) return;
+      const p = point(e.touches[0]);
+      // Larger hit area on touch
+      const nd = nodeAt(p.x, p.y, 14);
+      if (nd) {
+        sim.dragNode = nd;
+      } else {
+        sim.pan = true;
+        sim.lastMouse = { x: p.x, y: p.y };
+      }
+    };
+
+    const onTouchMove = (e: TouchEvent) => {
+      e.preventDefault();
+      const sim = simRef.current;
+      const wx = (sim as any)._wx as (x: number) => number;
+      const wy = (sim as any)._wy as (y: number) => number;
+
+      if (e.touches.length === 2) {
+        const a = point(e.touches[0]);
+        const b = point(e.touches[1]);
+        const dist = Math.hypot(a.x - b.x, a.y - b.y);
+        if (sim.pinchDist > 0) {
+          const midX = (a.x + b.x) / 2;
+          const midY = (a.y + b.y) / 2;
+          zoomAt(midX, midY, dist / sim.pinchDist);
+          sim.moved = true;
+        }
+        sim.pinchDist = dist;
+        return;
+      }
+
+      if (e.touches.length !== 1) return;
+      const p = point(e.touches[0]);
+      if (sim.dragNode && wx) {
+        sim.moved = true;
+        sim.dragNode.x = wx(p.x);
+        sim.dragNode.y = wy(p.y);
+        sim.dragNode.vx = 0;
+        sim.dragNode.vy = 0;
+        kick();
+      } else if (sim.pan) {
+        const dx = p.x - sim.lastMouse.x;
+        const dy = p.y - sim.lastMouse.y;
+        if (Math.abs(dx) + Math.abs(dy) > 2) sim.moved = true;
+        sim.offsetX += dx;
+        sim.offsetY += dy;
+        sim.lastMouse = { x: p.x, y: p.y };
+      }
+    };
+
+    const onTouchEnd = (e: TouchEvent) => {
+      const sim = simRef.current;
+      if (e.touches.length === 0) {
+        if (!sim.moved && sim.dragNode) {
+          history.push(docHref(sim.dragNode.id));
+        }
+        sim.dragNode = null;
+        sim.pan = false;
+        sim.pinchDist = 0;
+      } else if (e.touches.length === 1) {
+        const p = point(e.touches[0]);
+        sim.pinchDist = 0;
+        sim.dragNode = null;
+        sim.pan = true;
+        sim.lastMouse = { x: p.x, y: p.y };
+      }
+    };
+
+    canvas.addEventListener('touchstart', onTouchStart, { passive: true });
+    canvas.addEventListener('touchmove', onTouchMove, { passive: false });
+    canvas.addEventListener('touchend', onTouchEnd);
+    canvas.addEventListener('touchcancel', onTouchEnd);
+    return () => {
+      canvas.removeEventListener('touchstart', onTouchStart);
+      canvas.removeEventListener('touchmove', onTouchMove);
+      canvas.removeEventListener('touchend', onTouchEnd);
+      canvas.removeEventListener('touchcancel', onTouchEnd);
+    };
+  }, [data, history, zoomAt, nodeAt, kick]);
 
   const onMouseDown = (e: React.MouseEvent<HTMLCanvasElement>) => {
     const canvas = canvasRef.current!;
@@ -454,8 +566,16 @@ export default function KnowledgeGraphPage() {
                 checked={showIsolated}
                 onChange={(e) => setShowIsolated(e.target.checked)}
               />
-              显示孤立节点
+              孤立节点
             </label>
+            <div className="kg-zoom">
+              <button type="button" className="kg-btn kg-btn-icon" onClick={() => zoomByButton(1 / 1.25)} aria-label="缩小">
+                −
+              </button>
+              <button type="button" className="kg-btn kg-btn-icon" onClick={() => zoomByButton(1.25)} aria-label="放大">
+                +
+              </button>
+            </div>
             <button type="button" className="kg-btn" onClick={() => startSimulation()}>
               重新布局
             </button>
@@ -484,7 +604,8 @@ export default function KnowledgeGraphPage() {
             </div>
           )}
           <div className="kg-legend">
-            滚轮缩放 · 拖拽节点 · 点击打开 · 拖空白平移
+            <span className="kg-hint-desktop">滚轮缩放 · 拖拽节点 · 点击打开 · 拖空白平移</span>
+            <span className="kg-hint-mobile">双指缩放 · 拖拽平移 · 点按打开</span>
             <div className="kg-swatches">
               {(data?.categories || [])
                 .filter((c) => category === '全部' || c === category)
@@ -504,6 +625,7 @@ export default function KnowledgeGraphPage() {
           display: flex;
           flex-direction: column;
           height: calc(100vh - var(--ifm-navbar-height));
+          height: calc(100dvh - var(--ifm-navbar-height));
           background: var(--ifm-background-color);
         }
         .kg-toolbar {
@@ -516,7 +638,7 @@ export default function KnowledgeGraphPage() {
           border-bottom: 1px solid var(--ifm-color-emphasis-200);
           background: var(--ifm-background-surface-color);
         }
-        .kg-toolbar-left { display: flex; align-items: baseline; gap: 12px; }
+        .kg-toolbar-left { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
         .kg-title { margin: 0; font-size: 1.15rem; font-weight: 700; }
         .kg-sub { font-size: 12px; color: var(--ifm-color-emphasis-600); }
         .kg-toolbar-right { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
@@ -530,11 +652,13 @@ export default function KnowledgeGraphPage() {
           padding: 4px 8px;
           background: var(--ifm-background-color);
           color: var(--ifm-font-color-base);
+          max-width: 42vw;
         }
         .kg-check {
           display: flex; align-items: center; gap: 6px;
           font-size: 13px; user-select: none;
         }
+        .kg-zoom { display: flex; gap: 4px; }
         .kg-btn {
           border: 1px solid var(--ifm-color-emphasis-300);
           background: var(--ifm-background-color);
@@ -543,6 +667,14 @@ export default function KnowledgeGraphPage() {
           padding: 5px 12px;
           font-size: 13px;
           cursor: pointer;
+          min-height: 32px;
+        }
+        .kg-btn-icon {
+          width: 36px;
+          padding: 0;
+          font-size: 18px;
+          line-height: 1;
+          font-weight: 600;
         }
         .kg-btn:hover { border-color: var(--ifm-color-primary); color: var(--ifm-color-primary); }
         .kg-error {
@@ -556,12 +688,14 @@ export default function KnowledgeGraphPage() {
           position: relative;
           overflow: hidden;
           min-height: 320px;
+          touch-action: none;
         }
         .kg-canvas {
           display: block;
           width: 100%;
           height: 100%;
           cursor: grab;
+          touch-action: none;
         }
         .kg-canvas:active { cursor: grabbing; }
         .kg-tip {
@@ -591,6 +725,7 @@ export default function KnowledgeGraphPage() {
           padding: 8px 10px;
           max-width: min(420px, calc(100% - 28px));
         }
+        .kg-hint-mobile { display: none; }
         .kg-swatches {
           display: flex;
           flex-wrap: wrap;
@@ -609,8 +744,23 @@ export default function KnowledgeGraphPage() {
           display: inline-block;
         }
         @media (max-width: 640px) {
-          .kg-toolbar { padding: 10px 12px; }
+          .kg-toolbar { padding: 8px 10px; gap: 8px; }
+          .kg-toolbar-right { gap: 8px; width: 100%; }
           .kg-title { font-size: 1rem; }
+          .kg-sub { font-size: 11px; }
+          .kg-field, .kg-check { font-size: 12px; }
+          .kg-btn { padding: 6px 10px; font-size: 12px; }
+          .kg-legend {
+            left: 8px;
+            right: 8px;
+            bottom: 8px;
+            max-width: none;
+            padding: 6px 8px;
+            font-size: 11px;
+          }
+          .kg-hint-desktop { display: none; }
+          .kg-hint-mobile { display: inline; }
+          .kg-tip { max-width: 70vw; }
         }
       `}</style>
     </Layout>
