@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25246.html">每个人心中都有……</a>- by mobius - Aug 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25236.html">该不该让 AI 参与写作？</a>- by mobius - Jul 31, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/07/weekly-issue-406.html">科技爱好者周刊（第 406 期）：道可，道非，常道</a>- by ruanyifeng - Jul 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-26">飞书并入豆包，文档是否减少？</a>- by est - Jul 30, 2026</li>
@@ -39,7 +40,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/07/weekly-issue-405.html">科技爱好者周刊（第 405 期）：资源，社会公平与算力</a>- by ruanyifeng - Jul 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-30">iosevka字体让中文 ASCII diagram 图表对齐</a>- by est - Jul 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25130.html">AI 还原已故亲人，也制造精神病人？II</a>- by mobius - Jul 23, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25126.html">AI 还原已故亲人，也制造精神病人？I</a>- by mobius - Jul 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11823">将Softmax Attention线性化为Gated DeltaNet</a>- by sci_spaces - Jul 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-29">为什么 Github OAuth 故意拦截 CORS</a>- by est - Jul 18, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/07/weekly-issue-404.html">科技爱好者周刊（第 404 期）：你需要知道的 AI 内存知识</a>- by ruanyifeng - Jul 16, 2026</li>
