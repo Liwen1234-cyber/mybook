@@ -4,9 +4,10 @@
   "private": true,
   "scripts": {
     "docusaurus": "docusaurus",
-    "prestart": "node scripts/convert-ipynb.js",
+    "prestart": "node scripts/convert-ipynb.js && node scripts/build-graph-data.js",
     "start": "docusaurus start",
-    "build": "node scripts/convert-ipynb.js && docusaurus build",
+    "build": "node scripts/convert-ipynb.js && node scripts/build-graph-data.js && docusaurus build",
+    "graph": "node scripts/build-graph-data.js",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy",
     "clear": "docusaurus clear",

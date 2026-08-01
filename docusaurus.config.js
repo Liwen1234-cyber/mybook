@@ -120,6 +120,11 @@ module.exports = {
       },
       items: [
         {
+          to: '/graph',
+          label: '知识图谱',
+          position: 'right',
+        },
+        {
           href: 'https://minddiy.top',
           label: 'Main site',
           position: 'right',

@@ -35,7 +35,7 @@ jobs:
           path: |
             .docusaurus
             build
-          key: ${{ runner.os }}-docusaurus-build-${{ hashFiles('package-lock.json', 'docs/**', 'src/**') }}
+          key: ${{ runner.os }}-docusaurus-build-${{ hashFiles('package-lock.json', 'docs/**', 'src/**', 'scripts/**', 'static/**', 'docusaurus.config.js', 'sidebars.js', 'package.json') }}
           restore-keys: |
             ${{ runner.os }}-docusaurus-build-
 
