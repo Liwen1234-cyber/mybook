@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-27">“畜牲”</a>- by est - Aug 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25271.html">流动性时代与未来休克</a>- by mobius - Aug 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/2026/08/02/25253/">≡ 006｜这一周莫比乌斯环转到了哪里？</a>- by mobius - Aug 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25246.html">每个人心中都有……</a>- by mobius - Aug 1, 2026</li>
@@ -61,8 +62,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/06/anthropic.html">Dario Amodei：AI 开源是伪命题</a>- by ruanyifeng - Jun 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xian-dai-ying-xiong-hao-lai-wu/">论现代英雄：来自好莱坞的一些例子</a>- by stephenleng - Jun 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-24">我的 Vibe Coding 最佳实践——ADR文档</a>- by est - Jun 26, 2026</li>
-<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E8%83%A1%E5%A1%9E%E5%B0%94%E7%9A%84%E7%8E%B0%E8%B1%A1%E5%AD%A6%E5%88%B0%E5%BA%95%E5%9C%A8%E8%AE%B2%E4%BB%80%E4%B9%88/">胡塞尔：现象学到底在讲什么？</a>- by bltx - Jun 26, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11787">矩阵函数近似中的暴力美学</a>- by sci_spaces - Jun 25, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E8%83%A1%E5%A1%9E%E5%B0%94%E7%9A%84%E7%8E%B0%E8%B1%A1%E5%AD%A6%E5%88%B0%E5%BA%95%E5%9C%A8%E8%AE%B2%E4%BB%80%E4%B9%88/">胡塞尔：现象学到底在讲什么？</a>- by bltx - Jun 26, 2026</li><!-- BLOG:END -->
 
 </details>
 
