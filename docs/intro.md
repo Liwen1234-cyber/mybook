@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25297.html">活、货、与神</a>- by mobius - Aug 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25290.html">找到那件值得“浪费一生”的事情</a>- by mobius - Aug 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11848">简单谈谈K3的MoE和Attention</a>- by sci_spaces - Aug 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25282.html">未来休克并不只是发生在未来</a>- by mobius - Aug 4, 2026</li>
@@ -37,7 +38,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25187.html">博客一定要为读者负责吗？IV</a>- by mobius - Jul 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11833">解构Scaling Law：优化、架构、数据的三重奏</a>- by sci_spaces - Jul 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25183.html">博客一定要为读者负责吗？III</a>- by mobius - Jul 29, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25179.html">博客一定要为读者负责吗？II</a>- by mobius - Jul 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-25">从菲尔兹奖谈「包养」</a>- by est - Jul 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/tan-tan-hang-zhou/">谈谈杭州</a>- by stephenleng - Jul 26, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/07/weekly-issue-405.html">科技爱好者周刊（第 405 期）：资源，社会公平与算力</a>- by ruanyifeng - Jul 24, 2026</li>
