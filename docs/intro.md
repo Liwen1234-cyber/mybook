@@ -23,7 +23,9 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-31">邮箱生态调研2026</a>- by est - Aug 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25302.html">套皮</a>- by mobius - Aug 7, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-407.html">科技爱好者周刊（第 407 期）：国家为什么需要开源软件？</a>- by ruanyifeng - Aug 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25297.html">活、货、与神</a>- by mobius - Aug 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25290.html">找到那件值得“浪费一生”的事情</a>- by mobius - Aug 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11848">简单谈谈K3的MoE和Attention</a>- by sci_spaces - Aug 4, 2026</li>
@@ -60,9 +62,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-22">唯物主义「天命」论</a>- by est - Jul 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E8%A5%BF%E6%96%B9%E5%93%B2%E5%AD%A6%E5%8F%B2%E5%85%B6%E5%AE%9E%E6%98%AF%E4%B8%80%E9%83%A8%E4%BA%BA%E7%B1%BB%E4%B8%8D%E6%96%AD%E5%A4%B1%E5%8E%BB%E7%A1%AE%E5%AE%9A%E6%80%A7%E7%9A%84%E5%8E%86%E5%8F%B2/">总序：西方哲学史，其实是一部人类不断失去确定性的历史</a>- by bltx - Jul 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E5%9B%9B%E6%B8%A1%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E5%BD%A2%E6%97%A0%E9%AD%82/">电影《四渡》为什么那么难看，因为有形无魂</a>- by bltx - Jul 1, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/06/anthropic.html">Dario Amodei：AI 开源是伪命题</a>- by ruanyifeng - Jun 30, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xian-dai-ying-xiong-hao-lai-wu/">论现代英雄：来自好莱坞的一些例子</a>- by stephenleng - Jun 26, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-24">我的 Vibe Coding 最佳实践——ADR文档</a>- by est - Jun 26, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/xian-dai-ying-xiong-hao-lai-wu/">论现代英雄：来自好莱坞的一些例子</a>- by stephenleng - Jun 26, 2026</li><!-- BLOG:END -->
 
 </details>
 
