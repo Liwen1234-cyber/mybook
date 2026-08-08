@@ -79,6 +79,9 @@ image: /img/logo.svg
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=jDHNWHBiWvM"><img width="200px" src="http://img.youtube.com/vi/jDHNWHBiWvM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=jDHNWHBiWvM">现在的赚钱谋生，已经和经典资本主义时代不同了。很多人都发现了，只是没人告诉你。</a></td>
+<td>Aug 8, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=YogkysHgFmE"><img width="200px" src="http://img.youtube.com/vi/YogkysHgFmE/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=YogkysHgFmE">中国现在为什么出不来大作家？当批判成为“寻衅滋事”，当苦难被禁止讲述，文学还剩下什么？《呼吸秋千》[德] 家赫塔·米勒（Herta Müller）</a></td>
 <td>Aug 1, 2026</td></tr>
@@ -105,10 +108,7 @@ image: /img/logo.svg
 <td>Jun 27, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=bhlJPNur8JI"><img width="200px" src="http://img.youtube.com/vi/bhlJPNur8JI/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=bhlJPNur8JI">日本年轻人的苦，和中国年轻人的苦，根本不是一回事……《社会为什么对年轻人冷酷无情》[日]山田昌弘</a></td>
-<td>Jun 27, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=x53Z0EvRk8s"><img width="200px" src="http://img.youtube.com/vi/x53Z0EvRk8s/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=x53Z0EvRk8s">安徽广德一司机撞倒母子三人引发当地民众悼念。父亲节官媒集体吹“人民勤务员”习近平吃苦耐劳，能扛二百斤麦子走十里山路不换肩的包帝2004年采访中却自爆：“我是什么上工干活都不去的”【雪花每日新闻】</a></td>
-<td>Jun 23, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jun 27, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
