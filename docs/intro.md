@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25356.html">现在几点？</a>- by mobius - Aug 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25346.html">污染源</a>- by mobius - Aug 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25339.html">事儿逼提喻法</a>- by mobius - Aug 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11854">除了交叉熵，LM Loss还有什么选择？</a>- by sci_spaces - Aug 9, 2026</li>
@@ -38,7 +39,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25282.html">未来休克并不只是发生在未来</a>- by mobius - Aug 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25277.html">知了 II</a>- by mobius - Aug 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-27">“畜牲”</a>- by est - Aug 3, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25271.html">流动性时代与未来休克</a>- by mobius - Aug 3, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/07/weekly-issue-406.html">科技爱好者周刊（第 406 期）：道可，道非，常道</a>- by ruanyifeng - Jul 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-26">飞书并入豆包，文档是否减少？</a>- by est - Jul 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11833">解构Scaling Law：优化、架构、数据的三重奏</a>- by sci_spaces - Jul 29, 2026</li>
