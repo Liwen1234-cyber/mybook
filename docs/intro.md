@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25388.html">中式番茄炒鸡蛋吃多了也会腻</a>- by mobius - Aug 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25378.html">去日你自己吧</a>- by mobius - Aug 14, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-408.html">科技爱好者周刊（第 408 期）：你需要知道的 AI 缓存知识</a>- by ruanyifeng - Aug 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25371.html">当一只章鱼在一间全是镜子的房间会如何理解自己？</a>- by mobius - Aug 13, 2026</li>
@@ -37,7 +38,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25302.html">套皮</a>- by mobius - Aug 7, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-407.html">科技爱好者周刊（第 407 期）：国家为什么需要开源软件？</a>- by ruanyifeng - Aug 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25297.html">活、货、与神</a>- by mobius - Aug 6, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25290.html">找到那件值得“浪费一生”的事情</a>- by mobius - Aug 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11848">简单谈谈K3的MoE和Attention</a>- by sci_spaces - Aug 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-27">“畜牲”</a>- by est - Aug 3, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/07/weekly-issue-406.html">科技爱好者周刊（第 406 期）：道可，道非，常道</a>- by ruanyifeng - Jul 31, 2026</li>
