@@ -79,6 +79,9 @@ image: /img/logo.svg
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=jPVfLdSrWZs"><img width="200px" src="http://img.youtube.com/vi/jPVfLdSrWZs/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=jPVfLdSrWZs">虽然小粉红肯定不会看这支影片，但这里就有他们又蠢又坏的原因——为何AI时代，无知的人反而越来越多？苏格拉底早已在2400年前看透一切……《回忆苏格拉底》[古希腊]色诺芬</a></td>
+<td>Aug 15, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=jDHNWHBiWvM"><img width="200px" src="http://img.youtube.com/vi/jDHNWHBiWvM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=jDHNWHBiWvM">现在的赚钱谋生，已经和经典资本主义时代不同了。很多人都发现了，只是没人告诉你。</a></td>
 <td>Aug 8, 2026</td></tr>
@@ -105,9 +108,6 @@ image: /img/logo.svg
 <td>Jun 28, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=J8FDzzQ7qRg"><img width="200px" src="http://img.youtube.com/vi/J8FDzzQ7qRg/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=J8FDzzQ7qRg">抖音博主倒放香港街头“集体后退”，配罗大佑禁歌《皇后大道东》，账号直接被封！一次得罪三国，中国博主埃及“烧钱”炫耀！假冒日本人用冥币骗小孩买零食，还发评论嘲笑“他们真不认识”【雪花每日新闻】</a></td>
-<td>Jun 27, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=bhlJPNur8JI"><img width="200px" src="http://img.youtube.com/vi/bhlJPNur8JI/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=bhlJPNur8JI">日本年轻人的苦，和中国年轻人的苦，根本不是一回事……《社会为什么对年轻人冷酷无情》[日]山田昌弘</a></td>
 <td>Jun 27, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
