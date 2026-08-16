@@ -23,6 +23,8 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-33">git fetch 实现断点续传</a>- by est - Aug 16, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25394.html">≡ 008｜这一周莫比乌斯环转到了哪里？</a>- by mobius - Aug 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25388.html">中式番茄炒鸡蛋吃多了也会腻</a>- by mobius - Aug 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25378.html">去日你自己吧</a>- by mobius - Aug 14, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-408.html">科技爱好者周刊（第 408 期）：你需要知道的 AI 缓存知识</a>- by ruanyifeng - Aug 13, 2026</li>
@@ -37,7 +39,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-31">邮箱生态调研2026</a>- by est - Aug 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25302.html">套皮</a>- by mobius - Aug 7, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-407.html">科技爱好者周刊（第 407 期）：国家为什么需要开源软件？</a>- by ruanyifeng - Aug 7, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25297.html">活、货、与神</a>- by mobius - Aug 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11848">简单谈谈K3的MoE和Attention</a>- by sci_spaces - Aug 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-27">“畜牲”</a>- by est - Aug 3, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/07/weekly-issue-406.html">科技爱好者周刊（第 406 期）：道可，道非，常道</a>- by ruanyifeng - Jul 31, 2026</li>
@@ -61,8 +62,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-23">或许「数羊」真是个有效的入睡法</a>- by est - Jul 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11804">让炼丹更科学一些（七）：步长调度与权重平均</a>- by sci_spaces - Jul 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E4%BB%8E%E7%A5%9E%E8%AF%9D%E5%88%B0%E7%90%86%E6%80%A7%E5%93%B2%E5%AD%A6%E5%A6%82%E4%BD%95%E5%9C%A8%E5%8F%A4%E5%B8%8C%E8%85%8A%E8%AF%9E%E7%94%9F/">第一讲丨希腊哲学的诞生：人第一次不再用神话解释世界</a>- by bltx - Jul 3, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-22">唯物主义「天命」论</a>- by est - Jul 2, 2026</li>
-<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E8%A5%BF%E6%96%B9%E5%93%B2%E5%AD%A6%E5%8F%B2%E5%85%B6%E5%AE%9E%E6%98%AF%E4%B8%80%E9%83%A8%E4%BA%BA%E7%B1%BB%E4%B8%8D%E6%96%AD%E5%A4%B1%E5%8E%BB%E7%A1%AE%E5%AE%9A%E6%80%A7%E7%9A%84%E5%8E%86%E5%8F%B2/">总序：西方哲学史，其实是一部人类不断失去确定性的历史</a>- by bltx - Jul 2, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-22">唯物主义「天命」论</a>- by est - Jul 2, 2026</li><!-- BLOG:END -->
 
 </details>
 
