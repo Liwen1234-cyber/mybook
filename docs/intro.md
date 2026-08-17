@@ -23,6 +23,9 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25433.html">遛猫</a>- by mobius - Aug 17, 2026</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11864">流形上的最速下降：7. Stiefel的解析解</a>- by sci_spaces - Aug 17, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25416.html">过剩信息，剥夺我</a>- by mobius - Aug 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-33">git fetch 实现断点续传</a>- by est - Aug 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25394.html">≡ 008｜这一周莫比乌斯环转到了哪里？</a>- by mobius - Aug 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25388.html">中式番茄炒鸡蛋吃多了也会腻</a>- by mobius - Aug 15, 2026</li>
@@ -35,9 +38,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11854">除了交叉熵，LM Loss还有什么选择？</a>- by sci_spaces - Aug 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25321.html">≡ 007｜这一周莫比乌斯环转到了哪里？</a>- by mobius - Aug 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-32">继续搓英汉双解词典v3</a>- by est - Aug 8, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25310.html">宝可梦能够被神圣化吗？</a>- by mobius - Aug 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-31">邮箱生态调研2026</a>- by est - Aug 7, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25302.html">套皮</a>- by mobius - Aug 7, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-407.html">科技爱好者周刊（第 407 期）：国家为什么需要开源软件？</a>- by ruanyifeng - Aug 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11848">简单谈谈K3的MoE和Attention</a>- by sci_spaces - Aug 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-27">“畜牲”</a>- by est - Aug 3, 2026</li>
@@ -61,8 +62,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-25">[AI] curl -NT. 导致100% CPU原因</a>- by est - Jul 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-23">或许「数羊」真是个有效的入睡法</a>- by est - Jul 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11804">让炼丹更科学一些（七）：步长调度与权重平均</a>- by sci_spaces - Jul 6, 2026</li>
-<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E4%BB%8E%E7%A5%9E%E8%AF%9D%E5%88%B0%E7%90%86%E6%80%A7%E5%93%B2%E5%AD%A6%E5%A6%82%E4%BD%95%E5%9C%A8%E5%8F%A4%E5%B8%8C%E8%85%8A%E8%AF%9E%E7%94%9F/">第一讲丨希腊哲学的诞生：人第一次不再用神话解释世界</a>- by bltx - Jul 3, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-22">唯物主义「天命」论</a>- by est - Jul 2, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E4%BB%8E%E7%A5%9E%E8%AF%9D%E5%88%B0%E7%90%86%E6%80%A7%E5%93%B2%E5%AD%A6%E5%A6%82%E4%BD%95%E5%9C%A8%E5%8F%A4%E5%B8%8C%E8%85%8A%E8%AF%9E%E7%94%9F/">第一讲丨希腊哲学的诞生：人第一次不再用神话解释世界</a>- by bltx - Jul 3, 2026</li><!-- BLOG:END -->
 
 </details>
 
