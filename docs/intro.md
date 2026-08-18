@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25423.html">门缝</a>- by mobius - Aug 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25433.html">遛猫</a>- by mobius - Aug 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11864">流形上的最速下降：7. Stiefel的解析解</a>- by sci_spaces - Aug 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25416.html">过剩信息，剥夺我</a>- by mobius - Aug 17, 2026</li>
@@ -36,7 +37,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25346.html">污染源</a>- by mobius - Aug 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25339.html">事儿逼提喻法</a>- by mobius - Aug 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11854">除了交叉熵，LM Loss还有什么选择？</a>- by sci_spaces - Aug 9, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25321.html">≡ 007｜这一周莫比乌斯环转到了哪里？</a>- by mobius - Aug 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-32">继续搓英汉双解词典v3</a>- by est - Aug 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-31">邮箱生态调研2026</a>- by est - Aug 7, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-407.html">科技爱好者周刊（第 407 期）：国家为什么需要开源软件？</a>- by ruanyifeng - Aug 7, 2026</li>
