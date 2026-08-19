@@ -23,6 +23,8 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/jie-gou-xian-feng-zhu-yi/">日常生活中的结构先锋主义：以女权主义和批判性别理论为例</a>- by stephenleng - Aug 19, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25428.html">房主任塌人筑房</a>- by mobius - Aug 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25423.html">门缝</a>- by mobius - Aug 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25433.html">遛猫</a>- by mobius - Aug 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11864">流形上的最速下降：7. Stiefel的解析解</a>- by sci_spaces - Aug 17, 2026</li>
@@ -35,7 +37,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25371.html">当一只章鱼在一间全是镜子的房间会如何理解自己？</a>- by mobius - Aug 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25356.html">现在几点？</a>- by mobius - Aug 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25346.html">污染源</a>- by mobius - Aug 11, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25339.html">事儿逼提喻法</a>- by mobius - Aug 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11854">除了交叉熵，LM Loss还有什么选择？</a>- by sci_spaces - Aug 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-32">继续搓英汉双解词典v3</a>- by est - Aug 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-31">邮箱生态调研2026</a>- by est - Aug 7, 2026</li>
@@ -61,8 +62,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-26">grep vs sqlite 谁更适合微信聊天记录？</a>- by est - Jul 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-25">[AI] curl -NT. 导致100% CPU原因</a>- by est - Jul 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-23">或许「数羊」真是个有效的入睡法</a>- by est - Jul 6, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11804">让炼丹更科学一些（七）：步长调度与权重平均</a>- by sci_spaces - Jul 6, 2026</li>
-<li style="padding-left: 20px;"><a href="https://bltx.fyi/posts/%E4%BB%8E%E7%A5%9E%E8%AF%9D%E5%88%B0%E7%90%86%E6%80%A7%E5%93%B2%E5%AD%A6%E5%A6%82%E4%BD%95%E5%9C%A8%E5%8F%A4%E5%B8%8C%E8%85%8A%E8%AF%9E%E7%94%9F/">第一讲丨希腊哲学的诞生：人第一次不再用神话解释世界</a>- by bltx - Jul 3, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11804">让炼丹更科学一些（七）：步长调度与权重平均</a>- by sci_spaces - Jul 6, 2026</li><!-- BLOG:END -->
 
 </details>
 
