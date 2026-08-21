@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-409.html">科技爱好者周刊（第 409 期）：程序员的职业未来</a>- by ruanyifeng - Aug 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25454.html">丁达尔</a>- by mobius - Aug 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25443.html">独树不成林，牛来人来疯</a>- by mobius - Aug 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/jie-gou-xian-feng-zhu-yi/">日常生活中的结构先锋主义：以女权主义和批判性别理论为例</a>- by stephenleng - Aug 19, 2026</li>
@@ -57,7 +58,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11814">LogSumExp和Softmax的泰勒展开</a>- by sci_spaces - Jul 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-28">gitweets改版，复刻微信「朋友圈」</a>- by est - Jul 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-27">MiMoCode 干完活儿发通知</a>- by est - Jul 11, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/07/weekly-issue-403.html">科技爱好者周刊（第 403 期）：为什么 Dropbox 不成功</a>- by ruanyifeng - Jul 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-24">写作能力和 locate cost</a>- by est - Jul 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-26">grep vs sqlite 谁更适合微信聊天记录？</a>- by est - Jul 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-25">[AI] curl -NT. 导致100% CPU原因</a>- by est - Jul 8, 2026</li>
