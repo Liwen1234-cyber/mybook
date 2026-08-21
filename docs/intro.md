@@ -23,6 +23,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25460.html">骂人最脏的那句，也是骂自己最狠的那句</a>- by mobius - Aug 21, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-409.html">科技爱好者周刊（第 409 期）：程序员的职业未来</a>- by ruanyifeng - Aug 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25454.html">丁达尔</a>- by mobius - Aug 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25443.html">独树不成林，牛来人来疯</a>- by mobius - Aug 20, 2026</li>
@@ -37,7 +38,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25388.html">中式番茄炒鸡蛋吃多了也会腻</a>- by mobius - Aug 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25378.html">去日你自己吧</a>- by mobius - Aug 14, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-408.html">科技爱好者周刊（第 408 期）：你需要知道的 AI 缓存知识</a>- by ruanyifeng - Aug 13, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25371.html">当一只章鱼在一间全是镜子的房间会如何理解自己？</a>- by mobius - Aug 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11854">除了交叉熵，LM Loss还有什么选择？</a>- by sci_spaces - Aug 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-32">继续搓英汉双解词典v3</a>- by est - Aug 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-31">邮箱生态调研2026</a>- by est - Aug 7, 2026</li>
