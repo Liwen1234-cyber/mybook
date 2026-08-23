@@ -23,6 +23,8 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11875">动量的新理解：逼近特征层面的梯度下降</a>- by sci_spaces - Aug 23, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25474.html">关于死本能</a>- by mobius - Aug 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25466.html">丁达尔 II</a>- by mobius - Aug 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25460.html">骂人最脏的那句，也是骂自己最狠的那句</a>- by mobius - Aug 21, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-409.html">科技爱好者周刊（第 409 期）：程序员的职业未来</a>- by ruanyifeng - Aug 20, 2026</li>
@@ -36,7 +38,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25416.html">过剩信息，剥夺我</a>- by mobius - Aug 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-33">git fetch 实现断点续传</a>- by est - Aug 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25394.html">≡ 008｜这一周莫比乌斯环转到了哪里？</a>- by mobius - Aug 16, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25388.html">中式番茄炒鸡蛋吃多了也会腻</a>- by mobius - Aug 15, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-408.html">科技爱好者周刊（第 408 期）：你需要知道的 AI 缓存知识</a>- by ruanyifeng - Aug 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11854">除了交叉熵，LM Loss还有什么选择？</a>- by sci_spaces - Aug 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-32">继续搓英汉双解词典v3</a>- by est - Aug 8, 2026</li>
@@ -61,8 +62,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-24">写作能力和 locate cost</a>- by est - Jul 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-26">grep vs sqlite 谁更适合微信聊天记录？</a>- by est - Jul 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-25">[AI] curl -NT. 导致100% CPU原因</a>- by est - Jul 8, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-23">或许「数羊」真是个有效的入睡法</a>- by est - Jul 6, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11804">让炼丹更科学一些（七）：步长调度与权重平均</a>- by sci_spaces - Jul 6, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-23">或许「数羊」真是个有效的入睡法</a>- by est - Jul 6, 2026</li><!-- BLOG:END -->
 
 </details>
 
