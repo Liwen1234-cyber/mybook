@@ -79,6 +79,9 @@ image: /img/logo.svg
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=-F4oPVIbiUY"><img width="200px" src="http://img.youtube.com/vi/-F4oPVIbiUY/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=-F4oPVIbiUY">锐评一下诺兰版《奥德赛》，嘴毒慎入！我为何沉迷于希腊神话？古代世界最卓越的希腊人，为何偏偏是一群绝望的悲观主义者？</a></td>
+<td>Aug 29, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=9TNZFpnil_E"><img width="200px" src="http://img.youtube.com/vi/9TNZFpnil_E/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=9TNZFpnil_E">为什么有人怀念计划经济时代？为什么有人愿意牺牲隐私换取便利、牺牲自由换取舒适？读懂人的欲望，就读懂了整个社会！《简单的激情》[法]安妮·埃尔诺</a></td>
 <td>Aug 22, 2026</td></tr>
@@ -105,10 +108,7 @@ image: /img/logo.svg
 <td>Jul 11, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=sQSn6vptj-o"><img width="200px" src="http://img.youtube.com/vi/sQSn6vptj-o/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=sQSn6vptj-o">为什么在中国长大的孩子，一生再也无法感受到幸福？功利教育制造的创伤，远超任何人的想象！揭开心灵伤疤，直面教育之恶——《人生中不可不想的事》[印度] 克里希那穆提（ Krishnamurti）</a></td>
-<td>Jul 4, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=_h_qpASXgEM"><img width="200px" src="http://img.youtube.com/vi/_h_qpASXgEM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=_h_qpASXgEM">北京中信大厦“中国尊”遭小飞机撞击，距离 官方通报驾驶员死亡13人受伤【雪花每日新闻】</a></td>
-<td>Jun 28, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jul 4, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
