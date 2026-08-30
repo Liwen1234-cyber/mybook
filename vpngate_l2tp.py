@@ -22,6 +22,8 @@ SECTION_RE = re.compile(
     re.S,
 )
 TOP_N = 10
+MAX_UPTIME_DAYS = 30
+MAX_UPTIME_MINUTES = MAX_UPTIME_DAYS * 1440
 # Lower weighted score is better. Uptime gets the heaviest weight so long-lived
 # academic nodes do not dominate just because they have few sessions.
 WEIGHT_SESSIONS = 0.30
@@ -114,6 +116,10 @@ def scrape_l2tp_servers(html):
         seen.add(ip)
 
         session_text = cell_text(cells[2])
+        uptime_min = parse_uptime_minutes(session_text)
+        if uptime_min is None or uptime_min > MAX_UPTIME_MINUTES:
+            continue
+
         quality_text = cell_text(cells[3])
         hostname = host_text.split(ip)[0].strip() or ip
         sessions = parse_int(r'(\d+)\s*sessions?', session_text)
@@ -123,7 +129,7 @@ def scrape_l2tp_servers(html):
             'country': country,
             'hostname': hostname,
             'sessions': sessions,
-            'uptime_min': parse_uptime_minutes(session_text),
+            'uptime_min': uptime_min,
             'ping': ping,
         })
 
@@ -195,7 +201,7 @@ def render_block(servers, updated_at):
     return (
         '更新于 {updated_at}\n\n'
         '{start}\n'
-        '[VPN Gate](https://www.vpngate.net/en/) · L2TP/IPsec · '
+        '[VPN Gate](https://www.vpngate.net/en/) · L2TP/IPsec · 运行 ≤{max_days} 天 · '
         '加权分(会话 {w_s:.0%} / 运行 {w_u:.0%} / Ping {w_p:.0%}，越小越好)\n\n'
         '{body}\n'
         '{end}'
@@ -204,6 +210,7 @@ def render_block(servers, updated_at):
         end=END_MARK,
         updated_at=updated_at,
         body=body,
+        max_days=MAX_UPTIME_DAYS,
         w_s=WEIGHT_SESSIONS,
         w_u=WEIGHT_UPTIME,
         w_p=WEIGHT_PING,
