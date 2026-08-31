@@ -37,6 +37,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-35">The httpx 1.0 situation</a>- by est - Aug 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11879">让炼丹更科学一些（八）：多阶段训练的学习率</a>- by sci_spaces - Aug 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25559.html">关系里的孙子也可能是自己惯出来的</a>- by mobius - Aug 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25535.html">≡ 008｜这两周莫比乌斯环转到了哪里？</a>- by mobius - Aug 30, 2026</li>
@@ -75,8 +76,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11818">基于排序不等式的相似度指标</a>- by sci_spaces - Jul 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11814">LogSumExp和Softmax的泰勒展开</a>- by sci_spaces - Jul 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-28">gitweets改版，复刻微信「朋友圈」</a>- by est - Jul 12, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-27">MiMoCode 干完活儿发通知</a>- by est - Jul 11, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-24">写作能力和 locate cost</a>- by est - Jul 9, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-27">MiMoCode 干完活儿发通知</a>- by est - Jul 11, 2026</li><!-- BLOG:END -->
 
 </details>
 
