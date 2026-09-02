@@ -97,36 +97,36 @@ image: /img/logo.svg
   <tbody>
 
 <!-- YOUTUBE:START -->
-<tr><td><a href="https://www.youtube.com/watch?v=-F4oPVIbiUY"><img width="200px" src="http://img.youtube.com/vi/-F4oPVIbiUY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=-F4oPVIbiUY">锐评一下诺兰版《奥德赛》，嘴毒慎入！我为何沉迷于希腊神话？古代世界最卓越的希腊人，为何偏偏是一群绝望的悲观主义者？</a></td>
-<td>Aug 29, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=9TNZFpnil_E"><img width="200px" src="http://img.youtube.com/vi/9TNZFpnil_E/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=9TNZFpnil_E">为什么有人怀念计划经济时代？为什么有人愿意牺牲隐私换取便利、牺牲自由换取舒适？读懂人的欲望，就读懂了整个社会！《简单的激情》[法]安妮·埃尔诺</a></td>
-<td>Aug 22, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=jPVfLdSrWZs"><img width="200px" src="http://img.youtube.com/vi/jPVfLdSrWZs/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=jPVfLdSrWZs">虽然小粉红肯定不会看这支影片，但这里就有他们又蠢又坏的原因——为何AI时代，无知的人反而越来越多？苏格拉底早已在2400年前看透一切……《回忆苏格拉底》[古希腊]色诺芬</a></td>
-<td>Aug 15, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=jDHNWHBiWvM"><img width="200px" src="http://img.youtube.com/vi/jDHNWHBiWvM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=jDHNWHBiWvM">现在的赚钱谋生，已经和经典资本主义时代不同了。很多人都发现了，只是没人告诉你。</a></td>
-<td>Aug 8, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=YogkysHgFmE"><img width="200px" src="http://img.youtube.com/vi/YogkysHgFmE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=YogkysHgFmE">中国现在为什么出不来大作家？当批判成为“寻衅滋事”，当苦难被禁止讲述，文学还剩下什么？《呼吸秋千》[德] 家赫塔·米勒（Herta Müller）</a></td>
-<td>Aug 1, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=wq9hBES7Bq0"><img width="200px" src="http://img.youtube.com/vi/wq9hBES7Bq0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=wq9hBES7Bq0">中国人想变富，必须先给大脑“排毒”！功利式教育给了你饭碗，也夺走了你财务自由的机会；寒窗苦读二十年，一生活在温饱线……《金钱心理学》[美]摩根·豪泽尔（Morgan Housel）</a></td>
-<td>Jul 25, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=5SDCkPLGVAM"><img width="200px" src="http://img.youtube.com/vi/5SDCkPLGVAM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=5SDCkPLGVAM">比起《奥德赛》的选角争议，诺兰的《星际穿越》问题其实更大！“锐评”一下当代科幻，嘴比较毒，科幻迷慎入！</a></td>
-<td>Jul 18, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=UxbJJ2b3Wd0"><img width="200px" src="http://img.youtube.com/vi/UxbJJ2b3Wd0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=UxbJJ2b3Wd0">【雪花新闻】湖北安陆一中学生起义事件</a></td>
 <td>Jul 12, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=wddTMyl9Dmo"><img width="200px" src="http://img.youtube.com/vi/wddTMyl9Dmo/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=wddTMyl9Dmo">有种的人都去哪了？大家都跪得舒服吗？21世纪的今天，我们为何再也无力锐意改革、实现愿景，而是屈服于制度强制？《妥协社会：今日之痛》[德]韩炳哲</a></td>
-<td>Jul 11, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=sQSn6vptj-o"><img width="200px" src="http://img.youtube.com/vi/sQSn6vptj-o/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=sQSn6vptj-o">为什么在中国长大的孩子，一生再也无法感受到幸福？功利教育制造的创伤，远超任何人的想象！揭开心灵伤疤，直面教育之恶——《人生中不可不想的事》[印度] 克里希那穆提（ Krishnamurti）</a></td>
-<td>Jul 4, 2026</td></tr><!-- YOUTUBE:END -->
+<tr><td><a href="https://www.youtube.com/watch?v=_h_qpASXgEM"><img width="200px" src="http://img.youtube.com/vi/_h_qpASXgEM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=_h_qpASXgEM">北京中信大厦“中国尊”遭小飞机撞击，距离 官方通报驾驶员死亡13人受伤【雪花每日新闻】</a></td>
+<td>Jun 28, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=J8FDzzQ7qRg"><img width="200px" src="http://img.youtube.com/vi/J8FDzzQ7qRg/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=J8FDzzQ7qRg">抖音博主倒放香港街头“集体后退”，配罗大佑禁歌《皇后大道东》，账号直接被封！一次得罪三国，中国博主埃及“烧钱”炫耀！假冒日本人用冥币骗小孩买零食，还发评论嘲笑“他们真不认识”【雪花每日新闻】</a></td>
+<td>Jun 27, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=x53Z0EvRk8s"><img width="200px" src="http://img.youtube.com/vi/x53Z0EvRk8s/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=x53Z0EvRk8s">安徽广德一司机撞倒母子三人引发当地民众悼念。父亲节官媒集体吹“人民勤务员”习近平吃苦耐劳，能扛二百斤麦子走十里山路不换肩的包帝2004年采访中却自爆：“我是什么上工干活都不去的”【雪花每日新闻】</a></td>
+<td>Jun 23, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=YdjUpXnbVK0"><img width="200px" src="http://img.youtube.com/vi/YdjUpXnbVK0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=YdjUpXnbVK0">香港前警司勾结英边境官员被重判10年，港人现场播放《喜气洋洋》。学术打假博主耿同学再开大招！大义灭亲举报北航杰青副院长常凌乾Nature论文低级造假 一月连挑多位院士杰青后直捅母校【雪花每日新闻】</a></td>
+<td>Jun 20, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=pB3DO9qImNM"><img width="200px" src="http://img.youtube.com/vi/pB3DO9qImNM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=pB3DO9qImNM">1亿中国人深陷债务泥潭！消费贷款坏账暴增21%达2.22万亿，蚂蚁字节美团极速放款年化超24%买京东自营硬盘等于买定时炸弹？博主7家自营全中招：内部2013年老盘，数据随时归零！【雪花每日新闻】</a></td>
+<td>Jun 19, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=XHqc4hWX4Eg"><img width="200px" src="http://img.youtube.com/vi/XHqc4hWX4Eg/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=XHqc4hWX4Eg">小洛熙事件升级！父母被警方传唤“喝茶”后失联，各地网友声援，三百万粉丝网红被便衣精准接机。“雨衣人”梁凌杰7周年忌日便衣警察狂搜市民。美国参议院习近平献上“生日贺礼”【雪花每日新闻】</a></td>
+<td>Jun 18, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=1tgLsUGVYhk"><img width="200px" src="http://img.youtube.com/vi/1tgLsUGVYhk/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=1tgLsUGVYhk">习近平73岁大寿，各地网友纷纷献上诚恳祝福台湾跟进CIA！国安局AI视频招中国官员呼吁叛逃，军中清洗成最大突破口【雪花每日新闻】</a></td>
+<td>Jun 16, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=WgTO2Lwlt7k"><img width="200px" src="http://img.youtube.com/vi/WgTO2Lwlt7k/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=WgTO2Lwlt7k">高数课教授diss男生“找对象要实用能干活”，学生直接情绪崩溃怒吼全班。豆包力挺朝鲜自由度，称朝鲜民主制度拳打美帝，脚踢灯塔国【雪花每日新闻】</a></td>
+<td>Jun 14, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=o2tJjDsmlTY"><img width="200px" src="http://img.youtube.com/vi/o2tJjDsmlTY/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=o2tJjDsmlTY">习金蜜月重启，中朝通稿彻底删除‘无核化’，北京态度大转向【雪花每日新闻】</a></td>
+<td>Jun 13, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
