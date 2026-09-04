@@ -38,6 +38,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25604.html">最短的咒语</a>- by mobius - Sep 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25597.html">跳皮筋 II</a>- by mobius - Sep 4, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/09/weekly-issue-411.html">科技爱好者周刊（第 411 期）：OpenClaw 2.0 是一个缩影</a>- by ruanyifeng - Sep 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-28">海南之行后记</a>- by est - Sep 3, 2026</li>
@@ -53,7 +54,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-34">Mimocode/Opencode 的 Responses API 支持</a>- by est - Aug 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25519.html">一个小区门口可以开几家包子店？</a>- by mobius - Aug 28, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-410.html">科技爱好者周刊（第 410 期）：你需要知道的 AI 三种机制</a>- by ruanyifeng - Aug 27, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25525.html">一年</a>- by mobius - Aug 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/dong-ya-xing-bie-yan-wu-zhong-zu/">东亚社会里的性别厌恶中的种族性</a>- by stephenleng - Aug 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11875">动量的新理解：逼近特征层面的梯度下降</a>- by sci_spaces - Aug 23, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-409.html">科技爱好者周刊（第 409 期）：程序员的职业未来</a>- by ruanyifeng - Aug 20, 2026</li>
