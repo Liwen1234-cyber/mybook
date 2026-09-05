@@ -36,6 +36,8 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/huang-yan-zhi-xu-e-luo-si/">谎言秩序：俄罗斯的公共生活的荒诞性</a>- by stephenleng - Sep 5, 2026</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11882">让炼丹更科学一些（九）：经典自适应梯度算法</a>- by sci_spaces - Sep 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25604.html">最短的咒语</a>- by mobius - Sep 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25597.html">跳皮筋 II</a>- by mobius - Sep 4, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/09/weekly-issue-411.html">科技爱好者周刊（第 411 期）：OpenClaw 2.0 是一个缩影</a>- by ruanyifeng - Sep 3, 2026</li>
@@ -73,9 +75,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-30">iosevka字体让中文 ASCII diagram 图表对齐</a>- by est - Jul 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11823">将Softmax Attention线性化为Gated DeltaNet</a>- by sci_spaces - Jul 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-29">为什么 Github OAuth 故意拦截 CORS</a>- by est - Jul 18, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11818">基于排序不等式的相似度指标</a>- by sci_spaces - Jul 16, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11814">LogSumExp和Softmax的泰勒展开</a>- by sci_spaces - Jul 13, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-28">gitweets改版，复刻微信「朋友圈」</a>- by est - Jul 12, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11818">基于排序不等式的相似度指标</a>- by sci_spaces - Jul 16, 2026</li><!-- BLOG:END -->
 
 </details>
 
