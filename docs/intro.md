@@ -92,6 +92,9 @@ image: /img/logo.svg
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=q07dHkMu-vk"><img width="200px" src="http://img.youtube.com/vi/q07dHkMu-vk/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=q07dHkMu-vk">国家宣传的、你所深信的，万一全都是谎言呢？听听那些见过深渊的人怎么说吧，趁现在还不晚！《黑暗的心》[英] 约瑟夫·康拉德（Heart of Darkness, by Joseph Conrad）</a></td>
+<td>Sep 5, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=-F4oPVIbiUY"><img width="200px" src="http://img.youtube.com/vi/-F4oPVIbiUY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=-F4oPVIbiUY">锐评一下诺兰版《奥德赛》，嘴毒慎入！我为何沉迷于希腊神话？古代世界最卓越的希腊人，为何偏偏是一群绝望的悲观主义者？</a></td>
 <td>Aug 29, 2026</td></tr>
@@ -118,10 +121,7 @@ image: /img/logo.svg
 <td>Jul 12, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=wddTMyl9Dmo"><img width="200px" src="http://img.youtube.com/vi/wddTMyl9Dmo/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=wddTMyl9Dmo">有种的人都去哪了？大家都跪得舒服吗？21世纪的今天，我们为何再也无力锐意改革、实现愿景，而是屈服于制度强制？《妥协社会：今日之痛》[德]韩炳哲</a></td>
-<td>Jul 11, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=sQSn6vptj-o"><img width="200px" src="http://img.youtube.com/vi/sQSn6vptj-o/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=sQSn6vptj-o">为什么在中国长大的孩子，一生再也无法感受到幸福？功利教育制造的创伤，远超任何人的想象！揭开心灵伤疤，直面教育之恶——《人生中不可不想的事》[印度] 克里希那穆提（ Krishnamurti）</a></td>
-<td>Jul 4, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jul 11, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
