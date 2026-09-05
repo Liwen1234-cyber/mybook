@@ -1,5 +1,4 @@
 
-
 # NodeJS CheatSheet for Developers
 
 ## NodeJS Basic Commands
@@ -9,8 +8,6 @@
 |       `node`       | Run the Node REPL in your terminal   |
 |  `node —version`   | Print your current Node version      |
 | `node filename.js` | Execute the Node code in filename.js |
-
-
 
 ## Built In Methods
 
@@ -24,8 +21,6 @@
 | `crypto`  | cryptography tools like encryption and hashing                                                                                                         |
 | `process` | information about the currently running process, e.g. <br /> - `process.argv` for arguments passed in <br /> - `process.env` for environment variables |
 
-
-
 ## Important keyword
 
 |   keyword    | description                                                                                                                                       |
@@ -36,8 +31,6 @@
 |  `exports`   | A reference to the module.exports that is shorter to type.                                                                                        |
 |  `process`   | The process object is a global object and can be accessed from anywhere. It is an instance of EventEmitter.                                       |
 |   `Buffer`   | The Buffer class is a global type for dealing with binary data directly.                                                                          |
-
-
 
 ## Console
 
@@ -53,8 +46,6 @@
 |         `console.trace(label)`          | Print a stack trace to stderr of the current position.                                               |
 | `console.assert(expression, [message])` | Same as assert.ok() where if the expression evaluates as false throw an AssertionError with message. |
 
-
-
 ## Timers
 
 |                   keyword                    | description                                                                                                                        |
@@ -68,8 +59,6 @@
 |                  `unref()`                   | Allow you to create a timer that is active but if it is the only item left in the event loop, node won't keep the program running. |
 |                   `ref()`                    | If you had previously unref()d a timer you can call ref() to explicitly request the timer hold the program open.                   |
 
-
-
 ## Modules 
 
 |                 keyword                 | description                                                                   |
@@ -81,8 +70,6 @@
 |             `module.loaded`             | Whether or not the module is done loading, or is in the process of loading.   |
 |             `module.parent`             | The module that required this one.                                            |
 |            `module.children`            | The module objects required by this one.                                      |
-
-
 
 ## Process
 
@@ -123,8 +110,6 @@
 |                 `process.uptime()`                  | Number of seconds Node has been running.                                                                                                                                         |
 |                 `process.hrtime()`                  | Returns the current high-resolution real time in a [seconds, nanoseconds] tuple Array.                                                                                           |
 
-
-
 ## Child Process
 
 |                            keyword                            | description                                                                                                                                                                                                         |
@@ -142,8 +127,6 @@
 |      `child_process.exec(command, [options], callback)`       | Runs a command in a shell and buffers the output.                                                                                                                                                                   |
 | `child_process.execFile(file, [args], [options], [callback])` | Runs a command in a shell and buffers the output.                                                                                                                                                                   |
 |      `child_process.fork(modulePath, [args], [options])`      | This is a special case of the spawn() functionality for spawning Node processes. In addition to having all the methods in a normal ChildProcess instance, the returned object has a communication channel built-in. |
-
-
 
 ## UTIL
 
@@ -163,8 +146,6 @@
 |              `util.promisify(fn)`              | Takes a function whose last argument is a callback and returns a version that returns promises.                              |
 | `util.inherits(constructor, superConstructor)` | Inherit the prototype methods from one constructor into another.                                                             |
 
-
-
 ## EVENTS
 
 |                   keyword                    | description                                                                                                                        |
@@ -178,8 +159,6 @@
 |          `emitter.listeners(event)`          | Returns an array of listeners for the specified event.                                                                             |
 | `emitter.emit(event, [arg1], [arg2], [...])` | Execute each of the listeners in order with the supplied arguments. Returns true if event had listeners, false otherwise.          |
 | `EventEmitter.listenerCount(emitter, event)` | Return the number of listeners for a given event.                                                                                  |
-
-
 
 ## STREAM
 
@@ -201,8 +180,6 @@
 |      `readable.unpipe([destination])`       | This method will remove the hooks set up for a previous pipe() call. If the destination is not specified, then all pipes are removed.                                                                                             |
 |          `readable.unshift(chunk)`          | This is useful in certain cases where a stream is being consumed by a parser, which needs to "un-consume" some data that it has optimistically pulled out of the source, so that the stream can be passed on to some other party. |
 
-
-
 ### Write 
 
 |                     keyword                     | description                                                                                                                                        |
@@ -215,8 +192,6 @@
 |      `writer.on('pipe', function(src) {})`      | This is emitted whenever the pipe() method is called on a readable stream, adding this writable to its set of destinations.                        |
 |     `writer.on('unpipe', function(src) {})`     | This is emitted whenever the unpipe() method is called on a readable stream, removing this writable from its set of destinations.                  |
 |     `writer.on('error', function(src) {})`      | Emitted if there was an error when writing or piping data.                                                                                         |
-
-
 
 ## FILE SYSTEM
 
@@ -288,8 +263,6 @@
 |           `fs.createReadStream(path, [options])`           | Returns a new ReadStream object.                                                                                                                                                                                                                        |
 |          `fs.createWriteStream(path, [options])`           | Returns a new WriteStream object.                                                                                                                                                                                                                       |
 
-
-
 ## PATH
 
 |               keyword                | description                                                                                           |
@@ -303,8 +276,6 @@
 |          `path.extname(p)`           | Return the extension of the path, from the last '.' to end of string in the last portion of the path. |
 |              `path.sep`              | The platform-specific file separator. '\\' or '/'.                                                    |
 |           `path.delimiter`           | The platform-specific path delimiter, '`                                                              | ' or ':'. |
-
-
 
 ## HTTP
 
@@ -362,8 +333,6 @@
 |                        `message.socket`                        | The net.Socket object associated with the connection.                                                                                                                                                                       |
 |             `message.setTimeout(msecs, callback)`              | Calls message.connection.setTimeout(msecs, callback).                                                                                                                                                                       |
 
-
-
 ## URL
 
 |                           keyword                            | description                                                                             |
@@ -372,16 +341,12 @@
 |                     `url.format(urlObj)`                     | Take a parsed URL object, and return a formatted URL string.                            |
 |                   `url.resolve(from, to)`                    | Take a base URL, and a href URL, and resolve them as a browser would for an anchor tag. |
 
-
-
 ## QUERY STRING
 
 |                     keyword                      | description                                                                                                               |
 | :----------------------------------------------: | ------------------------------------------------------------------------------------------------------------------------- |
 |    `querystring.stringify(obj, [sep], [eq])`     | Serialize an object to a query string. Optionally override the default separator ('&') and assignment ('=') characters.   |
 | `querystring.parse(str, [sep], [eq], [options])` | Deserialize a query string to an object. Optionally override the default separator ('&') and assignment ('=') characters. |
-
-
 
 ## ASSERT
 
@@ -398,8 +363,6 @@
 |      `assert.throws(block, [error], [message])`      | Expects block to throw an error. error can be constructor, RegExp or validation function.                                      |
 |       `assert.doesNotThrow(block, [message])`        | Expects block not to throw an error, see assert.throws for details.                                                            |
 |               `assert.ifError(value)`                | Tests if value is not a false value, throws if it is a true value. Useful when testing the first argument, error in callbacks. |
-
-
 
 ## OS
 
@@ -419,8 +382,6 @@
 |       `os.cpus()`        | Returns an array of objects containing information about each CPU/core installed: model, speed (in MHz), and times (an object containing the number of milliseconds the CPU/core spent in: user, nice, sys, idle, and irq). |
 | `os.networkInterfaces()` | Get a list of network interfaces.                                                                                                                                                                                           |
 |         `os.EOL`         | A constant defining the appropriate End-of-line marker for the operating system.                                                                                                                                            |
-
-
 
 ## BUFFER
 
@@ -442,5 +403,4 @@
 |                            `buf[index]`                             | Get and set the octet at index                                                                                                                                                                                        |
 |                            `buf.length`                             | The size of the buffer in bytes, Note that this is not necessarily the size of the contents                                                                                                                           |
 |                     `buffer.INSPECT_MAX_BYTES`                      | How many bytes will be returned when buffer.inspect() is called. This can be overridden by user modules.                                                                                                              |
-
 

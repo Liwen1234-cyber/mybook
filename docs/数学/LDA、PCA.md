@@ -9,19 +9,13 @@ graph LR
 
   A --> C(非线性方法)
 
-  
-
   B --> B1(PCA)
 
   B --> B2(LDA)
 
-  
-
   C --> C1(保留局部特征)
 
   C --> C2(保留全局特征)
-
-  
 
   C1 --> C11(基于重建权值: LLE)
 
@@ -32,8 +26,6 @@ graph LR
   C13 --> C131(Hessian LLE)
 
   C13 --> C132(LTSA)
-
-  
 
   C2 --> C21(基于欧式距离: MDS)
 

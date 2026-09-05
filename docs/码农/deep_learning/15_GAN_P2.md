@@ -59,8 +59,6 @@ Divergence 这边指的意思就是,这两个你可以想成是,这**两个 Dist
 
 Divergence 这就是衡量,两个的 Distribution 相似度的一个 Measure
 
-
-
 我们现在的目标,是要去**找一个 Generator**,找一个 Generator找个操作,实际上做的事情是找一个 **Generator 裡面的参数**, Generator 也是一个 Network,裡面有一大堆的 Weight 跟 Bias,它可以让我们產生出来的 PG 跟 Pdata,之间的 Divergence 越小越好,我要找的就是这样子的 Generator
 
 这边把它写作 $G^*$,所以我们这边要做的事情,**跟一般 Train Network 其实非常地像**,我们第一堂课就告诉你说,我们定义了 Loss Function,找一组参数 Minimize Loss Function
@@ -97,8 +95,6 @@ Divergence 这就是衡量,两个的 Distribution 相似度的一个 Measure
 
 那这个就是要**靠 ==Discriminator== 的力量**
 
-
-
 那我们刚才讲过说 Discriminator是怎麼训练出来的
 
 - 我们有一大堆的 Real Data,这个 Real Data 就是从 Pdata Sample 出来的结果
@@ -110,8 +106,6 @@ Divergence 这就是衡量,两个的 Distribution 相似度的一个 Measure
 
 - 看到 **Real Data**,就给它比较**高的分数**
 - 看到这个 **Generative 的 Data**,就给它比较**低的分数**
-
-
 
 Discriminator 训练的目标,就是要**分辨好的图跟不好的图**,分辨真的图跟生成的图,所以**看到真的图**给它**高分**,**看到生成的图**给它**低分**
 
@@ -127,8 +121,6 @@ Discriminator 训练的目标,就是要**分辨好的图跟不好的图**,分辨
 
 - $E_{y\sim P_G}[log(1-D(y))]$ 那另外一方面,我们有一堆 Y,它是从 PG 从 Generato r 所產生出来的,把这些图片也丢到 Discriminator 裡面,得到一个分数,再取 $log(1 - D (y))$
 
-    
-
 我们希望这个 **Objective Function V越大越好**
 
 ![](./images/image-20210517112608814.png)
@@ -136,11 +128,9 @@ Discriminator 训练的目标,就是要**分辨好的图跟不好的图**,分辨
 - 意味著我们希望这边的 D (Y) 越大越好,我们希望 Y 如果是从 **Pdata Sample 出来的**,它就要**越大越好**
 - 我们希望说如果 Y 是从,这个 **PG Sample 出来的**,它就要**越小越好**
 
-
 让 D (Y) 越大越好,也就是让Discriminator Output 的值越小越好
 
 你可能觉得没事突然写出这个式子有点奇怪,但你**不一定要把这个 Objective Function,写成这个样子**,它完全可以有其他的写法,那最早年之所以写成这个样子,是有一个很明确的理由,是為了要把 **Discriminator跟 Binary Classification**,跟二元的分类**扯上关係**
-
 
 事实上这个 Objective Function,它就是 **Cross Entropy 乘一个负号**,我们知道我们在训练一个 Classifier 的时候,我们就是要 Minimize Cross Entropy,所以当我们**Maximize Cross Entropy 乘一个负号**的时候,其实等同於 **Minimize Cross Entropy**,也就是等同於是在**训练一个 Classifier**
 
@@ -155,8 +145,6 @@ Discriminator 训练的目标,就是要**分辨好的图跟不好的图**,分辨
 那事实上有趣的事情是,我觉得最原始的 GAN 的 Paper,它的发想可能真的是从 Binary Classifier 来的,一开始是把 Discriminator,写成 Binary 的 Classifier,然后有了这样的 Objective Function,然后再经过一番推导以后,这个 Objective Function,它的 Maximum,就是你找到一个 D,可以让这个 Objective Function,它的值最大的时候,这个最大的值跟 JS Divergence 是有关的。它们没有完全一模一样,所以显然一开始,并不是针对 JS Divergence 设计的,而是经过一番推导以后,发现它们是非常有关联的,那至於实际上的推导过程,你可以参见原始 Ian J. Goodfellow 写的文章,那其实裡面的推导过程,我觉得写得算是蛮清楚的
 
 所以真正神奇的地方就是,这一个 **Objective Function 的最大值,它跟 Divergence 是有关的**,所以我们刚才说,我们不知道怎麼算 Divergence没关係,Train 你的 Discriminator,Train 完以后,看看它的 Objective Function 可以到多大,那个值就跟 Divergence 有关
-
-
 
 这边我们并没有把证明拿出来跟大家讲了,但是我们还是可以从**直观上**来理解一下,為什麼这个 **Objective Function 的值,会跟 Divergence 有关**
 
@@ -178,8 +166,6 @@ Discriminator 训练的目标,就是要**分辨好的图跟不好的图**,分辨
 
 详细的证明请参见 GAN 原始的 Paper,裡面在做了一些假设,比如说 Discriminator 的 Capacity 是无穷大,等等的假设以后,可以做出这个 Maximum 的值,跟 JS Divergence 一些相关的这个推导
 
-
-
 所以我们说我们本来的目标是要找一个 Generator,去 Minimize PG 跟 Pdata 的 Divergence
 
 ![](./images/image-20210517150917682.png)
@@ -197,15 +183,11 @@ Discriminator 训练的目标,就是要**分辨好的图跟不好的图**,分辨
 - 我们是要找一个 **Generator**,去 Minimize 红色框框裡面这件事
 - 但是红框框裡面这件事,又是另外一个 Optimization Problem,它是在**给定 Generator** 的情况下,去找一个 Discriminator,这个 **Discriminator,可以让 V 这个 Objective Function 越大越好**
 
-
-
 然后我们要找一个 G,让红框框裡面的值最小,这个 G 就是我们要的 Generator,而刚才我们讲的这个 Generator 跟 Discriminator,互动 互相欺骗这个过程,其实就是想解这一个有 Minimize,又有 Maximize 这个 Min Max,Min Max 的问题,就是透过下面这一个,我们刚才讲的 GAN 的 Argument 来解的
 
 ![](./images/image-20210517152330770.png)
 
 那至於实际上,為什麼下面这个 Argument 可以解这个问题,你也可以参见原始 GAN 的 Paper
-
-
 
 那讲到这边,也许你就会问说,**為什麼是 JS Divergence,而且还不是真的 JS Divergence**,是跟 JS Divergence 相关而已,**怎麼不用真正的 JS Divergence,或不用别的,比如说 KL Divergence**
 
@@ -220,8 +202,6 @@ Discriminator 训练的目标,就是要**分辨好的图跟不好的图**,分辨
 所以俗话就说,No Pain No Gan 
 
 ![image-20210517153016705](./images/image-20210517153016705.png)
-
-
 
 所以接下来我们就要讲一些,GAN 训练的小技巧
 
@@ -262,10 +242,6 @@ Discriminator 训练的目标,就是要**分辨好的图跟不好的图**,分辨
     就是这个蓝色的分布跟红色的分布,明明是有重叠的,但如果你从蓝色分布 Sample 一些点,红色分布 Sample 一些点,这些点你又 **Sample 得不够多**,你完全就可以画一条楚河汉界,把红色的点跟蓝色的点完全地分开来,然后说红色的点,它的分布就是在这个楚河汉界的右边,蓝色的点就在左边,它们完全是**没有任何冲突**
 
     所以以上给你两个理由,试图说服你说 PG 跟 Pdata 这两个分布,它们**重叠的范围是非常小的**
-
-
-
-
 
 而几乎没有重叠这件事情,对於 JS Divergence 会造成什麼问题？
 
@@ -333,8 +309,6 @@ Wasserstein Distance 它计算的方法,就是想像你在开一台推土机
 
 但是如果是**更复杂的 Distribution**,你要算 **Wasserstein Distance,就有点困难**了
 
-
-
 假设这是你的 P,假设这是你的 Q
 
 ![](./images/image-20210517203203579.png)
@@ -359,8 +333,6 @@ Wasserstein Distance 它计算的方法,就是想像你在开一台推土机
 
 所以其实要计算 Wasserstein Distance,是挺麻烦的,光只是要计算一个 Distance,居然还要解一个 Optimization 的问题,**解出这个 Optimization 的问题,才能算 Wasserstein Distance**
 
-
-
 我们先不讲,怎麼计算 Wasserstein Distance 这件事,我们先来讲假设我们**能够计算Wasserstein Distance 的话**,它可以带给我们什麼样的**好处**
 
 ![](./images/image-20210517210354183.png)
@@ -374,8 +346,6 @@ Wasserstein Distance 它计算的方法,就是想像你在开一台推土机
 所以如果你观察,Wasserstein Distance 的话会知道说,从左到右我们的 Generator 越来越进步,但是如果你观察 Discriminator,你会发现你观察不到任何东西,对 Discriminator 而言,这边每一个 Case 算出来的 JS Divergence,都是一样,都是一样好或一样差,但是如果换成 Wasserstein Distance,由左向右的时候我们会知道说,我们的 Discriminator 做,我们的 Generator 做得越来越好
 
 所以我们**换一个计算 Divergence 的方式**,我们就可以解决 JS Divergence,有可能带来的问题
-
-
 
 这又让我想到一个演化的例子,这是眼睛的生成
 
@@ -448,8 +418,6 @@ WGAN 实际上就是用,当你用 Wasserstein Distance,来取代 JS Divergence �
 那為了要是 1-Lipschitz,这边的值没办法很大,这边的值没办法很小,让 Discrimination 必须足够,只觉得发现说,如果 Real 跟generated 的 Data 差距离很远,那它们的值就可以差很多,这边算出来的值就会比较大,你的 Wasserstein Distance 就比较大
 
 如果 Real 跟 Generated 很近,就算它们没有重合,**因為有了这一个限制**,有了这一个写在 Max 下面的,1-Lipschitz Function 的限制,那你就发现说,它们其实**不会真的都跑到无限大**,它们的距离,因為有 1-Lipschitz Function 的限制,所以 Real Data 的值跟 Generated Data 的值,就**没有办法差很多**,那你算出来的 Wasserstein Distance,就会比较小
-
-
 
 接下来的问题就是,**怎麼做到这个限制**
 

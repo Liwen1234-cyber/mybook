@@ -1,5 +1,4 @@
 
-
 # VSCode Keyboard Shortcuts for Developers
 
 ## General Shortcuts
@@ -8,8 +7,6 @@
 | ------- | ----------- |
 | `Ctrl + Shift + P` | Show Command Palette |
 | `Ctrl + Shift + X` | Show Extensions |
-
-
 
 ## Basic Editing
 
@@ -27,8 +24,6 @@
 | `Alt + Down` | Move Line Down |
 | `Alt + Up` | Move Line Up|
 
-
-
 ## Rich Languages Editing
 
 | Command | Description |
@@ -38,8 +33,6 @@
 | `F12` | Go to Definition |
 | `Ctrl + Space` | Trigger Suggest |
 | `Ctrl + .` | Quick Fix |
-
-
 
 ## Multi-cursor and Selection
 
@@ -54,15 +47,11 @@
 | `Ctrl + Shift + K` | Delete line |
 | `Ctrl + Shift + L` | Select all occurrences of current selection |
 
-
-
 ## Display
 
 | Command | Description |
 | ------- | ----------- |
 | `Ctrl + Shift + F` | Show Search |
-
-
 
 ## Search and Replace
 
@@ -73,8 +62,6 @@
 | `Ctrl + Shift + F` | Find in Files |
 | `Ctrl + Shift + H` | Replace in Files |
 | `Ctrl + Shift + Enter` | Replace All |
-
-
 
 ## Navigation
 
@@ -92,8 +79,6 @@
 | `` Ctrl + ↑/↓ ``| Scroll up/down |
 | `` Ctrl+ Home/End ``| Scroll top/bottom |
 
-
-
 ## Editor Management
 
 | Command | Description |
@@ -102,8 +87,6 @@
 | `Ctrl + \` | Split Editor |
 | `Ctrl + Shift + PgUp` | Move Editor Left |
 | `Ctrl + Shift + PgDn` | Move Editor Right |
-
-
 
 ## File Management
 
@@ -116,8 +99,6 @@
 | `Ctrl + W` | Close |
 | `Ctrl + Shift + T` | Open Recently Closed Editor |
 
-
-
 ## Debug
 
 | Command | Description |
@@ -127,13 +108,10 @@
 | `Ctrl + F5` | Start (without debugging) |
 | `F11` | Step Into |
 
-
-
 ## Integrated Terminal
 
 | Command | Description |
 | ------- | ----------- |
 | `` Ctrl + ` `` | Show integrated terminal |
 | `` Ctrl + Shift + ` `` | Create new integrated terminal |
-
 

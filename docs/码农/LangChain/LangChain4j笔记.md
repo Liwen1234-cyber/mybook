@@ -1477,6 +1477,4 @@ public interface ConsultantService {
 
 功能已经实现完毕了，测试的时候注意观察IDEA控制台的信息，langchain4j给大模型发送消息的时候会使用tools参数告诉大模型，有哪些函数可以调用。
 
-
-
 完结撒花！

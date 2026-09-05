@@ -1,5 +1,4 @@
 
-
 # Yarn CheatSheet for Developers
 
 ## Basic Syntax of Yarn
@@ -28,5 +27,4 @@
 | `yarn up [package]`             | Upgrade dependencies across the project|
 | `yarn upgrade`                  | Updated                             |
 | `yarn upgrade [package]`        | Update package                      |
-
 

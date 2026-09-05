@@ -1,12 +1,9 @@
 
-
 # Git CheatSheet for Developers
 
 ## About Kotlin
 
 > Initially created for the JVM (Java Virtual Machine) and Android, Kotlin is a general-purpose, free, open-source, statically typed "pragmatic" programming language that blends object-oriented and functional programming capabilities. Interoperability, safety, clarity, and tool support are its main concerns.
-
-
 
 ## Basics
 
@@ -16,8 +13,6 @@
 4. [Declaring variables](#declaring-variables)
 5. [Variables with nullable types](#variables-with-nullable-types)
 
-
-
 ### `Print Syntax`
 
 ```bash
@@ -25,8 +20,6 @@ fun main(args: Array<String>) {
  println("Hello, World")
 }
 ```
-
-
 
 ### `Declaring function`
 
@@ -36,15 +29,11 @@ fun sum(a: Int, b: Int): Int {
 }
 ```
 
-
-
 ### `Single-expression function`
 
 ```bash
 fun sum(a: Int, b: Int) = a + b
 ```
-
-
 
 ### `Declaring variables`
 
@@ -53,8 +42,6 @@ val name = ”Marcin” ## Can't be changed
 var age = 5 ## Can be changed
 age++
 ```
-
-
 
 ### `Variables with nullable types`
 
@@ -68,8 +55,6 @@ length = name?.length ?: return
 length = name?.length ?: throw Error()
 ## length, or throw error when name is null
 ```
-
-
 
 ## Control Structures
 
@@ -109,16 +94,12 @@ fun signAsString(x: Int)= when {
 }
 ```
 
-
-
 ## Classes
 
 1. [Primary constructor](#primary-constructor)
 2. [Inheritance](#inheritance)
 3. [Properties with assessors](#properties-with-assessors)
 4. [Data classes](#data-classes)
-
-
 
 ### `Primary constructor`
 
@@ -128,8 +109,6 @@ class Person(val name: String, var age: Int)
 ## name is read-only, age is mutable
 ```
 
-
-
 ### `Inheritance`
 
 ```bash
@@ -138,8 +117,6 @@ open class Person(val name: String) {
  ## Final by default so we need open
 }
 ```
-
-
 
 ### `Properties with assessors`
 
@@ -154,8 +131,6 @@ class Person(var name: String, var surname: String) {
  }
 }
 ```
-
-
 
 ### `Data classes`
 
@@ -189,8 +164,6 @@ properties changed
 val jake = mike.copy(name = "Jake")
 ```
 
-
-
 ## Collection Literals
 
 ```bash
@@ -217,8 +190,6 @@ List(4) { it * 2 } ## List<Int>
 generateSequence(4) { it + 2 } ## Sequence<Int>
 ```
 
-
-
 ## Collection Processing
 
 ### `students`
@@ -244,8 +215,6 @@ generateSequence(4) { it + 2 } ## Sequence<Int>
 - **.take(100)**<br> *// Take first 100*
 
 - **.average()** <br>*// Count average*
-
-
 
 ### `Most important functions for collection processing`
 
@@ -296,8 +265,6 @@ print(odd) // [1, 3]<br>
 - **distinct/distinctBy - returns only unique elements**<br>
 ``listOf(1,1,2,2).distinct()``  // [1, 2]
 
-
-
 ### `Mutable vs immutable collection processing functions`
 
 ```bash
@@ -309,8 +276,6 @@ val sortResult = list.sort() ## Sorts mutable collection
 println(sortResult) ## kotlin.Unit
 println(list) ## [1, 2, 3, 4]
 ```
-
-
 
 ## Extension Functions -> Object
 
@@ -326,15 +291,11 @@ val dialog = Dialog().apply {
 }
 ```
 
-
-
 ## Functions
 
 1. [Function types](#function-types)
 2. [Function literals](#function-literals)
 3. [Extension functions](#extension-functions)
-
-
 
 ### `Function types`
 
@@ -347,8 +308,6 @@ and returns Int.
 (Int)->()->Unit - takes argument of type Int
 and returns function.
 ```
-
-
 
 ### `Function literals`
 
@@ -369,8 +328,6 @@ val i = printAndDouble(10) ## 10
 print(i) ## 20
 ```
 
-
-
 ### `Extension functions`
 
 ```bash
@@ -379,8 +336,6 @@ print(2.isEven()) ## true
 fun List<Int>.average() = 1.0 * sum() / size
 print(listOf(1, 2, 3, 4).average()) ## 2
 ```
-
-
 
 ## Delegates
 
@@ -412,8 +367,6 @@ val a by map
 print(a) ## Prints: 10
 ```
 
-
-
 ## Visibility Modifiers
 
 |Modifier   | Class members| Top-level   |
@@ -422,8 +375,6 @@ print(a) ## Prints: 10
 |Private  | Visible only in the same class| Visible in the same file |
 | Protected |Visible only in the same class and subclasses  | Not allowed |
 | Internal |  Visible in the same module if class is accessible  | Visible in the same module |
-
-
 
 ## Variance Modifiers
 
@@ -436,5 +387,4 @@ print(a) ## Prints: 10
    |              X                    ↓                      ↓
  [Int]        [Box<Int>]          [Box<Int>]            [Box<Int>]
 ```
-
 

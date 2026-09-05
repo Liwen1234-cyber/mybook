@@ -1,5 +1,4 @@
 
-
 # CMD CheatSheet for Developers
 
 # RAA (Run As Administrator)
@@ -32,8 +31,6 @@
 |       `type`        | Displays the contents of text files.                                                          |
 |       `xcopy`       | The xcopy command can copy one or more files or directory trees from one location to another. |
 
-
-
 ## Applications and Processes:
 
 |  Command   | Description                                                                                                                                  |
@@ -44,8 +41,6 @@
 | `taskkill` | - Kills the running task <br /> - `taskkill /im [programme-name]` <br /> - `taskkill /im notepad.exe` <br /> - `taskkill /f /im notepad.exe` |
 |   `reg`    | Starts registry editor                                                                                                                       |
 |  `runas`   | Launches the task as another user                                                                                                            |
-
-
 
 ## Disk Management: 
 
@@ -60,8 +55,6 @@
 |            `vol`            | Displays volume label and serial number for the disk.                                              |
 | `wmic logicaldisk get name` | Get all the drive name                                                                             |
 |       `diskmgmt.msc`        | Open disk-management system from command prompt                                                    |
-
-
 
 ## System Information:  
 
@@ -80,8 +73,6 @@
 |    `mode`    | Used to configure system devices.                                                    |
 |   `print`    | Print a specified text file to a specified printing device.                          |
 
-
-
 ## Network: 
 
 |   Command    | Description                                                                                                                                                                                                                                                     |
@@ -93,8 +84,6 @@
 |    `arp`     | Shows a table with IP addresses converted into physical addresses.                                                                                                                                                                                              |
 |   `netsh`    | - Allows you to display or modify the network configuration of a computer that is currently running <br /> - Commands used for various properties related to network <br /> - `netsh` _(step-1)_ <br /> - `netsh> /?`                                           |
 | `netsh wlan` | - Command extension to the netsh <br /> - `netsh` _(step-1)_ <br /> - `netsh> wlan /?`                                                                                                                                                                          |
-
-
 
 ## Command Line Setup: 
 
@@ -109,6 +98,4 @@
 | `timeout xxx` | Countdown wait in terminal- xxx in seconds.                                    |
 |    `exit`     | Exit from the cmd window.                                                      |
 |    `reset`    | The reset command executed as reset session.                                   |
-
-
 

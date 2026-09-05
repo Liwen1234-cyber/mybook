@@ -1,5 +1,4 @@
 
-
 # Chrome DevTools Keyboard Shortcuts for Developers
 
 ## Keyboard shortcuts for opening DevTools
@@ -9,8 +8,6 @@
 | `Ctrl + Shift+ J` | `Cmd(⌘) + Option(⌥) + J`  | Open the ___Console___ panel |  
 | `Ctrl + Shift + C` | `Cmd(⌘) + Shift + C` or<br />`Cmd(⌘) + Option(⌥) + C` | Open the ___Elements___ panel |
 | `F12` or<br /> `Ctrl + Shift + I` | `Cmd(⌘) + Option(⌥) + I` |  Open whatever panel you used last |
-
-
 
 ## Global keyboard shortcuts
 
@@ -27,8 +24,6 @@
 | `Ctrl +Shift + P` | `Cmd(⌘) + Shift + P` | Open the Command Menu |
 | `Ctrl + F` | `Cmd(⌘) + F` |Search for text within the current panel. Supported only in the ___Elements___, ___Console___, ___Sources___, ___Performance___, ___Memory___, ___JavaScript Profiler___, and ___Quick Source___ panels. |
 
-
-
 ## Elements panel keyboard shortcuts
 
 | Windows / Linux | Mac | Description |   
@@ -41,8 +36,6 @@
 | `H` | `H` | Hide the currently-selected element |
 | `Function + F2` | `F2` | Toggle **Edit as HTML** mode on the currently-selected element | 
 
-
-
 ## Styles pane keyboard shortcuts
 
 | Windows / Linux | Mac | Description |   
@@ -53,8 +46,6 @@
 | Click a value then press the `Up Arrow(↑)` or `Down Arrow(↓)` | Click a value then press the `Up Arrow(↑)` or `Down Arrow(↓)` | Increment / decrement a property value by 1 |
 | Click a value then press the `Shift + Up Arrow(↑)` or `Shift + Down Arrow(↓)` | Click a value then press the `Shift + Up Arrow(↑)` or `Shift+ Down Arrow(↓)` | Increment / decrement a property value by 10 | 
 | Click a value then press the `Ctrl + Up Arrow(↑)` or `Ctrl + Down Arrow(↓)` | Click a value then press the `Cmd(⌘) + Up Arrow(↑)` or `Cmd(⌘) + Down Arrow(↓)` | Increment / decrement a property value by 100 |
-
-
 
 ## Sources panel keyboard shortcuts
 
@@ -71,8 +62,6 @@
 | `Ctrl + Shift + Y` | `Cmd(⌘) + Shift + Y` | Toggle the **Navigation** sidebar on the left |
 | `Ctrl + Shift + H` |  `Cmd(⌘)+ Shift + H`  |Toggle the **Debugger** sidebar on the right |
 
-
-
 ## Code Editor keyboard shortcuts
 
 | Windows / Linux | Mac | Description |   
@@ -83,8 +72,6 @@
 | `Ctrl + D` or <br /> `Ctrl + U` | `Cmd + D` or <br /> `Cmd + U` | Select / de-select the next occurrence of whatever word the cursor is on. Each occurrence is highlighted simultaneously |
 | `Ctrl + /` | `Cmd(⌘) + /` | Toggle single-line comment. <br /> If multiple lines are selected, DevTools adds a comment to the start of each line |
 
-
-
 ## Network panel keyboard shortcuts
 
 | Windows / Linux | Mac | Description |   
@@ -94,8 +81,6 @@
 | `R` | `R` | Replay a selected XHR request |
 | `Escape(esc)` | `Escape(esc)` | Hide the details of a selected request |
 
-
-
 ## Performance panel keyboard shortcuts
 
 | Windows / Linux | Mac | Description |   
@@ -104,15 +89,11 @@
 | `Ctrl + S` | `Cmd(⌘) + S` | Save recording |
 | `Ctrl + O` | `Cmd(⌘) + O` | Load recording | 
 
-
-
 ## Memory panel keyboard shortcuts
 
 | Windows / Linux | Mac | Description |   
 | :-------------: | :-: | :---------: |
 | `Ctrl + E` | `Cmd(⌘)+ E` | Start/stop recording |
-
-
 
 ## Console panel keyboard shortcuts
 
@@ -124,8 +105,6 @@
 | `Down Arrow(↓)` | `Down Arrow(↓)` | Get next statement |
 | `Ctrl + `\` | `Ctrl + `\` | Focus the **Console** |
 | `Ctrl + L` | `Cmd(⌘) + K` or<br />`Option(⌥) + L` | Clear the **Console** |
-
-
 
 ## Search tab keyboard shortcuts
 

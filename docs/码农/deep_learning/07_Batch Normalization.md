@@ -36,8 +36,6 @@ $ w_1 $ 乘 $x_1$,$w_2$ 乘 $x_2$ 加上 b 以后就得到 y,然后会计算 y �
 
 一个可能性是当你的 **input 很小的时候**,假设 $x_1$ 的值在不同的 training example 裡面,它的值都很小,那因為 $x_1$ 是直接乘上 $ w_1 $，如果 $x_1$ 的值都很小,$ w_1 $ 有一个变化的时候,它得到的,它**对 y 的影响也是小的**,对 e 的影响也是小的,它对 L 的影响就会是小的
 
-
-
 反之呢,如果今天是 $x_2$ 的话
 
 ![](./images/image-20210426201332297.png)
@@ -100,8 +98,6 @@ $\tilde{x}$ 代表 normalize 的 feature,把它丢到 deep network 裡面,去做
 
 那不过因為你不见得是用 sigmoid ,所以你也不一定要把 Feature Normalization放在 z 这个地方,如果是选别的,也许你选a也会有好的结果,也说不定，**Ingeneral 而言,这个 normalization,要放在 activation function 之前,或之后都是可以的,在实作上,可能没有太大的差别**,好 那我们这边呢,就是对 z 呢,做一下 Feature Normalization
 
-
-
 那怎麼对 z 做 Feature Normalization 呢
 
 ![](./images/image-20210426212301934.png)
@@ -112,8 +108,6 @@ $\tilde{x}$ 代表 normalize 的 feature,把它丢到 deep network 裡面,去做
 - 那我们也算一个 standard deviation,这个 standard deviation 呢,这边这个成 $\sigma$,它也代表了一个 vector,那这个 vector 怎麼算出来呢,你就把 $z^i$减掉 $μ$,然后取平方,这边的平方,这个 notation 有点 abuse 啊,这边的平方就是指,对每一个 element 都去做平方,然后再开根号,这边开根号指的是对每一个 element,向量裡面的每一个 element,都去做开根号,得到 $\sigma$,反正你知道我的意思就好
 
 把这三个 vector,裡面的每一个 dimension,都去把它的 $μ$ 算出来,把它的 $\sigma$ 算出来,好 我这边呢,就不把那些箭头呢 画出来了,从 $z^1$ $z^2$ $z^3$,算出 $μ$,算出 $\sigma$
-
-
 
 接下来就把这边的每一个 z ,都去减掉 $μ$ 除以 $\sigma$,你把 $z^i$减掉 $μ$,除以 $\sigma$,就得到 $z^i$的 tilde
 
@@ -155,8 +149,6 @@ $\tilde{x}$ 代表 normalize 的 feature,把它丢到 deep network 裡面,去做
 那这个 Batch Normalization,显然有一个问题 就是,**你一定要有一个够大的 batch,你才算得出 $μ$ 跟 $\sigma$**,假设你今天,你 batch size 设 1,那你就没有什麼 $μ$ 或 $\sigma$ 可以算
 
 所以这个 Batch Normalization,是适用於 batch size 比较大的时候,因為 batch size 如果比较大,**也许这个 batch size 裡面的 data,就足以表示,整个 corpus 的分布**,那这个时候你就可以,把这个本来要对整个 corpus,做 Feature Normalization 这件事情,改成只在一个 batch,做 Feature Normalization,作為 approximation,
-
-
 
 在做 Batch Normalization 的时候,往往还会有这样的设计你算出这个 $\tilde{z}$ 以后
 
@@ -260,8 +252,6 @@ network 有很多层
 然后他又说,就算是变化很大,对 training 也没有太大的伤害,然后他又说,不管你是根据 a 算出来的 gradient,还是根据 a′ 算出来的 gradient,方向居然都差不多
 
 所以他告诉你说,internal covariate shift,可能不是 training network 的时候,最主要的问题,它可能也不是,Batch Normalization 会好的一个的关键,那有关更多的实验,你就自己参见这篇文章,
-
-
 
 為什麼 Batch Normalization 会比较好呢,那在这篇 How Does Batch Normalization,Help Optimization 这篇论文裡面,他从实验上,也从理论上,至少**支持了 Batch Normalization,可以改变 error surface,让 error surface 比较不崎嶇这个观点**
 

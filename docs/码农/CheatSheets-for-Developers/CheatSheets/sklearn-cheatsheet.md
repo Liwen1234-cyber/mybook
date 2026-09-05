@@ -1,5 +1,4 @@
 
-
 # Scikit-learn CheatSheet for Developers
 
 ## Training, Validation, and Test Sets
@@ -11,8 +10,6 @@ from sklearn.model_selection import train_test_split
 x_trn, x_other, y_trn, y_other = train_test_split(x, y, train_size=0.7, random_state=0)
 x_val, x_tst, y_val, y_tst = train_test_split(x_other, y_other, test_size=0.33, random_state=1)
 ```
-
-
 
 ## Preprocessing
 
@@ -36,8 +33,6 @@ xx_val = rescale.transform(x_val)
 xx_tst = rescale.transform(x_tst)
 ```
 
-
-
 ## Modeling
 
 > Scikit-Learn makes modeling really easy. The recipe is:
@@ -48,8 +43,6 @@ xx_tst = rescale.transform(x_tst)
 4. Evaluate
 
 In the subsections that follow, we cover the first 3 steps. Model evaluation is covered in the next section.
-
-
 
 ### Supervised Learning
 
@@ -64,8 +57,6 @@ model.fit(xx_trn, y_tr)
 y_pred = model.predict(xx_val)
 ```
 
-
-
 #### `Logistic Regression`
 
 > [Function Documentation](http://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html)
@@ -76,8 +67,6 @@ model = LogisticRegression()
 model.fit(xx_trn, y_tr)
 y_pred = model.predict(xx_val)
 ```
-
-
 
 #### `Support Vector Machines`
 
@@ -90,8 +79,6 @@ model.fit(xx_trn, y_tr)
 y_pred = model.predict(xx_val)
 ```
 
-
-
 #### `Naive Bayes`
 
 ```python
@@ -100,8 +87,6 @@ model = GaussianNB()
 model.fit(xx_trn, y_tr)
 y_pred = model.predict(xx_val)
 ```
-
-
 
 #### `KNN`
 
@@ -112,8 +97,6 @@ model.fit(xx_trn, y_tr)
 y_pred = model.predict(xx_val)
 ```
 
-
-
 #### `Decision Tree`
 
 ```python
@@ -122,8 +105,6 @@ model = DecisionTreeClassifier(criterion='entropy', max_depth=10, random_state=0
 model.fit(x_trn, y_tr)  # Vars do not have to be normalized/standardized for DTs!
 y_pred = model.predict(x_val)
 ```
-
-
 
 #### `Gradient Boosting`
 
@@ -135,8 +116,6 @@ model.fit(x_trn, y_tr)  # Vars do not have to be normalized/standardized for DTs
 y_pred = model.predict(x_val)
 ```
 
-
-
 #### `Random Forest` (Bagged Decision Trees)
 
 ```python
@@ -146,8 +125,6 @@ model = RandomForestClassifier(n_estimators=1000, criterion='entropy',
 model.fit(x_trn, y_tr)  # Vars do not have to be normalized/standardized for DTs!
 y_pred = model.predict(x_val)
 ```
-
-
 
 ### Unsupervised Learning
 
@@ -160,8 +137,6 @@ model.fit(xx_trn, y_tr)
 #y_pred = model.predict(xx_val)
 ```
 
-
-
 #### `k-Means Clustering`
 
 ```python
@@ -170,8 +145,6 @@ model = KMeans(n_clusters=3, random_state=1)
 model.fit(xx_trn, y_tr)
 #y_pred = model.predict(xx_val)
 ```
-
-
 
 ---------------------------------------------
 
@@ -191,8 +164,6 @@ for i in range(N_estimators):
 y_pred = y_res
 ```
 
-
-
 ### Cross Validation and Grid Search
 
 - [StratifiedKFold](http://scikit-learn.org/stable/modules/generated/sklearn.model_selection.StratifiedKFold.html)
@@ -209,5 +180,4 @@ params = {"max_depth": [3, 5, 7]}
 model = GridSearchCV(model_type, param_grid=params, verbose=2)
 model.fit(x_trn, y_trn)
 ```
-
 

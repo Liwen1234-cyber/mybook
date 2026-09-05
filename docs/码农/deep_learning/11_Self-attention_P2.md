@@ -60,8 +60,6 @@ $I$ 乘上 $W^q$ 就得到另外一个矩阵,我们用 $Q$ 来表示它,这个 $
 
 所以每一个 a 得到 q k v ,其实就是把输入的这个,vector sequence 乘上三个不同的矩阵,你就得到了 q,得到了 k,跟得到了 v
 
-
-
 下一步是,每一个 q 都会去跟每一个 k,去计算这个 inner product,去**得到这个 attention 的分数**
 
 那得到 attention 分数这一件事情,如果从矩阵操作的角度来看,它在做什麼样的事情呢
@@ -110,8 +108,6 @@ $I$ 乘上 $W^q$ 就得到另外一个矩阵,我们用 $Q$ 来表示它,这个 $
 
 所以我们等於就是把 $A'$ 这个矩阵,乘上 V 这个矩阵,得到 O 这个矩阵,O 这个矩阵裡面的每一个 column,就是 Self-attention 的输出,也就是 $b^1$ 到 $b^4$,
 
-
-
 所以其实整个 Self-attention,我们在讲操作的时候,我们在最开始的时候 跟你讲的时候我们讲说,我们先產生了 q k v,然后再根据这个 q 去找出相关的位置,然后再对 v 做 weighted sum,其实这一串操作,**就是一连串矩阵的乘法而已**
 
 我们再复习一下我们刚才看到的矩阵乘法
@@ -123,8 +119,6 @@ $I$ 乘上 $W^q$ 就得到另外一个矩阵,我们用 $Q$ 来表示它,这个 $
 - 这个 input 分别乘上三个矩阵,$W^q$ $W^k$ 跟$ W^v$,得到 Q K V 
 - 这三个矩阵,接下来 Q 乘上 K 的 transpose,得到 A 这个矩阵,A 的矩阵你可能会做一些处理,得到 $A'$,那有时候我们会把这个 $A'$,叫做 ==Attention Matrix==，**生成Q矩阵就是为了得到Attention的score**
 - 然后接下来你把 $A'$ 再乘上 V,就得到 O,O 就是 Self-attention 这个 layer 的输出,**生成V是为了计算最后的b，也就是矩阵O**
-
-
 
 所以 Self-attention 输入是 I,输出是 O,那你会发现说虽然是叫 attention,但是**其实 Self-attention layer 裡面,唯一需要学的参数,就只有 $W^q$ $W^k$ 跟$ W^v$ 而已,只有$W^q$ $W^k$ 跟$ W^v$是未知的**,是需要透过我们的训练资料把它找出来的
 
@@ -143,8 +137,6 @@ Self-attention 有一个进阶的版本,叫做 ==Multi-head Self-attention==, Mu
 那為什麼我们会需要比较多的 head 呢,你可以想成说相关这件事情
 
 我们在做这个 Self-attention 的时候,我们就是用 q 去找相关的 k,但是**==相关==这件事情有很多种不同的形式**,有很多种不同的定义,所以也许我们不能只有一个 q,我们应该要有多个 q,**不同的 q 负责不同种类的相关性**
-
-
 
 所以假设你要做 Multi-head Self-attention 的话,你会怎麼操作呢?
 
@@ -321,8 +313,6 @@ Truncated Self-attention 做的事情就是,我们今天在做 Self-attention �
 
 **所以 receptive field 的范围,不再是人工划定,而是让机器自己学出来**
 
-
-
 其实你可以读一篇 paper,叫做 On the Relationship,between Self-attention and Convolutional Layers
 
 ![](./images/image-20210412215841085.png)
@@ -338,8 +328,6 @@ Truncated Self-attention 做的事情就是,我们今天在做 Self-attention �
 既然Self-attention 比较 flexible,之前有讲说**比较 flexible 的 model,比较需要更多的 data,如果你 data 不够,就有可能 overfitting**
 
 而小的 model,而比较有限制的 model,它适合在 data 小的,少的时候,它可能比较不会 overfitting,那如果你这个限制设的好,也会有不错的结果
-
-
 
 如果你今天用不同的 data 量,来训练 CNN 跟 Self-attention,你确实可以看到我刚才讲的现象
 

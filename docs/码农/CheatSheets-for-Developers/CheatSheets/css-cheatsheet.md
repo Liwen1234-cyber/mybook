@@ -1,5 +1,4 @@
 
-
 # CSS CheatSheet for Developers
 
 ## CSS Properties
@@ -262,8 +261,6 @@
 | `writing-mode` | Specifies whether lines of text are laid out horizontally or vertically and the direction which lines of text and blocks progress | `horizontal-tb / vertical-rl / vertical-lr / sideways-rl / sideways-lr` |
 | `z-index` | Specifies the stack order of an element | `auto / number` |
 
-
-
 ## CSS Selectors
 
 | Command          | Description                         |
@@ -280,8 +277,6 @@
 | `div.class-name` | divs with certain classname         |
 | `div#id-name`    | div with certain 'id'               |
 | `#id-name`       | all elements iside that #id-name    |
-
-
 
 ## CSS Pseudo Classes
 
@@ -325,8 +320,6 @@
 | `::selection`             | portion selected by user     |
 | `:target`                 | highlight active anchor      |
 
-
-
 ## CSS Attribute Selectors
 
 | Command                | Description                      |
@@ -339,5 +332,4 @@
 | `[class*="chair"]`     | class contains chair             |
 | `[class$="chair"]`     | class ends with chair            |
 | `input[type="button"]` | specified input type             |
-
 

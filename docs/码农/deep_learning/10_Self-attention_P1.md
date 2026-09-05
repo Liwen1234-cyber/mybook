@@ -135,8 +135,6 @@ Word Embedding，如果你有兴趣的话,可以看一下以下的录影https://
 - 翻译就是sequence to sequence的任务,因為输入输出是不同的语言,它们的词汇的数目本来就不会一样多
 - 或者是语音辨识也是,真正的语音辨识也是一个sequence to sequence的任务,输入一句话,然后输出一段文字,这也是一个sequence to sequence的任务
 
-
-
 第二种类型有作业四,感兴趣可以去看看作业四的程式，那因為上课时间有限,所以上课,我们今天就先只讲第一个类型,也就是输入跟输出数目一样多的状况
 
 ## Sequence Labeling
@@ -216,8 +214,6 @@ Self-Attention的运作方式就是,**Self-Attention会吃一整个Sequence的�
 - 再用Self-Attention,再把整个Sequence资讯再处理一次
 - 然后交替使用Self-Attention跟Fully-Connected
 
-
-
 有关Self-Attention,最知名的相关的文章,就是《Attention is all you need》.那在这篇Paper裡面呢,Google提出了==Transformer==这样的Network架构,那Transformer就是变形金刚,所以提到这个Network的时候呢,我们就会有变形金刚这个形象
 
 ![](./images/image-20210404201325728.png)
@@ -264,13 +260,9 @@ Self-Attention的Input,它就是一串的Vector,那**这个Vector可能是你整
 
     然后再通过一个Transform,然后得到α
 
-
-
 总之有非常多不同的方法,可以计算Attention,可以计算这个α的数值,可以计算这个关联的程度
 
 但是在接下来的讨论裡面,我们都**只用左边这个方法**,这也是今日最常用的方法,也**是用在Transformer裡面的方法**
-
-
 
 那你就要把这边的$a^1$去跟这边的$a^2 a^3 a^4$,分别都去计算他们之间的关联性,也就是计算他们之间的α
 
@@ -297,8 +289,6 @@ Self-Attention的Input,它就是一串的Vector,那**这个Vector可能是你整
 **这个Soft-Max跟分类的时候的那个Soft-Max是一模一样的**,所以Soft-Max的输出就是一排α,所以本来有一排α,通过Soft-Max就得到$α'$
 
 这边你**不一定要用Soft-Max,用别的替代也没问题**,比如说有人尝试过说做个ReLU,这边通通做个ReLU,那结果发现还比Soft-Max好一点,所以这边你不一定要用Soft-Max,这边你要用什麼Activation Function都行,你高兴就好,你可以试试看,那Soft-Max是最常见的,那你可以自己试试看,看能不能试出比Soft-Max更好的结果
-
-
 
 接下来得到这个$α'$以后,我们就要根据这个$α'$去抽取出这个Sequence裡面重要的资讯,根据这个α我们已经知道说,哪些向量跟$a^1$是最有关係的,怎麼抽取重要的资讯呢,
 

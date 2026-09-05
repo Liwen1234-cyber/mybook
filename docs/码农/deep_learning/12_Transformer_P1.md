@@ -14,8 +14,6 @@ Transformer就是一个,==Sequence-to-sequence==的model,他的缩写,我们会�
 - 有一个case是output指,output一个东西,这个是在作业四的时候做的
 - 那接来作业五的case是,我们不知道应该要output多长,由机器自己决定output的长度,即Seq2seq
 
-
-
 1. 举例来说,Seq2seq一个很好的应用就是 **语音辨识**
 
     ![](./images/image-20210429093940488.png)
@@ -79,8 +77,6 @@ Transformer就是一个,==Sequence-to-sequence==的model,他的缩写,我们会�
 直接训练一个模型,输入是声音讯号,输出直接就是中文的文字,这种没有想太多 直接资料倒进去,就训练一个模型的行為,就叫作==硬train一发==
 
 那你可能会想说,这样子硬train一发到底能不能够,做一个台语语音辨识系统呢,其实 还真的是有可能的,以下是一些真正的结果
-
-
 
 机器在听的一千五百个小时的,乡土剧以后,你可以对它输入一句台语,然后他就输出一句中文的文字,以下是真正的例子
 
@@ -253,8 +249,6 @@ seq2seq model ==Encoder==要做的事情,就是**给一排向量，输出另外�
 
 在transformer裡面,transformer的Encoder,用的就是self-attention,这边看起来有点复杂,我们用另外一张图,来仔细地解释一下,这个Encoder的架构,等一下再来跟原始的transformer的,论文裡面的图进行比对,
 
-
-
 现在的Encoder裡面,会**分成很多很多的block**
 
 ![](./images/image-20210429210126607.png)
@@ -305,8 +299,6 @@ $$
 而**FC network这边,也有residual的架构**,所以 我们会把FC network的input,跟它的output加起来 做一下residual,得到新的输出
 
 这个FC network做完residual以后,还不是结束 你要把residual的结果,**再做一次layer normalization**,得到的输出,才是residual network裡面,一个block的输出,所以这个是挺复杂的
-
-
 
 所以我们这边讲的 这一个图,其实就是我们刚才讲的那件事情
 

@@ -1,5 +1,4 @@
 
-
 # C++ STL CheatSheet for Developers
 
 ## Vector
@@ -62,8 +61,6 @@
     }
 ```
 
-
-
 ## Set
 
 ```cpp
@@ -89,8 +86,6 @@
     }
 ```
 
-
-
 ## Unordered-Set
 
 ```cpp
@@ -115,8 +110,6 @@
     }
 ```
 
-
-
 ## Map
 
 ```cpp
@@ -138,8 +131,6 @@
         cout << i->first << " " << i->second << endl;
     }  
 ```
-
-
 
 ## Stack 
 
@@ -166,8 +157,6 @@
     } 
 ```
 
-
-
 ## Queue
 
 ```cpp
@@ -192,8 +181,6 @@
         q.pop();
     }
 ```
-
-
 
 ## Deque
 
@@ -220,8 +207,6 @@
 
     d.pop_back(); 
 ```
-
-
 
 ## Vector-Pair
 
@@ -262,8 +247,6 @@
     cout << "\n";
 ```
 
-
-
 ## List
 
 ```cpp
@@ -303,8 +286,6 @@
     LI.pop_front();
 ```
 
-
-
 ## Priority Queue
 
 ```cpp
@@ -328,5 +309,4 @@
 	// Priority queue deletion
 	pq.pop();
 ```
-
 

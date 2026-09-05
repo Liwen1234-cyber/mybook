@@ -10,8 +10,6 @@
 
 ![1652882458107](./images/1652882458107.png)
 
-
-
 # 1.Redis简单介绍
 
 Redis是一种键值型的NoSql数据库，这里有两个关键字：
@@ -27,8 +25,6 @@ Redis是一种键值型的NoSql数据库，这里有两个关键字：
 
 对于存储的数据，没有类似Mysql那么严格的约束，比如唯一性，是否可以为null等等，所以我们把这种松散结构的数据库，称之为NoSQL数据库。
 
-
-
 # 2.课程目录
 
 >- 初始Redis
@@ -43,8 +39,6 @@ Redis是一种键值型的NoSql数据库，这里有两个关键字：
 >    - Jedis客户端
 >    - SpringDataRedis客户端
 
-
-
 # 3.初始Redis
 
 ## 3.1.认识NoSQL
@@ -57,8 +51,6 @@ Redis是一种键值型的NoSql数据库，这里有两个关键字：
 
 ![](https://i.imgur.com/4tUgFo6.png)
 
-
-
 而NoSql则对数据库格式没有严格约束，往往形式松散，自由。
 
 可以是键值型：
@@ -69,21 +61,15 @@ Redis是一种键值型的NoSql数据库，这里有两个关键字：
 
 ![](https://i.imgur.com/zBBQfcc.png)
 
-
-
 甚至可以是图格式：
 
 ![](https://i.imgur.com/zBnKxWf.png)
-
-
 
 ### 3.1.2.关联和非关联
 
 传统数据库的表与表之间往往存在关联，例如外键：
 
 ![](https://i.imgur.com/tXYSl5x.png)
-
-
 
 而非关系型数据库不存在关联关系，要维护关系要么靠代码中的业务逻辑，要么靠数据之间的耦合：
 
@@ -110,8 +96,6 @@ Redis是一种键值型的NoSql数据库，这里有两个关键字：
 
 此处要维护“张三”的订单与商品“荣耀”和“小米11”的关系，不得不冗余的将这两个商品保存在张三的订单文档中，不够优雅。还是建议用业务来维护关联关系。
 
-
-
 ### 3.1.3.查询方式
 
 传统关系型数据库会基于Sql语句做查询，语法有统一标准；
@@ -120,19 +104,13 @@ Redis是一种键值型的NoSql数据库，这里有两个关键字：
 
 ![](https://i.imgur.com/AzaHOTF.png)
 
-
-
 ### 3.1.4.事务
 
 传统关系型数据库能满足事务ACID的原则。
 
 ![](https://i.imgur.com/J1MqOJM.png)
 
-
-
 而非关系型数据库往往不支持事务，或者不能严格保证ACID的特性，只能实现基本的一致性。
-
-
 
 ### 3.1.5.总结
 
@@ -148,8 +126,6 @@ Redis是一种键值型的NoSql数据库，这里有两个关键字：
   * 关系型数据库集群模式一般是主从，主从数据一致，起到数据备份的作用，称为垂直扩展。
   * 非关系型数据库可以将数据拆分，存储在不同机器上，可以保存海量数据，解决内存大小有限的问题。称为水平扩展。
   * 关系型数据库因为表之间存在关联关系，如果做水平扩展会给数据查询带来很多麻烦
-
-
 
 ## 3.2.认识Redis
 
@@ -168,8 +144,6 @@ Redis诞生于2009年全称是**Re**mote  **D**ictionary **S**erver 远程词典
 
 Redis的官方网站地址：https://redis.io/
 
-
-
 ## 3.3.单机安装Redis
 
 ### 3.3.1.安装Redis依赖
@@ -179,8 +153,6 @@ Redis是基于C语言编写的，因此首先需要安装Redis所需要的gcc依
 ```sh
 yum install -y gcc tcl
 ```
-
-
 
 ### 3.3.2.上传安装包并解压
 
@@ -208,8 +180,6 @@ tar -xzf redis-6.2.6.tar.gz
 cd redis-6.2.6
 ```
 
-
-
 运行编译命令：
 
 ```sh
@@ -217,8 +187,6 @@ make && make install
 ```
 
 如果没有出错，应该就安装成功了。
-
-
 
 默认的安装路径是在 `/usr/local/bin`目录下：
 
@@ -230,8 +198,6 @@ make && make install
 - redis-server：是redis的服务端启动脚本
 - redis-sentinel：是redis的哨兵启动脚本
 
-
-
 ### 3.3.3.启动
 
 redis的启动方式有很多种，例如：
@@ -239,8 +205,6 @@ redis的启动方式有很多种，例如：
 - 默认启动
 - 指定配置启动
 - 开机自启
-
-
 
 #### 3.3.3.1.默认启动
 
@@ -254,11 +218,7 @@ redis-server
 
 ![image-20211211081716167](./images/image-20211211081716167.png)
 
-
-
 这种启动属于`前台启动`，会阻塞整个会话窗口，窗口关闭或者按下`CTRL + C`则Redis停止。不推荐使用。
-
-
 
 #### 3.3.3.2.指定配置启动
 
@@ -272,8 +232,6 @@ redis-server
 cp redis.conf redis.conf.bck
 ```
 
-
-
 然后修改redis.conf文件中的一些配置：
 
 ```properties
@@ -284,8 +242,6 @@ daemonize yes
  密码，设置后访问Redis必须输入密码
 requirepass 123321
 ```
-
-
 
 Redis的其它常见配置：
 
@@ -302,8 +258,6 @@ maxmemory 512mb
 logfile "redis.log"
 ```
 
-
-
 启动Redis：
 
 ```sh
@@ -313,8 +267,6 @@ cd /usr/local/src/redis-6.2.6
 redis-server redis.conf
 ```
 
-
-
 停止服务：
 
 ```sh
@@ -322,8 +274,6 @@ redis-server redis.conf
  因为之前配置了密码，因此需要通过 -u 来指定密码
 redis-cli -u 123321 shutdown
 ```
-
-
 
 #### 3.3.3.3.开机自启
 
@@ -351,15 +301,11 @@ PrivateTmp=true
 WantedBy=multi-user.target
 ```
 
-
-
 然后重载系统服务：
 
 ```sh
 systemctl daemon-reload
 ```
-
-
 
 现在，我们可以用下面这组命令来操作redis了：
 
@@ -374,15 +320,11 @@ systemctl restart redis
 systemctl status redis
 ```
 
-
-
 执行下面的命令，可以让redis开机自启：
 
 ```sh
 systemctl enable redis
 ```
-
-
 
 ## 3.4.Redis客户端
 
@@ -391,8 +333,6 @@ systemctl enable redis
 - 命令行客户端
 - 图形化桌面客户端
 - 编程客户端
-
-
 
 ### 3.4.1.Redis命令行客户端
 
@@ -416,15 +356,11 @@ redis-cli [options] [commonds]
 
 ![image-20211211110439353](./images/image-20211211110439353.png)
 
-
-
 ### 3.4.2.图形化桌面客户端
 
 GitHub上的大神编写了Redis的图形化桌面客户端，地址：https://github.com/uglide/RedisDesktopManager
 
 不过该仓库提供的是RedisDesktopManager的源码，并未提供windows安装包。
-
-
 
 在下面这个仓库可以找到安装包：https://github.com/lework/RedisDesktopManager-Windows/releases
 
@@ -449,8 +385,6 @@ GitHub上的大神编写了Redis的图形化桌面客户端，地址：https://g
 双击即可运行：
 
 ![image-20211214155406692](./images/image-20211214155406692.png)
-
-
 
 #### 2.2.2.2.建立连接
 
@@ -612,8 +546,6 @@ OK
 (integer) -1  # ttl的返回值就是-1
 ```
 
-
-
 ## 4.3 Redis命令-String命令
 
 String类型，也就是字符串类型，是Redis中最简单的存储类型。
@@ -679,25 +611,25 @@ OK
 
 127.0.0.1:6379> incr age //增加1
 (integer) 11
-    
+
 127.0.0.1:6379> get age //获得age
 "11"
 
 127.0.0.1:6379> incrby age 2 //一次增加2
 (integer) 13 //返回目前的age的值
-    
+
 127.0.0.1:6379> incrby age 2
 (integer) 15
-    
+
 127.0.0.1:6379> incrby age -1 //也可以增加负数，相当于减
 (integer) 14
-    
+
 127.0.0.1:6379> incrby age -2 //一次减少2个
 (integer) 12
-    
+
 127.0.0.1:6379> DECR age //相当于 incr 负数，减少正常用法
 (integer) 11
-    
+
 127.0.0.1:6379> get age 
 "11"
 
@@ -741,8 +673,6 @@ OK
 (integer) 5
 ```
 
-
-
 ## 4.4 Redis命令-Key的层级结构
 
 Redis没有类似MySQL中的Table的概念，我们该如何区分不同类型的key呢？
@@ -773,8 +703,6 @@ Redis的key允许有多个单词形成层级结构，多个单词之间用':'隔
 一旦我们向redis采用这样的方式存储，那么在可视化界面中，redis会以层级结构来进行存储，形成类似于这样的结构，更加方便Redis获取数据
 
 ![1652941883537](./images/1652941883537.png)
-
-
 
 ## 4.5 Redis命令-Hash命令
 
@@ -969,10 +897,6 @@ Redis的Set结构与Java中的HashSet类似，可以看做是一个value为null�
 * SDIFF key1 key2 ... ：求key1与key2的差集
 * SUNION key1 key2 ..：求key1和key2的并集
 
-
-
-
-
 例如两个集合：s1和s2:
 
 ![](https://i.imgur.com/ha8x86R.png)
@@ -982,10 +906,6 @@ Redis的Set结构与Java中的HashSet类似，可以看做是一个value为null�
 求s1与s2的不同：SDIFF s1 s2
 
 ![](https://i.imgur.com/L9vTv2X.png)
-
-
-
-
 
 **具体命令**
 
@@ -998,13 +918,13 @@ Redis的Set结构与Java中的HashSet类似，可以看做是一个value为null�
 3) "a"
 127.0.0.1:6379> srem s1 a
 (integer) 1
-    
+
 127.0.0.1:6379> SISMEMBER s1 a
 (integer) 0
-    
+
 127.0.0.1:6379> SISMEMBER s1 b
 (integer) 1
-    
+
 127.0.0.1:6379> SCARD s1
 (integer) 2
 ```
@@ -1026,36 +946,36 @@ Redis的Set结构与Java中的HashSet类似，可以看做是一个value为null�
 ```java
 127.0.0.1:6379> SADD zs lisi wangwu zhaoliu
 (integer) 3
-    
+
 127.0.0.1:6379> SADD ls wangwu mazi ergou
 (integer) 3
-    
+
 127.0.0.1:6379> SCARD zs
 (integer) 3
-    
+
 127.0.0.1:6379> SINTER zs ls
 1) "wangwu"
-    
+
 127.0.0.1:6379> SDIFF zs ls
 1) "zhaoliu"
 2) "lisi"
-    
+
 127.0.0.1:6379> SUNION zs ls
 1) "wangwu"
 2) "zhaoliu"
 3) "lisi"
 4) "mazi"
 5) "ergou"
-    
+
 127.0.0.1:6379> SISMEMBER zs lisi
 (integer) 1
-    
+
 127.0.0.1:6379> SISMEMBER ls zhangsan
 (integer) 0
-    
+
 127.0.0.1:6379> SREM zs lisi
 (integer) 1
-    
+
 127.0.0.1:6379> SMEMBERS zs
 1) "zhaoliu"
 2) "wangwu"
@@ -1072,8 +992,6 @@ SortedSet具备下列特性：
 - 查询速度快
 
 因为SortedSet的可排序特性，经常被用来实现排行榜这样的功能。
-
-
 
 SortedSet的常见命令有：
 
@@ -1093,8 +1011,6 @@ SortedSet的常见命令有：
 - **升序**获取sorted set 中的指定元素的排名：ZRANK key member
 - **降序**获取sorted set 中的指定元素的排名：ZREVRANK key memeber
 
-
-
 # 5.Redis的Java客户端-Jedis
 
 在Redis官网中提供了各种语言的客户端，地址：https://redis.io/docs/clients/
@@ -1109,8 +1025,6 @@ SortedSet的常见命令有：
 
 - Jedis和Lettuce：这两个主要是提供了Redis命令对应的API，方便我们操作Redis，而SpringDataRedis又对这两种做了抽象和封装，因此我们后期会直接以SpringDataRedis来学习。
 - Redisson：是在Redis基础上实现了分布式的可伸缩的java数据结构，例如Map.Queue等，而且支持跨进程的同步机制：Lock.Semaphore等待，比较适合用来实现特殊的功能需求。
-
-
 
 ## 5.1 Jedis快速入门
 
@@ -1138,8 +1052,6 @@ SortedSet的常见命令有：
 </dependency>
 ```
 
-
-
 2）建立连接
 
 新建一个单元测试类，内容如下：
@@ -1158,8 +1070,6 @@ void setUp() {
     jedis.select(0);
 }
 ```
-
-
 
 3）测试：
 
@@ -1186,8 +1096,6 @@ void testHash() {
 }
 ```
 
-
-
 4）释放资源
 
 ```java
@@ -1199,17 +1107,11 @@ void tearDown() {
 }
 ```
 
-
-
-
-
 ## 5.2 Jedis连接池
 
 Jedis本身是线程不安全的，并且频繁的创建和销毁连接会有性能损耗，因此我们推荐大家使用Jedis连接池代替Jedis的直连方式
 
 有关池化思想，并不仅仅是这里会使用，很多地方都有，比如说我们的数据库连接池，比如我们tomcat中的线程池，这些都是池化思想的体现。
-
-
 
 ### 5.2.1.创建Jedis的连接池
 
@@ -1246,8 +1148,6 @@ public class JedisConnectionFacotry {
 
 - 3）最后提供返回连接池中连接的方法.
 
-
-
 ### 5.2.2.改造原始代码
 
 **代码说明:**
@@ -1276,8 +1176,6 @@ public class JedisConnectionFacotry {
     }
 ```
 
-
-
 # 6.Redis的Java客户端-SpringDataRedis
 
 SpringData是Spring中数据操作的模块，包含对各种数据库的集成，其中对Redis的集成模块就叫做SpringDataRedis，官网地址：https://spring.io/projects/spring-data-redis
@@ -1293,8 +1191,6 @@ SpringData是Spring中数据操作的模块，包含对各种数据库的集成�
 SpringDataRedis中提供了RedisTemplate工具类，其中封装了各种对Redis的操作。并且将不同数据类型的操作API封装到了不同的类型中：
 
 ![image-20231015205026547](./images/image-20231015205026547.png)
-
-
 
 ## 6.1.快速入门
 
@@ -1413,30 +1309,20 @@ SpringDataRedis的使用步骤：
 * 在application.yml配置Redis信息
 * 注入RedisTemplate
 
-
-
 ## 6.2 .数据序列化器
 
 RedisTemplate可以接收任意Object作为值写入Redis：
 
 ![image-20230922163151492](./images/image-20230922163151492.png)
 
-
-
 只不过写入前会把Object序列化为字节形式，默认是采用JDK序列化，得到的结果是这样的：
 
 ![image-20230922163101317](./images/image-20230922163101317.png)
-
-
 
 缺点：
 
 - 可读性差
 - 内存占用较大
-
-
-
-
 
 我们可以自定义RedisTemplate的序列化方式，代码如下：
 
@@ -1483,10 +1369,6 @@ public class RedisConfig {
 
 整体可读性有了很大提升，并且能将Java对象自动的序列化为JSON字符串，并且查询时能自动把JSON反序列化为Java对象。不过，其中记录了序列化时对应的class名称，目的是为了查询时实现自动反序列化。这会带来额外的内存开销。
 
-
-
-
-
 ## 6.3 StringRedisTemplate
 
 ```java
@@ -1513,8 +1395,6 @@ void testSaveUser(){
 这种用法比较普遍，因此SpringDataRedis就提供了RedisTemplate的子类：**StringRedisTemplate**，它的key和value的序列化方式默认就是String方式。 
 
 ![](./images/zXH6Qn6-16973733254691.png)
-
-
 
 省去了我们自定义RedisTemplate的序列化方式的步骤，而是直接使用：
 
@@ -1573,7 +1453,6 @@ RedisTemplate的两种序列化实践方案：
   * 读取Redis时，手动把读取到的JSON反序列化为对象
   * 缺点：麻烦
 
-
 ## 6.4 Hash结构操作
 
 在基础篇的最后，咱们对Hash结构操作一下，收一个小尾巴，这个代码咱们就不再解释啦
@@ -1586,7 +1465,6 @@ class RedisStringTests {
 
     @Autowired
     private StringRedisTemplate stringRedisTemplate;
-
 
     @Test
     void testHash() {

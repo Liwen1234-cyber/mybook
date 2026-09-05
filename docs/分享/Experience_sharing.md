@@ -71,8 +71,6 @@ I'm drunk and I'll probably regret this, but here's a drunken rank of things I'v
 
 Finally, if you really want to hurt me, don't downvote I don't care about that. Just ignore this post. Nothing makes me sadder than when I wrote a long post and then nobody responds. So if you hate this post, just ignore.
 
-
-
 ## Oh shit I found beer: let's keeping going.
 
 ### On programming languages

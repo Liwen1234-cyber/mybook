@@ -1,5 +1,4 @@
 
-
 # Java CheatSheet for Developers
 
 ## Data Types
@@ -13,8 +12,6 @@
 |float|4 byte|
 |double|8 byte |
 
-
-
 ## Data Conversion
 
 ### String to Number
@@ -24,8 +21,6 @@
 	double d = Double.pa­rse­Double(_str_);
 ```
 
-
-
 ### Any Type to String
 
 ```java
@@ -33,16 +28,12 @@
 
 ```
 
-
-
 ### Numeric Conversions
 
 ```java
 	int i = (int) _numeric expression_; 
 
 ```
-
-
 
 ## Operators
 
@@ -56,8 +47,6 @@
 |Conditional operators|?, :|
 |Bitwise operators|^, &, \||
 |Special operators|. (dot operator to access methods of class)|
-
-
 
 ## Statements
 
@@ -73,8 +62,6 @@ if ( _expression_ ) {
 }  
 ```
 
-
-
 ### While Loop 
 
 ```java
@@ -82,8 +69,6 @@ while ( _expression_ ) {
 ­ _statements_  
 }  
 ```
-
-
 
 ### Do-While Loop 
 
@@ -93,8 +78,6 @@ do {
 } while ( _expression_ ); 
 ```
 
-
-
 ### For Loop
 
 ```java
@@ -103,8 +86,6 @@ for ( int i = 0; i < _max_; ++i) {
 }  
 ```
 
-
-
 ### For Each Loop
 
 ```java
@@ -112,8 +93,6 @@ for ( _var_ : _collection_ ) {
 ­ _statements_  
 } 
 ```
-
-
 
 ### Switch Statement
 
@@ -130,8 +109,6 @@ switch ( _expression_ ) {
 } 
 ```
 
-
-
 ### Exception Handling
 
 ```java
@@ -145,8 +122,6 @@ try {
 ­ ­sta­tem­ents;  
 }
 ```
-
-
 
 ## String Methods
 
@@ -169,8 +144,6 @@ try {
 |replace(_s2_) | Searches the specified string s2 , and returns a new string where the specified values are replaced |
 |toCharArray() | Converts the string to a new character array |
 
-
-
 ## Math Library Methods
 
 |Command|Description|
@@ -184,8 +157,6 @@ try {
 |tan(theta)|tangent of theta|
 |round(_x_)| Returns the value of x rounded to its nearest integer|
 
-
-
 ## Types of Variables
 
 |Variable Type|Scope|Lifetime|
@@ -193,8 +164,6 @@ try {
 |Instance variable|Throughout the class except in<br /> static methods|Until the object is available in the<br />memory|
 |Class variable|Throughout the class|Until the end of the program|
 |Local variable|Within the block in which it is<br />declared|Until the control leaves the block<br />in which it is declared| 
-
-
 
 ## Java Regex 
 
@@ -209,8 +178,6 @@ try {
 |start()|returns the starting index of the matched subsequence|
 |end()|returns the ending index of the matched subsequence|
 
-
-
 ## Inheritance in Java
 
 > Inheritance - It is the property of a child/derived/subclass, allowing it to inherit the properties() and functionalities or data members methods from its parent/base/superclass.  
@@ -221,8 +188,6 @@ ___Java supports 4 types of inheritance:___
 2.	Multi-level Inheritance
 3.	Hierarchical Inheritance
 4.	Hybrid Inheritance 
-
-
 
 ### Single Inheritance: 
 
@@ -238,8 +203,6 @@ Class B extends A {
    //your child class code
 } 
 ```
-
-
 
 ### Multi-Level Inheritance:
 
@@ -259,8 +222,6 @@ Class C extends B {
 } 
 ```
 
-
-
 ### Hierarchical Inheritance
 
 > In hierarchical inheritance, one parent can have one or more child/sub/derived classes.
@@ -279,27 +240,19 @@ Class C extends A {
 }
 ```
 
-
-
 ### Hybrid Inheritance:
 
 > Hybrid Inheritance is the combination of more than one type of inheritance in a single program. 
 
-
-
 ## NOTE
 
 > Multiple inheritance is not supported in Java as it leads to the diamond problem. <br /> We can achieve Multiple inheritance in Java by using the concept of Abstraction.
-
-
 
 ## Encapsulation in Java
 
 > Encapsulation - It is wrapping of data members (variables) and functions (methods) together as a single unit. It is also known as **data hiding**, as variables of class is hidden from other classes and can be accessed only through methods of that class.
 
 Encapsulation in Java can be achieved through packages
-
-
 
 ### Java Packages
 
@@ -317,8 +270,6 @@ public class Demo{
 **To Run:** java mypack.Demo
 **Accessing package from another package:** import package.* or import package.className.*
 
-
-
 ## Abstraction in Java
 
 > Abstraction is a process of hiding the implementation details and showing only functionality to the user.
@@ -327,8 +278,6 @@ ___Abstraction can be achieved in 2 ways in Java___
 
 1.	Abstract class
 2. Interface
-
-
 
 ### Abstract class
 
@@ -346,7 +295,6 @@ ___Abstraction can be achieved in 2 ways in Java___
 	}
 ```
 
-
 ### Interface 
 
 > Interface is blueprint of class having public abstract methods and public static final constants. It cannot be instatiated. Interface is extended by other interfaces and implemented by class.
@@ -362,12 +310,9 @@ class Demo implements Printable{
 }
 ```
 
-
 ## Polymorphism in Java
 
 > Polymorphism is a concept by which we can perform single action in different ways. It is of two types: compile-time polymorphism (method overloading) and run-time polymorphism (method overriding).
-
-
 
 ### Method overloading
 
@@ -379,8 +324,6 @@ class Demo{
 	double add(double a, double b, double c){return a+b+c;}
 }
 ```
-
-
 
 ### Method overriding
 
@@ -395,8 +338,6 @@ class Car{
 }
 ```
 
-
-
 ## Collections
 
 |Collection|Description|
@@ -407,5 +348,4 @@ class Car{
 |Stack| LIFO approach, stack is a sub ordinate of vector which helps in performing different functions.|
 |Deque| Deque(Double Ended Queue) is used to add or remove elements from both the ends of the Queue(both head and tail)|
 |Map| Map contains key-values pairs which don't have any duplicates. Map is implemented in HashMap, TreeMap etc.|
-
 

@@ -1,5 +1,4 @@
 
-
 # JavaScript CheatSheet for Developers
 
 ## JavaScript Basics
@@ -12,8 +11,6 @@
 </script>
 ```
 
-
-
 ### Comments
 
 ``` JavaScript
@@ -21,8 +18,6 @@
 
 /* Multi-line comments */ 
 ```
-
-
 
 ### Variables
 
@@ -32,16 +27,12 @@
 | `const`   | Cannot be reassigned and not accessible before they appear within the code. |
 | `let`     | Similar to const, however, let variable can be reassigned but not re-declared. |
 
-
-
 ### Arrays
 
 ``` JavaScript
 // Example
 var names= ["Raj", "Ram", "Sham"];
 ```
-
-
 
 ### Array Methods
 
@@ -78,8 +69,6 @@ var names= ["Raj", "Ram", "Sham"];
 | `entries()`     | Returns a Array Iterator object with key/value pairs                    |
 | `at()`          | Returns the element at the specified index in an array                  |
 
-
-
 #### Array.Prototype.Push()
 
 ``` JavaScript
@@ -91,8 +80,6 @@ names.push("Ramesh");
 // Output
 ["Raj", "Ram", "Sham", "Ramesh"]
 ```
-
-
 
 #### Array.Prototype.Pop()
 
@@ -106,8 +93,6 @@ names.pop();
 ["Raj", "Ram"]
 ```
 
-
-
 #### Array.Prototype.Shift()
 
 ``` JavaScript
@@ -120,8 +105,6 @@ names.shift();
 ["Ram", "Sham"]
 ```
 
-
-
 #### Array.Prototype.Unshift()
 
 ``` JavaScript
@@ -133,8 +116,6 @@ names.unshift("Ramesh");
 // Output
 ["Ramesh", "Raj", "Ram", "Sham"]
 ```
-
-
 
 #### Array.Prototype.Slice()
 
@@ -149,8 +130,6 @@ names.slice(1, 2);
 // Output
 ["Ram"]
 ```
-
-
 
 #### Array.Prototype.Splice()
 
@@ -167,8 +146,6 @@ names.splice(1, 2);
 ["Ram", "Sham"]
 ```
 
-
-
 #### Array.Prototype.Concat()
 
 ``` JavaScript
@@ -182,8 +159,6 @@ names.concat(names2);
 ["Raj", "Ram", "Sham", "Ramesh", "Rajesh", "Rakesh"]
 ```
 
-
-
 #### Array.Prototype.IndexOf()
 
 ``` JavaScript
@@ -195,8 +170,6 @@ names.indexOf("Ram");
 // Output
 1
 ```
-
-
 
 #### Array.Prototype.LastIndexOf()
 
@@ -210,8 +183,6 @@ names.lastIndexOf("Ram");
 3
 ```
 
-
-
 #### Array.Prototype.Join()
 
 ``` JavaScript
@@ -223,8 +194,6 @@ names.join(" ");
 // Output
 Raj Ram Sham
 ```
-
-
 
 #### Array.Prototype.Reverse()
 
@@ -238,8 +207,6 @@ names.reverse();
 ["Sham", "Ram", "Raj"]
 ```
 
-
-
 #### Array.Prototype.Sort()
 
 ``` JavaScript
@@ -252,8 +219,6 @@ names.sort();
 // Output
 ["Ram", "Raj", "Sham"]
 ```
-
-
 
 #### Array.Prototype.ForEach()
 
@@ -271,8 +236,6 @@ Ram
 Sham
 ```
 
-
-
 #### Array.Prototype.Map()
 
 ``` JavaScript
@@ -287,8 +250,6 @@ names.map(function(name) {
 ["Raj Singh", "Ram Singh", "Sham Singh"]
 ```
 
-
-
 #### Array.Prototype.Filter()
 
 ``` JavaScript
@@ -302,8 +263,6 @@ names.filter(function(name) {
 // Output
 ["Raj", "Sham"]
 ```
-
-
 
 #### Array.Prototype.Reduce()
 
@@ -327,8 +286,6 @@ numbers.reduce(function(total, number) {
 6
 ```
 
-
-
 #### Array.Prototype.ReduceRight()
 
 ``` JavaScript
@@ -342,8 +299,6 @@ names.reduceRight(function(total, name) {
 // Output
 ShamRamRaj
 ```
-
-
 
 #### Array.Prototype.Every()
 
@@ -359,8 +314,6 @@ names.every(function(name) {
 false
 ```
 
-
-
 #### Array.Prototype.Some()
 
 ``` JavaScript
@@ -374,8 +327,6 @@ names.some(function(name) {
 // Output
 true
 ```
-
-
 
 #### Array.Prototype.Find()
 
@@ -391,8 +342,6 @@ names.find(function(name) {
 Raj
 ```
 
-
-
 #### Array.Prototype.FindIndex()
 
 ``` JavaScript
@@ -406,8 +355,6 @@ names.findIndex(function(name) {
 // Output
 0
 ```
-
-
 
 #### Array.Prototype.Fill()
 
@@ -427,8 +374,6 @@ names.fill("Ramesh", 1, 2);
 ["Raj", "Ramesh", "Sham"]
 ```
 
-
-
 #### Array.Prototype.CopyWithin()
 
 ``` JavaScript
@@ -446,8 +391,6 @@ names.copyWithin(1, 0, 2);
 // Output
 ["Raj", "Raj", "Sham"]
 ```
-
-
 
 #### Array.Prototype.Includes()
 
@@ -467,8 +410,6 @@ names.includes("Ram", 1);
 false
 ```
 
-
-
 #### Array.Prototype.Flat()
 
 ``` JavaScript
@@ -487,8 +428,6 @@ names.flat(1);
 ["Raj", "Ram", ["Sham"]]
 ```
 
-
-
 #### Array.Prototype.FlatMap()
 
 ``` JavaScript
@@ -503,8 +442,6 @@ names.flatMap(function(name) {
 ["Raj Singh", "Ram Singh", "Sham Singh"]
 ```
 
-
-
 #### Array.Prototype.Keys()
 
 ``` JavaScript
@@ -517,8 +454,6 @@ iterator.next();
 // Output
 {value: 0, done: false}
 ```
-
-
 
 #### Array.Prototype.Values()
 
@@ -533,8 +468,6 @@ iterator.next();
 {value: "Raj", done: false}
 ```
 
-
-
 #### Array.Prototype.Entries()
 
 ``` JavaScript
@@ -548,8 +481,6 @@ iterator.next();
 {value: Array(2), done: false}
 ```
 
-
-
 #### Array.Prototype.at()
 
 ``` JavaScript
@@ -562,8 +493,6 @@ names.at(1);
 Ram
 ```
 
-
-
 ### Functions 
 
 ``` JavaScript
@@ -571,8 +500,6 @@ function name(parameter1, parameter2, parameter3) {
     // what the function does
 }
 ```
-
-
 
 ### Loops
 
@@ -582,39 +509,27 @@ for (Initialization; Condition; Increment/Decrement) {
 }
 ```
 
-
-
 #### For
 
 > The most common way to create a loop in Javascript
-
-
 
 #### While
 
 > Sets up conditions under which a loop executes
 
-
-
 #### Do While
 
 > Similar to the while loop, however, it executes at least once and performs a check at the end to see if the condition is met to execute again
 
-
-
 #### Break
 
 > Used to stop and exit the cycle at certain conditions continue Skip parts of the cycle if certain conditions are met
-
-
 
 ### Strings
 
 ``` JavaScript
 var event = "Hacktoberfest 2022";
 ```
-
-
 
 ### String Methods
 
@@ -637,8 +552,6 @@ var event = "Hacktoberfest 2022";
 | `toUpperCase()`  | Convert strings to uppercase                                                             |
 | `valueOf()`      | Returns the primitive value (that has no properties or methods) of a string object       |
 
-
-
 ## Numbers and Math
 
 ### Number Properties
@@ -651,13 +564,9 @@ var event = "Hacktoberfest 2022";
 | `NEGATIVE_INFINITY` | The negative Infinity value                                 |
 | `POSITIVE_INFINITY` | Positive Infinity value                                     |
 
-
-
 ### Dealing with Dates
 
 > `Contents need to be added in this section.`  
-
-
 
 #### Setting Dates
 
@@ -666,8 +575,6 @@ var event = "Hacktoberfest 2022";
 | `Date()`                          | Creates a new date object with the current date and time                                                                                                             |
 | `Date(2022, 5, 21, 3, 23, 10, 0)` | Create a custom date object. The numbers represent year, month, day, hour, minutes, seconds, milliseconds. You can omit anything you want except for year and month. |
 | `Date("2017-06-23")`              | Date declaration as a string                                                                                                                                         |
-
-
 
 #### Pulling Date and Time Values
 
@@ -684,8 +591,6 @@ var event = "Hacktoberfest 2022";
 | `getTime()`         | Get the milliseconds since January 1, 1970                                                                                                   |
 | `getUTCDate()`      | The day (date) of the month in the specified date according to universal time (also available for day, month, fullyear, hours, minutes etc.) |
 
-
-
 #### Setting Part of a Date
 
 | Method              | Description                                                                                                                               |
@@ -700,15 +605,11 @@ var event = "Hacktoberfest 2022";
 | `setTime()`         | Set the time (milliseconds since January 1, 1970)                                                                                         |
 | `setUTCDate()`      | Sets the day of the month for a specified date according to universal time (also available for day, month, fullyear, hours, minutes etc.) |
 
-
-
 #### Format Date Object
 
 | Method                 | Description                                                                                                                      |
 | :--------------------: | :------------------------------------------------------------------------------------------------------------------------------- |
 | `toLocaleDateString()` | Returns a string with a language-sensitive representation of the date portion of the specified date in the user agent's timezone |
-
-
 
 ## DOM (Document Object Modulation)
 
@@ -732,8 +633,6 @@ var event = "Hacktoberfest 2022";
 | `setAttributeNode()`       | Sets or changes the specified attribute node                                                                        |
 | `setAttributeNodeNS()`     | Adds a new name spaced attribute node to an element                                                                 |
 
-
-
 ## Events
 
 ### Mouse
@@ -751,8 +650,6 @@ var event = "Hacktoberfest 2022";
 | `onmouseout`    | User moves the mouse pointer out of an element or one of its children |
 | `onmouseup`     | The user releases a mouse button while over an element                |
 
-
-
 ### Keyboard
 
 | Method       | Description                               |
@@ -760,8 +657,6 @@ var event = "Hacktoberfest 2022";
 | `onkeydown`  | When the user is pressing a key down      |
 | `onkeypress` | The moment the user starts pressing a key |
 | `onkeyup`    | The user releases a key                   |
-
-
 
 ### Frame
 
@@ -777,8 +672,6 @@ var event = "Hacktoberfest 2022";
 | `onscroll`       | An element’s scrollbar is being scrolled                                             |
 | `onunload`       | Event occurs when a page has unloaded                                                |
 
-
-
 ### Form
 
 | Method       | Description                                 |
@@ -793,8 +686,6 @@ var event = "Hacktoberfest 2022";
 | `onreset`    | A form is reset                             |
 | `onsearch`   | The user writes something in a search field |
 
-
-
 ## Errors
 
 | Error Handlers   | Description                                                            |
@@ -803,5 +694,4 @@ var event = "Hacktoberfest 2022";
 | `catch`          | Set up a block of code to execute in case of an error                  |
 | `throw`          | Create custom error messages instead of the standard JavaScript errors |
 | `finally`        | Lets you execute code, after try and catch, regardless of the result   |
-
 

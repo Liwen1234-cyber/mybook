@@ -16,8 +16,6 @@ cd my-app
 npm start
 ```
 
-
-
 ## React Components
 
 ```js
@@ -27,8 +25,6 @@ function App() {
 
 export default App;
 ```
-
-
 
 ## React Props
 
@@ -41,8 +37,6 @@ function User(props) {
   return <h1>Hello, {props.name}</h1>; // Hello, Developer!
 }
 ```
-
-
 
 ## React Children Props
 
@@ -60,8 +54,6 @@ function User({ children }) {
 }
 ```
 
-
-
 ## React Conditionals
 
 ```js
@@ -77,8 +69,6 @@ function App() {
   return <UnAuthApp />;
 }
 ```
-
-
 
 ## React Context
 
@@ -102,8 +92,6 @@ function Greeting({ name }) {
 }
 ```
 
-
-
 ## React useEffect Hooks
 
 ```js
@@ -115,6 +103,4 @@ function MyComponent() {
    }, []);
 }
 ```
-
-
 

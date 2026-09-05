@@ -1,5 +1,4 @@
 
-
 # HTML CheatSheet for Developers
 
 ## Basic Tags of HTML
@@ -16,8 +15,6 @@
 | `<link/>`              | This is used to link to scripts external to the webpage. Typically utilized for including stylesheets.                                    |
 | `<style>...</style>`   | The style tag can be used as an alternative to an external style sheet, or complement it.Includes the webpage’s appearance information.   |
 | `<script>...</script>` | Used to add code snippets, typically in JavaScript,to make webpage dynamic. It can also be used to just link to an external script.       |
-
-
 
 ## Tags to Structure Document
 
@@ -39,8 +36,6 @@
 | `<code> … </code>`             | This is used to display code snippets within a paragraph.                                                                      |
 | `<bdo dir="rtl/ltr"> … </bdo>` | Overrides the current directionality of text, so that the text within is rendered in a different direction.                    |
 
-
-
 ## Semantic Elements
 
 > Semantic element clearly describes its meaning to both the browser and the developer.
@@ -61,8 +56,6 @@
 | `<time> ... </time>`             | Defines a date/time                                                                         |
 | `<pre> ... </pre>`               | Preserve both spaces and linebreaks                                                         |
 
-
-
 ## Formatting
 
 > Formatting elements were designed to display special types of text:
@@ -80,8 +73,6 @@
 | `<del> ... </del>`       | Defines deleted text                                 |
 | `<mark> ... </mark>`     | Defines marked/highlighted text                      |
 
-
-
 ## Links
 
 > Links allow users to click their way from page to page.
@@ -93,8 +84,6 @@
 | `<a href=”tel:###-###”> … </a>` | Anchor tag for mentioning contact numbers. As the numbers are clickable, this can be particularly beneficial for mobile users. |
 | `<a name=”name”> … </a>`        | This tag can be used to quickly navigate to a different part of the webpage.                                                   |
 | `<a href=”#name”> … </a>`       | A variation of the above tag, this is only meant to navigate to a div section of the webpage.                                  |
-
-
 
 ## Images
 
@@ -115,8 +104,6 @@
 | `shape=””`               | Shape of the area.                                                                                                             |
 | `coords=””`              | The coords attribute specifies the coordinates of an area in an image map.                                                     |
 
-
-
 ## Lists
 
 > Lists allow web developers to group a set of related items in lists.
@@ -129,8 +116,6 @@
 | `<dl> … </dl>` | Tag for list of items with definitions.                     |
 | `<dt> … </dt>` | The definition of a single term inline with body content.   |
 | `<dd> … </dd>` | The description for the defined term.                       |
-
-
 
 ## Forms
 
@@ -166,8 +151,6 @@
 </form>
 ```
 
-
-
 ## Input Types
 
 | Field Type | HTML Code  Notes |
@@ -181,8 +164,6 @@
 | file picker | `<input type="file">`  | pops up an “open file” dialog |
 | hidden field | `<input type="hidden">`   | nothing there!
 | submit button | `<input type="submit">`  | activates the form's submission <br/>(a `POST` request or <br/>Javascript action) |
-
-
 
 ### Important Attributes
 
@@ -205,8 +186,6 @@
 | `name` | the group to which this element is connected. For radio buttons, only one element per group (or name) can be checked.|
 | `value` | the data or value that is returned for a specific group (a multi-element control), if this element is checked.|
 
-
-
 ## Inputs
 
 | Command                                       | Description                                                                      |
@@ -220,8 +199,6 @@
 | `<input type="time" name=" ">`                | Sets a single-line text box with a calendar showing the time .                   |
 | `<input type="search" name=" ">`              | Sets a single-line text box for searching .                                      |
 | `<input type="color" name=" ">`               | Sets a single-line text box for picking a color.                                 |
-
-
 
 ## Tables
 
@@ -240,16 +217,12 @@
 | `<colgroup> … </colgroup>` | Used for grouping columns together.                                |
 | `<col>`                    | Denotes a column inside a table.                                   |
 
-
-
 ## Graphics
 
 | Command                    | Description                                           |
 | -------------------------- | ----------------------------------------------------- |
 | `<canvas> … </canvas>`     | Used to draw graphics on a web page using javascript. |
 | `<svg> … </svg>`           | Used to defines vector-based graphics in XML format.  |
-
-
 
 ## Media
 
@@ -259,6 +232,4 @@
 | `<audio> … </audio>`       | Used to play an audio file on a web page.        |
 | `<object>`       | It defines an embedded object within an HTML document. |
 | `<iframe>`       | It helps to play video directly from youtube.                       |
-
-
 

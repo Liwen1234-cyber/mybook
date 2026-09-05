@@ -48,8 +48,6 @@
 
 而这个向量裡面,**每一维它裡面存的数值,其实就是某一个 Pixel某一个顏色的强度**,每一个 Pixel 有 R G B 三个顏色所组成
 
-
-
 这个向量啊,我们可以把它当做是一个 Network 的输入,那我们到目前為止,只讲过了 Fully Connected Network,好 如果我们把向量当做 Network 的输入,我们 Input 这边 Feature Vector,它的长度就是 100 × 100×3
 
 ![](./images/image-20210329151609783.png)
@@ -100,8 +98,6 @@
 
 所以其实就算是人,我们在判断一个物件的时候,往往也是抓最重要的特徵,然后看到这些特徵以后,你很直觉的就会觉得说,你看到了某种物件,对机器来说,也许这也是一个有效的,判断影像中有什麼物件的方法
 
-
-
 但是假设我们现在用 Neuron 做的事情,其实就是判断说现在有没有某种 Pattern 出现,那也许**我们并不需要每一个 Neuron都去看一张完整的图片**
 
 ![](./images/image-20210329153053000.png)
@@ -129,8 +125,6 @@
 - 再**加上 Bias** 得到的输出,这个输出再送给下一层的 Neuron 当作输入,
 
 ![](./images/image-20210329154527924.png)
-
-
 
 所以每一个 Neuron,它只考虑自己的 Receptive Field,那这个 Receptive Field 要怎麼决定出来呢,那**这个就要问你自己了**
 
@@ -253,7 +247,6 @@
     $$
     \sigma(w_1x_1'+w_2x_2'+……)
     $$
-    
 
 所以两个 Neuron 守备的范围不一样,就算它们的参数一样,它们的输出也不会是一样的,所以这是第二个简化
 
@@ -355,8 +348,6 @@ Model Bias 大，不一定是坏事
 
 $(1\times1)+(-1\times0)+(-1\times0)+(-1\times0)+(1\times1)+(-1\times0)+(-1\times0)+(-1\times0)+(1\times1)=3$
 
-
-
 在下图中 filter为$\begin{bmatrix}
 1&0&1\\
 0&1&0\\
@@ -395,8 +386,6 @@ $(1\times1)+(-1\times0)+(-1\times0)+(-1\times0)+(1\times1)+(-1\times0)+(-1\times
 
 所以每一个 Filter,都会给我们一群数字,红色的 Filter 给我们一群数字,蓝色的 Filter 给我们一群数字,如果我们有 64 个 Filter,我们就得到 64 群的数字了,那这一群数字啊,它又有一个名字,它叫做 ==Feature Map==
 
-
-
 所以当我们把一张图片,通过一个 Convolutional Layer,裡面有一堆 Filter 的时候,我们產生出来了一个 Feature Map
 
 ![](./images/image-20210330161229506.png)
@@ -414,8 +403,6 @@ $(1\times1)+(-1\times0)+(-1\times0)+(-1\times0)+(1\times1)+(-1\times0)+(-1\times
 **Filter 的这个高度就是它要处理的影像的 Channel**,所以跟刚才第一层的 Convolution,假设输入的影像是黑白的 Channel是 1,那我们的 Filter 的高度就是 1,输入的影像如果是彩色的 Channel 是 3,那 Filter 的高度就是 3,那在第二层裡面,我们也会得到一张影像,对第二个 Convolutional Layer 来说,它的输入也是一张图片,那这个图片的 Channel 是多少,这个图片的 Channel 是 64
 
 这个 64 是前一个 Convolutional Layer 的,Filter 数目,前一个 Convolutional Layer,它 Filter 数目 64,那输出以后就是 64 个 Channel
-
-
 
 **如果我们的 Filter 的大小一直设 3 × 3,会不会让我们的 Network,没有办法看比较大范围的 Pattern 呢**
 
@@ -435,8 +422,6 @@ $(1\times1)+(-1\times0)+(-1\times0)+(-1\times0)+(1\times1)+(-1\times0)+(-1\times
 
 所以虽然我们的 Filter 只有 3 × 3,但它在影像上考虑的范围,是比较大的 是 5 × 5,所以今天你的 N**etwork 叠得越深,同样是 3 × 3 的大小的 Filter,它看的范围就会越来越大**,所以 Network 够深,你不用怕你侦测不到比较大的 Pattern,它还是可以侦测到比较大的 Pattern
 
-
-
 刚才我们讲了两个版本的故事了,那这两个版本的故事,是一模一样的
 
 ![](./images/image-20210330163033020.png)
@@ -446,8 +431,6 @@ $(1\times1)+(-1\times0)+(-1\times0)+(-1\times0)+(1\times1)+(-1\times0)+(-1\times
 我们这个 Filter 裡面有 3 × 3 × 3个数字,我这边特别还**用顏色,把这些数字圈起来,告诉你说 这个 Weight 就是这个数字**
 
 以此类推,那这边我把 Bias 去掉了, Neuron 这个是有 Bias 的,这个 Filter 有没有 Bias 呢,其实是有的,只是在刚才的故事裡面没有提到,在一般的这个实作上,你的 CNN 的这些 Filter,其实都还是有那个 Bias 的数值的
-
-
 
 在刚才第一个版本的故事裡面,我们说不同的 Neuron,它们可以 Share Weight,然后去守备不同的范围,而 **Share Weight 这件事,其实就是我们把 Filter 扫过一张图片**
 
@@ -466,8 +449,6 @@ $(1\times1)+(-1\times0)+(-1\times0)+(-1\times0)+(1\times1)+(-1\times0)+(-1\times
 - 第一个观察是 我们不需要看整张图片,那对 Neuron 的故事版本,对於第一个故事而言就是,Neuron 只看图片的一小部分,对 Filter 的故事而言就是,我们有一组 Filter,每个 Filter 只看一个小范围,它只侦测小的 Pattern
 - 然后我们说 同样的 Pattern,可能出现在图片的不同的地方,所以 Neuron 间可以共用参数,对 Filter 的故事而言就是,一个 Filter 要扫过整张图片,这个就是 Convolutional Layer
 
-
-
 ## Observation 3
 
  Convolutional Layer,在做影像辨识的时候呢,其实还有第三个常用的东西,这个东西呢 叫做 Pooling,那 Pooling 是怎麼来的呢
@@ -479,8 +460,6 @@ Pooling 来自於另外一个观察
 我们把一张比较大的图片做 Subsampling,举例来说你把偶数的 Column 都拿掉,奇数的 Row 都拿掉,图片变成為原来的1/4,但是不会影响裡面是什麼东西,把一张大的图片缩小,这是一隻鸟,这张小的图片看起来还是一隻鸟
 
 那所以呢 有了Pooling 这样的设计,那 Pooling 是怎麼运作的呢
-
-
 
 Pooling 这个东西啊,它本身没有参数,所以它不是一个 Layer,它裡面没有 Weight,它没有要 Learn 的东西,所以有人会告诉你说 Pooling 比较像是一个 Activation Function,比较像是 Sigmoid ， ReLU 那些,因為它裡面是没有要 Learn 的东西的,它就是一个 Operator,它的行為都是固定好的,没有要根据 Data 学任何东西
 
@@ -550,8 +529,6 @@ Pooling 这个东西啊,它本身没有参数,所以它不是一个 Layer,它裡
 
 那至於為什麼是这 48 个,那这个显然是围棋高手设计出来的,那 48 个位置包括,比如说 啊 这个位置是不是要被叫吃了,这个位置旁边有没有顏色不一样的等等,就是这样子描述每一个位置,所以你会用 48 个数字,来描述棋盘上的一个位置,这一个棋盘它就是 19 × 19 的解析度的图片,它的 Channel 就是 48,
 
-
-
 但是為什麼 CNN 可以用在下围棋上呢,我们刚才就有强调说 **CNN ,其实并不是你随便用都会好的,它是為影像设计的**,所以如果一个问题,它跟影像没有什麼共通的特性的话,你其实不该用 CNN,所以今天既然在下围棋可以用 CNN,那意味著什麼,那意味著围棋跟影像有共同的特性,什麼样共同的特性呢
 
 ### Why CNN for Go playing?
@@ -567,8 +544,6 @@ Pooling 这个东西啊,它本身没有参数,所以它不是一个 Layer,它裡
 ![](./images/image-20210330172624575.png)
 
 这个叫吃的 Pattern,它可以出现在棋盘上的任何位置,它可以出现在左上角,也可以出现在右下角,所以从这个观点来看,影像跟下围棋有很多共同之处
-
-
 
 但是让人想不透的地方是,在做影像的时候我们说我们都会做 Pooling,也就是一张**影像做 Subsampling 以后,并不会影响我们对影像中物件的判读**
 

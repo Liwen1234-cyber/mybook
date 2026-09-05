@@ -1,5 +1,4 @@
 
-
 # Python CheatSheet for Developers
 
 ## Content Outlines
@@ -20,8 +19,6 @@ if __name__ == '__main__':     # Runs main() if file wasn't imported.
     main()
 ```
 
-
-
 Shortcut to comment/uncomment the selected code
 ----
 
@@ -32,8 +29,6 @@ Shortcut to comment/uncomment the selected code
 | PyCharm	   |  `CTRL + /`	          |     `CTRL + /`           | 
 | Notepad++    |  `CTRL + K`	          |     `CTRL + SHIFT + K`   | 
 | IDLE	       |  `ALT + 3`	              |     `ALT + 4`            | 
-
-
 
 List
 ----
@@ -74,8 +69,6 @@ list_of_chars    = list(<str>)
 <list>.clear()                 # Removes all items. Also works on dictionary and set.
 ```
 
-
-
 Dictionary
 ----------
 ```python
@@ -114,8 +107,6 @@ Counter({'blue': 3, 'red': 2, 'yellow': 1})
 ('blue', 3)
 ```
 
-
-
 Set
 ---
 ```python
@@ -149,8 +140,6 @@ Set
 <frozenset> = frozenset(<collection>)
 ```
 
-
-
 Tuple
 -----
 **Tuple is an immutable and hashable list.**
@@ -176,8 +165,6 @@ Point(x=1, y=2)
 2
 ```
 
-
-
 Range
 -----
 **Immutable and hashable sequence of integers.**
@@ -192,16 +179,12 @@ Range
 [0, 1, 2]
 ```
 
-
-
 Enumerate
 ---------
 ```python
 for i, el in enumerate(<collection> [, i_start]):
     ...
 ```
-
-
 
 Iterator
 --------
@@ -233,8 +216,6 @@ import itertools as it
 <iter> = it.islice(<coll>, from_inc, …)     # `to_exclusive, +step_size`. Indices can be None.
 ```
 
-
-
 Generator
 ---------
 * **Any function that contains a yield statement returns a generator.**
@@ -252,8 +233,6 @@ def count(start, step):
 >>> next(counter), next(counter), next(counter)
 (10, 12, 14)
 ```
-
-
 
 Type
 ----
@@ -313,8 +292,6 @@ True
 +--------------------+----------+----------+----------+----------+----------+
 ```
 
-
-
 String
 ------
 ```python
@@ -363,8 +340,6 @@ String
 ```
 * **Also: `'isspace()'` checks for `'[ \t\n\r\f\v\x1c-\x1f\x85\u2000…]'`.**
 
-
-
 Regex
 -----
 ```python
@@ -404,8 +379,6 @@ import re
 * **By default, decimal characters, alphanumerics and whitespaces from all alphabets are matched unless `'flags=re.ASCII'` argument is used.**
 * **As shown above, it restricts all special sequence matches to the first 128 characters and prevents `'\s'` from accepting `'[\x1c-\x1f]'` (the so-called separator characters).**
 * **Use a capital letter for negation (all non-ASCII characters will be matched when used in combination with ASCII flag).**
-
-
 
 Format
 ------
@@ -501,8 +474,6 @@ Format
 {90:X}                                   # '5A'
 ```
 
-
-
 Numbers
 -------
 ```python
@@ -561,8 +532,6 @@ from random import random, randint, choice        # Also shuffle, gauss, triangu
 <int> = ~<int>                                    # Not. Also -<int> - 1.
 ```
 
-
-
 Combinatorics
 -------------
 * **Every function returns an iterator.**
@@ -604,8 +573,6 @@ import itertools as it
  ('b', 'a'), ('b', 'c'),                          # b x  .  x
  ('c', 'a'), ('c', 'b')]                          # c x  x  .
 ```
-
-
 
 Datetime
 --------
@@ -683,8 +650,6 @@ from dateutil.tz import UTC, tzlocal, gettz, datetime_exists, resolve_imaginary
 <TD>     = <TD>    * <real>                 # Also: <TD> = abs(<TD>) and <TD> = <TD> ±% <TD>.
 <float>  = <TD>    / <TD>                   # How many weeks/years there are in TD. Also //.
 ```
-
-
 
 Arguments
 ---------
@@ -767,8 +732,6 @@ def f(x, y, *, z): ...          # f(x=1, y=2, z=3) | f(1, y=2, z=3) | f(1, 2, z=
 head, *body, tail = <coll.>     # Head or tail can be omitted.
 ```
 
-
-
 Inline
 ------
 ### Lambda
@@ -832,8 +795,6 @@ from dataclasses import make_dataclass
 Player = make_dataclass('Player', ['loc', 'dir'])   # Creates a class.
 player = Player(point, direction)                   # Returns its instance.
 ```
-
-
 
 Imports
 -------
@@ -902,8 +863,6 @@ def get_counter():
 (1, 2, 3)
 ```
 
-
-
 Decorator
 ---------
 * **A decorator takes a function, adds some functionality and returns it.**
@@ -968,8 +927,6 @@ def add(x, y):
     return x + y
 ```
 * **Using only `'@debug'` to decorate the add() function would not work here, because debug would then receive the add() function as a 'print_result' argument. Decorators can however manually check if the argument they received is a function and act accordingly.**
-
-
 
 Class
 -----
@@ -1108,8 +1065,6 @@ from copy import copy, deepcopy
 <object> = copy(<object>)
 <object> = deepcopy(<object>)
 ```
-
-
 
 Duck Types
 ----------
@@ -1339,8 +1294,6 @@ class MyAbcSequence(abc.Sequence):
 * **Other ABCs that generate missing methods are: MutableSequence, Set, MutableSet, Mapping and MutableMapping.**
 * **Names of their required methods are stored in `'<abc>.__abstractmethods__'`.**
 
-
-
 Enum
 ----
 ```python
@@ -1392,8 +1345,6 @@ LogicOp = Enum('LogicOp', {'AND': partial(lambda l, r: l and r),
                            'OR':  partial(lambda l, r: l or r)})
 ```
 * **Member names are in all caps because trying to access a member that is named after a reserved keyword raises SyntaxError.**
-
-
 
 Exceptions
 ----------
@@ -1508,8 +1459,6 @@ class MyError(Exception): pass
 class MyInputError(MyError): pass
 ```
 
-
-
 Exit
 ----
 **Exits the interpreter by raising SystemExit exception.**
@@ -1519,8 +1468,6 @@ sys.exit()                        # Exits with exit code 0 (success).
 sys.exit(<el>)                    # Prints to stderr and exits with 1.
 sys.exit(<int>)                   # Exits with passed exit code.
 ```
-
-
 
 Print
 -----
@@ -1537,8 +1484,6 @@ pprint(<collection>, width=80, depth=None, compact=False, sort_dicts=True)
 ```
 * **Levels deeper than 'depth' get replaced by '...'.**
 
-
-
 Input
 -----
 **Reads a line from user input or pipe if present.**
@@ -1549,8 +1494,6 @@ Input
 * **Trailing newline gets stripped.**
 * **Prompt string is printed to the standard output before reading input.**
 * **Raises EOFError when user hits EOF (ctrl-d/ctrl-z⏎) or input stream gets exhausted.**
-
-
 
 Command Line Arguments
 ----------------------
@@ -1576,8 +1519,6 @@ value = args.<name>
 * **Use `'help=<str>'` to set argument description that will be displayed in help message.**
 * **Use `'default=<el>'` to set the default value.**
 * **Use `'type=FileType(<mode>)'` for files. Accepts 'encoding', but 'newline' is None.**
-
-
 
 Open
 ----
@@ -1642,8 +1583,6 @@ def write_to_file(filename, text):
     with open(filename, 'w', encoding='utf-8') as file:
         file.write(text)
 ```
-
-
 
 Paths
 -----
@@ -1725,8 +1664,6 @@ from pathlib import Path
 <file> = open(<Path>)               # Also <Path>.read/write_text/bytes().
 ```
 
-
-
 OS Commands
 -----------
 ```python
@@ -1780,8 +1717,6 @@ CompletedProcess(args=['bc', '-s'], returncode=0)
 '2\n'
 ```
 
-
-
 JSON
 ----
 **Text file format for storing collections of strings and numbers.**
@@ -1806,8 +1741,6 @@ def write_to_json_file(filename, an_object):
         json.dump(an_object, file, ensure_ascii=False, indent=2)
 ```
 
-
-
 Pickle
 ------
 **Binary file format for storing Python objects.**
@@ -1831,8 +1764,6 @@ def write_to_pickle_file(filename, an_object):
     with open(filename, 'wb') as file:
         pickle.dump(an_object, file)
 ```
-
-
 
 CSV
 ---
@@ -1899,8 +1830,6 @@ def write_to_csv_file(filename, rows, dialect='excel'):
         writer = csv.writer(file, dialect)
         writer.writerows(rows)
 ```
-
-
 
 SQLite
 ------
@@ -1973,8 +1902,6 @@ with <conn>.begin(): ...                        # Exits the block with commit or
 +------------+--------------+-----------+-----------------------------------+
 ```
 
-
-
 Bytes
 -----
 **Bytes object is an immutable sequence of single bytes. Mutable version is called bytearray.**
@@ -2016,8 +1943,6 @@ def write_bytes(filename, bytes_obj):
         file.write(bytes_obj)
 ```
 
-
-
 Struct
 ------
 * **Module that performs conversions between a sequence of numbers and a bytes object.**
@@ -2057,8 +1982,6 @@ b'\x00\x01\x00\x02\x00\x00\x00\x03'
 * **`'f'` - float (4/4)**
 * **`'d'` - double (8/8)**
 
-
-
 Array
 -----
 **List that can only hold numbers of a predefined type. Available types and their minimum sizes in bytes are listed above. Sizes and byte order are always determined by the system.**
@@ -2071,8 +1994,6 @@ from array import array
 <bytes> = bytes(<array>)                       # Or: <array>.tobytes()
 <file>.write(<array>)                          # Writes array to the binary file.
 ```
-
-
 
 Memory View
 -----------
@@ -2105,8 +2026,6 @@ Memory View
 '<hex>' = <mview>.hex()                        # Treats mview as a bytes object.
 ```
 
-
-
 Deque
 -----
 **A thread-safe list with efficient appends and pops from either side. Pronounced "deck".**
@@ -2122,8 +2041,6 @@ from collections import deque
 <el> = <deque>.popleft()                       # Raises IndexError if empty.
 <deque>.rotate(n=1)                            # Rotates elements to the right.
 ```
-
-
 
 Threading
 ---------
@@ -2194,8 +2111,6 @@ from queue import Queue
 <el> = <Queue>.get_nowait()                    # Raises queue.Empty exception if empty.
 ```
 
-
-
 Operator
 --------
 **Module of functions that provide the functionality of operators.**
@@ -2217,8 +2132,6 @@ first_element    = op.methodcaller('pop', 0)(<list>)
 ```
 * **Binary operators require objects to have and(), or(), xor() and invert() special methods, unlike logical operators that work on all types of objects.**
 * **Also: `'<bool> = <bool> &|^ <bool>'` and `'<int> = <bool> &|^ <int>'`.**
-
-
 
 Introspection
 -------------
@@ -2249,8 +2162,6 @@ delattr(<object>, '<attr_name>')           # Same. Also `del <object>.<attr_name
 <obj>  = <Param>.default                   # Default value or <Param>.empty.
 <type> = <Param>.annotation                # Type or <Param>.empty.
 ```
-
-
 
 Metaprogramming
 ---------------
@@ -2338,8 +2249,6 @@ MyMetaClass.__base__ == type         # MyMetaClass is a subclass of type.
 +-------------+-------------+
 ```
 
-
-
 Eval
 ----
 ```python
@@ -2349,8 +2258,6 @@ Eval
 >>> literal_eval('1 + 2')
 ValueError: malformed node or string
 ```
-
-
 
 Coroutines
 ----------
@@ -2418,8 +2325,6 @@ if __name__ == '__main__':
 ```
 <br>
 
-
-
 Libraries
 =========
 
@@ -2434,8 +2339,6 @@ Progress Bar
 Processing: 100%|████████████████████| 3/3 [00:03<00:00,  1.00s/it]
 ```
 
-
-
 Plot
 ----
 ```python
@@ -2447,8 +2350,6 @@ plt.savefig(<path>)                            # Saves the figure.
 plt.show()                                     # Displays the figure.
 plt.clf()                                      # Clears the figure.
 ```
-
-
 
 Table
 -----
@@ -2462,8 +2363,6 @@ with open('test.csv', encoding='utf-8', newline='') as file:
     table  = tabulate.tabulate(rows, header)
 print(table)
 ```
-
-
 
 Curses
 ------
@@ -2492,8 +2391,6 @@ def main(screen):
 if __name__ == '__main__':
     curses.wrapper(main)
 ```
-
-
 
 Logging
 -------
@@ -2538,8 +2435,6 @@ retention=<int>|<datetime.timedelta>|<str>
 * **`'<timedelta>'` - Max age of a file.**
 * **`'<str>'` - Max age as a string: `'1 week, 3 days'`, `'2 months'`, ...**
 
-
-
 Scraping
 --------
 #### Scrapes Python's URL, version number and logo from its Wikipedia page:
@@ -2563,8 +2458,6 @@ try:
 except requests.exceptions.ConnectionError:
     print("You've got problems with connection.", file=sys.stderr)
 ```
-
-
 
 Web
 ---
@@ -2615,8 +2508,6 @@ def send_json(sport):
 >>> response.json()
 {'team': 'arsenal f.c.', 'odds': [2.09, 3.74, 3.68]}
 ```
-
-
 
 Profiling
 ---------
@@ -2677,8 +2568,6 @@ drawer = cg.output.GraphvizOutput(output_file=filename)
 with cg.PyCallGraph(drawer):
     <code_to_be_profiled>
 ```
-
-
 
 NumPy
 -----
@@ -2786,8 +2675,6 @@ right = [[0.1,  0.6,  0.8],                             # Shape: (3, 3) <- !
 [1, 2, 1]
 ```
 
-
-
 Image
 -----
 ```python
@@ -2882,8 +2769,6 @@ for velocity in range(1, 16):
 frames += reversed(frames[1:-1])
 imageio.mimsave('test.gif', frames, duration=0.03)
 ```
-
-
 
 Audio
 -----
@@ -3009,8 +2894,6 @@ samples_f   = it.chain.from_iterable(get_samples(n) for n in f'{P1},{P1},{P2}'.s
 samples_b   = b''.join(struct.pack('<h', int(f * 30000)) for f in samples_f)
 simpleaudio.play_buffer(samples_b, 1, 2, F)
 ```
-
-
 
 Pygame
 ------
@@ -3165,8 +3048,6 @@ if __name__ == '__main__':
     main()
 ```
 
-
-
 Pandas
 ------
 ```python
@@ -3253,8 +3134,6 @@ y    2
 ```
 * **Last result has a hierarchical index. Use `'<Sr>[key_1, key_2]'` to get its values.**
 
-
-
 ## OpenCV
 
 ```python
@@ -3326,8 +3205,6 @@ cv2.imshow("RGB image", rgb_image)
 cv2.waitKey(0)
 cv2.destroyAllWindows()
 ```
-
-
 
 ## DataFrame
 **Table with labeled rows and columns.**
@@ -3688,5 +3565,4 @@ Index
 * **Only available in the [PDF](https://transactions.sendowl.com/products/78175486/4422834F/view).**
 * **Ctrl+F / ⌘F is usually sufficient.**
 * **Searching `'#<title>'` on the [webpage](https://gto76.github.io/python-cheatsheet/) will limit the search to the titles.**
-
 

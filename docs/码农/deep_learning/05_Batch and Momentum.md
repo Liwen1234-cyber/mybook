@@ -89,8 +89,6 @@
 
 ​	那神奇的地方是 **Noisy 的 Gradient,反而可以帮助 Training**,这个也是跟直觉正好相反的
 
-
-
 ​	如果你今天拿不同的 Batch 来训练你的模型,你可能会得到这样子的结果,左边是坐在 MNIST 上,右边是坐在 CIFAR-10 上,不管是 MNIST 还是 CIFAR-10,都是影像辨识的问题
 
 ![](./images/image-20210315153147903.png)
@@ -132,8 +130,6 @@
 
 ​	但是就算是在 Training 的时候结果差不多,Testing 的时候你还是看到了,小的 Batch 居然比大的 Batch 差,Training 的时候都很好,**Testing 的时候小的 Batch 差,代表 Over Fitting**,这个才是 Over Fitting 对不对,好 那為什麼会有这样子的现象呢？在这篇文章裡面也给出了一个解释,
 
-
-
 ![](./images/image-20210315161935349.png)
 
 ​	假设这个是我们的 Training Loss,那在这个 Training Loss 上面呢,可能有很多个 Local Minima,有不只一个 Local Minima,那这些 Local Minima 它们的 Loss 都很低,它们 Loss 可能都趋近於 0,但是这个 **Local Minima,还是有好 Minima 跟坏 Minima 之分**
@@ -152,8 +148,6 @@
 ​	如果峡谷很小,它可能动一下就跳出去,之后停下来如果有一个非常宽的盆地,它才会停下来,那对於大的 Batch Size,反正它就是顺著规定 Update,然后它就很有可能,走到一个比较小的峡谷裡面
 
 ​	但这只是一个解释,那也不是每个人都相信这个解释,那这个其实还是一个**尚待研究的问题**
-
-
 
 ​	那这边就是比较了一下,大的 Batch 跟小的 Batch
 

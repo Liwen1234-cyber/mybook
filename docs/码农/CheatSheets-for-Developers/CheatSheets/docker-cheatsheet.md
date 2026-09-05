@@ -1,5 +1,4 @@
 
-
 # Docker CheatSheet for Developers
 
 ## Run a new Container
@@ -15,8 +14,6 @@
 | `docker run --add-host HOSTNAME:IP IMAGE`      | Add a dns entry                          |
 | `docker run -v HOSTDIR:TARGETDIR IMAGE`        | Map a local Directory into the Container |
 | `docker run -it --entrypoint EXECUTABLE IMAGE` | Change the Entrypoint                    |
-
-
 
 ## Manage Containers
 
@@ -35,8 +32,6 @@
 | `docker rename OLD_NAME NEW_NAME`      | Rename a container                       |
 | `docker commit CONTAINER`              | Create an image out of a container       |
 
-
-
 ## Manage Images
 
 | Command                           | Description                              |
@@ -53,15 +48,11 @@
 | `docker save IMAGE > FILE`        | Save an image to a .tar file             |
 | `docker load -i TARFILE`          | Load an image from a .tar file           |
 
-
-
 ## Manage System
 
 | Command                           | Description                              |
 | --------------------------------- | ---------------------------------------- |
 | `docker system prune --all --force` | Removes everything that is not in use  |
-
-
 
 ## Info and Stats
 
@@ -74,6 +65,4 @@
 | `docker inspect NAME`   | Get detailed info about an object      |
 | `docker diff CONTAINER` | Show all modified files in a container |
 | `docker port CONTAINER` | Show mapped ports of a container       |
-
-
 

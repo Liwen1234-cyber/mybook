@@ -1,5 +1,4 @@
 
-
 # Windows Keyboard Shortcuts for Developers
 
 ## General Shortcuts
@@ -28,8 +27,6 @@
 |` Ctrl + Down arrow `| Move the cursor to the beginning of the next paragraph|
 |` Ctrl + up arrow`| Move the cursor to the beginning of the previous paragraph|
 
-
-
 ## Windows Keys Shortcuts
 
 | Command | Description |
@@ -57,15 +54,11 @@
 | `Win + number key` | to open application from taskbar with numbered key position
 | `Win + Alt + R` | Allows you to instantly start or stop recording your screen |
 
-
-
 ## Dialog Box Shortcuts
 
 | Command | Description |
 | :-----: | ----------- |
 | `Ctrl + Tab` | Move forward through tabs |
-
-
 
 ## File Explorer Shortcuts
 
@@ -78,23 +71,17 @@
 | `Alt + ←`| Navigate to previous folder |
 | `Ctrl + L` | Navigate to the address bar |
 
-
-
 ## Taskbar Shortcuts
 
 | Command | Description |
 | :-----: | ----------- |
 | `Shift + Taskbar` | Open an app or quickly open another instance of an app |
 
-
-
 ## Ease of Access Shortcuts
 
 | Command | Description |
 | :-----: | ----------- |
 | `Win + U` | Open the Ease of Access Center |
-
-
 
 ## Magnifier Shortcuts
 
@@ -103,15 +90,11 @@
 | `Win` + `+` | Zoom in |
 | `Win` + `-` | Zoom out |
 
-
-
 ## Narrator Shortcuts
 
 | Command | Description |
 | :-----: | ----------- |
 | `Caps Lock + F1` | Review the full set of Narrator commands |
-
-
 
 ## Remote Desktop Connection Shortcuts
 
@@ -121,15 +104,11 @@
 | `Alt + F4` | to close the current program window |
 | `Alt + Tab` | lets you switch between open windows by holding Alt and using tab to change |
 
-
-
 ## Help Viewer Shortcuts
 
 | Command | Description |
 | :-----: | ----------- |
 | `Home` | Move to the beginning of a topic |
-
-
 
 ## App Rearrangement Shortcuts (Metro)
 
@@ -137,15 +116,11 @@
 | :-----: | ----------- |
 | `Win + .` | Use emoji in any App |
 
-
-
 ## Open Task Manager
 
 | Command | Description |
 | :-----: | ----------- |
 | `Ctrl + Shift + Esc` | Open Task Manager|
-
-
 
 ## Settings Shortcuts
 
@@ -153,8 +128,6 @@
 | :-----: | ----------- |
 | `Win + I` | Open settings |
 | `Backspace` | Go back to the settings home page |
-
-
 
 ## TouchPad Shortcuts
 
@@ -170,15 +143,11 @@
 | `Drag Three fingers left/right` | Switch apps |
 | `Drag Three fingers left/right` | Switch Desktops |
 
-
-
 ## Take Screenshot Shortcut
 
 | Command | Description |
 | :-----: | ----------- |
 | `Win + Shift + S` | Open Windows Snipping Tool |
-
-
 
 ## Command Prompt Shortcuts
 
@@ -191,5 +160,4 @@
 | `Ctrl + End (Mark mode)` | Move the cursor to the end of the buffer. |
 | `Ctrl + Home (History navigation)` | If the command line is empty, move the viewport to the top of the buffer. Otherwise, delete all the characters to the left of the cursor in the command line. |
 | `Ctrl + End (History navigation)` | If the command line is empty, move the viewport to the command line. Otherwise, delete all the characters to the right of the cursor in the command line. |
-
 

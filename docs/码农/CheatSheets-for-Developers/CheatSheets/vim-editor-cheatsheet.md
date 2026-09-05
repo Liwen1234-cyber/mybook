@@ -1,20 +1,15 @@
 
-
 # VIM-Editor CheatSheet for Developers
 
 ## Introduction
 
 > Vim is a widely used, open-source Unix text editor. Learning to use Vim commands is a matter of practice and experience. That is why it is handy to have a helpful reference sheet while mastering them.
 
-
-
 ## How to open a file in vim
 
 | Commands           | Descriptions              | Examples                                                         |
 | -------------------| --------------------------| ---------------------------------------------------------------- |
 | `$ vim <file path>`| Open a file in Vim Editor | - `$ vim './myRepo/README.md'` <br/> or <br/> - `vim README.md` |
-
-
 
 ## Moving by Characters, Words and Tokens
 
@@ -38,8 +33,6 @@
 |`e`              | move to the end of a word           |
 |`E`              | move to the end of a token          |
 
-
-
 ## Moving by Lines
 
 |Commands             |Description                                                      |
@@ -48,8 +41,6 @@
 |`$`                  | jump to the end of the line                                     |
 |`^`                  | jump to the first (non-blank) character of the line             |
 |`#G` / `#gg` / `:#`  | move to a specified line number (replace # with the line number)|
-
-
 
 ## Moving by Screens
 
@@ -72,8 +63,6 @@
 |`M`              | move to the middle of the screen (M=middle)            |
 |`L`              | move to the bottom of the screen (L=low)               |
 
-
-
 ## Inserting Text
 
 |Commands         |Description                                             |
@@ -91,8 +80,6 @@
 
 > On the other hand, the insert mode enables you to type and add text into the file. To move to insert mode, press i.
 
-
-
 ## Editing Text
 
 |Commands         |Description                                                           |
@@ -108,8 +95,6 @@
 |`Ctrl + r`       |redo                                                                  |
 |`.`              |repeat last command                                                   |
 
-
-
 ## Cutting, Copying And Pasting
 
 |Commands         |Description                                             |
@@ -122,8 +107,6 @@
 |`P`              | paste before the cursor                                |
 
 > Replace # by number
-
-
 
 ## Marking Text (Visual Mode)
 
@@ -150,8 +133,6 @@
 | `iB`            | select inner block with {}                             |
 | `it`            | select inner block with <>                             |
 
-
-
 ## Visual Commands
 
 > Once you have selected the desired text in visual mode, you can use one of the visual commands to manipulate it. Some of them include:
@@ -164,8 +145,6 @@
 |`u`              | change the market text to lowercase                    |
 |`U`              | change the market text to uppercase                    |
 
-
-
 ## Search in File
 
 |Commands         |Description                                             |
@@ -176,8 +155,6 @@
 |`?pattern`       | search backward for the specified pattern              |
 |`n`              | repeat the search in the same direction                |
 |`N`              | repeat the search in the opposite direction            |
-
-
 
 ## Saving and Exiting File
 
@@ -191,14 +168,10 @@
 |`:sav`               | save the file under a new name and continue editing the new copy  |   
 |`:w !sudo tee %`     | write out the file using sudo and tee command                     |   
 
-
-
 ## Enabling Vim Color Schemes
 
 | Vim Color Schemes                 | Description                     |
 | --------------------------------- | ------------------------------- |
 | `:colorscheme [colorscheme_name]` | change to specified scheme      |
 | `:colorscheme [space]+Ctrl+d`     | list available Vim color scheme |
-
-
 

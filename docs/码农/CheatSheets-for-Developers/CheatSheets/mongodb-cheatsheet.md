@@ -1,5 +1,4 @@
 
-
 # Mongo-DB CheatSheet for Developers
 
 ## Database Commands
@@ -13,16 +12,12 @@
 | `db.dropDatabase()` | Delete Database                                |
 |     `usersInfo`     | Returns information about the specified users. |
 
-
-
 ## Collection Commands
 
 |                 Command                  | Description                                 |
 | :--------------------------------------: | :------------------------------------------ |
 | `db.createCollection('collection_name')` | Create a collection named 'collection_name' |
 |       `db.collection_name.drop()`        | Drop a collection named 'collection_name'   |
-
-
 
 ## Row(Document) Commands
 
@@ -43,8 +38,6 @@
 |                                                                         `db.collection_name.deleteOne({name: 'Harry'})`                                                                         | Delete one Row                             |
 |                                                                      `db.collection_name.deleteMany({lang: 'JavaScript'})`                                                                      | Delete many Row                            |
 
-
-
 ## MongoDB Query Operators
 
 > There are many query operators that can be used to compare and reference document fields.
@@ -63,8 +56,6 @@
 | `$lte`  | Value is less than or equal to another value    |
 |  `$in`  | Value is matched within an array                |
 
-
-
 ### Logical Operators
 
 > The following operators can logically compare multiple queries.
@@ -76,8 +67,6 @@
 | `$nor`  | Returns documents where both queries fail to match |
 | `$not`  | Returns documents where the query does not match   |
 
-
-
 ### Evaluation Operators
 
 > The following operators assist in evaluating documents.
@@ -87,8 +76,6 @@
 | `$regex` | Allows the use of regular expressions when evaluating field values |
 | `$text`  | Performs a text search                                             |
 | `$where` | Uses a JavaScript expression to match documents                    |
-
-
 
 ## MongoDB Update Operators
 
@@ -106,8 +93,6 @@
 |     `$set`     | Sets the value of a field                |
 |    `$unset`    | Removes the field from the document      |
 
-
-
 ### Array
 
 > The following operators assist with updating arrays.
@@ -118,8 +103,6 @@
 |   `$pop`    | Removes the first or last element of an array           |
 |   `$pull`   | Removes all elements from an array that match the query |
 |   `$push`   | Adds an element to an array                             |
-
-
 
 ## MongoDB - Aggregation
 
@@ -133,5 +116,4 @@
 | `$addToSet` | Inserts the value to an array in the resulting document but does not create duplicates.                                                                           |
 |  `$first`   | Gets the first document from the source documents according to the grouping. Typically this makes only sense together with some previously applied “$sort”-stage. |
 |   `$last`   | Gets the last document from the source documents according to the grouping. Typically this makes only sense together with some previously applied “$sort”-stage.  |
-
 

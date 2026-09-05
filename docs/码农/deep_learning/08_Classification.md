@@ -14,8 +14,6 @@
 
 ![](./images/image-20210320165723587.png)
 
-
-
 有一个可能,假设你会用Regression的话,我们其实可以**把Classification,当作是Regression来看**
 
 ![](./images/image-20210320170048002.png)
@@ -112,8 +110,6 @@ y₁取exp y₂取exp y₃取exp,把它全部加起来,得到一个Summation,接
 所以这个Soft-max它要做的事情,除了Normalized,让 y₁' y₂' y₃',**变成0到1之间**,还有**和為1**以外,它还有一个附带的效果是,==它会让大的值跟小的值的差距更大==
 
 本来-3 然后通过exponential,再做Normalized以后,会变成趋近於0的值,然后这个Soft-max的输入,往往就叫它==logit==
-
-
 
 这边考虑了3个class的状况,那**如果两个class会是怎麼样**
 

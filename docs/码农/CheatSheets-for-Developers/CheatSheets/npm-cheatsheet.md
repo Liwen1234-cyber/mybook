@@ -1,5 +1,4 @@
 
-
 # NPM CheatSheet for Developers
 
 ## Basic Syntax of Node Package Manager
@@ -30,5 +29,4 @@
 | `npm edit`                                                     | Edit an installed package                            |
 | `npm publish`                                                  | Publish a package                                    |
 | `npm rebuild`                                                  | - Rebuild a package <br /> - This command runs the `npm build` command on the matched folders |
-
 

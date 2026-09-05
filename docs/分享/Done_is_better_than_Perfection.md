@@ -26,8 +26,6 @@ In my initial years, I have had really bad experiences when I optimized for perf
 >
 > This delayed project when the reviewers pointed out and got a constructive feedback that I should have flagged earlier and not waited this much
 
-
-
 I know it is always a trade-off and we don’t want to move too fast and deliver a poor quality product. But now, my decision making frameworks mostly prefer progress over perfection.
 
 Original address:[Done is better than Perfection](https://thehustlingengineer.substack.com/p/done-is-better-than-perfection?r=yznlc)

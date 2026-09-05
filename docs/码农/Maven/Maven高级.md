@@ -157,7 +157,7 @@
             <artifactId>mybatis</artifactId>
             <version>3.5.6</version>
         </dependency>
-    
+
         <dependency>
             <groupId>mysql</groupId>
             <artifactId>mysql-connector-java</artifactId>
@@ -465,7 +465,7 @@
     <artifactId>maven_01_parent</artifactId>
     <version>1.0-RELEASE</version>
     <packaging>pom</packaging>
-    
+
 </project>
 ```
 
@@ -488,7 +488,7 @@
     <artifactId>maven_01_parent</artifactId>
     <version>1.0-RELEASE</version>
     <packaging>pom</packaging>
-    
+
     <!--设置管理的模块名称-->
     <modules>
         <module>../maven_02_ssm</module>
@@ -561,7 +561,7 @@
     <artifactId>maven_01_parent</artifactId>
     <version>1.0-RELEASE</version>
     <packaging>pom</packaging>
-    
+
     <!--设置管理的模块名称-->
     <modules>
         <module>../maven_02_ssm</module>
@@ -702,7 +702,6 @@
     </plugins>
   </build>
 </project>
-
 
 ```
 
@@ -1035,8 +1034,6 @@ Maven在默认情况下是从当前项目的`src\main\resources`下读取文件�
 修改完后，注意maven_02_ssm项目的resources目录就多了些东西，如下:
 
 ![1630977419627](./images/1630977419627.png)
-
-
 
 ##### 步骤4:测试是否生效
 

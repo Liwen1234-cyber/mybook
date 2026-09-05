@@ -1,5 +1,4 @@
 
-
 # BASH CheatSheet for Developers
 
 ## Commands
@@ -19,8 +18,6 @@ foo-bar
 $ echo 'HeLLo' | tr '[:lower:]' '[:upper:]'
 HELLO
 ```
-
-
 
 ## One Liners
 
@@ -65,8 +62,6 @@ $ cat /var/log/maillog | grep 'lost connection after AUTH from unknown' | cut -d
 $ for ip in $(cat /var/log/maillog | grep 'lost connection after AUTH from unknown' | cut -d'[' -f3 | cut -d ']' -f1 | sort | uniq); do iptables -I INPUT -s ${ip} -p tcp --dport 25 -j DROP; done
 ```
 
-
-
 ## If Statements
 
 ### `Check if args are passed`
@@ -77,8 +72,6 @@ if [[ $# -eq 0 ]] ; then
     exit 0
 fi
 ```
-
-
 
 ### `Check if required variables exist`
 
@@ -106,8 +99,6 @@ if [ -z ${NAME} ]
 fi
 ```
 
-
-
 ### `Check if environment variables exists`
 
 ```
@@ -119,8 +110,6 @@ else
   echo "required environment variables exists"
 fi
 ```
-
-
 
 ## While Loops
 
@@ -142,8 +131,6 @@ echo "tear down"
 kill $!
 sleep 2
 ```
-
-
 
 ### `Run until state changes within ttl`
 
@@ -178,8 +165,6 @@ while [ ${UPDATE_COMPLETE} == false ]
 echo "complete"
 ```
 
-
-
 ## for Loops
 
 ### `Upload all docker image`
@@ -189,8 +174,6 @@ for i in $(ls | grep .tar): do
   docker load -i $i;
 done
 ```
-
-
 
 ## Functions
 
@@ -208,8 +191,6 @@ message(){
     echo "Hi $@"
 }
 ```
-
-
 
 ## Redirecting Outputs
 
@@ -239,8 +220,6 @@ grep -irl faker . >out 2>&1
 grep -irl faker . &> file.log
 ```
 
-
-
 ## Manipulating Text
 
 ### `Remove first 3 characters`
@@ -251,8 +230,6 @@ $ echo ${STRING:3}
 defghij
 ```
 
-
-
 ### `Only show last 3 characters`
 
 > With tail to only show the last 3 characters:
@@ -262,5 +239,4 @@ $ STRING="abcdefghij"
 $ echo ${STRING} | tail -c 4
 hij
 ```
-
 
