@@ -38,7 +38,8 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/huang-yan-zhi-xu-e-luo-si/">谎言秩序：俄罗斯的公共生活的荒诞性</a>- by stephenleng - Sep 5, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25666.html">≡ 009｜这一周莫比乌斯环转到了哪里？</a>- by mobius - Sep 6, 2026</li>
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/huang-yan-zhi-xu-e-luo-si/">谎言秩序：俄罗斯公共生活的荒诞性</a>- by stephenleng - Sep 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11882">让炼丹更科学一些（九）：经典自适应梯度算法</a>- by sci_spaces - Sep 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25604.html">最短的咒语</a>- by mobius - Sep 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25597.html">跳皮筋 II</a>- by mobius - Sep 4, 2026</li>
@@ -54,7 +55,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25535.html">≡ 008｜这两周莫比乌斯环转到了哪里？</a>- by mobius - Aug 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25565.html">真实的人、虚伪的人，以及想要成为的人和被驯化成的人</a>- by mobius - Aug 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-34">Mimocode/Opencode 的 Responses API 支持</a>- by est - Aug 29, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25519.html">一个小区门口可以开几家包子店？</a>- by mobius - Aug 28, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-410.html">科技爱好者周刊（第 410 期）：你需要知道的 AI 三种机制</a>- by ruanyifeng - Aug 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/dong-ya-xing-bie-yan-wu-zhong-zu/">东亚社会里的性别厌恶中的种族性</a>- by stephenleng - Aug 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11875">动量的新理解：逼近特征层面的梯度下降</a>- by sci_spaces - Aug 23, 2026</li>
