@@ -36,6 +36,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/huang-yan-tui-xing-quan-ru/">谎言秩序中的心理退行与犬儒主义——以俄罗斯公共生活为例</a>- by stephenleng - Sep 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25686.html">你会痛苦吗</a>- by mobius - Sep 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25666.html">≡ 009｜这一周莫比乌斯环转到了哪里？</a>- by mobius - Sep 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/huang-yan-zhi-xu-e-luo-si/">谎言秩序：俄罗斯公共生活的荒诞性</a>- by stephenleng - Sep 5, 2026</li>
@@ -74,8 +75,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/tan-tan-hang-zhou/">谈谈杭州</a>- by stephenleng - Jul 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-30">iosevka字体让中文 ASCII diagram 图表对齐</a>- by est - Jul 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11823">将Softmax Attention线性化为Gated DeltaNet</a>- by sci_spaces - Jul 21, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-29">为什么 Github OAuth 故意拦截 CORS</a>- by est - Jul 18, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11818">基于排序不等式的相似度指标</a>- by sci_spaces - Jul 16, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-29">为什么 Github OAuth 故意拦截 CORS</a>- by est - Jul 18, 2026</li><!-- BLOG:END -->
 
 </details>
 
