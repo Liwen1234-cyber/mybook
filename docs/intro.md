@@ -20,18 +20,14 @@ image: /img/logo.svg
 
 ## VPN Gate L2TP/IPsec
 
-更新于 2026-09-07 17:44 UTC
+更新于 2026-09-08 04:29 UTC
 
 <!-- VPNGATE_L2TP:START -->
 [VPN Gate](https://www.vpngate.net/en/) · L2TP/IPsec · 运行 ≤30 天 · 加权分(会话 30% / 运行 45% / Ping 25%，越小越好)
 
 | # | IP | Country | Sessions | Uptime | Ping | Score |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| 1 | `150.40.105.12` | Croatia (LOCAL Name: Hrvatska) | 16 | 8d | 1 ms | 0.000 |
-| 2 | `150.40.105.9` | Croatia (LOCAL Name: Hrvatska) | 39 | 8d | 1 ms | 0.024 |
-| 3 | `217.138.212.62` | Romania | 159 | 19d | 15 ms | 0.643 |
-| 4 | `110.163.135.59` | Japan | 309 | 22d | 8 ms | 0.803 |
-| 5 | `115.179.206.241` | Japan | 144 | 23d | 22 ms | 0.831 |
+| 1 | `115.179.206.241` | Japan | 121 | 23d | 36 ms | 0.000 |
 <!-- VPNGATE_L2TP:END -->
 
 ## 🎯Latest ARTICLES
