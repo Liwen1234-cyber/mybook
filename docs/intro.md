@@ -39,6 +39,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25689.html">悲观主义者的依恋练习</a>- by mobius - Sep 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/huang-yan-tui-xing-quan-ru/">谎言秩序中的心理退行与犬儒主义——以俄罗斯公共生活为例</a>- by stephenleng - Sep 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25686.html">你会痛苦吗</a>- by mobius - Sep 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25666.html">≡ 009｜这一周莫比乌斯环转到了哪里？</a>- by mobius - Sep 6, 2026</li>
@@ -55,7 +56,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-35">The httpx 1.0 situation</a>- by est - Aug 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11879">让炼丹更科学一些（八）：多阶段训练的学习率</a>- by sci_spaces - Aug 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25559.html">关系里的孙子也可能是自己惯出来的</a>- by mobius - Aug 31, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25535.html">≡ 008｜这两周莫比乌斯环转到了哪里？</a>- by mobius - Aug 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-34">Mimocode/Opencode 的 Responses API 支持</a>- by est - Aug 29, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-410.html">科技爱好者周刊（第 410 期）：你需要知道的 AI 三种机制</a>- by ruanyifeng - Aug 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/dong-ya-xing-bie-yan-wu-zhong-zu/">东亚社会里的性别厌恶中的种族性</a>- by stephenleng - Aug 24, 2026</li>
