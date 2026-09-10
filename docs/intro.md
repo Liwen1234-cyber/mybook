@@ -37,6 +37,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25696.html">为需求创造的回忆</a>- by mobius - Sep 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25692.html">死猫为大</a>- by mobius - Sep 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25689.html">悲观主义者的依恋练习</a>- by mobius - Sep 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/huang-yan-tui-xing-quan-ru/">谎言秩序中的心理退行与犬儒主义——以俄罗斯公共生活为例</a>- by stephenleng - Sep 7, 2026</li>
@@ -51,7 +52,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25588.html">星际杀手</a>- by mobius - Sep 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25584.html">跳皮筋</a>- by mobius - Sep 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25578.html">哪有厨师天天自己逛菜市场的？</a>- by mobius - Sep 2, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25571.html">炒饭的顺序</a>- by mobius - Sep 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-35">The httpx 1.0 situation</a>- by est - Aug 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11879">让炼丹更科学一些（八）：多阶段训练的学习率</a>- by sci_spaces - Aug 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-34">Mimocode/Opencode 的 Responses API 支持</a>- by est - Aug 29, 2026</li>
