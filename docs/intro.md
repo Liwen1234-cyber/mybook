@@ -37,6 +37,8 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25700.html">只要结果，拒绝理由</a>- by mobius - Sep 11, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/09/weekly-issue-412.html">科技爱好者周刊（第 412 期）：禁止 issue，只用 PR</a>- by ruanyifeng - Sep 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25696.html">为需求创造的回忆</a>- by mobius - Sep 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25692.html">死猫为大</a>- by mobius - Sep 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25689.html">悲观主义者的依恋练习</a>- by mobius - Sep 8, 2026</li>
@@ -51,7 +53,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-28">海南之行后记</a>- by est - Sep 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25588.html">星际杀手</a>- by mobius - Sep 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25584.html">跳皮筋</a>- by mobius - Sep 3, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25578.html">哪有厨师天天自己逛菜市场的？</a>- by mobius - Sep 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-35">The httpx 1.0 situation</a>- by est - Aug 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11879">让炼丹更科学一些（八）：多阶段训练的学习率</a>- by sci_spaces - Aug 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-34">Mimocode/Opencode 的 Responses API 支持</a>- by est - Aug 29, 2026</li>
@@ -69,7 +70,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-407.html">科技爱好者周刊（第 407 期）：国家为什么需要开源软件？</a>- by ruanyifeng - Aug 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11848">简单谈谈K3的MoE和Attention</a>- by sci_spaces - Aug 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-27">“畜牲”</a>- by est - Aug 3, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/07/weekly-issue-406.html">科技爱好者周刊（第 406 期）：道可，道非，常道</a>- by ruanyifeng - Jul 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-26">飞书并入豆包，文档是否减少？</a>- by est - Jul 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11833">解构Scaling Law：优化、架构、数据的三重奏</a>- by sci_spaces - Jul 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-25">从菲尔兹奖谈「包养」</a>- by est - Jul 27, 2026</li>
