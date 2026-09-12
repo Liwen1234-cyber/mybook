@@ -93,6 +93,9 @@ image: /img/logo.svg
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=2uUKWEZKc2E"><img width="200px" src="http://img.youtube.com/vi/2uUKWEZKc2E/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=2uUKWEZKc2E">用集体暴力，消灭一切不同的声音；用国家机器，迫使立场不同的人屈服……“无产阶级革命思维”，究竟害死了多少人？《是我的错吗？》[韩] 吴赞镐</a></td>
+<td>Sep 12, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=q07dHkMu-vk"><img width="200px" src="http://img.youtube.com/vi/q07dHkMu-vk/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=q07dHkMu-vk">国家宣传的、你所深信的，万一全都是谎言呢？听听那些见过深渊的人怎么说吧，趁现在还不晚！《黑暗的心》[英] 约瑟夫·康拉德（Heart of Darkness, by Joseph Conrad）</a></td>
 <td>Sep 5, 2026</td></tr>
@@ -119,10 +122,7 @@ image: /img/logo.svg
 <td>Jul 18, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=UxbJJ2b3Wd0"><img width="200px" src="http://img.youtube.com/vi/UxbJJ2b3Wd0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=UxbJJ2b3Wd0">【雪花新闻】湖北安陆一中学生起义事件</a></td>
-<td>Jul 12, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=wddTMyl9Dmo"><img width="200px" src="http://img.youtube.com/vi/wddTMyl9Dmo/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=wddTMyl9Dmo">有种的人都去哪了？大家都跪得舒服吗？21世纪的今天，我们为何再也无力锐意改革、实现愿景，而是屈服于制度强制？《妥协社会：今日之痛》[德]韩炳哲</a></td>
-<td>Jul 11, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jul 12, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
