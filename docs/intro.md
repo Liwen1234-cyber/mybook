@@ -38,6 +38,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/wan-qi-zi-ben-zhu-yi/">晚期资本主义？一种隐秘的历史目的论</a>- by stephenleng - Sep 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25706.html">当社会时钟也存在手表定律</a>- by mobius - Sep 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25700.html">只要结果，拒绝理由</a>- by mobius - Sep 11, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/09/weekly-issue-412.html">科技爱好者周刊（第 412 期）：禁止 issue，只用 PR</a>- by ruanyifeng - Sep 11, 2026</li>
@@ -76,8 +77,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-25">从菲尔兹奖谈「包养」</a>- by est - Jul 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/tan-tan-hang-zhou/">谈谈杭州</a>- by stephenleng - Jul 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-30">iosevka字体让中文 ASCII diagram 图表对齐</a>- by est - Jul 23, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11823">将Softmax Attention线性化为Gated DeltaNet</a>- by sci_spaces - Jul 21, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-29">为什么 Github OAuth 故意拦截 CORS</a>- by est - Jul 18, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11823">将Softmax Attention线性化为Gated DeltaNet</a>- by sci_spaces - Jul 21, 2026</li><!-- BLOG:END -->
 
 </details>
 
