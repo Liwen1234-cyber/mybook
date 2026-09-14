@@ -36,6 +36,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25711.html">铁口委婉断</a>- by mobius - Sep 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/wan-qi-zi-ben-zhu-yi/">晚期资本主义？一种隐秘的历史目的论</a>- by stephenleng - Sep 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25706.html">当社会时钟也存在手表定律</a>- by mobius - Sep 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25700.html">只要结果，拒绝理由</a>- by mobius - Sep 11, 2026</li>
@@ -52,7 +53,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25597.html">跳皮筋 II</a>- by mobius - Sep 4, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/09/weekly-issue-411.html">科技爱好者周刊（第 411 期）：OpenClaw 2.0 是一个缩影</a>- by ruanyifeng - Sep 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-28">海南之行后记</a>- by est - Sep 3, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25588.html">星际杀手</a>- by mobius - Sep 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-35">The httpx 1.0 situation</a>- by est - Aug 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11879">让炼丹更科学一些（八）：多阶段训练的学习率</a>- by sci_spaces - Aug 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-34">Mimocode/Opencode 的 Responses API 支持</a>- by est - Aug 29, 2026</li>
