@@ -36,6 +36,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25724.html">把另一个人拖下水，有助于改善困境吗？II</a>- by mobius - Sep 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25721.html">把另一个人拖下水，有助于改善困境吗？I</a>- by mobius - Sep 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11885">让炼丹更科学一些（十）：单调性假设的拆与补</a>- by sci_spaces - Sep 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25711.html">铁口委婉断</a>- by mobius - Sep 14, 2026</li>
@@ -51,7 +52,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25666.html">≡ 009｜这一周莫比乌斯环转到了哪里？</a>- by mobius - Sep 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/huang-yan-zhi-xu-e-luo-si/">谎言秩序：俄罗斯公共生活的荒诞性</a>- by stephenleng - Sep 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11882">让炼丹更科学一些（九）：经典自适应梯度算法</a>- by sci_spaces - Sep 5, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25604.html">最短的咒语</a>- by mobius - Sep 4, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/09/weekly-issue-411.html">科技爱好者周刊（第 411 期）：OpenClaw 2.0 是一个缩影</a>- by ruanyifeng - Sep 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-28">海南之行后记</a>- by est - Sep 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-35">The httpx 1.0 situation</a>- by est - Aug 31, 2026</li>
