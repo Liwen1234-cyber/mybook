@@ -119,9 +119,9 @@ image: /img/logo.svg
 <tr><td><a href="https://www.youtube.com/watch?v=5SDCkPLGVAM"><img width="200px" src="http://img.youtube.com/vi/5SDCkPLGVAM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=5SDCkPLGVAM">比起《奥德赛》的选角争议，诺兰的《星际穿越》问题其实更大！“锐评”一下当代科幻，嘴比较毒，科幻迷慎入！</a></td>
 <td>Jul 18, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=UxbJJ2b3Wd0"><img width="200px" src="http://img.youtube.com/vi/UxbJJ2b3Wd0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=UxbJJ2b3Wd0">【雪花新闻】湖北安陆一中学生起义事件</a></td>
-<td>Jul 12, 2026</td></tr><!-- YOUTUBE:END -->
+<tr><td><a href="https://www.youtube.com/watch?v=wddTMyl9Dmo"><img width="200px" src="http://img.youtube.com/vi/wddTMyl9Dmo/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=wddTMyl9Dmo">有种的人都去哪了？大家都跪得舒服吗？21世纪的今天，我们为何再也无力锐意改革、实现愿景，而是屈服于制度强制？《妥协社会：今日之痛》[德]韩炳哲</a></td>
+<td>Jul 11, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
