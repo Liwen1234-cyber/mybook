@@ -35,6 +35,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/ren-wen-yin-ying-bu-chang/">人文学科的阴影与补偿：一种荣格主义的诠释</a>- by stephenleng - Sep 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25724.html">把另一个人拖下水，有助于改善困境吗？II</a>- by mobius - Sep 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25721.html">把另一个人拖下水，有助于改善困境吗？I</a>- by mobius - Sep 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11885">让炼丹更科学一些（十）：单调性假设的拆与补</a>- by sci_spaces - Sep 14, 2026</li>
@@ -73,8 +74,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-26">飞书并入豆包，文档是否减少？</a>- by est - Jul 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11833">解构Scaling Law：优化、架构、数据的三重奏</a>- by sci_spaces - Jul 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-25">从菲尔兹奖谈「包养」</a>- by est - Jul 27, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/tan-tan-hang-zhou/">谈谈杭州</a>- by stephenleng - Jul 26, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-30">iosevka字体让中文 ASCII diagram 图表对齐</a>- by est - Jul 23, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/tan-tan-hang-zhou/">谈谈杭州</a>- by stephenleng - Jul 26, 2026</li><!-- BLOG:END -->
 
 </details>
 
