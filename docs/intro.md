@@ -35,6 +35,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25745.html">从废品回收，到自我价值</a>- by mobius - Sep 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25729.html">这个世界暂时还不能没有照相馆</a>- by mobius - Sep 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/ren-wen-yin-ying-bu-chang/">人文学科的阴影与补偿：一种荣格主义的诠释</a>- by stephenleng - Sep 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25724.html">把另一个人拖下水，有助于改善困境吗？II</a>- by mobius - Sep 16, 2026</li>
@@ -49,7 +50,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25692.html">死猫为大</a>- by mobius - Sep 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25689.html">悲观主义者的依恋练习</a>- by mobius - Sep 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/huang-yan-tui-xing-quan-ru/">谎言秩序中的心理退行与犬儒主义——以俄罗斯公共生活为例</a>- by stephenleng - Sep 7, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25686.html">你会痛苦吗</a>- by mobius - Sep 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/huang-yan-zhi-xu-e-luo-si/">谎言秩序：俄罗斯公共生活的荒诞性</a>- by stephenleng - Sep 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11882">让炼丹更科学一些（九）：经典自适应梯度算法</a>- by sci_spaces - Sep 5, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/09/weekly-issue-411.html">科技爱好者周刊（第 411 期）：OpenClaw 2.0 是一个缩影</a>- by ruanyifeng - Sep 3, 2026</li>
