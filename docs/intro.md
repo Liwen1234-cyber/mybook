@@ -91,6 +91,9 @@ image: /img/logo.svg
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=BUj5xMucPto"><img width="200px" src="http://img.youtube.com/vi/BUj5xMucPto/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=BUj5xMucPto">未来没保障，一心要“兜底”，你不焦虑谁焦虑？不焦虑的人都明白一个道理，只是没人告诉你。《心安：致焦虑的时代》[美] 阿伦·瓦兹（Alan Watts）</a></td>
+<td>Sep 19, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=2uUKWEZKc2E"><img width="200px" src="http://img.youtube.com/vi/2uUKWEZKc2E/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=2uUKWEZKc2E">用集体暴力，消灭一切不同的声音；用国家机器，迫使立场不同的人屈服……“无产阶级革命思维”，究竟害死了多少人？《是我的错吗？》[韩] 吴赞镐</a></td>
 <td>Sep 12, 2026</td></tr>
@@ -117,10 +120,7 @@ image: /img/logo.svg
 <td>Jul 25, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=5SDCkPLGVAM"><img width="200px" src="http://img.youtube.com/vi/5SDCkPLGVAM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=5SDCkPLGVAM">比起《奥德赛》的选角争议，诺兰的《星际穿越》问题其实更大！“锐评”一下当代科幻，嘴比较毒，科幻迷慎入！</a></td>
-<td>Jul 18, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=UxbJJ2b3Wd0"><img width="200px" src="http://img.youtube.com/vi/UxbJJ2b3Wd0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=UxbJJ2b3Wd0">【雪花新闻】湖北安陆一中学生起义事件</a></td>
-<td>Jul 12, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jul 18, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
