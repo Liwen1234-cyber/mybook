@@ -91,36 +91,36 @@ image: /img/logo.svg
   <tbody>
 
 <!-- YOUTUBE:START -->
-<tr><td><a href="https://www.youtube.com/watch?v=BUj5xMucPto"><img width="200px" src="http://img.youtube.com/vi/BUj5xMucPto/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=BUj5xMucPto">未来没保障，一心要“兜底”，你不焦虑谁焦虑？不焦虑的人都明白一个道理，只是没人告诉你。《心安：致焦虑的时代》[美] 阿伦·瓦兹（Alan Watts）</a></td>
-<td>Sep 19, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=2uUKWEZKc2E"><img width="200px" src="http://img.youtube.com/vi/2uUKWEZKc2E/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=2uUKWEZKc2E">用集体暴力，消灭一切不同的声音；用国家机器，迫使立场不同的人屈服……“无产阶级革命思维”，究竟害死了多少人？《是我的错吗？》[韩] 吴赞镐</a></td>
-<td>Sep 12, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=q07dHkMu-vk"><img width="200px" src="http://img.youtube.com/vi/q07dHkMu-vk/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=q07dHkMu-vk">国家宣传的、你所深信的，万一全都是谎言呢？听听那些见过深渊的人怎么说吧，趁现在还不晚！《黑暗的心》[英] 约瑟夫·康拉德（Heart of Darkness, by Joseph Conrad）</a></td>
-<td>Sep 5, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=-F4oPVIbiUY"><img width="200px" src="http://img.youtube.com/vi/-F4oPVIbiUY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=-F4oPVIbiUY">锐评一下诺兰版《奥德赛》，嘴毒慎入！我为何沉迷于希腊神话？古代世界最卓越的希腊人，为何偏偏是一群绝望的悲观主义者？</a></td>
-<td>Aug 29, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=9TNZFpnil_E"><img width="200px" src="http://img.youtube.com/vi/9TNZFpnil_E/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=9TNZFpnil_E">为什么有人怀念计划经济时代？为什么有人愿意牺牲隐私换取便利、牺牲自由换取舒适？读懂人的欲望，就读懂了整个社会！《简单的激情》[法]安妮·埃尔诺</a></td>
-<td>Aug 22, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=jPVfLdSrWZs"><img width="200px" src="http://img.youtube.com/vi/jPVfLdSrWZs/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=jPVfLdSrWZs">虽然小粉红肯定不会看这支影片，但这里就有他们又蠢又坏的原因——为何AI时代，无知的人反而越来越多？苏格拉底早已在2400年前看透一切……《回忆苏格拉底》[古希腊]色诺芬</a></td>
-<td>Aug 15, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=jDHNWHBiWvM"><img width="200px" src="http://img.youtube.com/vi/jDHNWHBiWvM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=jDHNWHBiWvM">现在的赚钱谋生，已经和经典资本主义时代不同了。很多人都发现了，只是没人告诉你。</a></td>
-<td>Aug 8, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=YogkysHgFmE"><img width="200px" src="http://img.youtube.com/vi/YogkysHgFmE/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=YogkysHgFmE">中国现在为什么出不来大作家？当批判成为“寻衅滋事”，当苦难被禁止讲述，文学还剩下什么？《呼吸秋千》[德] 家赫塔·米勒（Herta Müller）</a></td>
-<td>Aug 1, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=wq9hBES7Bq0"><img width="200px" src="http://img.youtube.com/vi/wq9hBES7Bq0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=wq9hBES7Bq0">中国人想变富，必须先给大脑“排毒”！功利式教育给了你饭碗，也夺走了你财务自由的机会；寒窗苦读二十年，一生活在温饱线……《金钱心理学》[美]摩根·豪泽尔（Morgan Housel）</a></td>
-<td>Jul 25, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=5SDCkPLGVAM"><img width="200px" src="http://img.youtube.com/vi/5SDCkPLGVAM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=5SDCkPLGVAM">比起《奥德赛》的选角争议，诺兰的《星际穿越》问题其实更大！“锐评”一下当代科幻，嘴比较毒，科幻迷慎入！</a></td>
-<td>Jul 18, 2026</td></tr><!-- YOUTUBE:END -->
+<tr><td><a href="https://www.youtube.com/watch?v=cQLKVzbwN7I"><img width="200px" src="http://img.youtube.com/vi/cQLKVzbwN7I/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=cQLKVzbwN7I">AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠 &lpar;下集&rpar;</a></td>
+<td>May 24, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=s06mSAGN4gM"><img width="200px" src="http://img.youtube.com/vi/s06mSAGN4gM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=s06mSAGN4gM">AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠 &lpar;上集&rpar;</a></td>
+<td>May 10, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=m3i2mk5hs8U"><img width="200px" src="http://img.youtube.com/vi/m3i2mk5hs8U/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=m3i2mk5hs8U">AI 能自我修正嗎？從 decoding、workflow 到 reasoning 的技術發展整理</a></td>
+<td>Apr 25, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=R6fZR_9kmIw"><img width="200px" src="http://img.youtube.com/vi/R6fZR_9kmIw/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=R6fZR_9kmIw">Harness Engineering：有時候語言模型不是不夠聰明，只是沒有人類好好引導</a></td>
+<td>Apr 12, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=Ll-wk8x3G_g"><img width="200px" src="http://img.youtube.com/vi/Ll-wk8x3G_g/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Ll-wk8x3G_g">如何讓 Transformer 知道輸入 Token 的順序？Absolute、Relative、RoPE、到沒有 Positional Embedding</a></td>
+<td>Mar 30, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=fDQaadKysSA"><img width="200px" src="http://img.youtube.com/vi/fDQaadKysSA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=fDQaadKysSA">加快語言模型生成速度 &lpar;2/2&rpar;：KV Cache</a></td>
+<td>Mar 23, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=vXb2QYOUzl4"><img width="200px" src="http://img.youtube.com/vi/vXb2QYOUzl4/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=vXb2QYOUzl4">加快語言模型生成速度 &lpar;1/2&rpar;：Flash Attention</a></td>
+<td>Mar 23, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=VqB8zMujdjM"><img width="200px" src="http://img.youtube.com/vi/VqB8zMujdjM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=VqB8zMujdjM">AI Agent &lpar;3/3&rpar;: AI Agent 對於工作帶來的衝擊 - 以學術研究為例</a></td>
+<td>Mar 15, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=mmPmNezjCi0"><img width="200px" src="http://img.youtube.com/vi/mmPmNezjCi0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=mmPmNezjCi0">AI Agent &lpar;2/3&rpar;: AI Agent 之間可以有什麼樣的互動</a></td>
+<td>Mar 15, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=urwDLyNa9FU"><img width="200px" src="http://img.youtube.com/vi/urwDLyNa9FU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=urwDLyNa9FU">AI Agent &lpar;1/3&rpar;：核心技術 Context Engineering 基本概念解說</a></td>
+<td>Mar 15, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
