@@ -35,6 +35,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25763.html">爹而不自知 II</a>- by mobius - Sep 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11910">排序不等式及其推广</a>- by sci_spaces - Sep 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25758.html">爹而不自知 I</a>- by mobius - Sep 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25748.html">幸福者退让论其实是内耗的始作俑者？</a>- by mobius - Sep 20, 2026</li>
@@ -51,7 +52,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25706.html">当社会时钟也存在手表定律</a>- by mobius - Sep 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25700.html">只要结果，拒绝理由</a>- by mobius - Sep 11, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/09/weekly-issue-412.html">科技爱好者周刊（第 412 期）：禁止 issue，只用 PR</a>- by ruanyifeng - Sep 11, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25696.html">为需求创造的回忆</a>- by mobius - Sep 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/huang-yan-tui-xing-quan-ru/">谎言秩序中的心理退行与犬儒主义——以俄罗斯公共生活为例</a>- by stephenleng - Sep 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/huang-yan-zhi-xu-e-luo-si/">谎言秩序：俄罗斯公共生活的荒诞性</a>- by stephenleng - Sep 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11882">让炼丹更科学一些（九）：经典自适应梯度算法</a>- by sci_spaces - Sep 5, 2026</li>
