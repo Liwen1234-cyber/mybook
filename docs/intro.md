@@ -91,6 +91,9 @@ image: /img/logo.svg
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=wGO4dTAjcZc"><img width="200px" src="http://img.youtube.com/vi/wGO4dTAjcZc/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=wGO4dTAjcZc">公安叫我去“喝茶”——锐评一下《穹庐下的魔女》：这部历史番，为何让我如此痛苦？</a></td>
+<td>Sep 26, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=BUj5xMucPto"><img width="200px" src="http://img.youtube.com/vi/BUj5xMucPto/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=BUj5xMucPto">未来没保障，一心要“兜底”，你不焦虑谁焦虑？不焦虑的人都明白一个道理，只是没人告诉你。《心安：致焦虑的时代》[美] 阿伦·瓦兹（Alan Watts）</a></td>
 <td>Sep 19, 2026</td></tr>
@@ -117,10 +120,7 @@ image: /img/logo.svg
 <td>Aug 1, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=wq9hBES7Bq0"><img width="200px" src="http://img.youtube.com/vi/wq9hBES7Bq0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=wq9hBES7Bq0">中国人想变富，必须先给大脑“排毒”！功利式教育给了你饭碗，也夺走了你财务自由的机会；寒窗苦读二十年，一生活在温饱线……《金钱心理学》[美]摩根·豪泽尔（Morgan Housel）</a></td>
-<td>Jul 25, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=5SDCkPLGVAM"><img width="200px" src="http://img.youtube.com/vi/5SDCkPLGVAM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=5SDCkPLGVAM">比起《奥德赛》的选角争议，诺兰的《星际穿越》问题其实更大！“锐评”一下当代科幻，嘴比较毒，科幻迷慎入！</a></td>
-<td>Jul 18, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Jul 25, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
