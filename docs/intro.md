@@ -35,6 +35,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25804.html">让座</a>- by mobius - Sep 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25795.html">水枪、锥形桶与小组长</a>- by mobius - Sep 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11917">慢即是快：1. Shampoo的尽头是Muon？</a>- by sci_spaces - Sep 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25791.html">你会痛苦吗 II</a>- by mobius - Sep 28, 2026</li>
@@ -50,7 +51,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25758.html">爹而不自知 I</a>- by mobius - Sep 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25748.html">幸福者退让论其实是内耗的始作俑者？</a>- by mobius - Sep 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-29">Doherty 多尔蒂阈值</a>- by est - Sep 18, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25745.html">从废品回收，到自我价值</a>- by mobius - Sep 18, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/09/weekly-issue-413.html">科技爱好者周刊（第 413 期）：再见了，React Native</a>- by ruanyifeng - Sep 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/ren-wen-yin-ying-bu-chang/">人文学科的阴影与补偿：一种荣格主义的诠释</a>- by stephenleng - Sep 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11885">让炼丹更科学一些（十）：单调性假设的拆与补</a>- by sci_spaces - Sep 14, 2026</li>
