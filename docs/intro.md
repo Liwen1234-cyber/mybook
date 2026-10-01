@@ -35,6 +35,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-38">preconnect 走 http3</a>- by est - Oct 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25813.html">第五年 II</a>- by mobius - Oct 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25798.html">第五年 I</a>- by mobius - Sep 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25804.html">让座</a>- by mobius - Sep 29, 2026</li>
@@ -45,8 +46,8 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-36">Node.js、浏览器和 Cloudflare Workers 的wasm引入问题</a>- by est - Sep 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25780.html">开水</a>- by mobius - Sep 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25771.html">书店消费区</a>- by mobius - Sep 24, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-18">聪明 Agent 四套路 和 人肉学习</a>- by est - Sep 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-19">Register Token以及对变形金刚AI的四大批判</a>- by est - Sep 23, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-18">聪明 Agent 四套路 和 人肉学习</a>- by est - Sep 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25768.html">爹而不自知 III</a>- by mobius - Sep 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25763.html">爹而不自知 II</a>- by mobius - Sep 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11910">排序不等式及其推广</a>- by sci_spaces - Sep 21, 2026</li>
@@ -73,8 +74,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-33">git fetch 实现断点续传</a>- by est - Aug 16, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-408.html">科技爱好者周刊（第 408 期）：你需要知道的 AI 缓存知识</a>- by ruanyifeng - Aug 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11854">除了交叉熵，LM Loss还有什么选择？</a>- by sci_spaces - Aug 9, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-32">继续搓英汉双解词典v3</a>- by est - Aug 8, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-31">邮箱生态调研2026</a>- by est - Aug 7, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-32">继续搓英汉双解词典v3</a>- by est - Aug 8, 2026</li><!-- BLOG:END -->
 
 </details>
 
