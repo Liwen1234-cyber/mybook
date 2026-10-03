@@ -44,6 +44,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11928">通过微扰分析求解等式约束优化问题</a>- by sci_spaces - Oct 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25824.html">第五年 IV</a>- by mobius - Oct 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25820.html">第五年 III</a>- by mobius - Oct 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-38">preconnect 走 http3</a>- by est - Oct 1, 2026</li>
@@ -82,8 +83,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11864">流形上的最速下降：7. Stiefel的解析解</a>- by sci_spaces - Aug 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-33">git fetch 实现断点续传</a>- by est - Aug 16, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-408.html">科技爱好者周刊（第 408 期）：你需要知道的 AI 缓存知识</a>- by ruanyifeng - Aug 13, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11854">除了交叉熵，LM Loss还有什么选择？</a>- by sci_spaces - Aug 9, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-32">继续搓英汉双解词典v3</a>- by est - Aug 8, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11854">除了交叉熵，LM Loss还有什么选择？</a>- by sci_spaces - Aug 9, 2026</li><!-- BLOG:END -->
 
 </details>
 
