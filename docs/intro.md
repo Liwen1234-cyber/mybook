@@ -20,23 +20,23 @@ image: /img/logo.svg
 
 ## VPN Gate L2TP/IPsec
 
-更新于 2026-10-07 05:52 UTC
+更新于 2026-10-07 18:59 UTC
 
 <!-- VPNGATE_L2TP:START -->
 [VPN Gate](https://www.vpngate.net/en/) · L2TP/IPsec · 运行 ≤30 天 · 加权分(会话 30% / 运行 45% / Ping 25%，越小越好)
 
 | # | IP | Country | Sessions | Uptime | Ping | Score |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| 1 | `180.197.121.148` | Japan | 24 | 1d | 9 ms | 0.015 |
-| 2 | `219.100.37.169` | Japan | 60 | 4d | 9 ms | 0.326 |
-| 3 | `219.100.37.222` | Japan | 77 | 4d | 9 ms | 0.345 |
-| 4 | `219.100.37.217` | Japan | 98 | 4d | 9 ms | 0.369 |
-| 5 | `219.100.37.211` | Japan | 94 | 4d | 11 ms | 0.394 |
-| 6 | `219.100.37.17` | Japan | 47 | 4d | 15 ms | 0.399 |
-| 7 | `219.100.37.21` | Japan | 72 | 4d | 15 ms | 0.428 |
-| 8 | `219.100.37.192` | Japan | 61 | 4d | 16 ms | 0.430 |
-| 9 | `219.100.37.64` | Japan | 91 | 4d | 14 ms | 0.435 |
-| 10 | `219.100.37.22` | Japan | 156 | 4d | 10 ms | 0.451 |
+| 1 | `150.40.105.9` | Croatia (LOCAL Name: Hrvatska) | 21 | 7d | 1 ms | 0.096 |
+| 2 | `150.40.105.7` | Croatia (LOCAL Name: Hrvatska) | 22 | 7d | 1 ms | 0.098 |
+| 3 | `150.40.105.22` | Croatia (LOCAL Name: Hrvatska) | 27 | 7d | 1 ms | 0.107 |
+| 4 | `150.40.105.19` | Croatia (LOCAL Name: Hrvatska) | 33 | 7d | 1 ms | 0.118 |
+| 5 | `150.40.105.18` | Croatia (LOCAL Name: Hrvatska) | 52 | 7d | 1 ms | 0.151 |
+| 6 | `219.100.37.90` | Japan | 37 | 4d | 11 ms | 0.153 |
+| 7 | `219.100.37.51` | Japan | 61 | 4d | 8 ms | 0.159 |
+| 8 | `219.100.37.27` | Japan | 67 | 4d | 8 ms | 0.169 |
+| 9 | `219.100.37.86` | Japan | 97 | 4d | 12 ms | 0.272 |
+| 10 | `219.100.37.125` | Japan | 64 | 4d | 17 ms | 0.276 |
 <!-- VPNGATE_L2TP:END -->
 
 ## 🎯Latest ARTICLES
