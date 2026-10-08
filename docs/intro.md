@@ -44,6 +44,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25841.html">什么值得写？</a>- by mobius - Oct 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25838.html">那就活着</a>- by mobius - Oct 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25834.html">豆腐，与认知边界</a>- by mobius - Oct 6, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25827.html">磨损与魔法</a>- by mobius - Oct 5, 2026</li>
@@ -56,7 +57,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25804.html">让座</a>- by mobius - Sep 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25795.html">水枪、锥形桶与小组长</a>- by mobius - Sep 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11917">慢即是快：1. Shampoo的尽头是Muon？</a>- by sci_spaces - Sep 28, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25791.html">你会痛苦吗 II</a>- by mobius - Sep 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-36">Node.js、浏览器和 Cloudflare Workers 的wasm引入问题</a>- by est - Sep 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-19">Register Token以及对变形金刚AI的四大批判</a>- by est - Sep 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-18">聪明 Agent 四套路 和 人肉学习</a>- by est - Sep 23, 2026</li>
