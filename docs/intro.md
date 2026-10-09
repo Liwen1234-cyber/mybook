@@ -44,6 +44,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11945">如何让GDN2更稳定一些？</a>- by sci_spaces - Oct 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25845.html">商K里的书店在卖什么书？</a>- by mobius - Oct 9, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/10/weekly-issue-414.html">科技爱好者周刊（第 414 期）：Jev 决策模型有什么用</a>- by ruanyifeng - Oct 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25841.html">什么值得写？</a>- by mobius - Oct 8, 2026</li>
@@ -82,8 +83,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-409.html">科技爱好者周刊（第 409 期）：程序员的职业未来</a>- by ruanyifeng - Aug 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/jie-gou-xian-feng-zhu-yi/">日常生活中的结构先锋主义：以女权主义和批判性别理论为例</a>- by stephenleng - Aug 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11864">流形上的最速下降：7. Stiefel的解析解</a>- by sci_spaces - Aug 17, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-33">git fetch 实现断点续传</a>- by est - Aug 16, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11854">除了交叉熵，LM Loss还有什么选择？</a>- by sci_spaces - Aug 9, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-33">git fetch 实现断点续传</a>- by est - Aug 16, 2026</li><!-- BLOG:END -->
 
 </details>
 
