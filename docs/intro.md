@@ -44,6 +44,8 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25845.html">商K里的书店在卖什么书？</a>- by mobius - Oct 9, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/10/weekly-issue-414.html">科技爱好者周刊（第 414 期）：Jev 决策模型有什么用</a>- by ruanyifeng - Oct 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25841.html">什么值得写？</a>- by mobius - Oct 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25838.html">那就活着</a>- by mobius - Oct 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25834.html">豆腐，与认知边界</a>- by mobius - Oct 6, 2026</li>
@@ -55,7 +57,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25813.html">第五年 II</a>- by mobius - Oct 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25798.html">第五年 I</a>- by mobius - Sep 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25804.html">让座</a>- by mobius - Sep 29, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25795.html">水枪、锥形桶与小组长</a>- by mobius - Sep 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11917">慢即是快：1. Shampoo的尽头是Muon？</a>- by sci_spaces - Sep 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-36">Node.js、浏览器和 Cloudflare Workers 的wasm引入问题</a>- by est - Sep 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-19">Register Token以及对变形金刚AI的四大批判</a>- by est - Sep 23, 2026</li>
@@ -82,7 +83,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/jie-gou-xian-feng-zhu-yi/">日常生活中的结构先锋主义：以女权主义和批判性别理论为例</a>- by stephenleng - Aug 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11864">流形上的最速下降：7. Stiefel的解析解</a>- by sci_spaces - Aug 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-33">git fetch 实现断点续传</a>- by est - Aug 16, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-408.html">科技爱好者周刊（第 408 期）：你需要知道的 AI 缓存知识</a>- by ruanyifeng - Aug 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11854">除了交叉熵，LM Loss还有什么选择？</a>- by sci_spaces - Aug 9, 2026</li><!-- BLOG:END -->
 
 </details>
