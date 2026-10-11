@@ -44,6 +44,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25848.html">≡ 016｜这两周莫比乌斯环转到了哪里？</a>- by mobius - Oct 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11945">如何让GDN2更稳定一些？</a>- by sci_spaces - Oct 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25845.html">商K里的书店在卖什么书？</a>- by mobius - Oct 9, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/10/weekly-issue-414.html">科技爱好者周刊（第 414 期）：Jev 决策模型有什么用</a>- by ruanyifeng - Oct 8, 2026</li>
@@ -57,7 +58,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-38">preconnect 走 http3</a>- by est - Oct 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25813.html">第五年 II</a>- by mobius - Oct 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25798.html">第五年 I</a>- by mobius - Sep 30, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25804.html">让座</a>- by mobius - Sep 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11917">慢即是快：1. Shampoo的尽头是Muon？</a>- by sci_spaces - Sep 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-36">Node.js、浏览器和 Cloudflare Workers 的wasm引入问题</a>- by est - Sep 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-19">Register Token以及对变形金刚AI的四大批判</a>- by est - Sep 23, 2026</li>
