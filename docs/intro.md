@@ -159,6 +159,7 @@ image: /img/logo.svg
 
 ### Python
 
+* 【2026-10-11】[BitterSecurity / Decepticon](https://github.com/BitterSecurity/Decepticon) - Autonomous Hacking Agent for Red Team
 * 【2026-10-10】[Tencent-Hunyuan / Hy-MT2](https://github.com/Tencent-Hunyuan/Hy-MT2) - 
 * 【2026-10-10】[headroomlabs-ai / headroom](https://github.com/headroomlabs-ai/headroom) - Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.
 * 【2026-10-09】[abrignoni / ALEAPP](https://github.com/abrignoni/ALEAPP) - Android Logs Events And Protobuf Parser
@@ -182,6 +183,7 @@ image: /img/logo.svg
 
 ### Jupyter-notebook
 
+* 【2026-10-11】[ShuhongLL / SGS-SLAM](https://github.com/ShuhongLL/SGS-SLAM) - [ECCV 2024] SGS-SLAM: Semantic Gaussian Splatting For Neural Dense SLAM
 * 【2026-10-10】[FinanceFlash / unvibecode](https://github.com/FinanceFlash/unvibecode) - Complex code hides connections, workflows, and business risks.Unvibe complex code. Trace business workflows.
 * 【2026-10-06】[harshuljain13 / llm-inference-at-scale](https://github.com/harshuljain13/llm-inference-at-scale) - A Practitioner handbook for production llm serving.
 * 【2026-10-05】[google-deepmind / tapnet](https://github.com/google-deepmind/tapnet) - Tracking Any Point (TAP)
@@ -206,6 +208,7 @@ image: /img/logo.svg
 
 ### Go
 
+* 【2026-10-11】[Autumn-27 / ScopeSentry](https://github.com/Autumn-27/ScopeSentry) - ScopeSentry-Cyberspace mapping, subdomain enumeration, port scanning, sensitive information discovery, vulnerability scanning, distributed nodes
 * 【2026-10-10】[Agent-Field / CodeAF](https://github.com/Agent-Field/CodeAF) - Open-Source Software factory for Open Models
 * 【2026-10-06】[stripe / stripe-cli](https://github.com/stripe/stripe-cli) - A command-line tool for Stripe
 * 【2026-10-06】[vavallee / bindery](https://github.com/vavallee/bindery) - Automated book download manager for Usenet. Monitor authors, search indexers, download via SABnzbd, and organize your library. The modern replacement for Readarr.
