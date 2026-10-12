@@ -44,6 +44,8 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/shi-chang-she-hui-jing-shen-cheng-guo/">市场社会是违反人类直觉的精神成果</a>- by stephenleng - Oct 12, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-40">HTML里的“宏”</a>- by est - Oct 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25882.html">秀肌肉骂街的泼妇</a>- by mobius - Oct 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-39">浏览器点2下就能让小爱音箱播放http音乐！</a>- by est - Oct 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25877.html">伸手不打笑脸人</a>- by mobius - Oct 11, 2026</li>
@@ -61,8 +63,8 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-38">preconnect 走 http3</a>- by est - Oct 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11917">慢即是快：1. Shampoo的尽头是Muon？</a>- by sci_spaces - Sep 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-36">Node.js、浏览器和 Cloudflare Workers 的wasm引入问题</a>- by est - Sep 26, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-19">Register Token以及对变形金刚AI的四大批判</a>- by est - Sep 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-18">聪明 Agent 四套路 和 人肉学习</a>- by est - Sep 23, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-19">Register Token以及对变形金刚AI的四大批判</a>- by est - Sep 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11910">排序不等式及其推广</a>- by sci_spaces - Sep 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-29">Doherty 多尔蒂阈值</a>- by est - Sep 18, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/09/weekly-issue-413.html">科技爱好者周刊（第 413 期）：再见了，React Native</a>- by ruanyifeng - Sep 18, 2026</li>
@@ -81,9 +83,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-410.html">科技爱好者周刊（第 410 期）：你需要知道的 AI 三种机制</a>- by ruanyifeng - Aug 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/dong-ya-xing-bie-yan-wu-zhong-zu/">东亚社会里的性别厌恶中的种族性</a>- by stephenleng - Aug 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11875">动量的新理解：逼近特征层面的梯度下降</a>- by sci_spaces - Aug 23, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-409.html">科技爱好者周刊（第 409 期）：程序员的职业未来</a>- by ruanyifeng - Aug 20, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/jie-gou-xian-feng-zhu-yi/">日常生活中的结构先锋主义：以女权主义和批判性别理论为例</a>- by stephenleng - Aug 19, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11864">流形上的最速下降：7. Stiefel的解析解</a>- by sci_spaces - Aug 17, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-409.html">科技爱好者周刊（第 409 期）：程序员的职业未来</a>- by ruanyifeng - Aug 20, 2026</li><!-- BLOG:END -->
 
 </details>
 
