@@ -44,6 +44,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25895.html">陷阱悲剧 I</a>- by mobius - Oct 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/shi-chang-she-hui-jing-shen-cheng-guo/">市场社会是违反人类直觉的精神成果</a>- by stephenleng - Oct 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-40">HTML里的“宏”</a>- by est - Oct 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25882.html">秀肌肉骂街的泼妇</a>- by mobius - Oct 12, 2026</li>
@@ -59,7 +60,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25827.html">磨损与魔法</a>- by mobius - Oct 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11928">通过微扰分析求解等式约束优化问题</a>- by sci_spaces - Oct 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25824.html">第五年 IV</a>- by mobius - Oct 3, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25820.html">第五年 III</a>- by mobius - Oct 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-38">preconnect 走 http3</a>- by est - Oct 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11917">慢即是快：1. Shampoo的尽头是Muon？</a>- by sci_spaces - Sep 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-36">Node.js、浏览器和 Cloudflare Workers 的wasm引入问题</a>- by est - Sep 26, 2026</li>
