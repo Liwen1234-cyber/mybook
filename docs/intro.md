@@ -100,36 +100,36 @@ image: /img/logo.svg
   <tbody>
 
 <!-- YOUTUBE:START -->
-<tr><td><a href="https://www.youtube.com/watch?v=cQLKVzbwN7I"><img width="200px" src="http://img.youtube.com/vi/cQLKVzbwN7I/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=cQLKVzbwN7I">AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠 &lpar;下集&rpar;</a></td>
-<td>May 24, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=s06mSAGN4gM"><img width="200px" src="http://img.youtube.com/vi/s06mSAGN4gM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=s06mSAGN4gM">AI 要跨越盧比孔河了嗎？自我成長的 AI 離我們多遠 &lpar;上集&rpar;</a></td>
-<td>May 10, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=m3i2mk5hs8U"><img width="200px" src="http://img.youtube.com/vi/m3i2mk5hs8U/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=m3i2mk5hs8U">AI 能自我修正嗎？從 decoding、workflow 到 reasoning 的技術發展整理</a></td>
-<td>Apr 25, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=R6fZR_9kmIw"><img width="200px" src="http://img.youtube.com/vi/R6fZR_9kmIw/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=R6fZR_9kmIw">Harness Engineering：有時候語言模型不是不夠聰明，只是沒有人類好好引導</a></td>
-<td>Apr 12, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=Ll-wk8x3G_g"><img width="200px" src="http://img.youtube.com/vi/Ll-wk8x3G_g/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Ll-wk8x3G_g">如何讓 Transformer 知道輸入 Token 的順序？Absolute、Relative、RoPE、到沒有 Positional Embedding</a></td>
-<td>Mar 30, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=fDQaadKysSA"><img width="200px" src="http://img.youtube.com/vi/fDQaadKysSA/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=fDQaadKysSA">加快語言模型生成速度 &lpar;2/2&rpar;：KV Cache</a></td>
-<td>Mar 23, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=vXb2QYOUzl4"><img width="200px" src="http://img.youtube.com/vi/vXb2QYOUzl4/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=vXb2QYOUzl4">加快語言模型生成速度 &lpar;1/2&rpar;：Flash Attention</a></td>
-<td>Mar 23, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=VqB8zMujdjM"><img width="200px" src="http://img.youtube.com/vi/VqB8zMujdjM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=VqB8zMujdjM">AI Agent &lpar;3/3&rpar;: AI Agent 對於工作帶來的衝擊 - 以學術研究為例</a></td>
-<td>Mar 15, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=mmPmNezjCi0"><img width="200px" src="http://img.youtube.com/vi/mmPmNezjCi0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=mmPmNezjCi0">AI Agent &lpar;2/3&rpar;: AI Agent 之間可以有什麼樣的互動</a></td>
-<td>Mar 15, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=urwDLyNa9FU"><img width="200px" src="http://img.youtube.com/vi/urwDLyNa9FU/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=urwDLyNa9FU">AI Agent &lpar;1/3&rpar;：核心技術 Context Engineering 基本概念解說</a></td>
-<td>Mar 15, 2026</td></tr><!-- YOUTUBE:END -->
+<tr><td><a href="https://www.youtube.com/watch?v=Y2KBwB9nbbM"><img width="200px" src="http://img.youtube.com/vi/Y2KBwB9nbbM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Y2KBwB9nbbM">所有線索終於連上了！雨穴懸疑推理《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（下集）｜漢森白JW</a></td>
+<td>Sep 25, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=N6PiRZVM4gc"><img width="200px" src="http://img.youtube.com/vi/N6PiRZVM4gc/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=N6PiRZVM4gc">細思極恐！雨穴懸疑推理《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（中集）｜漢森白JW</a></td>
+<td>Sep 23, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=z6eYKpVrKzo"><img width="200px" src="http://img.youtube.com/vi/z6eYKpVrKzo/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=z6eYKpVrKzo">雨穴燒腦懸疑神作《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（上集）｜漢森白JW</a></td>
+<td>Sep 21, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=UxbJJ2b3Wd0"><img width="200px" src="http://img.youtube.com/vi/UxbJJ2b3Wd0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=UxbJJ2b3Wd0">【雪花新闻】湖北安陆一中学生起义事件</a></td>
+<td>Jul 12, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=sOsqJe3DD0I"><img width="200px" src="http://img.youtube.com/vi/sOsqJe3DD0I/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=sOsqJe3DD0I">自制漫畫解説《明朝那些事兒》第十期，在朱元璋手下當官有多慘？｜漢森白</a></td>
+<td>Jul 9, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=_h_qpASXgEM"><img width="200px" src="http://img.youtube.com/vi/_h_qpASXgEM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=_h_qpASXgEM">北京中信大厦“中国尊”遭小飞机撞击，距离 官方通报驾驶员死亡13人受伤【雪花每日新闻】</a></td>
+<td>Jun 28, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=J8FDzzQ7qRg"><img width="200px" src="http://img.youtube.com/vi/J8FDzzQ7qRg/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=J8FDzzQ7qRg">抖音博主倒放香港街头“集体后退”，配罗大佑禁歌《皇后大道东》，账号直接被封！一次得罪三国，中国博主埃及“烧钱”炫耀！假冒日本人用冥币骗小孩买零食，还发评论嘲笑“他们真不认识”【雪花每日新闻】</a></td>
+<td>Jun 27, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=x53Z0EvRk8s"><img width="200px" src="http://img.youtube.com/vi/x53Z0EvRk8s/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=x53Z0EvRk8s">安徽广德一司机撞倒母子三人引发当地民众悼念。父亲节官媒集体吹“人民勤务员”习近平吃苦耐劳，能扛二百斤麦子走十里山路不换肩的包帝2004年采访中却自爆：“我是什么上工干活都不去的”【雪花每日新闻】</a></td>
+<td>Jun 23, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=YdjUpXnbVK0"><img width="200px" src="http://img.youtube.com/vi/YdjUpXnbVK0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=YdjUpXnbVK0">香港前警司勾结英边境官员被重判10年，港人现场播放《喜气洋洋》。学术打假博主耿同学再开大招！大义灭亲举报北航杰青副院长常凌乾Nature论文低级造假 一月连挑多位院士杰青后直捅母校【雪花每日新闻】</a></td>
+<td>Jun 20, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=pB3DO9qImNM"><img width="200px" src="http://img.youtube.com/vi/pB3DO9qImNM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=pB3DO9qImNM">1亿中国人深陷债务泥潭！消费贷款坏账暴增21%达2.22万亿，蚂蚁字节美团极速放款年化超24%买京东自营硬盘等于买定时炸弹？博主7家自营全中招：内部2013年老盘，数据随时归零！【雪花每日新闻】</a></td>
+<td>Jun 19, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
