@@ -44,6 +44,8 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25920.html">一个人的异托邦 II</a>- by mobius - Oct 16, 2026</li>
+<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/10/weekly-issue-415.html">科技爱好者周刊（第 415 期）：3D 版《看不见的城市》</a>- by ruanyifeng - Oct 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11964">慢即是快：2. Adam的尽头还是Muon？</a>- by sci_spaces - Oct 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25915.html">一个人的异托邦 I</a>- by mobius - Oct 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25910.html">陷阱悲剧 II</a>- by mobius - Oct 14, 2026</li>
@@ -59,7 +61,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25845.html">商K里的书店在卖什么书？</a>- by mobius - Oct 9, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/10/weekly-issue-414.html">科技爱好者周刊（第 414 期）：Jev 决策模型有什么用</a>- by ruanyifeng - Oct 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25841.html">什么值得写？</a>- by mobius - Oct 8, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25838.html">那就活着</a>- by mobius - Oct 7, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11928">通过微扰分析求解等式约束优化问题</a>- by sci_spaces - Oct 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-38">preconnect 走 http3</a>- by est - Oct 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11917">慢即是快：1. Shampoo的尽头是Muon？</a>- by sci_spaces - Sep 28, 2026</li>
@@ -82,8 +83,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11879">让炼丹更科学一些（八）：多阶段训练的学习率</a>- by sci_spaces - Aug 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-34">Mimocode/Opencode 的 Responses API 支持</a>- by est - Aug 29, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-410.html">科技爱好者周刊（第 410 期）：你需要知道的 AI 三种机制</a>- by ruanyifeng - Aug 27, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/dong-ya-xing-bie-yan-wu-zhong-zu/">东亚社会里的性别厌恶中的种族性</a>- by stephenleng - Aug 24, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11875">动量的新理解：逼近特征层面的梯度下降</a>- by sci_spaces - Aug 23, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/dong-ya-xing-bie-yan-wu-zhong-zu/">东亚社会里的性别厌恶中的种族性</a>- by stephenleng - Aug 24, 2026</li><!-- BLOG:END -->
 
 </details>
 
