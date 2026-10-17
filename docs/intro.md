@@ -44,6 +44,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25936.html">气表、门禁和米面油</a>- by mobius - Oct 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25920.html">一个人的异托邦 II</a>- by mobius - Oct 16, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/10/weekly-issue-415.html">科技爱好者周刊（第 415 期）：3D 版《看不见的城市》</a>- by ruanyifeng - Oct 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11964">慢即是快：2. Adam的尽头还是Muon？</a>- by sci_spaces - Oct 15, 2026</li>
@@ -60,7 +61,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11945">如何让GDN2更稳定一些？</a>- by sci_spaces - Oct 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25845.html">商K里的书店在卖什么书？</a>- by mobius - Oct 9, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/10/weekly-issue-414.html">科技爱好者周刊（第 414 期）：Jev 决策模型有什么用</a>- by ruanyifeng - Oct 8, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25841.html">什么值得写？</a>- by mobius - Oct 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11928">通过微扰分析求解等式约束优化问题</a>- by sci_spaces - Oct 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-38">preconnect 走 http3</a>- by est - Oct 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11917">慢即是快：1. Shampoo的尽头是Muon？</a>- by sci_spaces - Sep 28, 2026</li>
