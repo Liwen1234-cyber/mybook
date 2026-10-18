@@ -44,6 +44,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25924.html">≡ 017｜代价论与选择的自由</a>- by mobius - Oct 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25936.html">气表、门禁和米面油</a>- by mobius - Oct 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25920.html">一个人的异托邦 II</a>- by mobius - Oct 16, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/10/weekly-issue-415.html">科技爱好者周刊（第 415 期）：3D 版《看不见的城市》</a>- by ruanyifeng - Oct 16, 2026</li>
@@ -59,7 +60,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25877.html">伸手不打笑脸人</a>- by mobius - Oct 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25848.html">≡ 016｜这两周莫比乌斯环转到了哪里？</a>- by mobius - Oct 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11945">如何让GDN2更稳定一些？</a>- by sci_spaces - Oct 9, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25845.html">商K里的书店在卖什么书？</a>- by mobius - Oct 9, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/10/weekly-issue-414.html">科技爱好者周刊（第 414 期）：Jev 决策模型有什么用</a>- by ruanyifeng - Oct 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11928">通过微扰分析求解等式约束优化问题</a>- by sci_spaces - Oct 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-38">preconnect 走 http3</a>- by est - Oct 1, 2026</li>
