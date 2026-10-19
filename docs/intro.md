@@ -44,6 +44,8 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/jian-xie-qi-gao-bie/">间歇期与告别</a>- by stephenleng - Oct 19, 2026</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11980">连续化 Softmax Attention</a>- by sci_spaces - Oct 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25944.html">告假</a>- by mobius - Oct 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25924.html">≡ 017｜代价论与选择的自由</a>- by mobius - Oct 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25936.html">气表、门禁和米面油</a>- by mobius - Oct 17, 2026</li>
@@ -81,9 +83,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-28">海南之行后记</a>- by est - Sep 3, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-35">The httpx 1.0 situation</a>- by est - Aug 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11879">让炼丹更科学一些（八）：多阶段训练的学习率</a>- by sci_spaces - Aug 31, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-34">Mimocode/Opencode 的 Responses API 支持</a>- by est - Aug 29, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/08/weekly-issue-410.html">科技爱好者周刊（第 410 期）：你需要知道的 AI 三种机制</a>- by ruanyifeng - Aug 27, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/dong-ya-xing-bie-yan-wu-zhong-zu/">东亚社会里的性别厌恶中的种族性</a>- by stephenleng - Aug 24, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-34">Mimocode/Opencode 的 Responses API 支持</a>- by est - Aug 29, 2026</li><!-- BLOG:END -->
 
 </details>
 
