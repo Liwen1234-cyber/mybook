@@ -44,6 +44,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25959.html">拧螺丝</a>- by mobius - Oct 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25955.html">处决童年的自己 II</a>- by mobius - Oct 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25949.html">处决童年的自己 I</a>- by mobius - Oct 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/jian-xie-qi-gao-bie/">间歇期与告别</a>- by stephenleng - Oct 19, 2026</li>
@@ -57,7 +58,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25915.html">一个人的异托邦 I</a>- by mobius - Oct 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25910.html">陷阱悲剧 II</a>- by mobius - Oct 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25898.html">方块</a>- by mobius - Oct 13, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25895.html">陷阱悲剧 I</a>- by mobius - Oct 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/shi-chang-she-hui-jing-shen-cheng-guo/">市场社会是违反人类直觉的精神成果</a>- by stephenleng - Oct 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-40">HTML里的“宏”</a>- by est - Oct 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-39">浏览器点2下就能让小爱音箱播放http音乐！</a>- by est - Oct 11, 2026</li>
