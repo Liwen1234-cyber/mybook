@@ -47,6 +47,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/25969.html">“你是Gay”这句话真的能骂到男性吗？</a>- by mobius - Oct 24, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25963.html">失乐园里有什么？I</a>- by mobius - Oct 23, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/10/weekly-issue-416.html">科技爱好者周刊（第 416 期）：编程已经面目全非</a>- by ruanyifeng - Oct 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25959.html">拧螺丝</a>- by mobius - Oct 22, 2026</li>
@@ -61,7 +62,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/10/weekly-issue-415.html">科技爱好者周刊（第 415 期）：3D 版《看不见的城市》</a>- by ruanyifeng - Oct 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11964">慢即是快：2. Adam的尽头还是Muon？</a>- by sci_spaces - Oct 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25915.html">一个人的异托邦 I</a>- by mobius - Oct 15, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25910.html">陷阱悲剧 II</a>- by mobius - Oct 14, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/shi-chang-she-hui-jing-shen-cheng-guo/">市场社会是违反人类直觉的精神成果</a>- by stephenleng - Oct 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-40">HTML里的“宏”</a>- by est - Oct 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-39">浏览器点2下就能让小爱音箱播放http音乐！</a>- by est - Oct 11, 2026</li>
