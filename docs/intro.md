@@ -24,6 +24,9 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11985">从参数对称性到有效学习率</a>- by sci_spaces - Oct 27, 2026</li>
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/ge-ren-chao-yue-wen-hua/">论个人超越于文化</a>- by stephenleng - Oct 27, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/26002.html">程序会导致双标？</a>- by mobius - Oct 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25986.html">第两百万字</a>- by mobius - Oct 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25980.html">≡ 018｜理性选择的幸福还幸福吗？</a>- by mobius - Oct 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25969.html">“你是Gay”这句话真的能骂到男性吗？</a>- by mobius - Oct 24, 2026</li>
@@ -36,7 +39,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11980">连续化 Softmax Attention</a>- by sci_spaces - Oct 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25944.html">告假</a>- by mobius - Oct 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25924.html">≡ 017｜代价论与选择的自由</a>- by mobius - Oct 18, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25936.html">气表、门禁和米面油</a>- by mobius - Oct 17, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/10/weekly-issue-415.html">科技爱好者周刊（第 415 期）：3D 版《看不见的城市》</a>- by ruanyifeng - Oct 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11964">慢即是快：2. Adam的尽头还是Muon？</a>- by sci_spaces - Oct 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/shi-chang-she-hui-jing-shen-cheng-guo/">市场社会是违反人类直觉的精神成果</a>- by stephenleng - Oct 12, 2026</li>
@@ -61,9 +63,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/huang-yan-zhi-xu-e-luo-si/">谎言秩序：俄罗斯公共生活的荒诞性</a>- by stephenleng - Sep 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11882">让炼丹更科学一些（九）：经典自适应梯度算法</a>- by sci_spaces - Sep 5, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/09/weekly-issue-411.html">科技爱好者周刊（第 411 期）：OpenClaw 2.0 是一个缩影</a>- by ruanyifeng - Sep 3, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-28">海南之行后记</a>- by est - Sep 3, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-35">The httpx 1.0 situation</a>- by est - Aug 31, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11879">让炼丹更科学一些（八）：多阶段训练的学习率</a>- by sci_spaces - Aug 31, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-28">海南之行后记</a>- by est - Sep 3, 2026</li><!-- BLOG:END -->
 
 </details>
 
