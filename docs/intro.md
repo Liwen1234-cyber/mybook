@@ -80,8 +80,26 @@ image: /img/logo.svg
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/shorts/u3C6Nd21o-o"><img width="200px" src="http://img.youtube.com/vi/u3C6Nd21o-o/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/u3C6Nd21o-o">圣米格尔的夕阳。</a></td>
+<td>Oct 24, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/-gYzfvbMTGQ"><img width="200px" src="http://img.youtube.com/vi/-gYzfvbMTGQ/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/-gYzfvbMTGQ">瓜纳华托掠影</a></td>
+<td>Oct 21, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=OSgHU1tHVAM"><img width="200px" src="http://img.youtube.com/vi/OSgHU1tHVAM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=OSgHU1tHVAM">黄奇帆往事：六朝元老、政坛不倒翁为何在退休十年后落马？</a></td>
+<td>Oct 16, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=3TkdBRru688"><img width="200px" src="http://img.youtube.com/vi/3TkdBRru688/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=3TkdBRru688">华为的刹车：一家企业是怎么用爱国捆绑社会的？</a></td>
+<td>Oct 14, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=k0r0gaF5KcY"><img width="200px" src="http://img.youtube.com/vi/k0r0gaF5KcY/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=k0r0gaF5KcY">逃跑的潘石屹：私人饭局泄密，他为什么逃离中国？</a></td>
+<td>Sep 28, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Y2KBwB9nbbM"><img width="200px" src="http://img.youtube.com/vi/Y2KBwB9nbbM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Y2KBwB9nbbM">所有線索終於連上了！雨穴懸疑推理《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（下集）｜漢森白JW</a></td>
+<td>Sep 25, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=F24wItiYYNs"><img width="200px" src="http://img.youtube.com/vi/F24wItiYYNs/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=F24wItiYYNs">中美共治：习川会后的国际新秩序</a></td>
 <td>Sep 25, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=N6PiRZVM4gc"><img width="200px" src="http://img.youtube.com/vi/N6PiRZVM4gc/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=N6PiRZVM4gc">細思極恐！雨穴懸疑推理《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（中集）｜漢森白JW</a></td>
@@ -89,27 +107,9 @@ image: /img/logo.svg
 <tr><td><a href="https://www.youtube.com/watch?v=z6eYKpVrKzo"><img width="200px" src="http://img.youtube.com/vi/z6eYKpVrKzo/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=z6eYKpVrKzo">雨穴燒腦懸疑神作《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（上集）｜漢森白JW</a></td>
 <td>Sep 21, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=UxbJJ2b3Wd0"><img width="200px" src="http://img.youtube.com/vi/UxbJJ2b3Wd0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=UxbJJ2b3Wd0">【雪花新闻】湖北安陆一中学生起义事件</a></td>
-<td>Jul 12, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=sOsqJe3DD0I"><img width="200px" src="http://img.youtube.com/vi/sOsqJe3DD0I/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=sOsqJe3DD0I">自制漫畫解説《明朝那些事兒》第十期，在朱元璋手下當官有多慘？｜漢森白</a></td>
-<td>Jul 9, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=_h_qpASXgEM"><img width="200px" src="http://img.youtube.com/vi/_h_qpASXgEM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=_h_qpASXgEM">北京中信大厦“中国尊”遭小飞机撞击，距离 官方通报驾驶员死亡13人受伤【雪花每日新闻】</a></td>
-<td>Jun 28, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=J8FDzzQ7qRg"><img width="200px" src="http://img.youtube.com/vi/J8FDzzQ7qRg/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=J8FDzzQ7qRg">抖音博主倒放香港街头“集体后退”，配罗大佑禁歌《皇后大道东》，账号直接被封！一次得罪三国，中国博主埃及“烧钱”炫耀！假冒日本人用冥币骗小孩买零食，还发评论嘲笑“他们真不认识”【雪花每日新闻】</a></td>
-<td>Jun 27, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=x53Z0EvRk8s"><img width="200px" src="http://img.youtube.com/vi/x53Z0EvRk8s/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=x53Z0EvRk8s">安徽广德一司机撞倒母子三人引发当地民众悼念。父亲节官媒集体吹“人民勤务员”习近平吃苦耐劳，能扛二百斤麦子走十里山路不换肩的包帝2004年采访中却自爆：“我是什么上工干活都不去的”【雪花每日新闻】</a></td>
-<td>Jun 23, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=YdjUpXnbVK0"><img width="200px" src="http://img.youtube.com/vi/YdjUpXnbVK0/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=YdjUpXnbVK0">香港前警司勾结英边境官员被重判10年，港人现场播放《喜气洋洋》。学术打假博主耿同学再开大招！大义灭亲举报北航杰青副院长常凌乾Nature论文低级造假 一月连挑多位院士杰青后直捅母校【雪花每日新闻】</a></td>
-<td>Jun 20, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=pB3DO9qImNM"><img width="200px" src="http://img.youtube.com/vi/pB3DO9qImNM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=pB3DO9qImNM">1亿中国人深陷债务泥潭！消费贷款坏账暴增21%达2.22万亿，蚂蚁字节美团极速放款年化超24%买京东自营硬盘等于买定时炸弹？博主7家自营全中招：内部2013年老盘，数据随时归零！【雪花每日新闻】</a></td>
-<td>Jun 19, 2026</td></tr><!-- YOUTUBE:END -->
+<tr><td><a href="https://www.youtube.com/watch?v=wf9NVaqU2g8"><img width="200px" src="http://img.youtube.com/vi/wf9NVaqU2g8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=wf9NVaqU2g8">小仙女和告洋状：流氓获益、好人吃亏的社会形态是怎么形成的？</a></td>
+<td>Sep 10, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
