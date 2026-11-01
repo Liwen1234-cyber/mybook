@@ -80,6 +80,9 @@ image: /img/logo.svg
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/shorts/SC_OMN6uKjc"><img width="200px" src="http://img.youtube.com/vi/SC_OMN6uKjc/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/SC_OMN6uKjc">前后1200年修建出的美洲圣地</a></td>
+<td>Oct 31, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/u3C6Nd21o-o"><img width="200px" src="http://img.youtube.com/vi/u3C6Nd21o-o/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/u3C6Nd21o-o">圣米格尔的夕阳。</a></td>
 <td>Oct 24, 2026</td></tr>
@@ -106,10 +109,7 @@ image: /img/logo.svg
 <td>Sep 23, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=z6eYKpVrKzo"><img width="200px" src="http://img.youtube.com/vi/z6eYKpVrKzo/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=z6eYKpVrKzo">雨穴燒腦懸疑神作《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（上集）｜漢森白JW</a></td>
-<td>Sep 21, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=wf9NVaqU2g8"><img width="200px" src="http://img.youtube.com/vi/wf9NVaqU2g8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=wf9NVaqU2g8">小仙女和告洋状：流氓获益、好人吃亏的社会形态是怎么形成的？</a></td>
-<td>Sep 10, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Sep 21, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
