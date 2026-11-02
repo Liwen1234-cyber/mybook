@@ -24,6 +24,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/26034.html">乐园</a>- by mobius - Nov 2, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11993">平均之路：从Attention到TTT</a>- by sci_spaces - Nov 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26028.html">≡ 019｜后悔式内伤</a>- by mobius - Nov 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26023.html">气球</a>- by mobius - Oct 31, 2026</li>
@@ -37,7 +38,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25986.html">第两百万字</a>- by mobius - Oct 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25980.html">≡ 018｜理性选择的幸福还幸福吗？</a>- by mobius - Oct 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/25969.html">“你是Gay”这句话真的能骂到男性吗？</a>- by mobius - Oct 24, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/25963.html">失乐园里有什么？I</a>- by mobius - Oct 23, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/10/weekly-issue-416.html">科技爱好者周刊（第 416 期）：编程已经面目全非</a>- by ruanyifeng - Oct 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/jian-xie-qi-gao-bie/">间歇期与告别</a>- by stephenleng - Oct 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11980">连续化 Softmax Attention</a>- by sci_spaces - Oct 19, 2026</li>
