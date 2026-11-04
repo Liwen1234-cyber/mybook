@@ -1,18 +1,23 @@
-# 技术面试题篇
+# Java 与数据库技术面试题
 
-欢迎阅读**「技术面试题篇」**相关的文章，这个系列主要内容是面试题，内容涵盖系统设计、Java、数据库、常见框架、分布式、高并发等内容。
+保留 Java 语言基础、数据库、缓存和 SQL 优化相关内容。
 
-下面这些和技术面试题相关的星球精华帖或许对你也有帮助:
+## Java 基础
 
-- [x] [有哪些算法题值得一刷？](https://t.zsxq.com/112NOhdQ5)
-- [x] [如何准备 SQL 笔试题？](https://t.zsxq.com/12jMaKPOm)
-- [x] [Kubernetes 面试题总结](https://t.zsxq.com/11ybguIta)
-- [x] [Spring Cloud Alibaba 常见组件介绍&面试问题总结](https://t.zsxq.com/11GUwbnRA)
-- [x] [几种比较典型的系统设计案例（电商系统、优惠卷系统、红包系统、任务调度系统 ……）](https://t.zsxq.com/103PdUIa9)
+- [Java IO 模型常见面试题总结](./Java/JavaIO模型常见面试题总结.md)
+- [Java 数据类型常见面试题总结](./Java/Java数据类型常见面试题总结.md)
+- [String 类常见面试题总结](./Java/String类常见面试题总结.md)
+- [泛型与通配符常见面试题总结](./Java/泛型&通配符常见面试题总结.md)
 
-另外，星球有一个分享面试题的专题：
+## 数据库与缓存
 
-![image-20220321190227601.png](./images/1647860581417-a6d8ae7f-00c3-4555-8645-fd393f9e2167-683547.png)
-
-> 更新: 2024-03-13 13:52:22  
-> 原文: <https://www.yuque.com/snailclimb/mf2z3k/ahazlg>
+- [MySQL 日志](./数据库&缓存/MySQL日志：常见的日志都有什么用？.md)
+- [MySQL 索引与 B+ 树](./数据库&缓存/MySQL索引：索引为什么使用B+树？.md)
+- [SQL 优化](./高并发/高性能：有哪些常见的SQL优化手段？.md)
+- [Redis 基础与缓存更新策略](./数据库&缓存/Redis基础：为什么要用分布式缓存？.md)
+- [Redis 主从复制](./数据库&缓存/Redis主从复制：主从节点之间如何同步数据？.md)
+- [Redis Sentinel](./数据库&缓存/RedisSentinel：如何实现自动化地故障转移？.md)
+- [Redis Cluster](./数据库&缓存/RedisCluster：缓存的数据量太大怎么办？.md)
+- [Redis 生产问题：内存满了怎么解决](./数据库&缓存/Redis生产问题：内存满了怎么解决？.md)
+- [Elasticsearch 面试题](./数据库&缓存/Elasticsearch常见面试题总结.md)
+- [Caffeine 缓存性能](./数据库&缓存/Caffeine：Caffeine的性能为何如此优秀？.md)

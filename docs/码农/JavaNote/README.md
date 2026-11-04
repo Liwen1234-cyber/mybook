@@ -17,12 +17,11 @@
 内容说明：
 
 * DB：MySQL、Redis
-* Frame：Maven、Netty、RocketMQ、Zookeeper
 * Java：JavaSE、JVM、Algorithm
 * Prog：Concurrent、Network Programming
-* SSM：MyBatis、Spring、SpringMVC、SpringBoot、SpringCloud
+* MyBatis：Java 数据库持久层与 SQL 映射
 * Tool：Git、Linux、Docker
-* Web：HTML、CSS、HTTP、Servlet、JavaScript
+* Web：HTML、CSS、HTTP、JavaScript、Vue
 
 其他说明：
 
