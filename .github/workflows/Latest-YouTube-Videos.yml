@@ -14,15 +14,18 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Pull in latest YouTube videos
-        uses: gautamkrishnar/blog-post-workflow@master
+        uses: gautamkrishnar/blog-post-workflow@v1
         with:
           comment_tag_name: 'YOUTUBE'
-          feed_list: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCapPWG_ppEuYvelriReTcOA,https://www.youtube.com/feeds/videos.xml?channel_id=UC2ggjtuuWvxrHHHiaDH1dlQ,https://www.youtube.com/feeds/videos.xml?channel_id=UCdFh8KqLWO8GveaOHHakD-Q'
+          feed_list: 'https://rsshub.ktachibana.party/youtube/channel/UCapPWG_ppEuYvelriReTcOA,https://rsshub.ktachibana.party/youtube/channel/UC2ggjtuuWvxrHHHiaDH1dlQ,https://www.youtube.com/feeds/videos.xml?channel_id=UCdFh8KqLWO8GveaOHHakD-Q'
           readme_path: './docs/intro.md'
           custom_tags: 'channelId/yt:channelId/,videoId/yt:videoId/'
+          item_exec: "post.videoId = new URL(post.url).searchParams.get('v') || post.videoId"
           date_format: 'mmm d, yyyy'
           template: '$newline<tr><td><a href="$url"><img width="200px" src="http://img.youtube.com/vi/$videoId/maxresdefault.jpg"></a></td>$newline<td><a href="$url">$title</a></td>$newline<td>$date</td></tr>'
           max_post_count: 10
+          retry_count: 2
+          retry_wait_time: 5
           commit_message: "Auto: YouTube videos"
       - name: Amend auto commit
         run: |
