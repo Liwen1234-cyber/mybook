@@ -24,6 +24,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/26070.html">关于乌合之众</a>- by mobius - Nov 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26064.html">关于人们如何识别一篇文章是否由 AI 创作的</a>- by mobius - Nov 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26051.html">别试图期待人性会给予正反馈</a>- by mobius - Nov 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26039.html">让座 II</a>- by mobius - Nov 3, 2026</li>
@@ -37,7 +38,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26006.html">双向奔赴的厌恶</a>- by mobius - Oct 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11985">从参数对称性到有效学习率</a>- by sci_spaces - Oct 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/ge-ren-chao-yue-wen-hua/">论个人超越于文化</a>- by stephenleng - Oct 27, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/26002.html">程序会导致双标？</a>- by mobius - Oct 27, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/10/weekly-issue-416.html">科技爱好者周刊（第 416 期）：编程已经面目全非</a>- by ruanyifeng - Oct 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/jian-xie-qi-gao-bie/">间歇期与告别</a>- by stephenleng - Oct 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11980">连续化 Softmax Attention</a>- by sci_spaces - Oct 19, 2026</li>
