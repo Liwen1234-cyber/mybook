@@ -24,6 +24,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-41">一键清理所有高科技水印工具 「蒸矢」for macOS</a>- by est - Nov 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26070.html">关于乌合之众</a>- by mobius - Nov 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26064.html">关于人们如何识别一篇文章是否由 AI 创作的</a>- by mobius - Nov 4, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26051.html">别试图期待人性会给予正反馈</a>- by mobius - Nov 4, 2026</li>
@@ -52,8 +53,8 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-38">preconnect 走 http3</a>- by est - Oct 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11917">慢即是快：1. Shampoo的尽头是Muon？</a>- by sci_spaces - Sep 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-36">Node.js、浏览器和 Cloudflare Workers 的wasm引入问题</a>- by est - Sep 26, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-18">聪明 Agent 四套路 和 人肉学习</a>- by est - Sep 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-19">Register Token以及对变形金刚AI的四大批判</a>- by est - Sep 23, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-18">聪明 Agent 四套路 和 人肉学习</a>- by est - Sep 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11910">排序不等式及其推广</a>- by sci_spaces - Sep 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-29">Doherty 多尔蒂阈值</a>- by est - Sep 18, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/09/weekly-issue-413.html">科技爱好者周刊（第 413 期）：再见了，React Native</a>- by ruanyifeng - Sep 18, 2026</li>
@@ -62,8 +63,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/wan-qi-zi-ben-zhu-yi/">晚期资本主义？一种隐秘的历史目的论</a>- by stephenleng - Sep 13, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/09/weekly-issue-412.html">科技爱好者周刊（第 412 期）：禁止 issue，只用 PR</a>- by ruanyifeng - Sep 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/huang-yan-tui-xing-quan-ru/">谎言秩序中的心理退行与犬儒主义——以俄罗斯公共生活为例</a>- by stephenleng - Sep 7, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/huang-yan-zhi-xu-e-luo-si/">谎言秩序：俄罗斯公共生活的荒诞性</a>- by stephenleng - Sep 5, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11882">让炼丹更科学一些（九）：经典自适应梯度算法</a>- by sci_spaces - Sep 5, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/huang-yan-zhi-xu-e-luo-si/">谎言秩序：俄罗斯公共生活的荒诞性</a>- by stephenleng - Sep 5, 2026</li><!-- BLOG:END -->
 
 </details>
 
