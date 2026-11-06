@@ -82,10 +82,10 @@ image: /img/logo.svg
 <!-- YOUTUBE:START -->
 <tr><td><a href="https://www.youtube.com/watch?v=YxHCiSiNS4Y"><img width="200px" src="http://img.youtube.com/vi/YxHCiSiNS4Y/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=YxHCiSiNS4Y">探访墨西哥红灯区</a></td>
-<td>Nov 5, 2026</td></tr>
+<td>Nov 4, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=YI5RQHHfne8"><img width="200px" src="http://img.youtube.com/vi/YI5RQHHfne8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=YI5RQHHfne8">圣米格尔：石匠的传奇</a></td>
-<td>Oct 27, 2026</td></tr>
+<td>Oct 26, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=pz2805M7CW8"><img width="200px" src="http://img.youtube.com/vi/pz2805M7CW8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=pz2805M7CW8">瓜纳华托：上帝的调色盘</a></td>
 <td>Oct 23, 2026</td></tr>
@@ -95,20 +95,20 @@ image: /img/logo.svg
 <tr><td><a href="https://www.youtube.com/watch?v=3TkdBRru688"><img width="200px" src="http://img.youtube.com/vi/3TkdBRru688/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=3TkdBRru688">华为的刹车：一家企业是怎么用爱国捆绑社会的？</a></td>
 <td>Oct 16, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=k0r0gaF5KcY"><img width="200px" src="http://img.youtube.com/vi/k0r0gaF5KcY/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=k0r0gaF5KcY">逃跑的潘石屹：私人饭局泄密，他为什么逃离中国？</a></td>
+<td>Oct 6, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=F24wItiYYNs"><img width="200px" src="http://img.youtube.com/vi/F24wItiYYNs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=F24wItiYYNs">中美共治：习川会后的国际新秩序</a></td>
 <td>Oct 6, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=wf9NVaqU2g8"><img width="200px" src="http://img.youtube.com/vi/wf9NVaqU2g8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=wf9NVaqU2g8">小仙女和告洋状：流氓获益、好人吃亏的社会形态是怎么形成的？</a></td>
 <td>Oct 6, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=DAMigPKjv3o"><img width="200px" src="http://img.youtube.com/vi/DAMigPKjv3o/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=DAMigPKjv3o">移民的思考：我们该怎么融入新环境？</a></td>
+<tr><td><a href="https://www.youtube.com/watch?v=Y2KBwB9nbbM"><img width="200px" src="http://img.youtube.com/vi/Y2KBwB9nbbM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Y2KBwB9nbbM">所有線索終於連上了！雨穴懸疑推理《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（下集）｜漢森白JW</a></td>
 <td>Oct 6, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=z1j6aVfUteY"><img width="200px" src="http://img.youtube.com/vi/z1j6aVfUteY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=z1j6aVfUteY">爱国与叛国：被裹挟的人生</a></td>
-<td>Oct 6, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=k0r0gaF5KcY"><img width="200px" src="http://img.youtube.com/vi/k0r0gaF5KcY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=k0r0gaF5KcY">逃跑的潘石屹：私人饭局泄密，他为什么逃离中国？</a></td>
+<tr><td><a href="https://www.youtube.com/watch?v=N6PiRZVM4gc"><img width="200px" src="http://img.youtube.com/vi/N6PiRZVM4gc/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=N6PiRZVM4gc">細思極恐！雨穴懸疑推理《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（中集）｜漢森白JW</a></td>
 <td>Oct 6, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
