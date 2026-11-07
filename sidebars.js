@@ -113,6 +113,7 @@ module.exports = {
             '学习/AI/verl',
             '学习/AI/DeepSpeed',
             '学习/AI/强化学习',
+            '学习/AI/从KL散度理解SFT与RL',
             '学习/AI/Ensembling',
             '学习/AI/论文/Kimi_K2',
             '学习/AI/论文/Deepseek_v3.2',
