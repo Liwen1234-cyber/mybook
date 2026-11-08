@@ -24,6 +24,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/26090.html">狗不会说话但什么都懂</a>- by mobius - Nov 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26083.html">美好是因为无视美好的逝去</a>- by mobius - Nov 6, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-418.html">科技爱好者周刊（第 418 期）：如果科技停止在21世纪初</a>- by ruanyifeng - Nov 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-41">一键清理所有高科技水印工具 「蒸矢」for macOS</a>- by est - Nov 5, 2026</li>
@@ -37,7 +38,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26023.html">气球</a>- by mobius - Oct 31, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26015.html">读书笔记有人看吗？</a>- by mobius - Oct 30, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/10/weekly-issue-417.html">科技爱好者周刊（第 417 期）：不要让 AI 代表你</a>- by ruanyifeng - Oct 30, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/26011.html">失乐园里有什么？II</a>- by mobius - Oct 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11985">从参数对称性到有效学习率</a>- by sci_spaces - Oct 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/ge-ren-chao-yue-wen-hua/">论个人超越于文化</a>- by stephenleng - Oct 27, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/10/weekly-issue-416.html">科技爱好者周刊（第 416 期）：编程已经面目全非</a>- by ruanyifeng - Oct 23, 2026</li>
