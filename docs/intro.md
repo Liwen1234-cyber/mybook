@@ -24,6 +24,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/26100.html">尽兴的乐趣</a>- by mobius - Nov 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26090.html">狗不会说话但什么都懂</a>- by mobius - Nov 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26083.html">美好是因为无视美好的逝去</a>- by mobius - Nov 6, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-418.html">科技爱好者周刊（第 418 期）：如果科技停止在21世纪初</a>- by ruanyifeng - Nov 5, 2026</li>
@@ -36,7 +37,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11993">平均之路：从Attention到TTT</a>- by sci_spaces - Nov 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26028.html">≡ 019｜后悔式内伤</a>- by mobius - Nov 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26023.html">气球</a>- by mobius - Oct 31, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/26015.html">读书笔记有人看吗？</a>- by mobius - Oct 30, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/10/weekly-issue-417.html">科技爱好者周刊（第 417 期）：不要让 AI 代表你</a>- by ruanyifeng - Oct 30, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11985">从参数对称性到有效学习率</a>- by sci_spaces - Oct 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/ge-ren-chao-yue-wen-hua/">论个人超越于文化</a>- by stephenleng - Oct 27, 2026</li>
