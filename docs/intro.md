@@ -24,6 +24,8 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/12003">让炼丹更科学一些（十一）：无调度学习率新思路</a>- by sci_spaces - Nov 9, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-20">Minimal WebRTC handshake</a>- by est - Nov 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26100.html">尽兴的乐趣</a>- by mobius - Nov 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26090.html">狗不会说话但什么都懂</a>- by mobius - Nov 8, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26083.html">美好是因为无视美好的逝去</a>- by mobius - Nov 6, 2026</li>
@@ -54,16 +56,14 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-38">preconnect 走 http3</a>- by est - Oct 1, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11917">慢即是快：1. Shampoo的尽头是Muon？</a>- by sci_spaces - Sep 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-36">Node.js、浏览器和 Cloudflare Workers 的wasm引入问题</a>- by est - Sep 26, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-19">Register Token以及对变形金刚AI的四大批判</a>- by est - Sep 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-18">聪明 Agent 四套路 和 人肉学习</a>- by est - Sep 23, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-19">Register Token以及对变形金刚AI的四大批判</a>- by est - Sep 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11910">排序不等式及其推广</a>- by sci_spaces - Sep 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-29">Doherty 多尔蒂阈值</a>- by est - Sep 18, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/09/weekly-issue-413.html">科技爱好者周刊（第 413 期）：再见了，React Native</a>- by ruanyifeng - Sep 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/ren-wen-yin-ying-bu-chang/">人文学科的阴影与补偿：一种荣格主义的诠释</a>- by stephenleng - Sep 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11885">让炼丹更科学一些（十）：单调性假设的拆与补</a>- by sci_spaces - Sep 14, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/wan-qi-zi-ben-zhu-yi/">晚期资本主义？一种隐秘的历史目的论</a>- by stephenleng - Sep 13, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/huang-yan-tui-xing-quan-ru/">谎言秩序中的心理退行与犬儒主义——以俄罗斯公共生活为例</a>- by stephenleng - Sep 7, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/huang-yan-zhi-xu-e-luo-si/">谎言秩序：俄罗斯公共生活的荒诞性</a>- by stephenleng - Sep 5, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/wan-qi-zi-ben-zhu-yi/">晚期资本主义？一种隐秘的历史目的论</a>- by stephenleng - Sep 13, 2026</li><!-- BLOG:END -->
 
 </details>
 
