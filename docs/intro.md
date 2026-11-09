@@ -82,10 +82,10 @@ image: /img/logo.svg
 <!-- YOUTUBE:START -->
 <tr><td><a href="https://www.youtube.com/watch?v=YxHCiSiNS4Y"><img width="200px" src="http://img.youtube.com/vi/YxHCiSiNS4Y/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=YxHCiSiNS4Y">探访墨西哥红灯区</a></td>
-<td>Nov 5, 2026</td></tr>
+<td>Nov 4, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=YI5RQHHfne8"><img width="200px" src="http://img.youtube.com/vi/YI5RQHHfne8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=YI5RQHHfne8">圣米格尔：石匠的传奇</a></td>
-<td>Oct 27, 2026</td></tr>
+<td>Oct 26, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=pz2805M7CW8"><img width="200px" src="http://img.youtube.com/vi/pz2805M7CW8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=pz2805M7CW8">瓜纳华托：上帝的调色盘</a></td>
 <td>Oct 26, 2026</td></tr>
@@ -104,11 +104,11 @@ image: /img/logo.svg
 <tr><td><a href="https://www.youtube.com/watch?v=wf9NVaqU2g8"><img width="200px" src="http://img.youtube.com/vi/wf9NVaqU2g8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=wf9NVaqU2g8">小仙女和告洋状：流氓获益、好人吃亏的社会形态是怎么形成的？</a></td>
 <td>Oct 9, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=z6eYKpVrKzo"><img width="200px" src="http://img.youtube.com/vi/z6eYKpVrKzo/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=z6eYKpVrKzo">雨穴燒腦懸疑神作《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（上集）｜漢森白JW</a></td>
-<td>Oct 9, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Y2KBwB9nbbM"><img width="200px" src="http://img.youtube.com/vi/Y2KBwB9nbbM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Y2KBwB9nbbM">所有線索終於連上了！雨穴懸疑推理《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（下集）｜漢森白JW</a></td>
+<td>Oct 9, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=N6PiRZVM4gc"><img width="200px" src="http://img.youtube.com/vi/N6PiRZVM4gc/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=N6PiRZVM4gc">細思極恐！雨穴懸疑推理《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（中集）｜漢森白JW</a></td>
 <td>Oct 9, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
