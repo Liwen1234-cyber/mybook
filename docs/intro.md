@@ -98,17 +98,17 @@ image: /img/logo.svg
 <tr><td><a href="https://www.youtube.com/watch?v=3TkdBRru688"><img width="200px" src="http://img.youtube.com/vi/3TkdBRru688/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=3TkdBRru688">华为的刹车：一家企业是怎么用爱国捆绑社会的？</a></td>
 <td>Oct 20, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=k0r0gaF5KcY"><img width="200px" src="http://img.youtube.com/vi/k0r0gaF5KcY/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=k0r0gaF5KcY">逃跑的潘石屹：私人饭局泄密，他为什么逃离中国？</a></td>
+<td>Oct 10, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=F24wItiYYNs"><img width="200px" src="http://img.youtube.com/vi/F24wItiYYNs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=F24wItiYYNs">中美共治：习川会后的国际新秩序</a></td>
 <td>Oct 10, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=wf9NVaqU2g8"><img width="200px" src="http://img.youtube.com/vi/wf9NVaqU2g8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=wf9NVaqU2g8">小仙女和告洋状：流氓获益、好人吃亏的社会形态是怎么形成的？</a></td>
 <td>Oct 10, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=k0r0gaF5KcY"><img width="200px" src="http://img.youtube.com/vi/k0r0gaF5KcY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=k0r0gaF5KcY">逃跑的潘石屹：私人饭局泄密，他为什么逃离中国？</a></td>
-<td>Oct 10, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=N6PiRZVM4gc"><img width="200px" src="http://img.youtube.com/vi/N6PiRZVM4gc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=N6PiRZVM4gc">細思極恐！雨穴懸疑推理《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（中集）｜漢森白JW</a></td>
+<tr><td><a href="https://www.youtube.com/watch?v=z6eYKpVrKzo"><img width="200px" src="http://img.youtube.com/vi/z6eYKpVrKzo/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=z6eYKpVrKzo">雨穴燒腦懸疑神作《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（上集）｜漢森白JW</a></td>
 <td>Oct 10, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
