@@ -24,6 +24,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/nei-juan-you-ji-zhu-yi/">中国内卷式优绩主义的根源</a>- by stephenleng - Nov 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26116.html">黄仁勋出轨是中年男性的归宿吗？</a>- by mobius - Nov 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26112.html">救猫咪</a>- by mobius - Nov 10, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/12003">让炼丹更科学一些（十一）：无调度学习率新思路</a>- by sci_spaces - Nov 9, 2026</li>
@@ -62,8 +63,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-29">Doherty 多尔蒂阈值</a>- by est - Sep 18, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/09/weekly-issue-413.html">科技爱好者周刊（第 413 期）：再见了，React Native</a>- by ruanyifeng - Sep 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/ren-wen-yin-ying-bu-chang/">人文学科的阴影与补偿：一种荣格主义的诠释</a>- by stephenleng - Sep 16, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11885">让炼丹更科学一些（十）：单调性假设的拆与补</a>- by sci_spaces - Sep 14, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/wan-qi-zi-ben-zhu-yi/">晚期资本主义？一种隐秘的历史目的论</a>- by stephenleng - Sep 13, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11885">让炼丹更科学一些（十）：单调性假设的拆与补</a>- by sci_spaces - Sep 14, 2026</li><!-- BLOG:END -->
 
 </details>
 
