@@ -85,7 +85,7 @@ image: /img/logo.svg
 <td>Nov 10, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=YxHCiSiNS4Y"><img width="200px" src="http://img.youtube.com/vi/YxHCiSiNS4Y/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=YxHCiSiNS4Y">探访墨西哥红灯区</a></td>
-<td>Nov 5, 2026</td></tr>
+<td>Nov 4, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=YI5RQHHfne8"><img width="200px" src="http://img.youtube.com/vi/YI5RQHHfne8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=YI5RQHHfne8">圣米格尔：石匠的传奇</a></td>
 <td>Oct 29, 2026</td></tr>
