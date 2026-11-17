@@ -24,6 +24,8 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/nei-juan-tui-chu/">内卷的退出机制：以及为什么项飙是错误且危险的</a>- by stephenleng - Nov 17, 2026</li>
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/12010">最佳学习率调度的变分估计</a>- by sci_spaces - Nov 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26170.html">失乐园里有什么？III：AI时代的集体地狱</a>- by mobius - Nov 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26136.html">关于一只狗的分离焦虑</a>- by mobius - Nov 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26148.html">创作的赢法</a>- by mobius - Nov 15, 2026</li>
@@ -61,9 +63,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-19">Register Token以及对变形金刚AI的四大批判</a>- by est - Sep 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-18">聪明 Agent 四套路 和 人肉学习</a>- by est - Sep 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11910">排序不等式及其推广</a>- by sci_spaces - Sep 21, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-29">Doherty 多尔蒂阈值</a>- by est - Sep 18, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/ren-wen-yin-ying-bu-chang/">人文学科的阴影与补偿：一种荣格主义的诠释</a>- by stephenleng - Sep 16, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11885">让炼丹更科学一些（十）：单调性假设的拆与补</a>- by sci_spaces - Sep 14, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-29">Doherty 多尔蒂阈值</a>- by est - Sep 18, 2026</li><!-- BLOG:END -->
 
 </details>
 
