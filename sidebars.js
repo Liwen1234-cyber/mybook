@@ -100,9 +100,7 @@ module.exports = {
           collapsed: true,
           items: [
             '学习/AI/qwen进化史',
-            '学习/AI/make_sense_of_AI',
             '学习/AI/Wan_学习笔记',
-            '学习/AI/finace',
             '学习/AI/RAG的六大难题',
             '学习/AI/LLM_pretrain',
             '学习/AI/rl_math',
