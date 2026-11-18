@@ -24,6 +24,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/26189.html">我拒绝使用AI，不是因为AI而是因为我</a>- by mobius - Nov 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/nei-juan-tui-chu/">内卷的退出机制：以及为什么项飙是错误且危险的</a>- by stephenleng - Nov 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/12010">最佳学习率调度的变分估计</a>- by sci_spaces - Nov 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26170.html">失乐园里有什么？III：AI时代的集体地狱</a>- by mobius - Nov 17, 2026</li>
@@ -39,7 +40,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/12003">让炼丹更科学一些（十一）：无调度学习率新思路</a>- by sci_spaces - Nov 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-20">Minimal WebRTC handshake</a>- by est - Nov 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26100.html">尽兴的乐趣</a>- by mobius - Nov 9, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/26090.html">狗不会说话但什么都懂</a>- by mobius - Nov 8, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-418.html">科技爱好者周刊（第 418 期）：如果科技停止在21世纪初</a>- by ruanyifeng - Nov 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-41">一键清理所有高科技水印工具 「蒸矢」for macOS</a>- by est - Nov 5, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11993">平均之路：从Attention到TTT</a>- by sci_spaces - Nov 1, 2026</li>
