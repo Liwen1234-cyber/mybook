@@ -24,6 +24,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/26236.html">≡ 021｜做饭是需要被看见的？</a>- by mobius - Nov 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26243.html">格斗游戏</a>- by mobius - Nov 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-21">Lean 证明意味着什么——黎曼猜想证明闲谈</a>- by est - Nov 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26219.html">理中客之死 II</a>- by mobius - Nov 20, 2026</li>
@@ -38,7 +39,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26140.html">≡ 020｜这两周莫比乌斯环转到了哪里？</a>- by mobius - Nov 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26129.html">祸事</a>- by mobius - Nov 13, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-419.html">科技爱好者周刊（第 419 期）：机房来了，写字楼走了</a>- by ruanyifeng - Nov 13, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/26122.html">烤乳猪</a>- by mobius - Nov 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/nei-juan-you-ji-zhu-yi/">中国内卷式优绩主义的根源</a>- by stephenleng - Nov 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/12003">让炼丹更科学一些（十一）：无调度学习率新思路</a>- by sci_spaces - Nov 9, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-20">Minimal WebRTC handshake</a>- by est - Nov 9, 2026</li>
