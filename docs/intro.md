@@ -80,6 +80,9 @@ image: /img/logo.svg
   <tbody>
 
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=dSYkiAJ1fi0"><img width="200px" src="http://img.youtube.com/vi/dSYkiAJ1fi0/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=dSYkiAJ1fi0">one year at hugging face - thank you</a></td>
+<td>Nov 23, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=z9hMI9m08CU"><img width="200px" src="http://img.youtube.com/vi/z9hMI9m08CU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=z9hMI9m08CU">黄仁勋的出轨：中美AI暗战</a></td>
 <td>Nov 10, 2026</td></tr>
@@ -88,13 +91,7 @@ image: /img/logo.svg
 <td>Nov 9, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=YI5RQHHfne8"><img width="200px" src="http://img.youtube.com/vi/YI5RQHHfne8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=YI5RQHHfne8">圣米格尔：石匠的传奇</a></td>
-<td>Nov 2, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=Y2KBwB9nbbM"><img width="200px" src="http://img.youtube.com/vi/Y2KBwB9nbbM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Y2KBwB9nbbM">所有線索終於連上了！雨穴懸疑推理《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（下集）｜漢森白JW</a></td>
-<td>Oct 23, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=N6PiRZVM4gc"><img width="200px" src="http://img.youtube.com/vi/N6PiRZVM4gc/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=N6PiRZVM4gc">細思極恐！雨穴懸疑推理《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（中集）｜漢森白JW</a></td>
-<td>Oct 23, 2026</td></tr>
+<td>Oct 26, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=pz2805M7CW8"><img width="200px" src="http://img.youtube.com/vi/pz2805M7CW8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=pz2805M7CW8">瓜纳华托：上帝的调色盘</a></td>
 <td>Oct 23, 2026</td></tr>
@@ -109,6 +106,9 @@ image: /img/logo.svg
 <td>Oct 23, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=F24wItiYYNs"><img width="200px" src="http://img.youtube.com/vi/F24wItiYYNs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=F24wItiYYNs">中美共治：习川会后的国际新秩序</a></td>
+<td>Oct 23, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=Y2KBwB9nbbM"><img width="200px" src="http://img.youtube.com/vi/Y2KBwB9nbbM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Y2KBwB9nbbM">所有線索終於連上了！雨穴懸疑推理《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（下集）｜漢森白JW</a></td>
 <td>Oct 23, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
