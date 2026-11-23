@@ -24,6 +24,8 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/12014">Muon背后的优化理论：1. 全量、随机与动量</a>- by sci_spaces - Nov 23, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/26248.html">篱笆、女人和狗</a>- by mobius - Nov 23, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26236.html">≡ 021｜做饭是需要被看见的？</a>- by mobius - Nov 22, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26243.html">格斗游戏</a>- by mobius - Nov 21, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-21">Lean 证明意味着什么——黎曼猜想证明闲谈</a>- by est - Nov 20, 2026</li>
@@ -37,7 +39,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26136.html">关于一只狗的分离焦虑</a>- by mobius - Nov 16, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26148.html">创作的赢法</a>- by mobius - Nov 15, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26140.html">≡ 020｜这两周莫比乌斯环转到了哪里？</a>- by mobius - Nov 15, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/26129.html">祸事</a>- by mobius - Nov 13, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-419.html">科技爱好者周刊（第 419 期）：机房来了，写字楼走了</a>- by ruanyifeng - Nov 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/nei-juan-you-ji-zhu-yi/">中国内卷式优绩主义的根源</a>- by stephenleng - Nov 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/12003">让炼丹更科学一些（十一）：无调度学习率新思路</a>- by sci_spaces - Nov 9, 2026</li>
@@ -62,8 +63,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11917">慢即是快：1. Shampoo的尽头是Muon？</a>- by sci_spaces - Sep 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-36">Node.js、浏览器和 Cloudflare Workers 的wasm引入问题</a>- by est - Sep 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-19">Register Token以及对变形金刚AI的四大批判</a>- by est - Sep 23, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-18">聪明 Agent 四套路 和 人肉学习</a>- by est - Sep 23, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11910">排序不等式及其推广</a>- by sci_spaces - Sep 21, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-18">聪明 Agent 四套路 和 人肉学习</a>- by est - Sep 23, 2026</li><!-- BLOG:END -->
 
 </details>
 
