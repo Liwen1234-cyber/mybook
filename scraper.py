@@ -2,6 +2,7 @@
 
 import os
 import datetime
+import re
 import requests
 import urllib.parse
 from pyquery import PyQuery as pq
@@ -17,21 +18,58 @@ def scrape_url(url):
     }
 
     print(url)
-    r = requests.get(url, headers=HEADERS)
-    assert r.status_code == 200
+    r = requests.get(url, headers=HEADERS, timeout=(10, 30))
+    r.raise_for_status()
     
     d = pq(r.content)
-    items = d('div.Box article.Box-row')
+    # GitHub has changed the Trending page wrappers over time. Prefer its
+    # repository cards, then fall back to semantic article/card containers.
+    items = d('article.Box-row')
+    if not items:
+        items = d('article')
+    if not items:
+        items = d('.Box-row, [data-testid="repository"]')
 
     results = {}
-    # codecs to solve the problem utf-8 codec like chinese
     for item in items:
         i = pq(item)
-        title = i(".lh-condensed a").text()
-        description = i("p.col-9").text()
-        url = i(".lh-condensed a").attr("href")
-        url = "https://github.com" + url
-        results[title] = { 'title': title, 'url': url, 'description': description }
+        repo_link = None
+        title_links = i('h2 a, h3 a, .lh-condensed a')
+        for link in title_links.items():
+            href = link.attr('href') or ''
+            if re.fullmatch(r'/[^/?#]+/[^/?#]+/?', href):
+                repo_link = link
+                break
+
+        # Fallback for markup where the repository title is no longer in a
+        # heading or uses different classes.
+        if repo_link is None:
+            for link in i('a[href]').items():
+                href = link.attr('href') or ''
+                if re.fullmatch(r'/[^/?#]+/[^/?#]+/?', href):
+                    repo_link = link
+                    break
+
+        if repo_link is None:
+            continue
+
+        repo_path = repo_link.attr('href').strip('/')
+        title = repo_link.text().strip() or ' / '.join(repo_path.split('/'))
+        description = i('p.col-9').text() or i('p').text()
+        repo_url = urllib.parse.urljoin('https://github.com/', repo_path)
+        results[title] = {
+            'title': title,
+            'url': repo_url,
+            'description': description,
+        }
+
+    if not results:
+        raise RuntimeError(
+            'GitHub Trending returned no repositories that the scraper could '
+            f'recognize: {url}. The page may have changed or returned a block page.'
+        )
+
+    print(f'Parsed {len(results)} repositories from {url}')
     return results
 
 def scrape_lang(language):
