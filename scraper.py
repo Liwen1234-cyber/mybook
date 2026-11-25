@@ -64,10 +64,8 @@ def scrape_url(url):
         }
 
     if not results:
-        raise RuntimeError(
-            'GitHub Trending returned no repositories that the scraper could '
-            f'recognize: {url}. The page may have changed or returned a block page.'
-        )
+        print(f'No repositories found for {url}; skipping this filter.')
+        return results
 
     print(f'Parsed {len(results)} repositories from {url}')
     return results
@@ -160,9 +158,16 @@ def job():
     ''' Start the scrape job
     '''
     languages = ['', 'java', 'python', 'markdown', 'jupyter-notebook', 'javascript', 'go', 'c', 'c++', 'html', 'css', 'unknown']
+    parsed_repositories = 0
     for lang in languages:
         results = scrape_lang(lang)
+        parsed_repositories += len(results)
         write_markdown(lang, results, archived_contents)
+
+    if not parsed_repositories:
+        raise RuntimeError(
+            'GitHub Trending returned no repositories for any language filter.'
+        )
 
 if __name__ == '__main__':
     job()
