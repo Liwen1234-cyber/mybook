@@ -94,7 +94,7 @@ image: /img/logo.svg
 <td>Nov 5, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=YI5RQHHfne8"><img width="200px" src="http://img.youtube.com/vi/YI5RQHHfne8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=YI5RQHHfne8">圣米格尔：石匠的传奇</a></td>
-<td>Oct 29, 2026</td></tr>
+<td>Oct 26, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=pz2805M7CW8"><img width="200px" src="http://img.youtube.com/vi/pz2805M7CW8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=pz2805M7CW8">瓜纳华托：上帝的调色盘</a></td>
 <td>Oct 26, 2026</td></tr>
@@ -107,8 +107,8 @@ image: /img/logo.svg
 <tr><td><a href="https://www.youtube.com/watch?v=k0r0gaF5KcY"><img width="200px" src="http://img.youtube.com/vi/k0r0gaF5KcY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=k0r0gaF5KcY">逃跑的潘石屹：私人饭局泄密，他为什么逃离中国？</a></td>
 <td>Oct 26, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=F24wItiYYNs"><img width="200px" src="http://img.youtube.com/vi/F24wItiYYNs/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=F24wItiYYNs">中美共治：习川会后的国际新秩序</a></td>
+<tr><td><a href="https://www.youtube.com/watch?v=z6eYKpVrKzo"><img width="200px" src="http://img.youtube.com/vi/z6eYKpVrKzo/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=z6eYKpVrKzo">雨穴燒腦懸疑神作《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（上集）｜漢森白JW</a></td>
 <td>Sep 26, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
