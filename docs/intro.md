@@ -24,6 +24,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/26293.html">那个在夏天执意空调开28℃的人，会在冬天执意开窗通风吗？</a>- by mobius - Nov 26, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-22">说点什么</a>- by est - Nov 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26287.html">文具多才是创造“差生”的原因？</a>- by mobius - Nov 25, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26255.html">我真是个努力的人啊～</a>- by mobius - Nov 24, 2026</li>
@@ -41,7 +42,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/nei-juan-tui-chu/">内卷的退出机制：以及为什么项飙是错误且危险的</a>- by stephenleng - Nov 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/12010">最佳学习率调度的变分估计</a>- by sci_spaces - Nov 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26170.html">失乐园里有什么？III：AI时代的集体地狱</a>- by mobius - Nov 17, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/26136.html">关于一只狗的分离焦虑</a>- by mobius - Nov 16, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-419.html">科技爱好者周刊（第 419 期）：机房来了，写字楼走了</a>- by ruanyifeng - Nov 13, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/nei-juan-you-ji-zhu-yi/">中国内卷式优绩主义的根源</a>- by stephenleng - Nov 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/12003">让炼丹更科学一些（十一）：无调度学习率新思路</a>- by sci_spaces - Nov 9, 2026</li>
