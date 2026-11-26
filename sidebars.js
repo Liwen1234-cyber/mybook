@@ -109,6 +109,7 @@ module.exports = {
             '学习/AI/LLM',
             '学习/AI/一站式LLM入门',
             '学习/AI/verl',
+            '学习/AI/verl框架解析',
             '学习/AI/DeepSpeed',
             '学习/AI/强化学习',
             '学习/AI/从KL散度理解SFT与RL',
