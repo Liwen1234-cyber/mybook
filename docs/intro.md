@@ -107,8 +107,8 @@ image: /img/logo.svg
 <tr><td><a href="https://www.youtube.com/watch?v=k0r0gaF5KcY"><img width="200px" src="http://img.youtube.com/vi/k0r0gaF5KcY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=k0r0gaF5KcY">逃跑的潘石屹：私人饭局泄密，他为什么逃离中国？</a></td>
 <td>Oct 27, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=wf9NVaqU2g8"><img width="200px" src="http://img.youtube.com/vi/wf9NVaqU2g8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=wf9NVaqU2g8">小仙女和告洋状：流氓获益、好人吃亏的社会形态是怎么形成的？</a></td>
+<tr><td><a href="https://www.youtube.com/watch?v=Y2KBwB9nbbM"><img width="200px" src="http://img.youtube.com/vi/Y2KBwB9nbbM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=Y2KBwB9nbbM">所有線索終於連上了！雨穴懸疑推理《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（下集）｜漢森白JW</a></td>
 <td>Sep 27, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
