@@ -24,6 +24,8 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-43">Ladybird Browser Launch Options</a>- by est - Nov 27, 2026</li>
+<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-42">Ladybird Browser Keyboard Shortcuts</a>- by est - Nov 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26300.html">被记忆覆盖的感情</a>- by mobius - Nov 27, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html">科技爱好者周刊（第 421 期）：AI 的疯狂造富</a>- by ruanyifeng - Nov 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26293.html">那个在夏天执意空调开28℃的人，会在冬天执意开窗通风吗？</a>- by mobius - Nov 26, 2026</li>
@@ -61,9 +63,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-40">HTML里的“宏”</a>- by est - Oct 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-39">浏览器点2下就能让小爱音箱播放http音乐！</a>- by est - Oct 11, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11945">如何让GDN2更稳定一些？</a>- by sci_spaces - Oct 9, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11928">通过微扰分析求解等式约束优化问题</a>- by sci_spaces - Oct 3, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-38">preconnect 走 http3</a>- by est - Oct 1, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11917">慢即是快：1. Shampoo的尽头是Muon？</a>- by sci_spaces - Sep 28, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11928">通过微扰分析求解等式约束优化问题</a>- by sci_spaces - Oct 3, 2026</li><!-- BLOG:END -->
 
 </details>
 
