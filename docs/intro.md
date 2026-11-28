@@ -24,6 +24,8 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/12024">Bytepiece 0.8.0：更高效的Unigram Tokenizer</a>- by sci_spaces - Nov 28, 2026</li>
+<li style="padding-left: 20px;"><a href="https://mobius.blog/26309.html">人们对 AI 的运用都快成假阳具插飞机杯了</a>- by mobius - Nov 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-43">Ladybird Browser Launch Options</a>- by est - Nov 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-42">Ladybird Browser Keyboard Shortcuts</a>- by est - Nov 27, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26300.html">被记忆覆盖的感情</a>- by mobius - Nov 27, 2026</li>
@@ -42,7 +44,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26219.html">理中客之死 II</a>- by mobius - Nov 20, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html">科技爱好者周刊（第 420 期）：最分心的一年</a>- by ruanyifeng - Nov 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26210.html">理中客之死 I</a>- by mobius - Nov 19, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/26189.html">我拒绝使用AI，不是因为AI而是因为我</a>- by mobius - Nov 18, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/nei-juan-tui-chu/">内卷的退出机制：以及为什么项飙是错误且危险的</a>- by stephenleng - Nov 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/12010">最佳学习率调度的变分估计</a>- by sci_spaces - Nov 17, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-419.html">科技爱好者周刊（第 419 期）：机房来了，写字楼走了</a>- by ruanyifeng - Nov 13, 2026</li>
@@ -62,8 +63,7 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/shi-chang-she-hui-jing-shen-cheng-guo/">市场社会是违反人类直觉的精神成果</a>- by stephenleng - Oct 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-40">HTML里的“宏”</a>- by est - Oct 12, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-39">浏览器点2下就能让小爱音箱播放http音乐！</a>- by est - Oct 11, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11945">如何让GDN2更稳定一些？</a>- by sci_spaces - Oct 9, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11928">通过微扰分析求解等式约束优化问题</a>- by sci_spaces - Oct 3, 2026</li><!-- BLOG:END -->
+<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11945">如何让GDN2更稳定一些？</a>- by sci_spaces - Oct 9, 2026</li><!-- BLOG:END -->
 
 </details>
 
