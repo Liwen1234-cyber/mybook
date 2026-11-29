@@ -157,6 +157,10 @@ module.exports = {
             '学习/AI/frameworker',
             '学习/AI/llm_app_dev',
             '学习/AI/tools',
+            '学习/AI/pytorch-einsum-autograd-internals',
+            '学习/AI/norms-activations-optimizers',
+            '学习/AI/t5-encoder-decoder-sbert',
+            '学习/AI/academic-prompts-system-design',
           ],
         },
         {
@@ -195,6 +199,7 @@ module.exports = {
           items: [
             '学习/工程矩阵/工程矩阵笔记',
             '学习/分布式训练',
+            '学习/工程矩阵/gpu-cluster-cuda-env-guide',
           ],
         },
       ],
