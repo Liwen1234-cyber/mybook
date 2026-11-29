@@ -50,7 +50,7 @@ jobs:
               .replace(/"/g, '&quot;');
           date_format: 'mmm d, yyyy'
           template: '$newline<tr><td><a href="$url"><img width="200px" src="https://i.ytimg.com/vi/$videoId/hqdefault.jpg" alt="$title" /></a></td>$newline<td><a href="$url">$title</a></td>$newline<td>$date</td></tr>'
-          max_post_count: 10
+          max_post_count: 20
           retry_count: 2
           retry_wait_time: 5
 
