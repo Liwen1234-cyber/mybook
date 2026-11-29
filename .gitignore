@@ -30,3 +30,6 @@ npm-debug.log*
 .vscode
 .trae/
 .obsidian/
+
+# local CI build output
+build-ci/

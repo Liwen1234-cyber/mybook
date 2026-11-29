@@ -92,6 +92,30 @@ module.exports = {
             'notebooks/part6-rl-reasoning/verl-agentic-rl',
           ],
         },
+        {
+          type: 'category',
+          label: 'Part 7 · 训练与推理基础设施',
+          collapsible: true,
+          collapsed: true,
+          items: [
+            'notebooks/part7-infra-serving/gpu-memory-mfu-attention',
+            'notebooks/part7-infra-serving/distributed-ddp-fsdp2-zero',
+            'notebooks/part7-infra-serving/quantization-int8-nf4-awq',
+            'notebooks/part7-infra-serving/vllm-sglang-serving',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Part 8 · 可解释性与 Agentic RAG',
+          collapsible: true,
+          collapsed: true,
+          items: [
+            'notebooks/part8-agentic-interp/mechanistic-interpretability',
+            'notebooks/part8-agentic-interp/langgraph-stateful-agents',
+            'notebooks/part8-agentic-interp/tot-lats-reflexion',
+            'notebooks/part8-agentic-interp/graphrag-deepresearch-eval',
+          ],
+        },
       ],
     },
     {
