@@ -2,7 +2,7 @@ name: blog-post-workflow
 
 on:
   schedule:
-    - cron: '0 */12 * * *' # 每 12 小时自动抓取订阅源
+    - cron: '5 0 * * *' # 每 12 小时自动抓取订阅源
   workflow_dispatch:
 
 # 与 YouTube / GitHub Trending 串行排队，杜绝并发写 docs/intro.md 冲突

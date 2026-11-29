@@ -2,7 +2,7 @@ name: Latest-YouTube-Videos
 
 on:
   schedule:
-    - cron: '15 */12 * * *' # 错峰 15 分钟执行，避免与 blog-post-workflow 撞车
+    - cron: '15 0 * * *' # 错峰 15 分钟执行，避免与 blog-post-workflow 撞车
   workflow_dispatch:
 
 concurrency:
