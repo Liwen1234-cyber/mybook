@@ -79,6 +79,19 @@ module.exports = {
             'notebooks/part5-production/rag',
           ],
         },
+        {
+          type: 'category',
+          label: 'Part 6 · 强化学习与推理模型',
+          collapsible: true,
+          collapsed: true,
+          items: [
+            'notebooks/part6-rl-reasoning/mdp-pg-ppo-foundations',
+            'notebooks/part6-rl-reasoning/grpo-rloo-post-training',
+            'notebooks/part6-rl-reasoning/r1-k2-muon-entropy',
+            'notebooks/part6-rl-reasoning/test-time-compute-mcts',
+            'notebooks/part6-rl-reasoning/verl-agentic-rl',
+          ],
+        },
       ],
     },
     {

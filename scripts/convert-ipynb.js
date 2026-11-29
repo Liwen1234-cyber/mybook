@@ -8,34 +8,89 @@ function walkDir(dir) {
   if (!fs.existsSync(dir)) return files;
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
     const fullPath = path.join(dir, entry.name);
-    if (entry.isDirectory() && !entry.name.startsWith('.') && entry.name !== 'node_modules') {
+    if (
+      entry.isDirectory() &&
+      !entry.name.startsWith('.') &&
+      entry.name !== 'node_modules' &&
+      entry.name !== 'images'
+    ) {
       files.push(...walkDir(fullPath));
-    } else if (entry.name.endsWith('.ipynb')) {
+    } else if (entry.name.endsWith('.ipynb') && !entry.name.includes('-checkpoint')) {
       files.push(fullPath);
     }
   }
   return files;
 }
 
-function convertIpynbToMd(ipynbPath) {
-  const raw = fs.readFileSync(ipynbPath, 'utf-8');
-  const nb = JSON.parse(raw);
+function rawProbeSlug(nb, fallback) {
+  if (
+    nb &&
+    nb.metadata &&
+    typeof nb.metadata.docusaurus_slug === 'string' &&
+    nb.metadata.docusaurus_slug.trim()
+  ) {
+    return nb.metadata.docusaurus_slug.trim();
+  }
+  return fallback;
+}
+
+function convertIpynbToMd(ipynbPath, nb) {
   const cells = nb.cells || [];
+  const parentDir = path.dirname(ipynbPath);
+  const baseName = path.basename(ipynbPath, '.ipynb');
+  const exportOutputs = Boolean(nb.metadata && nb.metadata.docusaurus_export_outputs);
 
   const parts = [];
+  let imgCounter = 0;
+
   for (const cell of cells) {
     const cellType = cell.cell_type;
-    const source = Array.isArray(cell.source) ? cell.source.join('') : (cell.source || '');
+    let source = Array.isArray(cell.source) ? cell.source.join('') : cell.source || '';
+    if (!source.trim()) continue;
 
     if (cellType === 'markdown') {
-      parts.push(source);
+      // 自动提取 Jupyter 粘贴附件 (attachment:xxx.png) 落盘至同级 images/ 目录
+      if (cell.attachments && typeof cell.attachments === 'object') {
+        const imgDir = path.join(parentDir, 'images');
+        fs.mkdirSync(imgDir, { recursive: true });
+        for (const [attName, mimeMap] of Object.entries(cell.attachments)) {
+          const mime = Object.keys(mimeMap)[0];
+          if (!mime) continue;
+          const ext = mime.split('/')[1]?.replace('jpeg', 'jpg') || 'png';
+          imgCounter += 1;
+          const safeFile = `${baseName}-att-${imgCounter}.${ext}`;
+          fs.writeFileSync(
+            path.join(imgDir, safeFile),
+            Buffer.from(mimeMap[mime], 'base64')
+          );
+          source = source.split(`attachment:${attName}`).join(`./images/${safeFile}`);
+        }
+      }
+      parts.push(source.trimEnd());
     } else if (cellType === 'code') {
-      const lang = (nb.metadata && nb.metadata.kernelspec && nb.metadata.kernelspec.language) || 'python';
-      parts.push('```' + lang + '\n' + source + '\n```');
+      const lang =
+        (nb.metadata && nb.metadata.kernelspec && nb.metadata.kernelspec.language) || 'python';
+      parts.push('```' + lang + '\n' + source.trimEnd() + '\n```');
+
+      // 可选：Notebook metadata 显式开启 docusaurus_export_outputs: true 时，导出 matplotlib 图像
+      if (exportOutputs && Array.isArray(cell.outputs)) {
+        for (const out of cell.outputs) {
+          const pngB64 = out.data && out.data['image/png'];
+          if (pngB64) {
+            const imgDir = path.join(parentDir, 'images');
+            fs.mkdirSync(imgDir, { recursive: true });
+            imgCounter += 1;
+            const outFile = `${baseName}-fig-${imgCounter}.png`;
+            const b64Str = Array.isArray(pngB64) ? pngB64.join('') : pngB64;
+            fs.writeFileSync(path.join(imgDir, outFile), Buffer.from(b64Str, 'base64'));
+            parts.push(`![实验输出图 ${imgCounter}](./images/${outFile})`);
+          }
+        }
+      }
     }
   }
 
-  return parts.join('\n\n');
+  return parts.join('\n\n') + '\n';
 }
 
 const ipynbFiles = walkDir(docsDir);
@@ -54,9 +109,8 @@ for (const file of ipynbFiles) {
     const ipynbTime = fs.statSync(file).mtimeMs;
     const mdTime = fs.statSync(mdFile).mtimeMs;
     const mdText = fs.readFileSync(mdFile, 'utf-8');
-    const hasSlug = /^slug:/m.test(mdText);
     const slugMatch = mdText.match(/^slug:\s*(.+)$/m);
-    const slugValue = slugMatch ? slugMatch[1].trim() : '';
+    const slugValue = slugMatch ? slugMatch[1].trim().replace(/^["']|["']$/g, '') : '';
     const hasCorrectSlug = slugValue && !slugValue.includes('/');
     if (mdTime > ipynbTime && hasCorrectSlug) {
       console.log(`Skip (up to date): ${relPath}`);
@@ -66,14 +120,19 @@ for (const file of ipynbFiles) {
 
   console.log(`Convert: ${relPath}`);
   try {
-    const mdContent = convertIpynbToMd(file);
+    const nb = JSON.parse(fs.readFileSync(file, 'utf-8'));
+    const mdContent = convertIpynbToMd(file, nb);
     const titleMatch = mdContent.match(/^#\s+(.+)$/m);
-    const title = titleMatch ? titleMatch[1].replace(/[*#\n\r]/g, '').trim() : path.basename(mdFile, '.md');
+    const rawTitle = titleMatch
+      ? titleMatch[1].replace(/[*#\n\r]/g, '').trim()
+      : path.basename(mdFile, '.md');
     const baseName = path.basename(file, '.ipynb');
-    const slug = baseName;
-    const frontMatter = `---\ntitle: ${title}\nslug: ${slug}\n---\n\n`;
-    const finalContent = frontMatter + mdContent;
-    fs.writeFileSync(mdFile, finalContent, 'utf-8');
+    // 支持 nb.metadata.docusaurus_slug 自定义 slug，默认沿用文件名（含编号）与现有 01~26 一致
+    const customSlug = rawProbeSlug(nb, baseName);
+    const frontMatter = `---\ntitle: ${JSON.stringify(rawTitle)}\nslug: ${JSON.stringify(
+      customSlug
+    )}\n---\n\n`;
+    fs.writeFileSync(mdFile, frontMatter + mdContent, 'utf-8');
     console.log(`  -> ${path.relative(docsDir, mdFile)}`);
   } catch (err) {
     console.error(`Failed: ${relPath}: ${err.message}`);
