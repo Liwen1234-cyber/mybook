@@ -24,6 +24,7 @@ image: /img/logo.svg
 <details>
   <summary> ARTICLES LIST </summary>
 <!-- BLOG:START -->
+<li style="padding-left: 20px;"><a href="https://mobius.blog/26316.html">≡ 022｜如何让分心分得更有效率？</a>- by mobius - Nov 29, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/12024">Bytepiece 0.8.0：更高效的Unigram Tokenizer</a>- by sci_spaces - Nov 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26309.html">人们对 AI 的运用都快成假阳具插飞机杯了</a>- by mobius - Nov 28, 2026</li>
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-43">Ladybird Browser Launch Options</a>- by est - Nov 27, 2026</li>
@@ -43,7 +44,6 @@ image: /img/logo.svg
 <li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-21">Lean 证明意味着什么——黎曼猜想证明闲谈</a>- by est - Nov 20, 2026</li>
 <li style="padding-left: 20px;"><a href="https://mobius.blog/26219.html">理中客之死 II</a>- by mobius - Nov 20, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html">科技爱好者周刊（第 420 期）：最分心的一年</a>- by ruanyifeng - Nov 20, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/26210.html">理中客之死 I</a>- by mobius - Nov 19, 2026</li>
 <li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/nei-juan-tui-chu/">内卷的退出机制：以及为什么项飙是错误且危险的</a>- by stephenleng - Nov 17, 2026</li>
 <li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/12010">最佳学习率调度的变分估计</a>- by sci_spaces - Nov 17, 2026</li>
 <li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-419.html">科技爱好者周刊（第 419 期）：机房来了，写字楼走了</a>- by ruanyifeng - Nov 13, 2026</li>
