@@ -224,6 +224,7 @@ module.exports = {
           collapsed: true,
           items: [
             '码农/deep_learning/index',
+            '码农/deep_learning/ffmpeg-cv-video-pipeline',
             '码农/RLHF学习指南/RLHF学习指南',
             '码农/RLHF学习指南/PEFT/PEFT',
             '码农/RLHF学习指南/LLM基础/LLM基础',
@@ -287,6 +288,8 @@ module.exports = {
             '码农/计算机基础/面向对象思想',
             '码农/计算机基础/分布式',
             '码农/计算机基础/编码实践',
+            '码农/计算机基础/docker-k8s-for-ai',
+            '码农/计算机基础/git-worktree-modern-python',
             '码农/Linux常用命令行',
           ],
         },
@@ -403,6 +406,10 @@ module.exports = {
         '数学/Latex常用数学符号',
         '数学/散度',
         '数学/矩阵',
+        '数学/kl-divergence-bayesian-bandits',
+        '数学/monte-carlo-mcmc-sampling',
+        '数学/matrix-calculus-causal-inference',
+        '数学/operations-research-ortools',
       ],
     },
     {
