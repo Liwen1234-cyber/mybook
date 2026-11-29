@@ -181,12 +181,7 @@
   border: none !important;
 }
 
-.hp-section-sub {
-  font-size: 0.82rem;
-  color: var(--hp-text-muted);
-}
-
-/* ================= 3. 精选置顶双栏卡片（原两张大图改造） ================= */
+/* ================= 3. 精选置顶双栏卡片 ================= */
 .hp-featured-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -233,19 +228,6 @@
 .hp-featured-card__body {
   min-width: 0;
   flex: 1;
-}
-
-.hp-featured-card__tag {
-  display: inline-block;
-  font-size: 0.7rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: var(--hp-accent);
-  background: var(--hp-accent-soft);
-  padding: 0.1rem 0.48rem;
-  border-radius: 6px;
-  margin-bottom: 0.3rem;
 }
 
 .hp-featured-card__title {

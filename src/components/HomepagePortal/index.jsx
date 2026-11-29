@@ -75,7 +75,6 @@ export function FeaturedPicks() {
           loading="lazy"
         />
         <div className="hp-featured-card__body">
-          <span className="hp-featured-card__tag">✨ 精选常备清单</span>
           <h3 className="hp-featured-card__title">好玩的网站、神仙工具集</h3>
           <p className="hp-featured-card__desc">
             持续收集在线 LaTeX、临时网盘、AI 效率神器与趣味互联网角落，开箱即用。
@@ -91,7 +90,6 @@ export function FeaturedPicks() {
           loading="lazy"
         />
         <div className="hp-featured-card__body">
-          <span className="hp-featured-card__tag">⚡ 码农觉醒索引</span>
           <h3 className="hp-featured-card__title">Wake-Up · CS 核心基础总纲</h3>
           <p className="hp-featured-card__desc">
             计网、OS、数据库、设计模式、Linux 与李沐深度学习论文精读一站式索引。
@@ -479,7 +477,6 @@ export default function HomepagePortal({children}) {
 
       <div className="hp-section-head">
         <h2>✨ 常备精选索引</h2>
-        <span className="hp-section-sub">保留原两张插画入口，重排为紧凑高颜值的双栏精选卡</span>
       </div>
       <FeaturedPicks />
 
@@ -487,9 +484,6 @@ export default function HomepagePortal({children}) {
         <>
           <div className="hp-section-head">
             <h2>🎯 最新订阅文章</h2>
-            <span className="hp-section-sub">
-              支持按博主一键筛选 + 实时标题检索 + 默认折叠展示前 10 篇
-            </span>
           </div>
           <ArticleFeedPanel items={articles} initialCount={10} />
         </>
@@ -499,9 +493,6 @@ export default function HomepagePortal({children}) {
         <>
           <div className="hp-section-head">
             <h2>📹 精选视频动态</h2>
-            <span className="hp-section-sub">
-              16:9 现代海报网格替代老旧表格，自动修复 HTTP 混合内容告警
-            </span>
           </div>
           <VideoGridPanel videos={videos} initialCount={6} />
         </>
@@ -511,9 +502,6 @@ export default function HomepagePortal({children}) {
         <>
           <div className="hp-section-head">
             <h2>🔥 GitHub Trending 开源风向标</h2>
-            <span className="hp-section-sub">
-              语言胶囊分栏切换，自动合并大小写重复分类并剔除空分类
-            </span>
           </div>
           <TrendingTabsPanel groups={ghGroups} initialCount={12} />
         </>
