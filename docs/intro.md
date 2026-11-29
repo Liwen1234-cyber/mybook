@@ -85,31 +85,31 @@ image: /img/logo.svg
 <td>Nov 26, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=dSYkiAJ1fi0"><img width="200px" src="http://img.youtube.com/vi/dSYkiAJ1fi0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=dSYkiAJ1fi0">one year at hugging face - thank you</a></td>
-<td>Nov 23, 2026</td></tr>
+<td>Nov 24, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=z9hMI9m08CU"><img width="200px" src="http://img.youtube.com/vi/z9hMI9m08CU/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=z9hMI9m08CU">黄仁勋的出轨：中美AI暗战</a></td>
-<td>Nov 14, 2026</td></tr>
+<td>Nov 15, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=YxHCiSiNS4Y"><img width="200px" src="http://img.youtube.com/vi/YxHCiSiNS4Y/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=YxHCiSiNS4Y">探访墨西哥红灯区</a></td>
-<td>Nov 7, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=YI5RQHHfne8"><img width="200px" src="http://img.youtube.com/vi/YI5RQHHfne8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=YI5RQHHfne8">圣米格尔：石匠的传奇</a></td>
-<td>Oct 28, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=pz2805M7CW8"><img width="200px" src="http://img.youtube.com/vi/pz2805M7CW8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=pz2805M7CW8">瓜纳华托：上帝的调色盘</a></td>
-<td>Oct 28, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=OSgHU1tHVAM"><img width="200px" src="http://img.youtube.com/vi/OSgHU1tHVAM/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=OSgHU1tHVAM">黄奇帆往事：六朝元老、政坛不倒翁为何在退休十年后落马？</a></td>
-<td>Oct 28, 2026</td></tr>
+<td>Nov 8, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=3TkdBRru688"><img width="200px" src="http://img.youtube.com/vi/3TkdBRru688/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=3TkdBRru688">华为的刹车：一家企业是怎么用爱国捆绑社会的？</a></td>
-<td>Oct 28, 2026</td></tr>
+<td>Oct 29, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=YI5RQHHfne8"><img width="200px" src="http://img.youtube.com/vi/YI5RQHHfne8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=YI5RQHHfne8">圣米格尔：石匠的传奇</a></td>
+<td>Oct 29, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=pz2805M7CW8"><img width="200px" src="http://img.youtube.com/vi/pz2805M7CW8/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=pz2805M7CW8">瓜纳华托：上帝的调色盘</a></td>
+<td>Oct 29, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=OSgHU1tHVAM"><img width="200px" src="http://img.youtube.com/vi/OSgHU1tHVAM/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=OSgHU1tHVAM">黄奇帆往事：六朝元老、政坛不倒翁为何在退休十年后落马？</a></td>
+<td>Oct 29, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=k0r0gaF5KcY"><img width="200px" src="http://img.youtube.com/vi/k0r0gaF5KcY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=k0r0gaF5KcY">逃跑的潘石屹：私人饭局泄密，他为什么逃离中国？</a></td>
-<td>Oct 28, 2026</td></tr>
+<td>Sep 29, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=F24wItiYYNs"><img width="200px" src="http://img.youtube.com/vi/F24wItiYYNs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=F24wItiYYNs">中美共治：习川会后的国际新秩序</a></td>
-<td>Sep 28, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Sep 29, 2026</td></tr><!-- YOUTUBE:END -->
 </tbody>
 </table>
 
