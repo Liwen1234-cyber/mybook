@@ -177,6 +177,18 @@ module.exports = {
         },
         {
           type: 'category',
+          label: '生成模型与多模态',
+          collapsible: true,
+          collapsed: true,
+          items: [
+            '学习/生成模型/probabilistic-generative-foundations',
+            '学习/生成模型/vae-elbo-vqvae',
+            '学习/生成模型/ddpm-from-scratch',
+            '学习/生成模型/score-flow-matching-controlnet',
+          ],
+        },
+        {
+          type: 'category',
           label: '工程与面试',
           collapsible: true,
           collapsed: true,
