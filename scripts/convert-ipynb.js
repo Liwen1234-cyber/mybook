@@ -1,5 +1,6 @@
 const fs = require('fs');
 const path = require('path');
+const { execFileSync } = require('child_process');
 
 const docsDir = path.join(__dirname, '..', 'docs');
 
@@ -32,6 +33,29 @@ function rawProbeSlug(nb, fallback) {
     return nb.metadata.docusaurus_slug.trim();
   }
   return fallback;
+}
+
+/**
+ * 生成的 .md 不进 git，Docusaurus 无法用 git 推断「最后更新」，
+ * 因此从 ipynb 的提交历史里取日期/作者，写进 front matter 的 last_update。
+ */
+function lastUpdateOf(ipynbPath) {
+  try {
+    const date = execFileSync('git', ['log', '-1', '--format=%cs', '--', ipynbPath], {
+      cwd: path.join(__dirname, '..'),
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'ignore'],
+    }).trim();
+    if (!date) return null;
+    const author = execFileSync('git', ['log', '-1', '--format=%an', '--', ipynbPath], {
+      cwd: path.join(__dirname, '..'),
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'ignore'],
+    }).trim();
+    return { date, author: author || 'unknown' };
+  } catch (_) {
+    return null;
+  }
 }
 
 function convertIpynbToMd(ipynbPath, nb) {
@@ -129,9 +153,13 @@ for (const file of ipynbFiles) {
     const baseName = path.basename(file, '.ipynb');
     // 支持 nb.metadata.docusaurus_slug 自定义 slug，默认沿用文件名（含编号）与现有 01~26 一致
     const customSlug = rawProbeSlug(nb, baseName);
-    const frontMatter = `---\ntitle: ${JSON.stringify(rawTitle)}\nslug: ${JSON.stringify(
-      customSlug
-    )}\n---\n\n`;
+    const lu = lastUpdateOf(path.relative(path.join(__dirname, '..'), file));
+    const frontMatter =
+      `---\ntitle: ${JSON.stringify(rawTitle)}\nslug: ${JSON.stringify(customSlug)}\n` +
+      (lu
+        ? `last_update:\n  date: ${JSON.stringify(lu.date)}\n  author: ${JSON.stringify(lu.author)}\n`
+        : '') +
+      `---\n\n`;
     fs.writeFileSync(mdFile, frontMatter + mdContent, 'utf-8');
     console.log(`  -> ${path.relative(docsDir, mdFile)}`);
   } catch (err) {

@@ -192,7 +192,7 @@ SqlSession 常用 API：
 
 ***
 
-### #{}和${}
+<h3>#&#123;&#125;和$&#123;&#125;</h3>
 
 **#{}：**占位符，传入的内容会作为字符串**加上引号**，以**预编译**的方式传入，将 sql 中的 #{} 替换为 ? 号，调用 PreparedStatement 的 set 方法来赋值，有效的防止 SQL 注入，提高系统安全性
 
@@ -205,7 +205,7 @@ SqlSession 常用 API：
 
 * sql 语句使用 #{}，properties 文件内容获取使用 ${} 
 
-****
+---
 
 ### 日志文件
 
@@ -428,7 +428,7 @@ SqlSession 常用 API：
   }
   ```
 
-****
+---
 
 ### 批量操作
 
@@ -643,7 +643,7 @@ public class Blog {
 </resultMap
 ```
 
-****
+---
 
 ### 多表查询
 
@@ -934,7 +934,7 @@ public class Blog {
 </discriminator>
 ```
 
-****
+---
 
 ### 延迟加载
 
@@ -1077,7 +1077,7 @@ public class Blog {
   </mapper>
   ```
 
-****
+---
 
 ## 注解开发
 
@@ -1426,7 +1426,7 @@ public void testFirstLevelCache(){
 }
 ```
 
-****
+---
 
 ### 二级缓存
 
@@ -1679,7 +1679,7 @@ OGNL：Object Graphic Navigation Language（对象图导航语言），用于对
 
 ![](./images/MyBatis-动态sql用户表.png)
 
-****
+---
 
 #### if
 
@@ -1801,7 +1801,7 @@ OGNL：Object Graphic Navigation Language（对象图导航语言），用于对
 * 如果第一个条件 username 为空，那么 sql 语句为：update user u set u.sex=? where id=?
 * 如果第一个条件不为空，那么 sql 语句为：update user u set u.username = ? ,u.sex = ? where id=?
 
-****
+---
 
 #### choose
 
@@ -1881,7 +1881,7 @@ trim 标记是一个格式化的标记，可以完成 set 或者是 where 标记
 </update>
 ```
 
-****
+---
 
 #### foreach
 
@@ -1961,7 +1961,7 @@ trim 标记是一个格式化的标记，可以完成 set 或者是 where 标记
  </select>
 ```
 
-****
+---
 
 ### 逆向工程
 
@@ -2239,9 +2239,9 @@ MyBatis 运行过程：
 
 参考视频：https://www.bilibili.com/video/BV1mW411M737?p=71
 
-****
+---
 
-### 获取工厂
+<h3 id="获取工厂">获取工厂</h3>
 
 SqlSessionFactoryBuilder.build(InputStream, String,  Properties)：构建工厂
 
@@ -2294,7 +2294,7 @@ return new DefaultSqlSessionFactory(config)：返回工厂对象，包含 Config
 
 ***
 
-### 获取会话
+<h3 id="获取会话">获取会话</h3>
 
 DefaultSqlSessionFactory.openSession()：获取 Session 对象，并且创建 Executor 对象
 
@@ -2310,9 +2310,9 @@ DefaultSqlSessionFactory.openSessionFromDataSource(...)：ExecutorType 为 Execu
 
 ![](./images/MyBatis-获取会话对象.png)
 
-****
+---
 
-### 获取代理
+<h3 id="获取代理">获取代理</h3>
 
 Configuration.getMapper(Class, SqlSession)：获取代理的 mapper 对象
 
@@ -2327,9 +2327,9 @@ MapperRegistry.getMapper(Class, SqlSession)：MapperRegistry 是 Configuration �
 
 ![](./images/MyBatis-获取代理对象.png)
 
-****
+---
 
-### 执行SQL
+<h3 id="执行SQL">执行SQL</h3>
 
 MapperProxy.invoke()：执行 SQL 语句，Object 类的方法直接执行
 
@@ -2456,7 +2456,7 @@ Executor#query()：
 
 ![](./images/MyBatis-执行SQL过程.png)
 
-****
+---
 
 ## 插件使用
 
@@ -2529,7 +2529,7 @@ public class MyFirstPlugin implements Interceptor{
 </plugins>
 ```
 
-****
+---
 
 ### 分页插件
 
@@ -2577,7 +2577,7 @@ public class MyFirstPlugin implements Interceptor{
    }
    ```
 
-****
+---
 
 ### 参数获取
 
