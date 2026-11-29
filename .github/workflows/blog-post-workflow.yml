@@ -1,32 +1,68 @@
 name: blog-post-workflow
+
 on:
-  schedule: # Run workflow automatically
-    - cron: '0 */12 * * *' # Runs every 12 hours
-  workflow_dispatch: # Run workflow manually (without waiting for the cron to be called), through the GitHub Actions Workflow page directly
+  schedule:
+    - cron: '0 */12 * * *' # 每 12 小时自动抓取订阅源
+  workflow_dispatch:
+
+# 与 YouTube / GitHub Trending 串行排队，杜绝并发写 docs/intro.md 冲突
+concurrency:
+  group: auto-update-intro-md
+  cancel-in-progress: false
+
 permissions:
-  contents: write # To write the generated contents to the readme
+  contents: write
 
 jobs:
   update-readme-with-blog:
-    name: Update this repo's README with latest blog posts
+    name: Update docs/intro.md with latest blog posts
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 20
+
       - name: Pull in posts
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
           comment_tag_name: "BLOG"
           feed_list: "https://mobius.blog/feed/,http://feeds.feedburner.com/ruanyifeng/,https://stephenleng.com/cn/feed/,https://feeds.feedburner.com/initiative,https://spaces.ac.cn/feed,https://bltx.fyi/atom.xml"
           feed_names: "mobius,ruanyifeng,stephenleng,est,sci_spaces,bltx"
-          date_format: 'mmm d, yyyy'
+          date_format: "mmm d, yyyy"
           readme_path: "./docs/intro.md"
           max_post_count: 40
-          template: '$newline<li style="padding-left: 20px;"><a href="$url">$title</a>- by $feedName - $date</li>'
-          commit_message: "Auto: blog posts"
-      - name: Amend auto commit
+          skip_commit: "true"
+          enable_keepalive: "false"
+          retry_count: 2
+          retry_wait_time: 5
+          item_exec: |
+            const rawTitle = (post.title || '').trim();
+            if (!rawTitle || /(色情|成人网站|红灯区|博彩|赌博)/i.test(rawTitle)) {
+              post = null;
+              return;
+            }
+            if (post.url) {
+              post.url = post.url.replace(/^http:\/\/(www\.ruanyifeng\.com\/)/i, 'https://$1');
+            }
+            post.title = rawTitle
+              .replace(/&/g, '&amp;')
+              .replace(/</g, '&lt;')
+              .replace(/>/g, '&gt;')
+              .replace(/\{/g, '&#123;')
+              .replace(/\}/g, '&#125;')
+              .replace(/"/g, '&quot;');
+          template: '$newline<li data-author="$feedName" data-date="$date"><a href="$url">$title</a> - by $feedName - $date</li>'
+
+      - name: Commit and push if changed
         run: |
-          if git log -1 --pretty=%B | grep -q "^Auto: blog posts"; then
-            git commit --amend -m "Auto: blog posts $(date '+%Y-%m-%d')" --date "$(date -R)"
-            git push --force-with-lease
+          if [ -z "$(git status --porcelain docs/intro.md)" ]; then
+            echo "No blog updates found."
+            exit 0
           fi
+          git config user.name "LiWen"
+          git config user.email "175311843+Liwen1234-cyber@users.noreply.github.com"
+          git add docs/intro.md
+          git commit -m "Auto: blog posts $(TZ=Asia/Shanghai date '+%Y-%m-%d')"
+          git pull --rebase origin main
+          git push origin HEAD:main

@@ -1,121 +1,118 @@
 ---
-sidebar_label: Introduction
-title: About document
+sidebar_label: 首页总览
+title: Coisini 个人知识库
 slug: /
-description: 'Coisini 个人知识库首页 - 汇聚 AI/LLM 技术学习、数学基础、读书笔记与编程教程的综合性技术文档站点'
+hide_title: true
+hide_table_of_contents: true
+description: 'Coisini 个人知识库首页 - 汇聚 AI/LLM 从零实现笔记、计算机科学、数学基础、读书思辨与每日技术动态的数字花园'
 keywords:
+  - Coisini
   - AI 学习
   - LLM 教程
   - 深度学习
-  - 技术博客
-  - 知识管理
+  - 计算机基础
+  - 个人知识库
 image: /img/logo.svg
 ---
 
-# [An Awesome Document](https://doc.minddiy.top/search/)
-
-[![](/img/68747470733a2f2f692e696d6775722e636f6d2f5a64686174626a2e6a7067.jpg)](./分享/好玩的网站、工具)
-
-[![](/img/imgi_111_81c970685bb24001a4b6f5933076ba22.jpg)](./码农/Wake-Up.md)
-
+[好玩的网站、工具](/分享/好玩的网站、工具/) · [Wake-Up](/码农/Wake-Up/)
 
 ## 🎯Latest ARTICLES
 
-<details>
-  <summary> ARTICLES LIST </summary>
+<ul>
 <!-- BLOG:START -->
-<li style="padding-left: 20px;"><a href="https://mobius.blog/26316.html">≡ 022｜如何让分心分得更有效率？</a>- by mobius - Nov 29, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/12024">Bytepiece 0.8.0：更高效的Unigram Tokenizer</a>- by sci_spaces - Nov 28, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/26309.html">人们对 AI 的运用都快成假阳具插飞机杯了</a>- by mobius - Nov 28, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-43">Ladybird Browser Launch Options</a>- by est - Nov 27, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-42">Ladybird Browser Keyboard Shortcuts</a>- by est - Nov 27, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/26300.html">被记忆覆盖的感情</a>- by mobius - Nov 27, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html">科技爱好者周刊（第 421 期）：AI 的疯狂造富</a>- by ruanyifeng - Nov 27, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/26293.html">那个在夏天执意空调开28℃的人，会在冬天执意开窗通风吗？</a>- by mobius - Nov 26, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-22">说点什么</a>- by est - Nov 25, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/26287.html">文具多才是创造“差生”的原因？</a>- by mobius - Nov 25, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/26255.html">我真是个努力的人啊～</a>- by mobius - Nov 24, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-32">三种学习</a>- by est - Nov 23, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stderr-31">2025 PISA 和 科举</a>- by est - Nov 23, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/12014">Muon背后的优化理论：1. 全量、随机与动量</a>- by sci_spaces - Nov 23, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/26248.html">篱笆、女人和狗</a>- by mobius - Nov 23, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/26236.html">≡ 021｜做饭是需要被看见的？</a>- by mobius - Nov 22, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/26243.html">格斗游戏</a>- by mobius - Nov 21, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-21">Lean 证明意味着什么——黎曼猜想证明闲谈</a>- by est - Nov 20, 2026</li>
-<li style="padding-left: 20px;"><a href="https://mobius.blog/26219.html">理中客之死 II</a>- by mobius - Nov 20, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html">科技爱好者周刊（第 420 期）：最分心的一年</a>- by ruanyifeng - Nov 20, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/nei-juan-tui-chu/">内卷的退出机制：以及为什么项飙是错误且危险的</a>- by stephenleng - Nov 17, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/12010">最佳学习率调度的变分估计</a>- by sci_spaces - Nov 17, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-419.html">科技爱好者周刊（第 419 期）：机房来了，写字楼走了</a>- by ruanyifeng - Nov 13, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/nei-juan-you-ji-zhu-yi/">中国内卷式优绩主义的根源</a>- by stephenleng - Nov 12, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/12003">让炼丹更科学一些（十一）：无调度学习率新思路</a>- by sci_spaces - Nov 9, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdin-20">Minimal WebRTC handshake</a>- by est - Nov 9, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-418.html">科技爱好者周刊（第 418 期）：如果科技停止在21世纪初</a>- by ruanyifeng - Nov 5, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-41">一键清理所有高科技水印工具 「蒸矢」for macOS</a>- by est - Nov 5, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11993">平均之路：从Attention到TTT</a>- by sci_spaces - Nov 1, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/10/weekly-issue-417.html">科技爱好者周刊（第 417 期）：不要让 AI 代表你</a>- by ruanyifeng - Oct 30, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11985">从参数对称性到有效学习率</a>- by sci_spaces - Oct 27, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/ge-ren-chao-yue-wen-hua/">论个人超越于文化</a>- by stephenleng - Oct 27, 2026</li>
-<li style="padding-left: 20px;"><a href="http://www.ruanyifeng.com/blog/2026/10/weekly-issue-416.html">科技爱好者周刊（第 416 期）：编程已经面目全非</a>- by ruanyifeng - Oct 23, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/jian-xie-qi-gao-bie/">间歇期与告别</a>- by stephenleng - Oct 19, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11980">连续化 Softmax Attention</a>- by sci_spaces - Oct 19, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11964">慢即是快：2. Adam的尽头还是Muon？</a>- by sci_spaces - Oct 15, 2026</li>
-<li style="padding-left: 20px;"><a href="https://stephenleng.com/cn/shi-chang-she-hui-jing-shen-cheng-guo/">市场社会是违反人类直觉的精神成果</a>- by stephenleng - Oct 12, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-40">HTML里的“宏”</a>- by est - Oct 12, 2026</li>
-<li style="padding-left: 20px;"><a href="https://blog.est.im/2026/stdout-39">浏览器点2下就能让小爱音箱播放http音乐！</a>- by est - Oct 11, 2026</li>
-<li style="padding-left: 20px;"><a href="https://spaces.ac.cn/archives/11945">如何让GDN2更稳定一些？</a>- by sci_spaces - Oct 9, 2026</li><!-- BLOG:END -->
-
-</details>
+<li><a href="https://spaces.ac.cn/archives/12024">Bytepiece 0.8.0：更高效的Unigram Tokenizer</a>- by sci_spaces - Nov 28, 2026</li>
+<li><a href="https://mobius.blog/26309.html">人们对 AI 的运用都快成假阳具插飞机杯了</a>- by mobius - Nov 28, 2026</li>
+<li><a href="https://blog.est.im/2026/stdout-43">Ladybird Browser Launch Options</a>- by est - Nov 27, 2026</li>
+<li><a href="https://blog.est.im/2026/stdout-42">Ladybird Browser Keyboard Shortcuts</a>- by est - Nov 27, 2026</li>
+<li><a href="https://mobius.blog/26300.html">被记忆覆盖的感情</a>- by mobius - Nov 27, 2026</li>
+<li><a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html">科技爱好者周刊（第 421 期）：AI 的疯狂造富</a>- by ruanyifeng - Nov 27, 2026</li>
+<li><a href="https://mobius.blog/26293.html">那个在夏天执意空调开28℃的人，会在冬天执意开窗通风吗？</a>- by mobius - Nov 26, 2026</li>
+<li><a href="https://blog.est.im/2026/stdin-22">说点什么</a>- by est - Nov 25, 2026</li>
+<li><a href="https://mobius.blog/26287.html">文具多才是创造“差生”的原因？</a>- by mobius - Nov 25, 2026</li>
+<li><a href="https://mobius.blog/26255.html">我真是个努力的人啊～</a>- by mobius - Nov 24, 2026</li>
+<li><a href="https://blog.est.im/2026/stderr-32">三种学习</a>- by est - Nov 23, 2026</li>
+<li><a href="https://blog.est.im/2026/stderr-31">2025 PISA 和 科举</a>- by est - Nov 23, 2026</li>
+<li><a href="https://spaces.ac.cn/archives/12014">Muon背后的优化理论：1. 全量、随机与动量</a>- by sci_spaces - Nov 23, 2026</li>
+<li><a href="https://mobius.blog/26248.html">篱笆、女人和狗</a>- by mobius - Nov 23, 2026</li>
+<li><a href="https://mobius.blog/26236.html">≡ 021｜做饭是需要被看见的？</a>- by mobius - Nov 22, 2026</li>
+<li><a href="https://mobius.blog/26243.html">格斗游戏</a>- by mobius - Nov 21, 2026</li>
+<li><a href="https://blog.est.im/2026/stdin-21">Lean 证明意味着什么——黎曼猜想证明闲谈</a>- by est - Nov 20, 2026</li>
+<li><a href="https://mobius.blog/26219.html">理中客之死 II</a>- by mobius - Nov 20, 2026</li>
+<li><a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html">科技爱好者周刊（第 420 期）：最分心的一年</a>- by ruanyifeng - Nov 20, 2026</li>
+<li><a href="https://mobius.blog/26210.html">理中客之死 I</a>- by mobius - Nov 19, 2026</li>
+<li><a href="https://stephenleng.com/cn/nei-juan-tui-chu/">内卷的退出机制：以及为什么项飙是错误且危险的</a>- by stephenleng - Nov 17, 2026</li>
+<li><a href="https://spaces.ac.cn/archives/12010">最佳学习率调度的变分估计</a>- by sci_spaces - Nov 17, 2026</li>
+<li><a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-419.html">科技爱好者周刊（第 419 期）：机房来了，写字楼走了</a>- by ruanyifeng - Nov 13, 2026</li>
+<li><a href="https://stephenleng.com/cn/nei-juan-you-ji-zhu-yi/">中国内卷式优绩主义的根源</a>- by stephenleng - Nov 12, 2026</li>
+<li><a href="https://spaces.ac.cn/archives/12003">让炼丹更科学一些（十一）：无调度学习率新思路</a>- by sci_spaces - Nov 9, 2026</li>
+<li><a href="https://blog.est.im/2026/stdin-20">Minimal WebRTC handshake</a>- by est - Nov 9, 2026</li>
+<li><a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-418.html">科技爱好者周刊（第 418 期）：如果科技停止在21世纪初</a>- by ruanyifeng - Nov 5, 2026</li>
+<li><a href="https://blog.est.im/2026/stdout-41">一键清理所有高科技水印工具 「蒸矢」for macOS</a>- by est - Nov 5, 2026</li>
+<li><a href="https://spaces.ac.cn/archives/11993">平均之路：从Attention到TTT</a>- by sci_spaces - Nov 1, 2026</li>
+<li><a href="http://www.ruanyifeng.com/blog/2026/10/weekly-issue-417.html">科技爱好者周刊（第 417 期）：不要让 AI 代表你</a>- by ruanyifeng - Oct 30, 2026</li>
+<li><a href="https://spaces.ac.cn/archives/11985">从参数对称性到有效学习率</a>- by sci_spaces - Oct 27, 2026</li>
+<li><a href="https://stephenleng.com/cn/ge-ren-chao-yue-wen-hua/">论个人超越于文化</a>- by stephenleng - Oct 27, 2026</li>
+<li><a href="http://www.ruanyifeng.com/blog/2026/10/weekly-issue-416.html">科技爱好者周刊（第 416 期）：编程已经面目全非</a>- by ruanyifeng - Oct 23, 2026</li>
+<li><a href="https://stephenleng.com/cn/jian-xie-qi-gao-bie/">间歇期与告别</a>- by stephenleng - Oct 19, 2026</li>
+<li><a href="https://spaces.ac.cn/archives/11980">连续化 Softmax Attention</a>- by sci_spaces - Oct 19, 2026</li>
+<li><a href="https://spaces.ac.cn/archives/11964">慢即是快：2. Adam的尽头还是Muon？</a>- by sci_spaces - Oct 15, 2026</li>
+<li><a href="https://stephenleng.com/cn/shi-chang-she-hui-jing-shen-cheng-guo/">市场社会是违反人类直觉的精神成果</a>- by stephenleng - Oct 12, 2026</li>
+<li><a href="https://blog.est.im/2026/stdout-40">HTML里的“宏”</a>- by est - Oct 12, 2026</li>
+<li><a href="https://blog.est.im/2026/stdout-39">浏览器点2下就能让小爱音箱播放http音乐！</a>- by est - Oct 11, 2026</li>
+<li><a href="https://spaces.ac.cn/archives/11945">如何让GDN2更稳定一些？</a>- by sci_spaces - Oct 9, 2026</li>
+<!-- BLOG:END -->
+</ul>
 
 ## 📹Latest VIDEOS
 
-<table style="width:100%; border-collapse: collapse;">
+<table>
   <thead>
     <tr>
-      <th style="padding: 8px; text-align: center; border-bottom: 1px solid #ddd;"> 封面 </th>
-      <th style="padding: 8px; text-align: center; border-bottom: 1px solid #ddd;"> 标题 </th>
-      <th style="padding: 8px; text-align: center; border-bottom: 1px solid #ddd;"> 发布时间 </th>
+      <th>封面</th>
+      <th>标题</th>
+      <th>发布时间</th>
     </tr>
   </thead>
   <tbody>
-
 <!-- YOUTUBE:START -->
-<tr><td><a href="https://www.youtube.com/watch?v=BiAh50S_YPA"><img width="200px" src="http://img.youtube.com/vi/BiAh50S_YPA/maxresdefault.jpg"></a></td>
+<tr><td><a href="https://www.youtube.com/watch?v=BiAh50S_YPA"><img width="200px" src="https://i.ytimg.com/vi/BiAh50S_YPA/hqdefault.jpg" alt="YouTube Thumbnail" /></a></td>
 <td><a href="https://www.youtube.com/watch?v=BiAh50S_YPA">接班人魔咒：陈吉宁的陨落</a></td>
 <td>Nov 26, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=dSYkiAJ1fi0"><img width="200px" src="http://img.youtube.com/vi/dSYkiAJ1fi0/maxresdefault.jpg"></a></td>
+<tr><td><a href="https://www.youtube.com/watch?v=dSYkiAJ1fi0"><img width="200px" src="https://i.ytimg.com/vi/dSYkiAJ1fi0/hqdefault.jpg" alt="YouTube Thumbnail" /></a></td>
 <td><a href="https://www.youtube.com/watch?v=dSYkiAJ1fi0">one year at hugging face - thank you</a></td>
-<td>Nov 24, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=z9hMI9m08CU"><img width="200px" src="http://img.youtube.com/vi/z9hMI9m08CU/maxresdefault.jpg"></a></td>
+<td>Nov 23, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=z9hMI9m08CU"><img width="200px" src="https://i.ytimg.com/vi/z9hMI9m08CU/hqdefault.jpg" alt="YouTube Thumbnail" /></a></td>
 <td><a href="https://www.youtube.com/watch?v=z9hMI9m08CU">黄仁勋的出轨：中美AI暗战</a></td>
-<td>Nov 15, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=YxHCiSiNS4Y"><img width="200px" src="http://img.youtube.com/vi/YxHCiSiNS4Y/maxresdefault.jpg"></a></td>
+<td>Nov 14, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=YxHCiSiNS4Y"><img width="200px" src="https://i.ytimg.com/vi/YxHCiSiNS4Y/hqdefault.jpg" alt="YouTube Thumbnail" /></a></td>
 <td><a href="https://www.youtube.com/watch?v=YxHCiSiNS4Y">探访墨西哥红灯区</a></td>
-<td>Nov 8, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=3TkdBRru688"><img width="200px" src="http://img.youtube.com/vi/3TkdBRru688/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=3TkdBRru688">华为的刹车：一家企业是怎么用爱国捆绑社会的？</a></td>
-<td>Oct 29, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=YI5RQHHfne8"><img width="200px" src="http://img.youtube.com/vi/YI5RQHHfne8/maxresdefault.jpg"></a></td>
+<td>Nov 7, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=YI5RQHHfne8"><img width="200px" src="https://i.ytimg.com/vi/YI5RQHHfne8/hqdefault.jpg" alt="YouTube Thumbnail" /></a></td>
 <td><a href="https://www.youtube.com/watch?v=YI5RQHHfne8">圣米格尔：石匠的传奇</a></td>
-<td>Oct 29, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=pz2805M7CW8"><img width="200px" src="http://img.youtube.com/vi/pz2805M7CW8/maxresdefault.jpg"></a></td>
+<td>Oct 28, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=pz2805M7CW8"><img width="200px" src="https://i.ytimg.com/vi/pz2805M7CW8/hqdefault.jpg" alt="YouTube Thumbnail" /></a></td>
 <td><a href="https://www.youtube.com/watch?v=pz2805M7CW8">瓜纳华托：上帝的调色盘</a></td>
-<td>Oct 29, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=OSgHU1tHVAM"><img width="200px" src="http://img.youtube.com/vi/OSgHU1tHVAM/maxresdefault.jpg"></a></td>
+<td>Oct 28, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=OSgHU1tHVAM"><img width="200px" src="https://i.ytimg.com/vi/OSgHU1tHVAM/hqdefault.jpg" alt="YouTube Thumbnail" /></a></td>
 <td><a href="https://www.youtube.com/watch?v=OSgHU1tHVAM">黄奇帆往事：六朝元老、政坛不倒翁为何在退休十年后落马？</a></td>
-<td>Oct 29, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=k0r0gaF5KcY"><img width="200px" src="http://img.youtube.com/vi/k0r0gaF5KcY/maxresdefault.jpg"></a></td>
+<td>Oct 28, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=3TkdBRru688"><img width="200px" src="https://i.ytimg.com/vi/3TkdBRru688/hqdefault.jpg" alt="YouTube Thumbnail" /></a></td>
+<td><a href="https://www.youtube.com/watch?v=3TkdBRru688">华为的刹车：一家企业是怎么用爱国捆绑社会的？</a></td>
+<td>Oct 28, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=k0r0gaF5KcY"><img width="200px" src="https://i.ytimg.com/vi/k0r0gaF5KcY/hqdefault.jpg" alt="YouTube Thumbnail" /></a></td>
 <td><a href="https://www.youtube.com/watch?v=k0r0gaF5KcY">逃跑的潘石屹：私人饭局泄密，他为什么逃离中国？</a></td>
-<td>Sep 29, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=F24wItiYYNs"><img width="200px" src="http://img.youtube.com/vi/F24wItiYYNs/maxresdefault.jpg"></a></td>
+<td>Oct 28, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=F24wItiYYNs"><img width="200px" src="https://i.ytimg.com/vi/F24wItiYYNs/hqdefault.jpg" alt="YouTube Thumbnail" /></a></td>
 <td><a href="https://www.youtube.com/watch?v=F24wItiYYNs">中美共治：习川会后的国际新秩序</a></td>
-<td>Sep 29, 2026</td></tr><!-- YOUTUBE:END -->
-</tbody>
+<td>Sep 28, 2026</td></tr>
+<!-- YOUTUBE:END -->
+  </tbody>
 </table>
 
-<details>
-<summary>GitHub Trending</summary>
+## 🔥GitHub Trending
 
+<!-- GITHUB:START -->
 ### All language
 
 * 【2026-11-20】[mjmirza / app-store-compliance](https://github.com/mjmirza/app-store-compliance) - Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 117 documented rejection patterns and fixes, privacy manifest and Data safety checks, 95 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
@@ -143,19 +140,6 @@ image: /img/logo.svg
 * 【2026-11-02】[anomalyco / hex](https://github.com/anomalyco/hex) - Local voice dictation for mac, windows and linux
 * 【2026-11-02】[FlashML-org / FreeToken](https://github.com/FlashML-org/FreeToken) - FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently.
 * 【2026-11-01】[vorssaint / vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) - Free and open-source macOS menu bar toolkit.
-
-### Java
-
-* 【2026-11-19】[microsoft / copilot-sdk](https://github.com/microsoft/copilot-sdk) - Multi-platform SDK for integrating GitHub Copilot Agent into apps and services
-* 【2026-11-19】[Aizistral-Studios / No-Chat-Restrictions](https://github.com/Aizistral-Studios/No-Chat-Restrictions) - A Minecraft mod dedicated to removing restrictions around the use of multiplayer features, including in-game chat.
-* 【2026-11-17】[LiteLDev / LeviLauncher-Android](https://github.com/LiteLDev/LeviLauncher-Android) - LeviLauncher for Android
-* 【2026-11-17】[TelegramMessenger / Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android) - Telegram for Android source
-* 【2026-11-06】[openremote / core](https://github.com/openremote/core) - 100% open-source IoT Platform - Integrate your devices, add intelligence, build custom apps
-* 【2026-11-05】[cyberkaida / reverse-engineering-assistant](https://github.com/cyberkaida/reverse-engineering-assistant) - MCP server for reverse engineering tasks in Ghidra 👩‍💻
-* 【2026-11-05】[dotnetdreamer / open-android-dex](https://github.com/dotnetdreamer/open-android-dex) - Turn any android phone into Desktop class experience including full linux environment without root
-* 【2026-11-04】[floci-io / floci-az](https://github.com/floci-io/floci-az) - Light, fluffy, and always free - Local Azure Emulator
-* 【2026-11-03】[mlmvpn / mlmvpn_android](https://github.com/mlmvpn/mlmvpn_android) - Multi-engine Android VPN — Xray, WARP, Psiphon, Tor, Geph, OpenVPN, MASQUE/AmneziaWG, and the MLM Adaptive Engine that routes each app by its own best path; Cloudflare panels, Config Studio, game booster. Kotlin + Jetpack Compose. | اپلیکیشن VPN چندموتورهٔ اندروید با موتور تطبیقی
-* 【2026-11-02】[appdevforall / CodeOnTheGo](https://github.com/appdevforall/CodeOnTheGo) - Code on the Go is an IDE that lets you build Android apps on Android phones, without a laptop computer and without Internet access. Code on the Go is a project of App Dev for All.
 
 ### Python
 
@@ -188,31 +172,20 @@ image: /img/logo.svg
 * 【2026-11-01】[0x0funky / agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) - Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs from prompts.
 * 【2026-11-01】[The-PR-Agent / pr-agent](https://github.com/The-PR-Agent/pr-agent) - 🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.
 
-### Markdown
+### JavaScript
 
-* 【2026-11-15】[Owl-Listener / designer-skills](https://github.com/Owl-Listener/designer-skills) - Designer Skills Collection: agentic skills, commands, and plugins for design — from research to systems, UI, interaction, and delivery.
-
-### Jupyter-notebook
-
-* 【2026-11-20】[ed-donner / undercover](https://github.com/ed-donner/undercover) - 
-* 【2026-11-15】[zazencodes / zazencodes-season-3](https://github.com/zazencodes/zazencodes-season-3) - YouTube video source code for Season 3
-### C
-
-* 【2026-11-29】[ESPARGOS / esp-sdr](https://github.com/ESPARGOS/esp-sdr) - ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios
-* 【2026-11-26】[CroqueMr / libreelec-CB1](https://github.com/CroqueMr/libreelec-CB1) - LibreELEC with High Quality Dolby Vision & HDR10+ support for Intel, AMD, Nvidia, and more
-* 【2026-11-20】[LiberNT / LiberNT](https://github.com/LiberNT/LiberNT) - A free Windows-compatible Operating System
-* 【2026-11-15】[Rhizomatica / mercury](https://github.com/Rhizomatica/mercury) - Mercury is a Digital Radio OFDM protocol for HF broadcast and peer-to-peer ARQ connections with compatible TCP interfaces
-* 【2026-11-04】[YizhengWw / HachimoDock](https://github.com/YizhengWw/HachimoDock) - A desktop pet that reacts to your Claude Code sessions in real-time — thinking, typing, juggling, sleeping, and more.
-
-### Unknown
-
-* 【2026-11-20】[punkpeye / awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) - A collection of remote MCP servers.
-* 【2026-11-19】[jdnei / JiChangTuiJian](https://github.com/jdnei/JiChangTuiJian) - 2026最新好用的机场推荐与节点分享
-* 【2026-11-18】[nowork-studio / notfair-plugin](https://github.com/nowork-studio/notfair-plugin) - Open-source SEO, GEO, and marketing skills for AI agents.
-* 【2026-11-18】[LottieFiles / motion-design-skill](https://github.com/LottieFiles/motion-design-skill) - Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI
-* 【2026-11-10】[github / copilot-app-for-beginners](https://github.com/github/copilot-app-for-beginners) - Learn how to get started using the GitHub Copilot app!
-* 【2026-11-07】[hudl / open-data](https://github.com/hudl/open-data) - Free football data from StatsBomb
-* 【2026-11-02】[bowlarbear / yeti-2.0](https://github.com/bowlarbear/yeti-2.0) - How to Securely Store Bitcoin
+* 【2026-11-20】[micromatch / picomatch](https://github.com/micromatch/picomatch) - Blazing fast and accurate glob matcher written JavaScript, with no dependencies and full support for standard and extended Bash glob features, including braces, extglobs, POSIX brackets, and regular expressions. Used by GraphQL, Jest, Astro, Snowpack, Storybook, bulma, Serverless, fdir, Netlify, AWS Amplify, Revogrid, rollup, routify, open-wc, i…
+* 【2026-11-19】[qwdwqfwq / topconf-paper-figure-gallery](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) - 3,516 curated Figure 1 / teasers from ICLR, ICML, NeurIPS, CVPR, ACL, AAAI (2023-2026), with tier badges and FigureForge retrieval-augmented figure drafting
+* 【2026-11-19】[pugarte7 / spanish-top-tech-companies](https://github.com/pugarte7/spanish-top-tech-companies) - MCP con las mejores ofertas tech de España, para que tus agentes puedan aplicar por ti de forma automática.
+* 【2026-11-18】[Minglink / dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5) - DeepSeek v4.1 flash 最强逆向工具（无限五代） 求 Star 收藏 ⭐欢迎大家提交项目的改进
+* 【2026-11-18】[aliyun / ai-agent-handbook](https://github.com/aliyun/ai-agent-handbook) - A practical guide to building enterprise AI agents across their full lifecycle.
+* 【2026-11-17】[jessepinkman9900 / claude-second-brain](https://github.com/jessepinkman9900/claude-second-brain) - Fastest way to scaffold your LLM powered personal knowledge base - Obsidian, Claude Code, qmd, Github
+* 【2026-11-08】[babygoton / WorkDaddy](https://github.com/babygoton/WorkDaddy) - WorkBuddy、CodeBuddy 桌面端增强助手：签到猫猫旅行成长计划查询、多账号独立备份、点切即用；免打扰模式让 AI 无人值守跑长任务；跨账号会话迁移、异常中断自动续接；暂存/快捷提示词；毛玻璃主题与更多实用功能。
+* 【2026-11-08】[cobusgreyling / grok-bot-templates](https://github.com/cobusgreyling/grok-bot-templates) - The engineering kit for Grok Bot templates. Spec, Bot Ready score, teams, skills, routines, and a catalog you can paste into Grok Bot today.
+* 【2026-11-07】[HaD0Yun / CozyClay](https://github.com/HaD0Yun/CozyClay) - Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model.
+* 【2026-11-06】[HunYiSage / dsh-purge](https://github.com/HunYiSage/dsh-purge) - DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「小码酱」。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐ 如要二开，请查看署名要求部分
+* 【2026-11-04】[csyangwen / dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve) - 为 DeepSeek Harness 带来「跨会话长期记忆 + 后台自我进化」能力的纯插件实现：五轨记忆 · git 分支感知 · 回合内自我审查 · 技能自我进化与技能管理器 · 四轨待办 · COI 调度 · 会话广播 · 会话搜索 · 提示词管理器 · 临时信息便签——零核心修改、零运行时依赖，随装随用、卸载即净。
+* 【2026-11-03】[DeanChensj / jiangshan-map](https://github.com/DeanChensj/jiangshan-map) - 江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 164 territory snapshots, ancient-to-modern place genealogy & classical poetry routes
 
 ### Go
 
@@ -232,6 +205,19 @@ image: /img/logo.svg
 * 【2026-11-03】[egoist / kero](https://github.com/egoist/kero) - A cross-platform native terminal app optimized for agents
 * 【2026-11-03】[warmbly / warmbly](https://github.com/warmbly/warmbly) - The largest open-source B2B cold outreach and email warmup service.
 * 【2026-11-01】[betterleaks / betterleaks](https://github.com/betterleaks/betterleaks) - Find leaked secrets everywhere.
+
+### Java
+
+* 【2026-11-19】[microsoft / copilot-sdk](https://github.com/microsoft/copilot-sdk) - Multi-platform SDK for integrating GitHub Copilot Agent into apps and services
+* 【2026-11-19】[Aizistral-Studios / No-Chat-Restrictions](https://github.com/Aizistral-Studios/No-Chat-Restrictions) - A Minecraft mod dedicated to removing restrictions around the use of multiplayer features, including in-game chat.
+* 【2026-11-17】[LiteLDev / LeviLauncher-Android](https://github.com/LiteLDev/LeviLauncher-Android) - LeviLauncher for Android
+* 【2026-11-17】[TelegramMessenger / Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android) - Telegram for Android source
+* 【2026-11-06】[openremote / core](https://github.com/openremote/core) - 100% open-source IoT Platform - Integrate your devices, add intelligence, build custom apps
+* 【2026-11-05】[cyberkaida / reverse-engineering-assistant](https://github.com/cyberkaida/reverse-engineering-assistant) - MCP server for reverse engineering tasks in Ghidra 👩‍💻
+* 【2026-11-05】[dotnetdreamer / open-android-dex](https://github.com/dotnetdreamer/open-android-dex) - Turn any android phone into Desktop class experience including full linux environment without root
+* 【2026-11-04】[floci-io / floci-az](https://github.com/floci-io/floci-az) - Light, fluffy, and always free - Local Azure Emulator
+* 【2026-11-03】[mlmvpn / mlmvpn_android](https://github.com/mlmvpn/mlmvpn_android) - Multi-engine Android VPN — Xray, WARP, Psiphon, Tor, Geph, OpenVPN, MASQUE/AmneziaWG, and the MLM Adaptive Engine that routes each app by its own best path; Cloudflare panels, Config Studio, game booster. Kotlin + Jetpack Compose. | اپلیکیشن VPN چندموتورهٔ اندروید با موتور تطبیقی
+* 【2026-11-02】[appdevforall / CodeOnTheGo](https://github.com/appdevforall/CodeOnTheGo) - Code on the Go is an IDE that lets you build Android apps on Android phones, without a laptop computer and without Internet access. Code on the Go is a project of App Dev for All.
 
 ### C++
 
@@ -254,25 +240,20 @@ image: /img/logo.svg
 * 【2026-11-02】[florinp93 / hells-gate-recomp](https://github.com/florinp93/hells-gate-recomp) - Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)
 * 【2026-11-02】[guillaumeblanc / ozz-animation](https://github.com/guillaumeblanc/ozz-animation) - Open source c++ skeletal animation library and toolset
 
+### C
+
+* 【2026-11-29】[ESPARGOS / esp-sdr](https://github.com/ESPARGOS/esp-sdr) - ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios
+* 【2026-11-26】[CroqueMr / libreelec-CB1](https://github.com/CroqueMr/libreelec-CB1) - LibreELEC with High Quality Dolby Vision & HDR10+ support for Intel, AMD, Nvidia, and more
+* 【2026-11-20】[LiberNT / LiberNT](https://github.com/LiberNT/LiberNT) - A free Windows-compatible Operating System
+* 【2026-11-15】[Rhizomatica / mercury](https://github.com/Rhizomatica/mercury) - Mercury is a Digital Radio OFDM protocol for HF broadcast and peer-to-peer ARQ connections with compatible TCP interfaces
+* 【2026-11-04】[YizhengWw / HachimoDock](https://github.com/YizhengWw/HachimoDock) - A desktop pet that reacts to your Claude Code sessions in real-time — thinking, typing, juggling, sleeping, and more.
+
+### Jupyter-Notebook
+
+* 【2026-11-20】[ed-donner / undercover](https://github.com/ed-donner/undercover) - 
+* 【2026-11-15】[zazencodes / zazencodes-season-3](https://github.com/zazencodes/zazencodes-season-3) - YouTube video source code for Season 3
+
 ### HTML
-
-
-### Javascript
-
-* 【2026-11-20】[micromatch / picomatch](https://github.com/micromatch/picomatch) - Blazing fast and accurate glob matcher written JavaScript, with no dependencies and full support for standard and extended Bash glob features, including braces, extglobs, POSIX brackets, and regular expressions. Used by GraphQL, Jest, Astro, Snowpack, Storybook, bulma, Serverless, fdir, Netlify, AWS Amplify, Revogrid, rollup, routify, open-wc, i…
-* 【2026-11-19】[qwdwqfwq / topconf-paper-figure-gallery](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) - 3,516 curated Figure 1 / teasers from ICLR, ICML, NeurIPS, CVPR, ACL, AAAI (2023-2026), with tier badges and FigureForge retrieval-augmented figure drafting
-* 【2026-11-19】[pugarte7 / spanish-top-tech-companies](https://github.com/pugarte7/spanish-top-tech-companies) - MCP con las mejores ofertas tech de España, para que tus agentes puedan aplicar por ti de forma automática.
-* 【2026-11-18】[Minglink / dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5) - DeepSeek v4.1 flash 最强逆向工具（无限五代） 求 Star 收藏 ⭐欢迎大家提交项目的改进
-* 【2026-11-18】[aliyun / ai-agent-handbook](https://github.com/aliyun/ai-agent-handbook) - A practical guide to building enterprise AI agents across their full lifecycle.
-* 【2026-11-17】[jessepinkman9900 / claude-second-brain](https://github.com/jessepinkman9900/claude-second-brain) - Fastest way to scaffold your LLM powered personal knowledge base - Obsidian, Claude Code, qmd, Github
-* 【2026-11-08】[babygoton / WorkDaddy](https://github.com/babygoton/WorkDaddy) - WorkBuddy、CodeBuddy 桌面端增强助手：签到猫猫旅行成长计划查询、多账号独立备份、点切即用；免打扰模式让 AI 无人值守跑长任务；跨账号会话迁移、异常中断自动续接；暂存/快捷提示词；毛玻璃主题与更多实用功能。
-* 【2026-11-08】[cobusgreyling / grok-bot-templates](https://github.com/cobusgreyling/grok-bot-templates) - The engineering kit for Grok Bot templates. Spec, Bot Ready score, teams, skills, routines, and a catalog you can paste into Grok Bot today.
-* 【2026-11-07】[HaD0Yun / CozyClay](https://github.com/HaD0Yun/CozyClay) - Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model.
-* 【2026-11-06】[HunYiSage / dsh-purge](https://github.com/HunYiSage/dsh-purge) - DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「小码酱」。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐ 如要二开，请查看署名要求部分
-* 【2026-11-04】[csyangwen / dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve) - 为 DeepSeek Harness 带来「跨会话长期记忆 + 后台自我进化」能力的纯插件实现：五轨记忆 · git 分支感知 · 回合内自我审查 · 技能自我进化与技能管理器 · 四轨待办 · COI 调度 · 会话广播 · 会话搜索 · 提示词管理器 · 临时信息便签——零核心修改、零运行时依赖，随装随用、卸载即净。
-* 【2026-11-03】[DeanChensj / jiangshan-map](https://github.com/DeanChensj/jiangshan-map) - 江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 164 territory snapshots, ancient-to-modern place genealogy & classical poetry routes
-
-### Html
 
 * 【2026-11-26】[paullarionov / claude-certified-architect](https://github.com/paullarionov/claude-certified-architect) - This repository contains study materials for the **Claude Certified Architect — Foundations** certification.
 * 【2026-11-15】[eternity4719 / HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) - 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。
@@ -284,7 +265,17 @@ image: /img/logo.svg
 * 【2026-11-07】[plannotator / effective-html](https://github.com/plannotator/effective-html) - Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams.
 * 【2026-11-07】[naveedharri / baalda](https://github.com/naveedharri/baalda) - The team second brain. Plain Markdown files on your disk, edited together in real time, and read and written by your AI like a teammate.
 
-### Css
+### Markdown
 
+* 【2026-11-15】[Owl-Listener / designer-skills](https://github.com/Owl-Listener/designer-skills) - Designer Skills Collection: agentic skills, commands, and plugins for design — from research to systems, UI, interaction, and delivery.
 
-</details>
+### Unknown
+
+* 【2026-11-20】[punkpeye / awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) - A collection of remote MCP servers.
+* 【2026-11-19】[jdnei / JiChangTuiJian](https://github.com/jdnei/JiChangTuiJian) - 2026最新好用的机场推荐与节点分享
+* 【2026-11-18】[nowork-studio / notfair-plugin](https://github.com/nowork-studio/notfair-plugin) - Open-source SEO, GEO, and marketing skills for AI agents.
+* 【2026-11-18】[LottieFiles / motion-design-skill](https://github.com/LottieFiles/motion-design-skill) - Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI
+* 【2026-11-10】[github / copilot-app-for-beginners](https://github.com/github/copilot-app-for-beginners) - Learn how to get started using the GitHub Copilot app!
+* 【2026-11-07】[hudl / open-data](https://github.com/hudl/open-data) - Free football data from StatsBomb
+* 【2026-11-02】[bowlarbear / yeti-2.0](https://github.com/bowlarbear/yeti-2.0) - How to Securely Store Bitcoin
+<!-- GITHUB:END -->

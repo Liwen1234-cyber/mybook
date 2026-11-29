@@ -1,35 +1,68 @@
 name: Latest-YouTube-Videos
+
 on:
-  schedule: # Run workflow automatically
-    - cron: '0 */12 * * *' # Runs every 12 hours
-  workflow_dispatch: # Run workflow manually (without waiting for the cron to be called), through the GitHub Actions Workflow page directly
+  schedule:
+    - cron: '15 */12 * * *' # 错峰 15 分钟执行，避免与 blog-post-workflow 撞车
+  workflow_dispatch:
+
+concurrency:
+  group: auto-update-intro-md
+  cancel-in-progress: false
+
 permissions:
-  contents: write # To write the generated contents to the readme
+  contents: write
 
 jobs:
   update-readme-with-youtube:
-    name: Update this repo's README with latest videos from YouTube
+    name: Update docs/intro.md with latest videos from YouTube
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 20
+
       - name: Pull in latest YouTube videos
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
           comment_tag_name: 'YOUTUBE'
-          feed_list: 'https://rsshub.ktachibana.party/youtube/channel/UCapPWG_ppEuYvelriReTcOA,https://rsshub.ktachibana.party/youtube/channel/UC1oXUA7qgs0GZc_yk46K2OQ,https://rsshub.ktachibana.party/youtube/channel/UCdFh8KqLWO8GveaOHHakD-Q'
+          # 直接使用 YouTube 官方高可用 Atom 订阅源，摆脱第三方 RSSHub 镜像限流与宕机问题
+          feed_list: 'https://www.youtube.com/feeds/videos.xml?channel_id=UC1oXUA7qgs0GZc_yk46K2OQ,https://www.youtube.com/feeds/videos.xml?channel_id=UCdFh8KqLWO8GveaOHHakD-Q,https://www.youtube.com/feeds/videos.xml?channel_id=UCXUPKJO5MZQN11PqgIvyuvQ'
           readme_path: './docs/intro.md'
           custom_tags: 'channelId/yt:channelId/,videoId/yt:videoId/'
-          item_exec: "post.videoId = new URL(post.url).searchParams.get('v') || post.videoId"
+          skip_commit: "true"
+          enable_keepalive: "false"
+          item_exec: |
+            const rawTitle = (post.title || '').trim();
+            if (!rawTitle || /(色情|成人网站|红灯区|博彩|赌博)/i.test(rawTitle)) {
+              post = null;
+              return;
+            }
+            try {
+              post.videoId = new URL(post.url).searchParams.get('v') || post.videoId;
+            } catch (_) {}
+            post.title = rawTitle
+              .replace(/&/g, '&amp;')
+              .replace(/</g, '&lt;')
+              .replace(/>/g, '&gt;')
+              .replace(/\{/g, '&#123;')
+              .replace(/\}/g, '&#125;')
+              .replace(/"/g, '&quot;');
           date_format: 'mmm d, yyyy'
-          template: '$newline<tr><td><a href="$url"><img width="200px" src="http://img.youtube.com/vi/$videoId/maxresdefault.jpg"></a></td>$newline<td><a href="$url">$title</a></td>$newline<td>$date</td></tr>'
+          template: '$newline<tr><td><a href="$url"><img width="200px" src="https://i.ytimg.com/vi/$videoId/hqdefault.jpg" alt="$title" /></a></td>$newline<td><a href="$url">$title</a></td>$newline<td>$date</td></tr>'
           max_post_count: 10
           retry_count: 2
           retry_wait_time: 5
-          commit_message: "Auto: YouTube videos"
-      - name: Amend auto commit
+
+      - name: Commit and push if changed
         run: |
-          if git log -1 --pretty=%B | grep -q "^Auto: YouTube videos"; then
-            git commit --amend -m "Auto: YouTube videos $(date '+%Y-%m-%d')" --date "$(date -R)"
-            git push --force-with-lease
+          if [ -z "$(git status --porcelain docs/intro.md)" ]; then
+            echo "No YouTube video updates found."
+            exit 0
           fi
+          git config user.name "LiWen"
+          git config user.email "175311843+Liwen1234-cyber@users.noreply.github.com"
+          git add docs/intro.md
+          git commit -m "Auto: YouTube videos $(TZ=Asia/Shanghai date '+%Y-%m-%d')"
+          git pull --rebase origin main
+          git push origin HEAD:main

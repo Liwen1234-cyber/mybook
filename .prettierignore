@@ -1,0 +1,6 @@
+docs/intro.md
+docs/archived/*.md
+static/graph-data.json
+src/data/homepageData.json
+build/
+.docusaurus/

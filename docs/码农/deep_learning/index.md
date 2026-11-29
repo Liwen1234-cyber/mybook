@@ -1,10 +1,15 @@
+---
+title: 李宏毅深度学习课程笔记（2021）
+description: '台大李宏毅教授 2021 机器学习 / 深度学习课程全套中文学习笔记与配套 PDF 讲义索引'
+---
+
 # Deep Learning
 
 > 李宏毅 2021 学习笔记
 >
 > [PDF版](./book.pdf)
 
-- Regressiom
+- Regression
   - [Regression_P1](./01_Regression_P1.md)
   - [Regression_P2](./02_Regression_P2.md)
 - [General Guidance](./03_General%20Guidance.md)

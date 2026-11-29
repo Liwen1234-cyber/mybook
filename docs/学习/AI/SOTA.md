@@ -1,6 +1,6 @@
 ---
 title: 2025 AI SOTA 最先进模型汇总
-description: '2025 年人工智能领域最前沿的 SOTA 模型清单 - 包含大语言模型、多模态、文生图、视频生成、数字人等最新技术成果'
+description: '人工智能领域前沿 SOTA 模型清单 - 涵盖大语言模型、多模态、文生图、视频生成、数字人、语音合成与视觉基础模型'
 keywords:
   - SOTA
   - AI 模型
@@ -10,105 +10,87 @@ keywords:
   - DeepSeek
   - 多模态
   - AIGC
-  - 2025
 slug: /学习/AI/SOTA
 ---
 
-# 我心中的SOTA
+# 我心中的 SOTA 模型清单
 
-## 一、AIGC
+## 一、AIGC 与生成式基座
 
-### 大语言模型(LLM)
-1. 问答：Qwen3，kimi k2，DeepSeekV3.1
-2. 编码：Qwen-code
-3. 翻译：Hunyuan-MT-7B，支持33种语言
-4. 向量化：Qwen3-Embedding-8B
-5. 重排：Qwen3-Reranker-8B
-5. 视理解：Qwen3-VL，Janus-Pro，MiniCPM-v
-6. 实时的多模态互动：Qwen3-omni，GPT-4o(不开源)
+### 大语言模型与多模态 (LLM & VLM)
+1. 通用问答与推理：Qwen3、Kimi K2、DeepSeek-V3.1
+2. 代码生成：Qwen3-Coder
+3. 机器翻译：Hunyuan-MT-7B（支持 33 种语言互译）
+4. 文本向量化：Qwen3-Embedding-8B
+5. 检索重排：Qwen3-Reranker-8B
+6. 视觉理解：Qwen3-VL、Janus-Pro、MiniCPM-V
+7. 实时全模态交互：Qwen3-Omni、GPT-4o（闭源）
 
-### 文生图
-1. NanoBanana(不开源)
+### 文生图与图像编辑
+1. NanoBanana（闭源）
 2. Qwen-Image
 3. Qwen-Image-Edit
 4. Seedream 4.0
 
-### 图生视频
-1. wan2.2
-2. Hunyuan
-3. veo3(不开源)
+### 图生视频 / 视频生成
+1. Wan 2.2
+2. HunyuanVideo
+3. Veo 3（闭源）
 
-### 数字人
-1. 图片数字人：infiniteTalk，Wan2.2-S2V，Multitalk，humo
-2. 对口型: HeyGem,Wav2Lip, DINet, TalkLip,IP-LAP,MuseTalk,LatentSync,StableDub
-3. 动作迁移：Wan Animate
+### 数字人与驱动
+1. 图片驱动数字人：InfiniteTalk、Wan2.2-S2V、MultiTalk、HuMo
+2. 唇形同步（对口型）：HeyGem、Wav2Lip、DINet、TalkLip、IP-LAP、MuseTalk、LatentSync、StableDub
+3. 动作迁移：Wan-Animate
 
-### 换脸
-1. DynamicFace
-2. FaceFusion
+### 换脸与超分修复
+1. 换脸：DynamicFace、FaceFusion
+2. 视频与图像超分：FlashVSR、Real-ESRGAN、GPEN
+3. 人脸修复：GFPGAN、CodeFormer、RestoreFormer
 
-### 超分
-1. FlashVSR
-2. realesr
-3. GPEN
-3. 人脸修复：GFPGAN,CodeFormer，restoreformer
+## 二、语音与音频处理
 
-## 二、声音处理
-### 语音识别
-1. 英文：whisper
-2. 中文：FireRed
-3. 边缘计算：sensevoice-small
+### 语音识别 (ASR)
+1. 多语种 / 英文：Whisper
+2. 中文场景：FireRedASR
+3. 端侧轻量级：SenseVoice-Small
 
-### 声音克隆与TTS
+### 声音克隆与语音合成 (TTS)
 1. IndexTTS 2
-2. cosyvoice 3
+2. CosyVoice 3
 3. Qwen3-TTS
 4. FireRedTTS-2
-5. MiMo Audio
+5. MiMo-Audio
 
-## 三、视觉模型(CV)
-### 人脸(关键点)检测与识别
-1. mediapipe-face
-2. yolo-face
-3. insightface
-4. openface
-5. facelib
-6. facexlib
+## 三、计算机视觉 (CV)
 
-### 目标检测
-1. yolo系列
+### 人脸检测与关键点识别
+1. MediaPipe Face
+2. YOLO-Face
+3. InsightFace
+4. OpenFace
+5. FaceLib / FacexLib
 
-### 图像分割
-1. SEC：视频分割新王者
-2. DINOv3：一个模型搞定分割、检测、深度估计
-2. Segment Anything Model 2 (SAM 2)
-3. DeepLabv3+
+### 目标检测与分割
+1. 目标检测：YOLO 系列
+2. 视频与通用分割：SEC（视频分割）、DINOv3（统一分割/检测/深度特征）、SAM 2 (Segment Anything Model 2)、DeepLabv3+
 
-### 图像增强
-1. BPAM：融合双边网格与非线性MLP
+### 图像增强、深度与抠图
+1. 图像增强：BPAM（融合双边网格与非线性 MLP）
+2. 单目深度估计：Depth Anything V2
+3. 高精人像抠图：SegNeXt、BiRefNet V2
+4. 视频镜头切分：TransNetV2
 
-### 深度估计
-1. Depth Anything V2
-
-### 人像抠图
-1. segnext
-2. BiRefNet V2
-
-### 视频镜头分割
-1. TransNetV2
-
-### ocr
+### 文档解析与 OCR
 1. PaddleOCR-VL
-2. deepseek-ocr
-2. MinerU2.5
-2. dots.ocr
-3. tesseract
-4. PP-OCR
-5. GOT-OCR2.0
-6. PP-StructureV3
+2. DeepSeek-OCR
+3. MinerU 2.5
+4. dots.ocr
+5. PP-OCR / PP-StructureV3
+6. GOT-OCR 2.0
 7. MonkeyOCR-3B
+8. Tesseract
 
-## 四、工具和研发
-1. [AI底层算法](./frameworker.md)
-2. [大模型应用开发](./tools.md)
-2. [常用开发框架](./llm_app_dev.md)
+## 四、底层算法与工程研发延伸
+1. [AI 底层网络结构与生成算法](./frameworker.md)
+2. [大模型应用开发场景与开源生态](./llm_app_dev.md)
+3. [常用训练与推理部署框架](./tools.md)

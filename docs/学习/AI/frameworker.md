@@ -1,33 +1,33 @@
-# AI底层算法
+# AI 底层网络结构与生成算法
 
-## 基础网络结构
+## 基础序列与空间骨干结构
 
-1. FC
-2. CNN
-3. RNN,LSTM
-4. Self-Attention
-5. Manba
+1. 全连接网络（FC / MLP）
+2. 卷积神经网络（CNN）
+3. 循环神经网络（RNN、LSTM、GRU）
+4. 自注意力机制（Self-Attention）
+5. 状态空间模型（Mamba / SSM）
 
-## 网络模块
+## 核心架构模块
 
 1. Transformer
-2. Res残差
-3. Diuffsion-unet
-4. Diuffsion-Transformer
-5. FlowMatching
+2. ResNet 残差连接（Residual Connection）
+3. Diffusion-UNet
+4. Diffusion-Transformer (DiT)
+5. 流匹配（Flow Matching）
 
-## 生成模型
+## 生成模型演进范式
 
-1. 基础网络结构都可以生成
-2. UNet
-3. GAN
-4. AVE
-5. FlowBased
-6. Diuffsion
+1. 自回归生成（Autoregressive）
+2. UNet 编码-解码结构
+3. 生成对抗网络（GAN）
+4. 变分自编码器（VAE, Variational Auto-Encoder）
+5. 归一化流（Flow-Based Models）
+6. 扩散模型（Diffusion Models）
 
-## 训练技能
+## 训练核心组件与经验
 
-1. 激活函数：Relu+leakyRelu 到 GLU 到 Swih 到SwiGLU
-2. 归一化：BN， LN， RMS
-3. 经验: 要先做BN+Relu。 BN+Relu+Layer
-4. 训练方法：Adam
+1. **激活函数演进**：`ReLU` / `LeakyReLU` $\rightarrow$ `GLU` $\rightarrow$ `Swish (SiLU)` $\rightarrow$ `SwiGLU`
+2. **归一化层**：BatchNorm (`BN`)、LayerNorm (`LN`)、RMSNorm (`RMS`)
+3. **模块排布经验**：视觉卷积网络常用 `Conv + BN + ReLU`；现代大模型普遍采用 **Pre-Norm**（`RMSNorm + Attention/SwiGLU + Residual`）保障深层数值稳定
+4. **主流优化器**：`Adam` / `AdamW`（配合 Cosine Warmup 学习率调度）
