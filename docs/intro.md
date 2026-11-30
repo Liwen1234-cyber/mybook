@@ -115,6 +115,13 @@ image: /img/logo.svg
 <!-- GITHUB:START -->
 ### All language
 
+* 【2026-11-30】[sponsors / elementalsouls](https://github.com/sponsors/elementalsouls) - A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+* 【2026-11-30】[sponsors / obra](https://github.com/sponsors/obra) - An agentic skills framework & software development methodology that works.
+* 【2026-11-30】[sponsors / cathrynlavery](https://github.com/sponsors/cathrynlavery) - Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+* 【2026-11-30】[sponsors / mjmirza](https://github.com/sponsors/mjmirza) - Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
+* 【2026-11-30】[sponsors / toeverything](https://github.com/sponsors/toeverything) - There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.
+* 【2026-11-30】[sponsors / 521xueweihan](https://github.com/sponsors/521xueweihan) - 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.
+* 【2026-11-30】[sponsors / jaywcjlove](https://github.com/sponsors/jaywcjlove) - Linux命令大全搜索工具，内容包含Linux命令手册、详解、学习、搜集。https://git.io/linux
 * 【2026-11-20】[mjmirza / app-store-compliance](https://github.com/mjmirza/app-store-compliance) - Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 117 documented rejection patterns and fixes, privacy manifest and Data safety checks, 95 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
 * 【2026-11-17】[google-research / paper-orchestra](https://github.com/google-research/paper-orchestra) - PaperOrchestra is a multi-agent framework for automated AI research paper writing.
 * 【2026-11-15】[backnotprop / plannotator](https://github.com/backnotprop/plannotator) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
@@ -143,6 +150,8 @@ image: /img/logo.svg
 
 ### Python
 
+* 【2026-11-30】[sponsors / wshobson](https://github.com/sponsors/wshobson) - Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.
+* 【2026-11-30】[sponsors / vllm-project](https://github.com/sponsors/vllm-project) - Community maintained hardware plugin for vLLM on Huawei Ascend
 * 【2026-11-26】[samuelgursky / davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) - MCP server integration for DaVinci Resolve Studio
 * 【2026-11-20】[awslabs / cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator) - Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions
 * 【2026-11-20】[FlashML-org / FreeVideo](https://github.com/FlashML-org/FreeVideo) - Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware.
@@ -174,6 +183,11 @@ image: /img/logo.svg
 
 ### JavaScript
 
+* 【2026-11-30】[sponsors / affaan-m](https://github.com/sponsors/affaan-m) - The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+* 【2026-11-30】[sponsors / sveltejs](https://github.com/sponsors/sveltejs) - web development for the rest of us
+* 【2026-11-30】[sponsors / wonderwhy-er](https://github.com/sponsors/wonderwhy-er) - This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities
+* 【2026-11-30】[sponsors / DietrichGebert](https://github.com/sponsors/DietrichGebert) - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+* 【2026-11-30】[sponsors / timqian](https://github.com/sponsors/timqian) - 中文独立博客列表
 * 【2026-11-20】[micromatch / picomatch](https://github.com/micromatch/picomatch) - Blazing fast and accurate glob matcher written JavaScript, with no dependencies and full support for standard and extended Bash glob features, including braces, extglobs, POSIX brackets, and regular expressions. Used by GraphQL, Jest, Astro, Snowpack, Storybook, bulma, Serverless, fdir, Netlify, AWS Amplify, Revogrid, rollup, routify, open-wc, i…
 * 【2026-11-19】[qwdwqfwq / topconf-paper-figure-gallery](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) - 3,516 curated Figure 1 / teasers from ICLR, ICML, NeurIPS, CVPR, ACL, AAAI (2023-2026), with tier badges and FigureForge retrieval-augmented figure drafting
 * 【2026-11-19】[pugarte7 / spanish-top-tech-companies](https://github.com/pugarte7/spanish-top-tech-companies) - MCP con las mejores ofertas tech de España, para que tus agentes puedan aplicar por ti de forma automática.
@@ -187,8 +201,18 @@ image: /img/logo.svg
 * 【2026-11-04】[csyangwen / dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve) - 为 DeepSeek Harness 带来「跨会话长期记忆 + 后台自我进化」能力的纯插件实现：五轨记忆 · git 分支感知 · 回合内自我审查 · 技能自我进化与技能管理器 · 四轨待办 · COI 调度 · 会话广播 · 会话搜索 · 提示词管理器 · 临时信息便签——零核心修改、零运行时依赖，随装随用、卸载即净。
 * 【2026-11-03】[DeanChensj / jiangshan-map](https://github.com/DeanChensj/jiangshan-map) - 江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 164 territory snapshots, ancient-to-modern place genealogy & classical poetry routes
 
+### TypeScript
+
+* 【2026-11-30】[bendlang / bend](https://github.com/bendlang/bend) - Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https://bend-lang.com/install.sh | sh
+* 【2026-11-30】[sponsors / hieunc229](https://github.com/sponsors/hieunc229) - Email for professionals and teams
+* 【2026-11-30】[NYLLON-SOFTWARE / SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc) - Open-source document signature platform. Not affiliated with DocuSign.
+* 【2026-11-30】[croffasia / itsaplan](https://github.com/croffasia/itsaplan) - ⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.
+* 【2026-11-30】[sponsors / anomalyco](https://github.com/sponsors/anomalyco) - The open source coding agent.
+* 【2026-11-30】[sponsors / antvis](https://github.com/sponsors/antvis) - 🚀 JavaScript diagramming library that uses SVG and HTML for rendering.
+
 ### Go
 
+* 【2026-11-30】[sponsors / egoist](https://github.com/sponsors/egoist) - Develop desktop apps with native UI or web frontend in Go
 * 【2026-11-27】[egoist / mygo](https://github.com/egoist/mygo) - Develop desktop apps with native UI or web frontend in Go
 * 【2026-11-20】[datazip-inc / olake-go](https://github.com/datazip-inc/olake-go) - OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S3. Formerly datazip-inc/olake. Table maintenance lives in datazip-inc/olake-fusion.
 * 【2026-11-18】[basketikun / chatgpt2api](https://github.com/basketikun/chatgpt2api) - ChatGPT 官网接口纯协议逆向实现，Go 语言编写，高并发、低内存、高性能。指纹级请求还原，支持 GPT-Image-2.6 生图/改图、GIF 动图、文本模型与语音合成/转写，兼容 OpenAI 接口协议，在线批量生图，号池管理，支持导入 CPA、sub2api 号池，可接入 Cherry Studio、New API 等软件
@@ -206,8 +230,18 @@ image: /img/logo.svg
 * 【2026-11-03】[warmbly / warmbly](https://github.com/warmbly/warmbly) - The largest open-source B2B cold outreach and email warmup service.
 * 【2026-11-01】[betterleaks / betterleaks](https://github.com/betterleaks/betterleaks) - Find leaked secrets everywhere.
 
+### Rust
+
+* 【2026-11-30】[sponsors / lbjlaq](https://github.com/sponsors/lbjlaq) - Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。
+* 【2026-11-30】[SaladDay / cc-switch-cli](https://github.com/SaladDay/cc-switch-cli) - ⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI.
+* 【2026-11-30】[sponsors / rtk-ai](https://github.com/sponsors/rtk-ai) - CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
+* 【2026-11-30】[sponsors / rustdesk](https://github.com/sponsors/rustdesk) - An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
+* 【2026-11-30】[wealthfolio / wealthfolio](https://github.com/wealthfolio/wealthfolio) - A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations.
+* 【2026-11-30】[sponsors / ruffle-rs](https://github.com/sponsors/ruffle-rs) - A Flash Player emulator written in Rust
+
 ### Java
 
+* 【2026-11-30】[sponsors / keycloak](https://github.com/sponsors/keycloak) - Open Source Identity and Access Management For Modern Applications and Services
 * 【2026-11-19】[microsoft / copilot-sdk](https://github.com/microsoft/copilot-sdk) - Multi-platform SDK for integrating GitHub Copilot Agent into apps and services
 * 【2026-11-19】[Aizistral-Studios / No-Chat-Restrictions](https://github.com/Aizistral-Studios/No-Chat-Restrictions) - A Minecraft mod dedicated to removing restrictions around the use of multiplayer features, including in-game chat.
 * 【2026-11-17】[LiteLDev / LeviLauncher-Android](https://github.com/LiteLDev/LeviLauncher-Android) - LeviLauncher for Android
@@ -221,6 +255,9 @@ image: /img/logo.svg
 
 ### C++
 
+* 【2026-11-30】[sponsors / carla-simulator](https://github.com/sponsors/carla-simulator) - Open-source simulator for autonomous driving research.
+* 【2026-11-30】[Jetsku / KytyPS5](https://github.com/Jetsku/KytyPS5) - Experimental KytyPS5 U59 with merged shader and renderer fixes; complete sanitized main history and Windows releases.
+* 【2026-11-30】[sponsors / nlohmann](https://github.com/sponsors/nlohmann) - JSON for Modern C++
 * 【2026-11-20】[intrinsic-ai / intrinsic-core](https://github.com/intrinsic-ai/intrinsic-core) - Intrinsic Core™ provides an open, local runtime, SDK, and hardware agnostic, real-time control framework for industrial robotics.
 * 【2026-11-19】[incoai / splash](https://github.com/incoai/splash) - A local inference engine for Apple silicon, built around the model.
 * 【2026-11-18】[clice-io / clice](https://github.com/clice-io/clice) - A C/C++, Objective-C and CUDA language server built on Clang: crash-isolated worker processes, C++20 modules and compilation contexts out of the box, plus a CLI to index, query and refactor whole projects.
@@ -242,6 +279,11 @@ image: /img/logo.svg
 
 ### C
 
+* 【2026-11-30】[sponsors / Crementif](https://github.com/sponsors/Crementif) - A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+* 【2026-11-30】[sponsors / openssl](https://github.com/sponsors/openssl) - General purpose TLS and crypto library
+* 【2026-11-30】[sponsors / hathach](https://github.com/sponsors/hathach) - An open source cross-platform USB stack for embedded system
+* 【2026-11-30】[sponsors / libretro](https://github.com/sponsors/libretro) - Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3.
+* 【2026-11-30】[sponsors / ImageMagick](https://github.com/sponsors/ImageMagick) - ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and offers powerful command-line tools and APIs for automation, scripting, and integration across platforms.
 * 【2026-11-29】[ESPARGOS / esp-sdr](https://github.com/ESPARGOS/esp-sdr) - ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios
 * 【2026-11-26】[CroqueMr / libreelec-CB1](https://github.com/CroqueMr/libreelec-CB1) - LibreELEC with High Quality Dolby Vision & HDR10+ support for Intel, AMD, Nvidia, and more
 * 【2026-11-20】[LiberNT / LiberNT](https://github.com/LiberNT/LiberNT) - A free Windows-compatible Operating System
@@ -250,11 +292,15 @@ image: /img/logo.svg
 
 ### Jupyter-Notebook
 
+* 【2026-11-30】[sponsors / patchy631](https://github.com/sponsors/patchy631) - In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
+* 【2026-11-30】[sponsors / NirDiamant](https://github.com/sponsors/NirDiamant) - 50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.
+* 【2026-11-30】[sponsors / lyogavin](https://github.com/sponsors/lyogavin) - AirLLM 2.8T LLM inference with single 4GB GPU
 * 【2026-11-20】[ed-donner / undercover](https://github.com/ed-donner/undercover) - 
 * 【2026-11-15】[zazencodes / zazencodes-season-3](https://github.com/zazencodes/zazencodes-season-3) - YouTube video source code for Season 3
 
 ### HTML
 
+* 【2026-11-30】[sponsors / ToolJet](https://github.com/sponsors/ToolJet) - Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀
 * 【2026-11-26】[paullarionov / claude-certified-architect](https://github.com/paullarionov/claude-certified-architect) - This repository contains study materials for the **Claude Certified Architect — Foundations** certification.
 * 【2026-11-15】[eternity4719 / HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) - 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。
 * 【2026-11-15】[jephersonRD / PC-Free](https://github.com/jephersonRD/PC-Free) - ☁️ Free Windows 10 Cloud Desktop - Run Windows in your browser without installation | Self-hosted virtual PC
@@ -265,12 +311,18 @@ image: /img/logo.svg
 * 【2026-11-07】[plannotator / effective-html](https://github.com/plannotator/effective-html) - Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams.
 * 【2026-11-07】[naveedharri / baalda](https://github.com/naveedharri/baalda) - The team second brain. Plain Markdown files on your disk, edited together in real time, and read and written by your AI like a teammate.
 
+### CSS
+
+* 【2026-11-30】[sponsors / OWASP](https://github.com/sponsors/OWASP) - The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.
+
 ### Markdown
 
 * 【2026-11-15】[Owl-Listener / designer-skills](https://github.com/Owl-Listener/designer-skills) - Designer Skills Collection: agentic skills, commands, and plugins for design — from research to systems, UI, interaction, and delivery.
 
 ### Unknown
 
+* 【2026-11-30】[yangbin1322 / hongguo-player](https://github.com/yangbin1322/hongguo-player) - 红果短剧电脑版 · 不用安卓模拟器，直接在 Windows / macOS 上刷红果短剧 · 国内下载: hongguo.235698.xyz · 打不开用蓝奏云 (无需密码): wwalp.lanzout.com/b0rbj88ji
+* 【2026-11-30】[sponsors / WildKernels](https://github.com/sponsors/WildKernels) - GKI2 5.10+ Kernels built with KernelSU & SUSFS
 * 【2026-11-20】[punkpeye / awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) - A collection of remote MCP servers.
 * 【2026-11-19】[jdnei / JiChangTuiJian](https://github.com/jdnei/JiChangTuiJian) - 2026最新好用的机场推荐与节点分享
 * 【2026-11-18】[nowork-studio / notfair-plugin](https://github.com/nowork-studio/notfair-plugin) - Open-source SEO, GEO, and marketing skills for AI agents.
