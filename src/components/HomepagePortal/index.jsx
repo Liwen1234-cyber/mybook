@@ -1,6 +1,23 @@
-import React, {useState, useMemo, useRef, useEffect} from 'react';
+import React, {useState, useMemo, useEffect} from 'react';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
+import homepageData from '../../data/homepageData.json';
+
+/**
+ * 首页门户组件（静态数据直出版）
+ *
+ * 数据来源：src/data/homepageData.json
+ * 由 scripts/build-homepage-data.js 在 `prestart` / `build` 阶段解析 docs/intro.md 生成，
+ * 首页不再在浏览器端抓取原始 Markdown 的 DOM，因此：
+ * - SSR 首屏即输出完整卡片结构，弱网下不再出现「先闪旧版列表再变卡片」的 FOUC；
+ * - 页面内不再同时携带「原始列表 + 卡片」两份数据，HTML 体积显著下降；
+ * - 搜索引擎抓取到的就是排版后的门户内容。
+ */
+
+// 直接按属性取值（避免对 JSON 模块做顶层解构，部分构建链会在此处生成非法代码）
+const ARTICLES = (homepageData && homepageData.articles) || [];
+const VIDEOS = (homepageData && homepageData.videos) || [];
+const TRENDING = (homepageData && homepageData.trending) || [];
 
 /**
  * 1. Hero 门户横幅组件
@@ -103,7 +120,7 @@ export function FeaturedPicks() {
 /**
  * 3. 订阅文章交互面板
  */
-export function ArticleFeedPanel({items, initialCount = 10}) {
+export function ArticleFeedPanel({items = ARTICLES, initialCount = 10}) {
   const [authorFilter, setAuthorFilter] = useState('ALL');
   const [query, setQuery] = useState('');
   const [expanded, setExpanded] = useState(false);
@@ -207,9 +224,9 @@ export function ArticleFeedPanel({items, initialCount = 10}) {
 /**
  * 4. 视频海报网格面板
  */
-export function VideoGridPanel({videos, initialCount = 6}) {
+export function VideoGridPanel({videos: videoItems = VIDEOS, initialCount = 6}) {
   const [expanded, setExpanded] = useState(false);
-  const visible = expanded ? videos : videos.slice(0, initialCount);
+  const visible = expanded ? videoItems : videoItems.slice(0, initialCount);
 
   return (
     <div>
@@ -246,7 +263,7 @@ export function VideoGridPanel({videos, initialCount = 6}) {
           </a>
         ))}
       </div>
-      {videos.length > initialCount && (
+      {videoItems.length > initialCount && (
         <button
           type="button"
           className="hp-more-btn"
@@ -255,7 +272,7 @@ export function VideoGridPanel({videos, initialCount = 6}) {
         >
           {expanded
             ? '收起更多视频 ↑'
-            : `查看全部 ${videos.length} 个精选视频 ↓`}
+            : `查看全部 ${videoItems.length} 个精选视频 ↓`}
         </button>
       )}
     </div>
@@ -265,7 +282,7 @@ export function VideoGridPanel({videos, initialCount = 6}) {
 /**
  * 5. GitHub Trending 语言胶囊面板
  */
-export function TrendingTabsPanel({groups, initialCount = 12}) {
+export function TrendingTabsPanel({groups = TRENDING, initialCount = 12}) {
   const [activeLang, setActiveLang] = useState(groups[0]?.lang || 'All language');
   const [query, setQuery] = useState('');
   const [expanded, setExpanded] = useState(false);
@@ -356,121 +373,12 @@ export function TrendingTabsPanel({groups, initialCount = 12}) {
 }
 
 /**
- * 6. 首页门户总容器（无缝接管 docs/intro.md 的 CommonMark 渲染产物）
- * 完美兼容 docusaurus.config.js 中的 markdown: { format: 'detect' }！
+ * 6. 首页门户总容器
+ *
+ * 纯静态渲染：数据在构建期已解析完毕，SSR 与客户端输出完全一致（无水合前后差异），
+ * 不再渲染 docs/intro.md 的原始列表/表格，因此不会出现 FOUC 与重复数据。
  */
-export default function HomepagePortal({children}) {
-  const rawRef = useRef(null);
-  const [hydrated, setHydrated] = useState(false);
-  const [articles, setArticles] = useState([]);
-  const [videos, setVideos] = useState([]);
-  const [ghGroups, setGhGroups] = useState([]);
-
-  useEffect(() => {
-    const root = rawRef.current;
-    if (!root) return;
-
-    // 1. 解析 Latest ARTICLES (位于 ARTICLES 标题之后、下一个 h2 之前的所有 li)
-    const parsedArticles = [];
-    const h2List = Array.from(root.querySelectorAll('h2'));
-    const blogH2 = h2List.find((h) => /articles|文章/i.test(h.textContent || ''));
-    if (blogH2) {
-      let node = blogH2.nextElementSibling;
-      while (node && node.tagName !== 'H2') {
-        node.querySelectorAll('li').forEach((li) => {
-          const a = li.querySelector('a');
-          if (!a) return;
-          const title = a.textContent?.trim() || '';
-          const href = a.getAttribute('href') || '#';
-          const fullText = li.textContent || '';
-          const rest = fullText.replace(title, '').trim();
-          const match = rest.match(/-\s*by\s+([^-]+)-\s*(.+)$/i);
-          parsedArticles.push({
-            title,
-            href,
-            author: match ? match[1].trim() : 'Blog',
-            date: match ? match[2].trim() : rest.replace(/^-/, '').trim(),
-          });
-        });
-        node = node.nextElementSibling;
-      }
-    }
-
-    // 2. 解析 Latest VIDEOS (所有 table 内的 tr)
-    const parsedVideos = [];
-    root.querySelectorAll('table tr').forEach((tr) => {
-      const tds = tr.querySelectorAll('td');
-      if (tds.length < 3) return;
-      const img = tds[0].querySelector('img');
-      const link = tds[1].querySelector('a') || tds[0].querySelector('a');
-      if (!link) return;
-      const rawSrc = img?.getAttribute('src') || '';
-      const safeSrc = rawSrc.replace(/^http:\/\//i, 'https://');
-      parsedVideos.push({
-        href: link.getAttribute('href') || '#',
-        thumb: safeSrc,
-        title: tds[1].textContent?.trim() || 'YouTube Video',
-        date: tds[2].textContent?.trim() || '',
-      });
-    });
-
-    // 3. 解析 GitHub Trending (所有 h3 语言分类及其后的 ul)
-    const normalizeLang = (raw) => {
-      const clean = raw.replace(/\u200b/g, '').trim();
-      const upper = clean.toUpperCase();
-      if (upper === 'HTML') return 'HTML';
-      if (upper === 'CSS') return 'CSS';
-      if (upper === 'JAVASCRIPT') return 'JavaScript';
-      if (upper === 'TYPESCRIPT') return 'TypeScript';
-      if (clean.toLowerCase().startsWith('jupyter')) return 'Jupyter';
-      return clean;
-    };
-
-    const langMap = new Map();
-    root.querySelectorAll('h3').forEach((h3) => {
-      const lang = normalizeLang(h3.textContent || 'Other');
-      if (!langMap.has(lang)) langMap.set(lang, []);
-      const list = langMap.get(lang);
-
-      let sib = h3.nextElementSibling;
-      while (sib && !/^H[23]$/.test(sib.tagName)) {
-        if (sib.tagName === 'UL') {
-          sib.querySelectorAll('li').forEach((li) => {
-            const a = li.querySelector('a');
-            if (!a) return;
-            const repoName = a.textContent?.trim() || '';
-            const href = a.getAttribute('href') || '#';
-            const full = li.textContent || '';
-            const dateMatch = full.match(/【([^】]+)】/);
-            const date = dateMatch ? dateMatch[1] : '';
-            const desc = full
-              .replace(/【[^】]+】/, '')
-              .replace(repoName, '')
-              .replace(/^\s*-\s*/, '')
-              .trim();
-            list.push({
-              repo: repoName,
-              href,
-              date,
-              desc: desc || '暂无仓库简介（点击前往 GitHub 查看详情）',
-              lang,
-            });
-          });
-        }
-        sib = sib.nextElementSibling;
-      }
-    });
-
-    const nonEmptyGroups = Array.from(langMap.entries())
-      .filter(([, arr]) => arr.length > 0)
-      .map(([lang, repos]) => ({lang, repos}));
-
-    setArticles(parsedArticles);
-    setVideos(parsedVideos);
-    setGhGroups(nonEmptyGroups);
-    setHydrated(true);
-  }, [children]);
-
+export default function HomepagePortal() {
   return (
     <div>
       <HeroBanner />
@@ -480,41 +388,32 @@ export default function HomepagePortal({children}) {
       </div>
       <FeaturedPicks />
 
-      {hydrated && articles.length > 0 && (
+      {ARTICLES.length > 0 && (
         <>
           <div className="hp-section-head">
             <h2>🎯 最新订阅文章</h2>
           </div>
-          <ArticleFeedPanel items={articles} initialCount={10} />
+          <ArticleFeedPanel items={ARTICLES} initialCount={10} />
         </>
       )}
 
-      {hydrated && videos.length > 0 && (
+      {VIDEOS.length > 0 && (
         <>
           <div className="hp-section-head">
             <h2>📹 精选视频动态</h2>
           </div>
-          <VideoGridPanel videos={videos} initialCount={6} />
+          <VideoGridPanel videos={VIDEOS} initialCount={6} />
         </>
       )}
 
-      {hydrated && ghGroups.length > 0 && (
+      {TRENDING.length > 0 && (
         <>
           <div className="hp-section-head">
             <h2>🔥 GitHub Trending 开源风向标</h2>
           </div>
-          <TrendingTabsPanel groups={ghGroups} initialCount={12} />
+          <TrendingTabsPanel groups={TRENDING} initialCount={12} />
         </>
       )}
-
-      {/* SSR 静态 HTML 保底渲染 + 客户端 DOM 数据源（0 水合冲突、100% 搜索引擎友好） */}
-      <div
-        ref={rawRef}
-        style={hydrated ? {display: 'none'} : undefined}
-        aria-hidden={hydrated ? 'true' : undefined}
-      >
-        {children}
-      </div>
     </div>
   );
 }
