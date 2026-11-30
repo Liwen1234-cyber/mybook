@@ -2,7 +2,7 @@
 """
 升级版 GitHub Trending 抓取与全自动月度归档脚本 (scraper.py)
 
-深度修复了旧版 scraper.py 的 6 大隐患：
+深度修复了旧版 scraper.py 的 7 大隐患：
 1. 【边界安全】使用 `<!-- GITHUB:START --> ... <!-- GITHUB:END -->` 注释锚点精准读写，
    彻底修复旧版 `content = content + lang_title` 直接追加到文件末尾弄坏标签结构的 Bug。
 2. 【大小写与语言命名统一】显式定义 `LANG_DISPLAY_MAP`（`HTML`、`CSS`、`JavaScript`、`C++`、`Jupyter-Notebook`），
@@ -13,6 +13,8 @@
    搭配 `requests.Session` + 指数退避重试 + 现代浏览器 UA，大幅降低 GitHub 429 偶发失败率。
 6. 【全自动月度归档】自动识别 `docs/intro.md` 中非当月（如上个月 `2026-10`）的历史条目，
    自动移入 `./docs/archived/YYYY-MM.md` 并同步更新 `./docs/archived/目录.md` 索引（跳过 `.DS_Store`），首页永远保持清爽轻量！
+7. 【精准仓库链接提取 + 过滤 /sponsors/】优先从标题节点提取合法 `/owner/repo` 链接，
+   兜底时也严格排除 `/sponsors/` 及 GitHub 系统路径，既不误抓打赏链接，也不漏抓仓库。
 """
 
 import datetime
@@ -20,7 +22,7 @@ import re
 import time
 import urllib.parse
 from pathlib import Path
-from typing import Dict, List, Tuple
+from typing import Dict, List, Optional, Tuple
 
 import requests
 from pyquery import PyQuery as pq
@@ -31,6 +33,31 @@ ARCHIVED_INDEX_PATH = ARCHIVED_DIR / "目录.md"
 
 GITHUB_MARKER_START = "<!-- GITHUB:START -->"
 GITHUB_MARKER_END = "<!-- GITHUB:END -->"
+
+# 排除非仓库的 GitHub 系统两段式路径（含 /sponsors/username）
+EXCLUDED_OWNER_PREFIXES = {
+    "sponsors",
+    "orgs",
+    "topics",
+    "collections",
+    "events",
+    "trending",
+    "features",
+    "enterprise",
+    "marketplace",
+    "settings",
+    "notifications",
+    "issues",
+    "pulls",
+    "login",
+    "signup",
+    "about",
+    "pricing",
+    "security",
+    "apps",
+    "search",
+    "explore",
+}
 
 LANGUAGES: List[str] = [
     "",
@@ -101,6 +128,27 @@ def sanitize_mdx_text(text: str) -> str:
     return cleaned
 
 
+def extract_repo_path(href: Optional[str]) -> Optional[str]:
+    """如果 href 是合法的 /owner/repo 仓库路径，返回规范化的 'owner/repo'；否则返回 None。"""
+    if not href:
+        return None
+    m = re.fullmatch(r"/([^/?#]+)/([^/?#]+)/?", href.strip())
+    if not m:
+        return None
+    owner, repo = m.group(1).strip(), m.group(2).strip()
+    if owner.lower() in EXCLUDED_OWNER_PREFIXES:
+        return None
+    return f"{owner}/{repo}"
+
+
+def is_valid_repo_url(url: str) -> bool:
+    """校验完整 GitHub URL 是否为有效仓库链接（排除 github.com/sponsors/... 等）。"""
+    parsed = urllib.parse.urlparse(url.strip())
+    if parsed.netloc.lower() not in {"github.com", "www.github.com"}:
+        return False
+    return extract_repo_path(parsed.path) is not None
+
+
 def fetch_with_retry(session: requests.Session, url: str, retries: int = 3) -> bytes:
     last_err = None
     for attempt in range(1, retries + 1):
@@ -119,6 +167,17 @@ def fetch_with_retry(session: requests.Session, url: str, retries: int = 3) -> b
     return b""
 
 
+def find_repo_link_in_card(card: pq) -> Tuple[Optional[str], str]:
+    """在单张 Trending 卡片中定位仓库链接，优先标题节点，再兜底过滤后的卡片链接。"""
+    for selector in ("h1 a, h2 a, h3 a, .lh-condensed a", "a[href]"):
+        for link in card(selector).items():
+            href = link.attr("href") or ""
+            repo_path = extract_repo_path(href)
+            if repo_path:
+                return repo_path, link.text().strip()
+    return None, ""
+
+
 def scrape_url(session: requests.Session, url: str) -> Dict[str, dict]:
     print(f"Scraping: {url}")
     content = fetch_with_retry(session, url)
@@ -130,21 +189,14 @@ def scrape_url(session: requests.Session, url: str) -> Dict[str, dict]:
 
     results: Dict[str, dict] = {}
     for item in items:
-        i = pq(item)
-        repo_link = None
-        for link in i("h2 a, h3 a, .lh-condensed a, a[href]").items():
-            href = link.attr("href") or ""
-            if re.fullmatch(r"/[^/?#]+/[^/?#]+/?", href):
-                repo_link = link
-                break
-
-        if repo_link is None:
+        card = pq(item)
+        repo_path, link_text = find_repo_link_in_card(card)
+        if not repo_path:
             continue
 
-        repo_path = repo_link.attr("href").strip("/")
         parts = repo_path.split("/")
-        canonical_title = f"{parts[0]} / {parts[1]}" if len(parts) == 2 else repo_link.text().strip()
-        description = i("p.col-9").text() or i("p").text() or ""
+        canonical_title = f"{parts[0]} / {parts[1]}" if len(parts) == 2 else link_text
+        description = card("p.col-9").text() or card("p").text() or ""
         repo_url = urllib.parse.urljoin("https://github.com/", repo_path)
 
         results[repo_url.lower()] = {
@@ -178,11 +230,14 @@ def parse_trending_markdown(md_block: str) -> Dict[str, List[dict]]:
 
         m = ITEM_LINE_RE.match(line)
         if m:
+            url = m.group("url").strip()
+            if not is_valid_repo_url(url):
+                continue
             grouped.setdefault(current_lang, []).append(
                 {
                     "date": m.group("date"),
                     "title": m.group("title").strip(),
-                    "url": m.group("url").strip(),
+                    "url": url,
                     "description": sanitize_mdx_text(m.group("desc")),
                 }
             )
@@ -216,8 +271,11 @@ def load_archived_urls_and_titles() -> Tuple[set, set]:
     for path in ARCHIVED_DIR.glob("*.md"):
         text = path.read_text(encoding="utf-8")
         for m in re.finditer(r"\[([^\]]+)\]\((https://github\.com/[^)]+)\)", text):
+            url = m.group(2).strip()
+            if not is_valid_repo_url(url):
+                continue
             titles.add(m.group(1).strip().lower())
-            urls.add(m.group(2).strip().rstrip("/").lower())
+            urls.add(url.rstrip("/").lower())
     return urls, titles
 
 
