@@ -42,7 +42,7 @@ RAG主要技术包括三个部分Retrieval、Augmentation、Generator，刚好�
 
 ![](./rag-images/v2-f968464a1e57832fc5afb80f72d46f77_1440w.jpg)
 
-RAG技术树
+
 
 在最新的review paper 《[Retrieval-Augmented Generation for Large Language Models: A Survey](https://arxiv.org/abs/2312.10997)》中将RAG技术分为三类：Naive RAG、Advanced RAG、Modular RAG，它们分别进阶代表着不同技术复杂度的RAG。
 
@@ -278,16 +278,6 @@ RAG
 * [https://github.com/langchain-ai/langchain](https://github.com/langchain-ai/langchain)
 * [12 RAG Pain Points and Proposed Solutions](https://towardsdatascience.com/12-rag-pain-points-and-proposed-solutions-43709939a28c)
 * [Advanced RAG Techniques: an Illustrated Overview](https://pub.towardsai.net/advanced-rag-techniques-an-illustrated-overview-04d193d8fec6)
-
-编辑于 2024-02-21 19:21・美国
-
-[AI](//www.zhihu.com/topic/19588023)
-
-赞同 4​​1 条评论
-
-分享
-
-喜欢​收藏​申请转载
 
 ## 11 实战避坑：RAG 落地的六大难题
 
