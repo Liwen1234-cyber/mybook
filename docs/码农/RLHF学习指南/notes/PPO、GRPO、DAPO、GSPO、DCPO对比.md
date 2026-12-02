@@ -411,3 +411,24 @@ $$
 
 > DCPO 从 clip\advantage\loss 三个方面对前面对算法进行改进，且具有理论支持和通用性。效果更加。
 
+## 补充：从 GRPO 到 DAPO / GSPO，以及 MoE 崩溃与 Routing Replay
+
+> 本节整合自原 `notes/grpo_dapo_gspo.md`（参考文献：[From GRPO to DAPO and GSPO](https://huggingface.co/blog/NormalUhr/grpo-to-dapo-and-gspo)）。四种算法的公式对比见上文各节，这里只保留原文中未被覆盖的**现象、MoE 结构性噪声与超参经验**。
+
+### 实验现象
+
+- GRPO 在长程或 MoE 训练中可能突然崩溃，恢复训练或调参往往无效。
+- GSPO 在有效 token 更少（序列级剪切更激进）的情况下，训练效率和稳定性更高。
+- DAPO 的 token 级损失与 Clip-Higher 有助于避免熵过高 / 过低导致的探索崩塌。
+
+### MoE 崩溃与 Routing Replay
+
+- **问题**：新旧策略路由差异带来结构噪声，token 级重要性比率高方差，触发大量剪切，梯度稀疏且含噪。
+- **传统缓解**：Routing Replay 记录旧路由并强制复用，工程成本高且压制潜在更优路由。
+- **GSPO 的作用**：序列级比率降低结构噪声，无需 Routing Replay 也能稳定训练。
+
+### 超参与实现提示
+
+- **剪切区间**：PPO / GRPO 常用 $\epsilon \approx 0.1\text{–}0.2$；DAPO 提高上界 $\epsilon_{high} > \epsilon$、下界 $\epsilon_{low} \approx 0.1\text{–}0.2$；GSPO 仍用对称区间，但作用于序列级比率。
+- **过长惩罚**：第一阈值触发线性惩罚，第二阈值惩罚约等于原奖励幅度以模拟判错，具体长度按任务调整。
+- **采样规则**：动态采样需保证同一 query 不全对也不全错，否则继续采样（在采样器侧循环补样）。

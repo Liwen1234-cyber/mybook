@@ -91,6 +91,6 @@ slug: /学习/AI/SOTA
 8. Tesseract
 
 ## 四、底层算法与工程研发延伸
-1. [AI 底层网络结构与生成算法](./frameworker.md)
-2. [大模型应用开发场景与开源生态](./llm_app_dev.md)
-3. [常用训练与推理部署框架](./tools.md)
+1. [生成模型基础：概率视角与 VAE / 扩散](../../notebooks/part1-foundation/05-transformer-block.md) — 原「CNN/RNN/Transformer/VAE/DDPM 名词大纲」的推导版
+2. [Agentic RAG 与 DeepResearch 评测](../../notebooks/part8-agentic-interp/37-langgraph-stateful-agents.md) — 原「十大应用范式与开源生态」的实战版
+3. [vLLM / SGLang 推理部署与量化](../../notebooks/part7-infra-serving/35-vllm-sglang-serving.md) — 原「训练与推理框架清单」的落地版

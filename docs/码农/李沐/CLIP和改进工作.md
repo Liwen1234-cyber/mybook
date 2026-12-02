@@ -99,6 +99,78 @@ Meta AI的最新工作[Detic](https://arxiv.org/abs/2201.02605)可以检测2000�
 github上[johanmodin/clifs](https://github.com/johanmodin/clifs)仓库，展示了使用CLIP视频检索的工作。可以通过输入文本直接找到视频中出现的对应物体。比如输入“一辆印有odwalla的卡车”，就真的在视频中找到了这辆卡车（CLIP把这句话变成文本特征，然后将视频中每一帧都当成视觉特征，然后一帧帧的去和文本特征做对比，然后挑出相似性最高的那一帧）。![在这里插入图片描述](./images/649702f8ff4202685ec239d899ca68ff.png)  
 ![在这里插入图片描述](./images/9be8638770338f1366aa2e41b3f2f152.png)
 
+##### 1.1.3.6 zero-shot 分类与 Prompt 模板细节（补充自同题导读）
+
+
+上面我们介绍了CLIP的原理，可以看到训练后的CLIP其实是两个模型，除了视觉模型外还有一个文本模型，那么如何对预训练好的视觉模型进行迁移呢？**与CV中常用的先预训练然后微调不同，CLIP可以直接实现zero-shot的图像分类，即不需要任何训练数据，就能在某个具体下游任务上实现分类，**这也是CLIP亮点和强大之处。用CLIP实现zero-shot分类很简单，只需要简单的两步：
+
+1.  根据任务的分类标签构建每个类别的描述文本：`A photo of {label}`，然后将这些文本送入Text Encoder得到对应的文本特征，如果类别数目为$N$，那么将得到$N$个文本特征；
+2.  将要预测的图像送入Image Encoder得到图像特征，然后与$N$个文本特征计算缩放的余弦相似度（和训练过程一致），然后选择相似度最大的文本对应的类别作为图像分类预测结果，进一步地，可以将这些相似度看成logits，送入softmax后可以到每个类别的预测概率。
+
+![](./images/v2-acd4b008007ca7de78bdab1c9042bbcb_1440w.jpg)
+
+可以看到，我们是利用CLIP的多模态特性为具体的任务**构建了动态的分类器**，**其中Text Encoder提取的文本特征可以看成分类器的weights，而Image Encoder提取的图像特征是分类器的输入**。这里我们给出了一个基于CLIP的一个实例（参考官方[notebook](https://github.com/openai/CLIP/blob/main/notebooks/Interacting_with_CLIP.ipynb)），这里任务共有6个类别："dog", "cat", "bird", "person", "mushroom", "cup"，首先我们创建文本描述，然后提取文本特征：
+
+```python
+# 首先生成每个类别的文本描述
+labels = ["dog", "cat", "bird", "person", "mushroom", "cup"]
+text_descriptions = [f"A photo of a {label}" for label in labels]
+text_tokens = clip.tokenize(text_descriptions).cuda()
+
+# 提取文本特征
+with torch.no_grad():
+    text_features = model.encode_text(text_tokens).float()
+    text_features /= text_features.norm(dim=-1, keepdim=True)
+```
+
+然后我们读取要预测的图像，输入Image Encoder提取图像特征，并计算与文本特征的余弦相似度：
+
+```python
+# 读取图像
+original_images = []
+images = []
+texts = []
+
+for label in labels:
+    image_file = os.path.join("images", label+".jpg")
+    name = os.path.basename(image_file).split('.')[0]
+
+    image = Image.open(image_file).convert("RGB")
+    original_images.append(image)
+    images.append(preprocess(image))
+    texts.append(name)
+
+image_input = torch.tensor(np.stack(images)).cuda()
+
+# 提取图像特征  
+with torch.no_grad():
+    image_features = model.encode_image(image_input).float()
+    image_features /= image_features.norm(dim=-1, keepdim=True)
+
+# 计算余弦相似度（未缩放）
+similarity = text_features.cpu().numpy() @ image_features.cpu().numpy().T
+```
+
+相似度如下所示，可以看到对于要预测的6个图像，按照最大相似度，其均能匹配到正确的文本标签：
+
+![](./images/v2-b16c535d2c33028e33c59d041d4aa8cf_1440w.jpg)
+
+进一步地，我们也可以对得到的余弦相似度计算softmax，得到每个预测类别的概率值，注意这里要对相似度进行缩放：
+
+```python
+logit_scale = np.exp(model.logit_scale.data.item())
+text_probs = (logit_scale * image_features @ text_features.T).softmax(dim=-1)
+top_probs, top_labels = text_probs.cpu().topk(5, dim=-1)
+```
+
+得到的预测概率如下所示，可以看到6个图像，CLIP模型均能够以绝对的置信度给出正确的分类结果：
+
+![](./images/v2-00749f75a141a99c98207fab0c91c2ad_1440w.jpg)
+
+使用CLIP进行zero-shot分类，另外一个比较重要的地方是**文本描述的生成**，上面的例子我们采用`A photo of {label}`，但其实也有其它选择，比如我们直接用类别标签，这其实属于最近NLP领域比较火的一个研究：prompt learning或者prompt engineering，具体可以见这篇综述论文：[Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods in Natural Language Processing](https://arxiv.org/abs/2107.13586)，简单来说，prompt learning的核心是通过构建合适prompt（提示）来使预训练模型能够直接应用到下游任务，这和之前的预训练+微调属于不同的范式。论文也说了，如果我们直接采用类别标签作为文本描述，那么很多文本就是一个单词，缺少具体的上下文，而且也和CLIP的训练数据不太一致，效果上会不如采用`A photo of {label}`（ImageNet数据集上可以提升1.3%）。论文也实验了采用80个不同的prompt来进行集成，发现在ImageNet数据集上能带来3.5%的提升，具体见CLIP公开的[notebook](https://github.com/openai/CLIP/blob/main/notebooks/Prompt_Engineering_for_ImageNet.ipynb)。下图对比了基于ResNet的CLIP模型直接采用类别名与进行prompt engineering和ensembling的效果对比：
+
+![](./images/v2-cbebe6dfb596bf0c93a4c22c441f17cd_1440w.jpg)
+
 ##### 1.1.4 导言
 
 现有的CV模型基本都是基于人工标注的数据集进行训练的，然后用来预测一组提前定义好的物体类别。这种提前定义好的标签集合，会大大简化问题本身（比如ImageNet固定的1000个类，COCO数据集固定80个类等等）。但正因如此，这种受限的监督信号限制了模型的泛化性和可用性。比如大多数模型都只能预测已知的图像类别。对于没有见过的图像类别，需要额外的信息才能识别。这样每次新增一些类别，都需要重新收集数据，训练一个新的模型。

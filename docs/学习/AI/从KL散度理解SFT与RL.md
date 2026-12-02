@@ -555,5 +555,4 @@ $$
 
 - [散度：KL、JS、TV 与交叉熵](../../数学/散度.md)
 
-
-
+> 相关：[散度全景公式手册](../../数学/散度.md)、[KL 散度与贝叶斯 Bandit 实验](../../数学/kl-divergence-bayesian-bandits.md)。

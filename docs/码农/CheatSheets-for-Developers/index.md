@@ -54,10 +54,7 @@ A Collection of programming CheatSheets for developers to quick review while wor
 
 - [chrome-devtools-cheatsheet.md](./CheatSheets/chrome-devtools-cheatsheet.md)
 - [git-cheatsheet.md](./CheatSheets/git-cheatsheet.md)
-- [npm-cheatsheet.md](./CheatSheets/npm-cheatsheet.md)
-- [nvm-cheatsheet.md](./CheatSheets/nvm-cheatsheet.md)
-- [npx-cheatsheet.md](./CheatSheets/npx-cheetsheet.md)
-- [yarn-cheatsheet.md](./CheatSheets/yarn-cheatsheet.md)
+- [Node 包管理器速查（npm / npx / nvm / yarn）](./CheatSheets/node-package-managers-cheatsheet.md)
 - [docker-cheatsheet.md](./CheatSheets/docker-cheatsheet.md)
 - [terraform-cheatsheet.md](./CheatSheets/terraform-cheatsheet.md)
 </details>

@@ -20,8 +20,8 @@ slug: /周报/index
 
 | 日期 / 编号 | 论文 / 专题标题 | 研究方向 |
 | :--- | :--- | :--- |
-| `2025-09-17` | [低空经济空天地一体化通信文献调研](20250917.md) | 低空经济 (LAE) |
-| `arXiv:2405.07568` | [Networked ISAC for Low-Altitude Economy: Transmit Beamforming and UAV Trajectory Design](arxiv_2405.07568.md) | 网络化 ISAC · 无人机轨迹优化 |
+| `2025-09-17` | [低空经济与通感一体化（ISAC）文献调研](20250623.md)（已与 20250623、arXiv 2405.07568 合并） | 低空经济 (LAE) |
+| `arXiv:2405.07568` | [Networked ISAC for Low-Altitude Economy（合并入低空经济调研）](20250623.md) | 网络化 ISAC · 无人机轨迹优化 |
 | `2025-09-15` | [智能反射面 (IRS) 辅助的多用户 MIMO 波束成形与信道估计研究](20250915.md) | IRS / RIS · 波束成形 |
 | `2025-06-23` | [低空经济场景下基于深度学习的信道估计技术路径](20250623.md) | 低空经济 · AI 信道估计 |
 | `2025-05-11` | [Deep Learning at the Edge for Channel Estimation in Beyond-5G Massive MIMO](20250511.md) | 边缘智能 · Massive MIMO CSI |

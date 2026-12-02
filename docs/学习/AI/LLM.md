@@ -13,7 +13,7 @@ keywords:
 slug: /学习/AI/LLM
 ---
 
-# LLM
+# LLM 与机器学习核心概念速查
 
 ## [ML](https://zhuanlan.zhihu.com/p/74673610)
 >
@@ -506,3 +506,5 @@ T0其实理解起来也很简单，相较于FLAN，T0使用了一个更小的11B
 - InstructGPT是如何训练的？
 
 到此，你已经完整的了解了OpenAI截止InstructGPT的相关技术原理
+
+> 相关长文：[一站式 LLM 入门](./一站式LLM入门.md)（百科式全景）、[LLM 预训练数据工程](./LLM_pretrain.md)（工业界配比经验）、[LLM 笔记](/llm-notebooks)（从零手写代码的 39 节系列）。

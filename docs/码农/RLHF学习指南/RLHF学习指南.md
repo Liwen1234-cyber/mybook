@@ -161,23 +161,15 @@ R.Z 小红书博主 帖子
 
 ## 一些其他笔记
 
-### DeepSeek R1
+### 对应系统笔记（原碎稿已并入下列长文）
 
-[DeepSeek基础](./DeepSeek基础/DeepSeek基础.md)
-
-### LLM
-
-[LLM基础](./LLM基础/LLM基础.md)
-
-### PEFT
-
-[PEFT](./PEFT/PEFT.md)
+- DeepSeek R1 / GRPO 推导 → [29 · R1、K2、Muon 与熵](../../notebooks/part6-rl-reasoning/29-r1-k2-muon-entropy.md)
+- Tokenizer / Transformer / LLM 基础 → [01 · Tokenizer 基础](../../notebooks/part1-foundation/01-tokenizer-basics.md)
+- PEFT / LoRA 高效微调 → [14 · LoRA 与参数高效微调](../../notebooks/part2-training/14-lora.md)
 
 ### notes
 
 [Agent](./notes/Agent.md)
-
-[grpo_dapo_gspo 简化版对比](./notes/grpo_dapo_gspo.md)
 
 [PPO、GRPO、DAPO、GSPO、DCPO 对比](./notes/PPO、GRPO、DAPO、GSPO、DCPO对比.md)
 

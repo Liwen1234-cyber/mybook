@@ -1,5 +1,5 @@
 
-# Git CheatSheet for Developers
+# Kotlin CheatSheet for Developers
 
 ## About Kotlin
 
