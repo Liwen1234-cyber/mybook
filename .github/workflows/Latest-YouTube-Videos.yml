@@ -27,7 +27,7 @@ jobs:
         with:
           comment_tag_name: 'YOUTUBE'
           # 直接使用 YouTube 官方高可用 Atom 订阅源，摆脱第三方 RSSHub 镜像限流与宕机问题
-          feed_list: 'https://www.youtube.com/feeds/videos.xml?channel_id=UC1oXUA7qgs0GZc_yk46K2OQ,https://www.youtube.com/feeds/videos.xml?channel_id=UCdFh8KqLWO8GveaOHHakD-Q,https://www.youtube.com/feeds/videos.xml?channel_id=UCXUPKJO5MZQN11PqgIvyuvQ'
+          feed_list: 'https://www.youtube.com/feeds/videos.xml?channel_id=UC1oXUA7qgs0GZc_yk46K2OQ,https://www.youtube.com/feeds/videos.xml?channel_id=UCdFh8KqLWO8GveaOHHakD-Q,https://www.youtube.com/feeds/videos.xml?channel_id=UCapPWG_ppEuYvelriReTcOA'
           readme_path: './docs/intro.md'
           custom_tags: 'channelId/yt:channelId/,videoId/yt:videoId/'
           skip_commit: "true"
