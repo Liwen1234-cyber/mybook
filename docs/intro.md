@@ -75,14 +75,50 @@ image: /img/logo.svg
   </thead>
   <tbody>
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=DqOdnoPTMXs"><img width="200px" src="https://i.ytimg.com/vi/DqOdnoPTMXs/hqdefault.jpg" alt="秦城政治局：落马大佬们在秦城如何重组中央？" /></a></td>
+<td><a href="https://www.youtube.com/watch?v=DqOdnoPTMXs">秦城政治局：落马大佬们在秦城如何重组中央？</a></td>
+<td>Dec 1, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=BiAh50S_YPA"><img width="200px" src="https://i.ytimg.com/vi/BiAh50S_YPA/hqdefault.jpg" alt="接班人魔咒：陈吉宁的陨落" /></a></td>
+<td><a href="https://www.youtube.com/watch?v=BiAh50S_YPA">接班人魔咒：陈吉宁的陨落</a></td>
+<td>Nov 25, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/shorts/sLDR8Nv5NF4"><img width="200px" src="https://i.ytimg.com/vi/sLDR8Nv5NF4/hqdefault.jpg" alt="My AI learning list: 9 picks from me and my team at Hugging Face" /></a></td>
 <td><a href="https://www.youtube.com/shorts/sLDR8Nv5NF4">My AI learning list: 9 picks from me and my team at Hugging Face</a></td>
 <td>Nov 23, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=dSYkiAJ1fi0"><img width="200px" src="https://i.ytimg.com/vi/dSYkiAJ1fi0/hqdefault.jpg" alt="one year at hugging face - thank you" /></a></td>
 <td><a href="https://www.youtube.com/watch?v=dSYkiAJ1fi0">one year at hugging face - thank you</a></td>
 <td>Nov 23, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/-q4-a4n6TkI"><img width="200px" src="https://i.ytimg.com/vi/-q4-a4n6TkI/hqdefault.jpg" alt="Costco购物省钱小窍门" /></a></td>
+<td><a href="https://www.youtube.com/shorts/-q4-a4n6TkI">Costco购物省钱小窍门</a></td>
+<td>Nov 11, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=z9hMI9m08CU"><img width="200px" src="https://i.ytimg.com/vi/z9hMI9m08CU/hqdefault.jpg" alt="黄仁勋的出轨：中美AI暗战" /></a></td>
+<td><a href="https://www.youtube.com/watch?v=z9hMI9m08CU">黄仁勋的出轨：中美AI暗战</a></td>
+<td>Nov 10, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=ESzl_WRYbq8"><img width="200px" src="https://i.ytimg.com/vi/ESzl_WRYbq8/hqdefault.jpg" alt="美国变天：中期选举川普大溃败的解读" /></a></td>
+<td><a href="https://www.youtube.com/watch?v=ESzl_WRYbq8">美国变天：中期选举川普大溃败的解读</a></td>
+<td>Nov 5, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/SC_OMN6uKjc"><img width="200px" src="https://i.ytimg.com/vi/SC_OMN6uKjc/hqdefault.jpg" alt="前后1200年修建出的美洲圣地" /></a></td>
+<td><a href="https://www.youtube.com/shorts/SC_OMN6uKjc">前后1200年修建出的美洲圣地</a></td>
+<td>Oct 31, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/u3C6Nd21o-o"><img width="200px" src="https://i.ytimg.com/vi/u3C6Nd21o-o/hqdefault.jpg" alt="圣米格尔的夕阳。" /></a></td>
+<td><a href="https://www.youtube.com/shorts/u3C6Nd21o-o">圣米格尔的夕阳。</a></td>
+<td>Oct 24, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/shorts/-gYzfvbMTGQ"><img width="200px" src="https://i.ytimg.com/vi/-gYzfvbMTGQ/hqdefault.jpg" alt="瓜纳华托掠影" /></a></td>
+<td><a href="https://www.youtube.com/shorts/-gYzfvbMTGQ">瓜纳华托掠影</a></td>
+<td>Oct 21, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=OSgHU1tHVAM"><img width="200px" src="https://i.ytimg.com/vi/OSgHU1tHVAM/hqdefault.jpg" alt="黄奇帆往事：六朝元老、政坛不倒翁为何在退休十年后落马？" /></a></td>
+<td><a href="https://www.youtube.com/watch?v=OSgHU1tHVAM">黄奇帆往事：六朝元老、政坛不倒翁为何在退休十年后落马？</a></td>
+<td>Oct 16, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=3TkdBRru688"><img width="200px" src="https://i.ytimg.com/vi/3TkdBRru688/hqdefault.jpg" alt="华为的刹车：一家企业是怎么用爱国捆绑社会的？" /></a></td>
+<td><a href="https://www.youtube.com/watch?v=3TkdBRru688">华为的刹车：一家企业是怎么用爱国捆绑社会的？</a></td>
+<td>Oct 14, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=k0r0gaF5KcY"><img width="200px" src="https://i.ytimg.com/vi/k0r0gaF5KcY/hqdefault.jpg" alt="逃跑的潘石屹：私人饭局泄密，他为什么逃离中国？" /></a></td>
+<td><a href="https://www.youtube.com/watch?v=k0r0gaF5KcY">逃跑的潘石屹：私人饭局泄密，他为什么逃离中国？</a></td>
+<td>Sep 28, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Y2KBwB9nbbM"><img width="200px" src="https://i.ytimg.com/vi/Y2KBwB9nbbM/hqdefault.jpg" alt="所有線索終於連上了！雨穴懸疑推理《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（下集）｜漢森白JW" /></a></td>
 <td><a href="https://www.youtube.com/watch?v=Y2KBwB9nbbM">所有線索終於連上了！雨穴懸疑推理《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（下集）｜漢森白JW</a></td>
+<td>Sep 25, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=F24wItiYYNs"><img width="200px" src="https://i.ytimg.com/vi/F24wItiYYNs/hqdefault.jpg" alt="中美共治：习川会后的国际新秩序" /></a></td>
+<td><a href="https://www.youtube.com/watch?v=F24wItiYYNs">中美共治：习川会后的国际新秩序</a></td>
 <td>Sep 25, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=N6PiRZVM4gc"><img width="200px" src="https://i.ytimg.com/vi/N6PiRZVM4gc/hqdefault.jpg" alt="細思極恐！雨穴懸疑推理《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（中集）｜漢森白JW" /></a></td>
 <td><a href="https://www.youtube.com/watch?v=N6PiRZVM4gc">細思極恐！雨穴懸疑推理《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（中集）｜漢森白JW</a></td>
@@ -90,51 +126,15 @@ image: /img/logo.svg
 <tr><td><a href="https://www.youtube.com/watch?v=z6eYKpVrKzo"><img width="200px" src="https://i.ytimg.com/vi/z6eYKpVrKzo/hqdefault.jpg" alt="雨穴燒腦懸疑神作《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（上集）｜漢森白JW" /></a></td>
 <td><a href="https://www.youtube.com/watch?v=z6eYKpVrKzo">雨穴燒腦懸疑神作《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（上集）｜漢森白JW</a></td>
 <td>Sep 21, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=wf9NVaqU2g8"><img width="200px" src="https://i.ytimg.com/vi/wf9NVaqU2g8/hqdefault.jpg" alt="小仙女和告洋状：流氓获益、好人吃亏的社会形态是怎么形成的？" /></a></td>
+<td><a href="https://www.youtube.com/watch?v=wf9NVaqU2g8">小仙女和告洋状：流氓获益、好人吃亏的社会形态是怎么形成的？</a></td>
+<td>Sep 10, 2026</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=DAMigPKjv3o"><img width="200px" src="https://i.ytimg.com/vi/DAMigPKjv3o/hqdefault.jpg" alt="移民的思考：我们该怎么融入新环境？" /></a></td>
+<td><a href="https://www.youtube.com/watch?v=DAMigPKjv3o">移民的思考：我们该怎么融入新环境？</a></td>
+<td>Sep 6, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Ct-mtWqV3Ro"><img width="200px" src="https://i.ytimg.com/vi/Ct-mtWqV3Ro/hqdefault.jpg" alt="Herdr Crash Course — Step-by-Step Setup" /></a></td>
 <td><a href="https://www.youtube.com/watch?v=Ct-mtWqV3Ro">Herdr Crash Course — Step-by-Step Setup</a></td>
-<td>Aug 27, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=c_XfCbuNRLU"><img width="200px" src="https://i.ytimg.com/vi/c_XfCbuNRLU/hqdefault.jpg" alt="Kimi K3: An Open Source #1 — Coding Tests vs Fable 5, Opus 4.8 &amp;amp; GPT-5.6 Sol" /></a></td>
-<td><a href="https://www.youtube.com/watch?v=c_XfCbuNRLU">Kimi K3: An Open Source #1 — Coding Tests vs Fable 5, Opus 4.8 &amp;amp; GPT-5.6 Sol</a></td>
-<td>Jul 20, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=sOsqJe3DD0I"><img width="200px" src="https://i.ytimg.com/vi/sOsqJe3DD0I/hqdefault.jpg" alt="自制漫畫解説《明朝那些事兒》第十期，在朱元璋手下當官有多慘？｜漢森白" /></a></td>
-<td><a href="https://www.youtube.com/watch?v=sOsqJe3DD0I">自制漫畫解説《明朝那些事兒》第十期，在朱元璋手下當官有多慘？｜漢森白</a></td>
-<td>Jul 9, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=5duo9qHw660"><img width="200px" src="https://i.ytimg.com/vi/5duo9qHw660/hqdefault.jpg" alt="How to Build a Coding Agent | 3-Layer Architecture" /></a></td>
-<td><a href="https://www.youtube.com/watch?v=5duo9qHw660">How to Build a Coding Agent | 3-Layer Architecture</a></td>
-<td>Jun 25, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=2H78l10fkMQ"><img width="200px" src="https://i.ytimg.com/vi/2H78l10fkMQ/hqdefault.jpg" alt="Kimi K2.7 + Opus 4.8 = BEST Coding Duo??" /></a></td>
-<td><a href="https://www.youtube.com/watch?v=2H78l10fkMQ">Kimi K2.7 + Opus 4.8 = BEST Coding Duo??</a></td>
-<td>Jun 15, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=Vd0mCykb0CI"><img width="200px" src="https://i.ytimg.com/vi/Vd0mCykb0CI/hqdefault.jpg" alt="50分鐘看完国产悬疑神作《長夜難明》下！所有線索終於拼完整，真兇現身的那一刻太絕望了！｜漢森白" /></a></td>
-<td><a href="https://www.youtube.com/watch?v=Vd0mCykb0CI">50分鐘看完国产悬疑神作《長夜難明》下！所有線索終於拼完整，真兇現身的那一刻太絕望了！｜漢森白</a></td>
-<td>Jun 13, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=JRVTpQHSaRY"><img width="200px" src="https://i.ytimg.com/vi/JRVTpQHSaRY/hqdefault.jpg" alt="50分鐘看完國產懸疑神作《長夜難明》上！檢察官拋屍後自殺，一個行李箱牽出10年驚天冤案！｜漢森白" /></a></td>
-<td><a href="https://www.youtube.com/watch?v=JRVTpQHSaRY">50分鐘看完國產懸疑神作《長夜難明》上！檢察官拋屍後自殺，一個行李箱牽出10年驚天冤案！｜漢森白</a></td>
-<td>Jun 11, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=gTeujlv8qK0"><img width="200px" src="https://i.ytimg.com/vi/gTeujlv8qK0/hqdefault.jpg" alt="PI Architecture EXPLAINED | Agent Loop, Tools, TUI and More" /></a></td>
-<td><a href="https://www.youtube.com/watch?v=gTeujlv8qK0">PI Architecture EXPLAINED | Agent Loop, Tools, TUI and More</a></td>
-<td>Jun 5, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=InQaYeoMwf0"><img width="200px" src="https://i.ytimg.com/vi/InQaYeoMwf0/hqdefault.jpg" alt="FULL Hermes Setup on $15/month in 10 minutes" /></a></td>
-<td><a href="https://www.youtube.com/watch?v=InQaYeoMwf0">FULL Hermes Setup on $15/month in 10 minutes</a></td>
-<td>Jun 3, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=ut8mTsgzdhY"><img width="200px" src="https://i.ytimg.com/vi/ut8mTsgzdhY/hqdefault.jpg" alt="Hermes Agent Crash Course: VPS Setup &lpar;EASY&rpar;" /></a></td>
-<td><a href="https://www.youtube.com/watch?v=ut8mTsgzdhY">Hermes Agent Crash Course: VPS Setup &lpar;EASY&rpar;</a></td>
-<td>May 27, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=ix3c2KQFMgQ"><img width="200px" src="https://i.ytimg.com/vi/ix3c2KQFMgQ/hqdefault.jpg" alt="Agentic RAG, Open LLMs, FREE Embeddings | n8n Tutorial" /></a></td>
-<td><a href="https://www.youtube.com/watch?v=ix3c2KQFMgQ">Agentic RAG, Open LLMs, FREE Embeddings | n8n Tutorial</a></td>
-<td>May 22, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=LOjhiHUgYNA"><img width="200px" src="https://i.ytimg.com/vi/LOjhiHUgYNA/hqdefault.jpg" alt="MiniMax Agent: Alternative to ChatGPT + Codex?" /></a></td>
-<td><a href="https://www.youtube.com/watch?v=LOjhiHUgYNA">MiniMax Agent: Alternative to ChatGPT + Codex?</a></td>
-<td>May 12, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=N30XGyPrr6I"><img width="200px" src="https://i.ytimg.com/vi/N30XGyPrr6I/hqdefault.jpg" alt="Pi Agent – Crash Course | Minimal Coding Agent" /></a></td>
-<td><a href="https://www.youtube.com/watch?v=N30XGyPrr6I">Pi Agent – Crash Course | Minimal Coding Agent</a></td>
-<td>May 6, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=yHgHU75N5T8"><img width="200px" src="https://i.ytimg.com/vi/yHgHU75N5T8/hqdefault.jpg" alt="DeepSeek V4: SOTA Coding Agent at 12x Lower Cost" /></a></td>
-<td><a href="https://www.youtube.com/watch?v=yHgHU75N5T8">DeepSeek V4: SOTA Coding Agent at 12x Lower Cost</a></td>
-<td>Apr 28, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=_iwaZTG7MDY"><img width="200px" src="https://i.ytimg.com/vi/_iwaZTG7MDY/hqdefault.jpg" alt="GPT-5.5 - 25x More Expensive than Open Models" /></a></td>
-<td><a href="https://www.youtube.com/watch?v=_iwaZTG7MDY">GPT-5.5 - 25x More Expensive than Open Models</a></td>
-<td>Apr 23, 2026</td></tr><!-- YOUTUBE:END -->
+<td>Aug 27, 2026</td></tr><!-- YOUTUBE:END -->
   </tbody>
 </table>
 
