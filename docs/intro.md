@@ -147,5 +147,6 @@ image: /img/logo.svg
 
 ### Rust
 
+* 【2026-12-02】[oxc-project / tsrs](https://github.com/oxc-project/tsrs) - Rust port of the TypeScript 7 type checker
 * 【2026-12-01】[lbjlaq / Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) - Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。
 <!-- GITHUB:END -->
