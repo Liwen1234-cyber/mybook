@@ -79,11 +79,6 @@ module.exports = {
           name: 'Coisini',
           url: 'https://minddiy.top',
         },
-        potentialAction: {
-          '@type': 'SearchAction',
-          target: 'https://doc.minddiy.top/search?q={search_term_string}',
-          'query-input': 'required name=search_term_string',
-        },
       }),
     },
   ],
@@ -95,9 +90,7 @@ module.exports = {
       name: 'keywords',
       content: 'AI, LLM, GPT, Transformer, 深度学习, 机器学习, Python, 编程, 技术博客, 知识库, 学习笔记'
     }],
-    image: 'img/logo.svg',
-    ogImage: 'img/full_logo_white.svg',
-    twitterImage: 'img/full_logo_white.svg',
+    image: 'img/social-card.png',
     algolia: {
       appId: 'AH4UO4O2XR',
       apiKey: '9dd75ec821ec2b17df2032dcd16a6a78',
@@ -110,7 +103,11 @@ module.exports = {
     prism: {
       theme: themes.oneLight,
       darkTheme: themes.oneDark,
-      additionalLanguages: ['java', 'python', 'cpp'],
+      additionalLanguages: [
+        'java', 'python', 'cpp', 'c', 'csharp',
+        'bash', 'shell-session', 'sql', 'json', 'yaml', 'toml',
+        'docker', 'nginx', 'php', 'kotlin', 'go', 'rust', 'latex',
+      ],
     },
     navbar: {
       title: 'Coisini',
@@ -119,6 +116,22 @@ module.exports = {
         src: 'img/logo.svg',
       },
       items: [
+        { to: '/llm-notebooks/', label: 'LLM 笔记', position: 'left' },
+        { to: '/study/', label: '学习', position: 'left' },
+        { to: '/coder/', label: '码农', position: 'left' },
+        { to: '/math/', label: '数学', position: 'left' },
+        {
+          type: 'dropdown',
+          label: '更多专栏',
+          position: 'left',
+          items: [
+            { to: '/reading-notes/', label: '📚 读书笔记' },
+            { to: '/share/', label: '✨ 分享与指南' },
+            { to: '/thinking/', label: '💡 思考' },
+            { to: '/weekly/', label: '🗓️ 周报' },
+            { to: '/mao/', label: '📖 毛选' },
+          ],
+        },
         {
           to: '/graph',
           label: '知识图谱',
@@ -132,6 +145,36 @@ module.exports = {
           className: 'navbar-link-priority',
         },
       ],
+    },
+    footer: {
+      style: 'dark',
+      links: [
+        {
+          title: '核心技术专栏',
+          items: [
+            { label: 'LLM 实战手记', to: '/llm-notebooks/' },
+            { label: 'AI 与生成模型', to: '/study/' },
+            { label: '计算机与算法体系', to: '/coder/' },
+            { label: '数学基础与优化', to: '/math/' },
+          ],
+        },
+        {
+          title: '人文与探索',
+          items: [
+            { label: '读书笔记', to: '/reading-notes/' },
+            { label: '高性价比人生与分享', to: '/share/' },
+            { label: '全局知识图谱', to: '/graph/' },
+          ],
+        },
+        {
+          title: '链接',
+          items: [
+            { label: '个人主站 minddiy.top', href: 'https://minddiy.top' },
+            { label: 'GitHub', href: 'https://github.com/Liwen1234-cyber' },
+          ],
+        },
+      ],
+      copyright: `Copyright © ${new Date().getFullYear()} Coisini · Built with Docusaurus`,
     },
     mermaid: {
       theme: { light: 'neutral', dark: 'forest' },
@@ -164,10 +207,14 @@ module.exports = {
       },
     ],
   ],
-  themes: [
-    '@docusaurus/theme-mermaid',
-  ],
+  themes: ['@docusaurus/theme-mermaid'],
   plugins: [
+    [
+      '@docusaurus/plugin-client-redirects',
+      {
+        redirects: require('./redirects.json'),
+      },
+    ],
     function () {
       return {
         name: 'webpack-polyfill',
@@ -187,12 +234,6 @@ module.exports = {
     {
       href: '/katex/katex.min.css',
       type: 'text/css',
-    },
-  ],
-  scripts: [
-    {
-      src: '/js/matomo.js',
-      defer: true,
     },
   ],
 };
