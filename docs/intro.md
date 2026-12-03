@@ -145,6 +145,10 @@ image: /img/social-card.png
 
 * 【2026-12-01】[hieunc229 / mailflare](https://github.com/hieunc229/mailflare) - Email for professionals and teams
 
+### Go
+
+* 【2026-12-03】[jiwoochris / artex-global](https://github.com/jiwoochris/artex-global) - Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)
+
 ### Rust
 
 * 【2026-12-02】[oxc-project / tsrs](https://github.com/oxc-project/tsrs) - Rust port of the TypeScript 7 type checker
