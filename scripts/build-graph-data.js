@@ -156,7 +156,9 @@ function resolveTargetFile(fromFile, href) {
 }
 
 function main() {
-  const files = walkMd(DOCS_DIR);
+  const files = walkMd(DOCS_DIR).filter(
+    (f) => !path.relative(DOCS_DIR, f).replace(/\\/g, '/').startsWith('archived/')
+  );
   /** @type {Map<string, {id:string,title:string,category:string,path:string}>} */
   const nodesBySlug = new Map();
   /** @type {Map<string, string>} filePath -> slug */
@@ -190,6 +192,7 @@ function main() {
 
   function addEdge(a, b) {
     if (!a || !b || a === b) return;
+    if (!nodesBySlug.has(a) || !nodesBySlug.has(b)) return;
     const key = a < b ? `${a}|${b}` : `${b}|${a}`;
     if (edgeSet.has(key)) return;
     edgeSet.add(key);
