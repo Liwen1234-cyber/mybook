@@ -25,13 +25,15 @@ const TRENDING = (homepageData && homepageData.trending) || [];
 export function HeroBanner({
   title = 'Coisini 的数字花园与个人知识库',
   subtitle = '系统沉淀 LLM 从零实现、计算机底层与算法、数学基础、阅读思辨与实用工具集。既是持续生长的个人第二大脑，也是每日聚合技术博客、精选视频与开源趋势的信息流中枢。',
-  stats = [
-    {num: '660+', label: '篇结构化笔记'},
-    {num: '26', label: '节 LLM 实战手记'},
+  stats,
+}) {
+  const counts = (homepageData && homepageData.counts) || {};
+  const finalStats = stats || [
+    {num: counts.docCount ? `${counts.docCount}` : '600+', label: '篇结构化笔记'},
+    {num: counts.notebookCount ? `${counts.notebookCount}` : '39', label: '节 LLM 实战手记'},
     {num: '10', label: '大知识领域'},
     {num: 'Daily', label: '自动化资讯流'},
-  ],
-}) {
+  ];
   return (
     <section className="hp-hero">
       <div className="hp-hero__eyebrow">
@@ -47,9 +49,13 @@ export function HeroBanner({
         <Link className="hp-btn hp-btn--secondary" to="/graph/">
           🕸️ 探索知识图谱
         </Link>
-        <Link className="hp-btn hp-btn--secondary" to="/search/">
-          🔍 全局检索文档
-        </Link>
+        <button
+          type="button"
+          className="hp-btn hp-btn--secondary"
+          onClick={() => document.querySelector('.DocSearch-Button')?.click()}
+        >
+          🔍 站内搜索（⌘K）
+        </button>
         <a
           className="hp-btn hp-btn--secondary"
           href="https://minddiy.top"
@@ -60,7 +66,7 @@ export function HeroBanner({
         </a>
       </div>
       <div className="hp-stats">
-        {stats.map((s) => (
+        {finalStats.map((s) => (
           <div className="hp-stat" key={s.label}>
             <span className="hp-stat__num">{s.num}</span>
             <span className="hp-stat__label">{s.label}</span>
@@ -246,11 +252,15 @@ export function VideoGridPanel({videos: videoItems = VIDEOS, initialCount = 6}) 
                 alt={v.title}
                 loading="lazy"
                 onError={(e) => {
-                  if (e.currentTarget.src.includes('maxresdefault.jpg')) {
-                    e.currentTarget.src = e.currentTarget.src.replace(
-                      'maxresdefault.jpg',
-                      'hqdefault.jpg'
-                    );
+                  const img = e.currentTarget;
+                  if (img.src.includes('maxresdefault.jpg')) {
+                    img.src = img.src.replace('maxresdefault.jpg', 'hqdefault.jpg');
+                    return;
+                  }
+                  // 图床被墙 / 已裂：隐藏图片，回退到 CSS 渐变占位，避免整排空白
+                  img.style.display = 'none';
+                  if (img.parentElement) {
+                    img.parentElement.classList.add('hp-video-card__thumb--fallback');
                   }
                 }}
               />

@@ -21,6 +21,7 @@ const SOURCE_FILE = path.join(ROOT, 'docs', 'intro.md');
 const OUT_FILE = path.join(ROOT, 'src', 'data', 'homepageData.json');
 
 const FALLBACK_REPO_DESC = '暂无仓库简介（点击前往 GitHub 查看详情）';
+const YT_THUMB_DIR = path.join(ROOT, 'static', 'img', 'yt-thumbs');
 
 /* ------------------------------------------------------------------ */
 /* 文本工具                                                            */
@@ -163,9 +164,66 @@ function parseVideos(block) {
     const title = stripTags(titleLink ? titleLink[2] : titleCell) || 'YouTube Video';
     const date = stripTags(tds[2]);
 
+    thumb = localizeYoutubeThumb(thumb, href);
+
     items.push({href, thumb, title, date});
   }
   return items;
+}
+
+/** 把 YouTube 封面下载到 static/img/yt-thumbs，返回站内路径；失败则回退远端 URL */
+function localizeYoutubeThumb(thumb, href) {
+  const id = (href || '').match(/(?:v=|shorts\/|youtu\.be\/)([A-Za-z0-9_-]{11})/);
+  if (!id) return thumb;
+  const file = path.join(YT_THUMB_DIR, `${id[1]}.jpg`);
+  const publicPath = `/img/yt-thumbs/${id[1]}.jpg`;
+  if (fs.existsSync(file) && fs.statSync(file).size > 1000) return publicPath;
+  if (!thumb) return publicPath;
+  // i.ytimg.com 在部分网络下不可直连，改用图片代理回源
+  const proxy = `https://images.weserv.nl/?url=${encodeURIComponent(
+    `i.ytimg.com/vi/${id[1]}/hqdefault.jpg`
+  )}`;
+  try {
+    fs.mkdirSync(YT_THUMB_DIR, {recursive: true});
+    const {execFileSync} = require('child_process');
+    for (const src of [thumb, proxy]) {
+      try {
+        execFileSync('curl', ['-sL', '--max-time', '20', '-A', 'Mozilla/5.0', '-o', file, src], {
+          stdio: 'ignore',
+        });
+      } catch (_) {
+        /* 单个源失败继续尝试下一个 */
+      }
+      if (fs.existsSync(file) && fs.statSync(file).size > 1000) return publicPath;
+      if (fs.existsSync(file)) fs.unlinkSync(file);
+    }
+  } catch (e) {
+    /* 网络不可用：保留远端地址 */
+  }
+  return thumb;
+}
+
+/** 统计站内真实文档数 / LLM 笔记节数，供首页 Hero 动态展示 */
+function collectCounts() {
+  let docCount = 0;
+  let notebookCount = 0;
+  const walk = (dir) => {
+    if (!fs.existsSync(dir)) return;
+    for (const entry of fs.readdirSync(dir, {withFileTypes: true})) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) {
+        if (['images', 'node_modules', 'archived'].includes(entry.name)) continue;
+        walk(full);
+      } else if (entry.name.endsWith('.md')) {
+        docCount += 1;
+        if (/^0[1-9]-|^[1-3][0-9]-/.test(entry.name) && full.includes(path.join('docs', 'notebooks'))) {
+          notebookCount += 1;
+        }
+      }
+    }
+  };
+  walk(path.join(ROOT, 'docs'));
+  return {docCount, notebookCount};
 }
 
 function normalizeLang(raw) {
@@ -242,6 +300,7 @@ function main() {
   }
 
   const repoCount = trending.reduce((sum, g) => sum + g.repos.length, 0);
+  const {docCount, notebookCount} = collectCounts();
 
   const data = {
     source: 'docs/intro.md',
@@ -253,6 +312,8 @@ function main() {
       videos: videos.length,
       repos: repoCount,
       languages: trending.length,
+      docCount,
+      notebookCount,
     },
   };
 
@@ -261,8 +322,8 @@ function main() {
 
   console.log(
     `Homepage data: ${articles.length} articles, ${videos.length} videos, ` +
-      `${repoCount} repos / ${trending.length} languages → ${path.relative(ROOT, OUT_FILE)} ` +
-      `(${(fs.statSync(OUT_FILE).size / 1024).toFixed(1)} KB)`
+      `${repoCount} repos / ${trending.length} languages, ${docCount} docs / ${notebookCount} notebooks → ` +
+      `${path.relative(ROOT, OUT_FILE)} (${(fs.statSync(OUT_FILE).size / 1024).toFixed(1)} KB)`
   );
 
 }
