@@ -55,12 +55,12 @@
 
 |operator|name |syntax|
 |:--------:|:------:|:-----:|
-|`and`|	And|	$x and $y|
-|`or`	|Or|	$x or $y	|
-|`xor`|	Xor|	$x xor $y	|
-|`&&`|	And|	$x && $y|	
-| `\|` | Or | $x \| $y |
-|`!`	|Not	|!$x |	
+|`and`|	And|	`$x and $y`|
+|`or`	|Or|	`$x or $y`	|
+|`xor`|	Xor|	`$x xor $y`	|
+|`&&`|	And|	`$x && $y`|	
+| `\|` | Or | `$x \| $y` |
+|`!`	|Not	|`!$x` |	
 
 
 

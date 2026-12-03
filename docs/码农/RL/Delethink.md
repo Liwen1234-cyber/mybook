@@ -113,11 +113,11 @@ actor_output = self.actor_rollout_wg.update_actor(batch)
 
 ------
 
-# Delethink RL 深入解析
+## Delethink RL 深入解析
 
 Delethink 的核心思想非常巧妙：它承认并接受了 Transformer 模型处理长序列的二次方复杂度瓶颈，但它并没有尝试去优化注意力机制本身，而是从强化学习的环境定义入手，彻底改变了游戏的规则。
 
-## 核心理念：从"无限增长的状态"到"固定大小的马尔可夫状态"
+### 核心理念：从"无限增长的状态"到"固定大小的马尔可夫状态"
 
 Long-CoT 的问题在于状态 $S_t = [问题, 思考_1, 思考_2, ..., 思考_t]$ 不断变长。
 
@@ -127,9 +127,9 @@ Delethink 提出：为什么状态一定要包含所有历史记录？一个真�
 
 它是如何做到的呢？通过**分块生成 (Chunked Generation)** 和**上下文重置 (Context Reset)**。
 
-## Delethink RL 在代码层面的实现
+### Delethink RL 在代码层面的实现
 
-### 第一步：配置差异 (The Delethink Switch)
+#### 第一步：配置差异 (The Delethink Switch)
 
 当您运行 `delethink_24k.sh` 时，加载的配置文件是 `verl/trainer/config/r1d-1.5b_deepscaler_delethink_24k.yaml`。这个文件里有几个关键参数，它们就是开启 Delethink 模式的"开关"：
 
@@ -156,7 +156,7 @@ actor_rollout_ref:
 - `intermediate_max_new_tokens`: 除了第一轮，后续每一轮思考块的最大长度。
 - `keep_head` / `keep_tail`: 这是 Delethink 的魔法所在。它定义了在每一轮生成结束后，从生成的文本中保留哪些部分作为下一轮的"记忆"。
 
-### 第二步：分块生成 (The Delethink Agent Loop)
+#### 第二步：分块生成 (The Delethink Agent Loop)
 
 这是与 Long-CoT 根本性的不同之处。Delethink 的生成过程不再是一次性完成的，而是一个循环。这个循环的逻辑位于 `verl/experimental/agent_loop/delethink_agent_loop.py` 中的 `DelethinkAgentLoop` 类。
 
@@ -202,7 +202,7 @@ next_prompt_ids = np.concatenate([curr_prompt_ids, head, tail])
 
 最终结果：通过这个循环，`generate_sequences` 不再返回一个长序列，而是返回一个列表的列表，记录了每一轮分块生成的 `trace_prompt_ids` 和 `trace_response_ids`。
 
-### 第三步：奖励计算 (几乎不变)
+#### 第三步：奖励计算 (几乎不变)
 
 奖励计算本身没有变化，但输入变了。
 
@@ -220,7 +220,7 @@ response = llm.tokenizer_manager.tokenizer.decode(response_ids, ...)
 
 所以，从奖励函数的角度看，它处理的仍然是一个完整的思考链。它并不知道这个链条是"分块"生成的。
 
-### 第四步：学习与更新 (感知轨迹结构)
+#### 第四步：学习与更新 (感知轨迹结构)
 
 PPO 的更新机制也基本相同，但它现在要从这些"被打断又被重组"的轨迹中学习。
 
@@ -238,7 +238,7 @@ actor:
    - 它不仅要学会解决问题。
    - 它还必须学会在 `keep_tail` 这段有限的文本中，编码和压缩中间步骤的思考状态，以便在下一轮中能够顺利地接续下去。模型被逼着成为一个"马尔可夫思考者"。
 
-## 总结：代码层面的 Delethink vs Long-CoT
+### 总结：代码层面的 Delethink vs Long-CoT
 
 | RL 概念    | Long-CoT RL 实现                  | Delethink RL 实现 (关键变化)                                 |
 | ---------- | --------------------------------- | ------------------------------------------------------------ |

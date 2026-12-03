@@ -1,4 +1,4 @@
-# **Adversarial Attack** P1-Basic Conception
+# Adversarial Attack P1-Basic Conception
 
 Adversarial Attack 要讲这个主题,我们这边要讲的是,我们在作业裡面,我们已经训练了非常多,各式各样的类神经网路,那我们当然期待说,我们可以把这些技术用在真正的应用上
 

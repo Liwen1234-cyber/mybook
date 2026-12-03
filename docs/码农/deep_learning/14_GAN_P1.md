@@ -1,8 +1,8 @@
 # GAN_P1
 
-# Generation
+## Generation
 
-## Network as Generator
+### Network as Generator
 
 接下来要进入一个,新的主题 我们要讲==生成==这件事情
 
@@ -56,7 +56,7 @@ Z特别的地方是 **它是不固定的**,每一次我们用这个network的时
 
 那这种**可以输出,一个distribution的network,我们就叫它==generator==**
 
-## Why distribution
+### Why distribution
 
 在讲怎麼训练出generator之前,我们第一个想要回答的问题是,為什麼我们需要**generator输出是一个分布**？输入X输出Y,这样固定的输入跟输出关係不好吗？
 
@@ -137,7 +137,7 @@ video prediction,那你就**给你的network过去的游戏画面,然后它的�
 
 所以我们对机器说一句话,问它说辉夜是谁,其实每个人也可能都有不同的答案,这个时候我们就需要,generative的model
 
-# Generative Adversarial Network (GAN)
+## Generative Adversarial Network (GAN)
 
 generative的model,其中一个非常知名的,就是==generative adversarial network==,它的缩写 是==GAN==,那我们这一堂课主要就是介绍,generative adversarial network,发音就是 gàn
 
@@ -149,7 +149,7 @@ generative的model,其中一个非常知名的,就是==generative adversarial ne
 
 举例来说在GAN的动物园裡面,至少就有六种的SGAN,它们都是不同的东西,但它们通通被叫做SGAN,甚至还发生了的状况,有一篇paper他提出来的叫做,“Variational auto-encoding GAN”,照理说应该所写成,AEGAN或者是AGAN,但是作者加了一个註解说,哎呀AEGAN被别人用了,所有的英文字母,看起来都被别人用了,我只好叫做α-GAN
 
-## Anime Face Generation
+### Anime Face Generation
 
 我们现在要举的例子,就是要让机器生成动画人物的,二次元人物的脸,我们举的例子是Unconditional的generation,unconditional generation,就是我们这边先把X拿掉
 
@@ -179,7 +179,7 @@ generative的model,其中一个非常知名的,就是==generative adversarial ne
 
 但是这边其实你只要选一个,够简单的distribution就行,因為你的**generator会想办法,把这个简单的distribution,对应到一个复杂的distribution**,所以你可以把选择,distribution这件事情,交给你的generator来处理,那这边我们在等一下的讨论裡面,都假设是一个,normal distribution
 
-## Discriminator
+### Discriminator
 
 在GAN裡面,一个特别的地方就是,除了==generator==以外,我们要多训练一个东西,叫做==discriminator==
 
@@ -199,7 +199,7 @@ discriminator它的作用是,它会拿一张图片作為输入,它的输出是�
 
 那在这个例子裡面,像discriminator,因為输入是一张图片,你很显然会选择CNN对不对,CNN在处理影像上有非常大的优势,既然输入是一张图片,那你的discriminator很有可能,裡面会有大量的CNN的架构,那至於**实际上要用什麼样的架构,完全可以自己决定**
 
-## Basic Idea of GAN
+### Basic Idea of GAN
 
 為什麼要多一个discriminator,这边就讲一个故事,这个故事跟演化是有关的
 
@@ -261,13 +261,13 @@ discriminator它的作用是,它会拿一张图片作為输入,它的输出是�
 
 ![](./images/image-20210514150857863.png)
 
-## Algorithm
+### Algorithm
 
 以下就是正式来讲一下,这个演算法实际上是长什麼样子,generator跟discriminator,他们就是两个network
 
 network在训练前,你要先初始化它的参数,所以我们这边就假设说,**generator跟discriminator,它们的参数 都已经被初始化了**
 
-### Step 1: Fix generator G, and update discriminator D
+#### Step 1: Fix generator G, and update discriminator D
 
 初始化完以后,接下来训练的**第一步**是,**定住你的generator,只train你的discriminator**
 
@@ -296,7 +296,7 @@ network在训练前,你要先初始化它的参数,所以我们这边就假设�
 
 但是实际上怎麼做,你可以当作分类的问题来做,也可以当作regression的问题来做
 
-### Step 2: Fix discriminator D, and update generator G
+#### Step 2: Fix discriminator D, and update generator G
 
 我们训练完,discriminator以后,接下来**定住discriminator改成训练generator**,怎麼训练generator呢
 
@@ -347,7 +347,7 @@ Generator训练的目标,是要Discriminator的输出值,越大越好,那因為D
 
 所以你是训练一阵子discriminator,训练一阵子generator,训练一阵子discriminator,再训练一阵子generator,Generator跟discriminator,它们是反覆的去进行训练,当其中一种进行训练的时候,另外一个就固定住,那你期待discriminator跟generator,都可以做得越来越好,
 
-## Anime Face Generation
+### Anime Face Generation
 
 下一个作业就是,要做动画人物的人脸生成,那你可能会问说,到底可以做到什麼样的程度呢
 

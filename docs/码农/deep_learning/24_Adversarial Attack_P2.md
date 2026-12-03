@@ -1,4 +1,4 @@
-# **Adversarial Attack** P2-Attack and Defense
+# Adversarial Attack P2-Attack and Defense
 
 ## White Box v.s. Black Box
 

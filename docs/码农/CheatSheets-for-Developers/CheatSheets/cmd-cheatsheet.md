@@ -1,9 +1,9 @@
 
 # CMD CheatSheet for Developers
 
-# RAA (Run As Administrator)
+## RAA (Run As Administrator)
 
-## File and Folder Management:
+### File and Folder Management:
 
 |       Command       | Description                                                                                   |
 | :-----------------: | --------------------------------------------------------------------------------------------- |
@@ -31,7 +31,7 @@
 |       `type`        | Displays the contents of text files.                                                          |
 |       `xcopy`       | The xcopy command can copy one or more files or directory trees from one location to another. |
 
-## Applications and Processes:
+### Applications and Processes:
 
 |  Command   | Description                                                                                                                                  |
 | :--------: | -------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -42,7 +42,7 @@
 |   `reg`    | Starts registry editor                                                                                                                       |
 |  `runas`   | Launches the task as another user                                                                                                            |
 
-## Disk Management: 
+### Disk Management: 
 
 |           Command           | Description                                                                                        |
 | :-------------------------: | -------------------------------------------------------------------------------------------------- |
@@ -56,7 +56,7 @@
 | `wmic logicaldisk get name` | Get all the drive name                                                                             |
 |       `diskmgmt.msc`        | Open disk-management system from command prompt                                                    |
 
-## System Information:  
+### System Information:  
 
 |   Command    | Description                                                                          |
 | :----------: | ------------------------------------------------------------------------------------ |
@@ -73,7 +73,7 @@
 |    `mode`    | Used to configure system devices.                                                    |
 |   `print`    | Print a specified text file to a specified printing device.                          |
 
-## Network: 
+### Network: 
 
 |   Command    | Description                                                                                                                                                                                                                                                     |
 | :----------: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -85,7 +85,7 @@
 |   `netsh`    | - Allows you to display or modify the network configuration of a computer that is currently running <br /> - Commands used for various properties related to network <br /> - `netsh` _(step-1)_ <br /> - `netsh> /?`                                           |
 | `netsh wlan` | - Command extension to the netsh <br /> - `netsh` _(step-1)_ <br /> - `netsh> wlan /?`                                                                                                                                                                          |
 
-## Command Line Setup: 
+### Command Line Setup: 
 
 |    Command    | Description                                                                    |
 | :-----------: | ------------------------------------------------------------------------------ |

@@ -12,7 +12,7 @@ keywords:
   - 深度学习
   - 计算机基础
   - 个人知识库
-image: /img/logo.svg
+image: /img/social-card.png
 ---
 
 [好玩的网站、工具](/分享/好玩的网站、工具/) · [Wake-Up](/码农/Wake-Up/)

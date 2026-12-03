@@ -1,13 +1,13 @@
 
 # SQL CheatSheet for Developers
 
-# Introduction-What-is-SQL?
+## Introduction-What-is-SQL?
 
 > To get introduced to **SQL**, we first need to know about Databases and **Database Management Systems(DBMS)**. Data is basically a collection of facts related to some object. A **Database** is a collection of small units of data arranged in a systematic manner. A **Relational Database Management System** is a collection of tools that allows the users to **manipulate, organize and visualize** the contents of a database while following some standard rules that facilitate fast response between the database and the user side.
 
 > After getting introduced to the concept of data, databases and **DBMS/RDBMS**, we can finally learn about SQL. SQL or **Structured Query Language** is basically the language that we (the user) use to communicate with the Databases and get our required interpretation of data out of it. It is used for **storing, manipulating and retrieving** data out of a database.
 
-# SQL-Features?
+## SQL-Features?
 
 > The following functionalities can be performed on a database using SQL:
 
@@ -20,16 +20,16 @@
 7. `Create Views in the database`
 8. `Execute various aggregate functions`
 
-# Basic SQL
+## Basic SQL
 
-## Create Database and drop database
+### Create Database and drop database
 
 | COMMAND  | SYNTAX | DESCRIPTION |
 | ------------- | ------------- |--------|
 | CREATE DATABASE| CREATE DATABASE database-name  | Used to create new SQL database in the server        |
 | DROP DATABASE  | CREATE DATABASE database-name  | Used to drop the existing database   |
 
-## String Datatype
+### String Datatype
 
 > The table below lists all the String datatype available in SQL, along with their descriptions:
 
@@ -50,7 +50,7 @@
 | ENUM(val1,val2) |	String object that can have only 1 possible value from a list of size at most 65536 values in an ENUM list. If no value is inserted, a blank value is inserted.|
 | SET(val1,val2,…)	|String object with 0 or more values, chosen from a list of possible values with a maximum limit of 64 values.|
 
-## Numeric Datatype:
+### Numeric Datatype:
 
 > The table below lists all the Numeric Datatype in SQL along with their descriptions:
 
@@ -66,7 +66,7 @@
 | FLOAT (p)	|The floating-point number is stored. If the precision parameter is set between 0 to 24, the type is FLOAT() else if it lies between 25 to 53, the datatype is DOUBLE().|
 | DECIMAL(size,d) |	Decimal number with a number of digits before decimal place set by size parameter, and a number of digits after the decimal point set by d parameter. Default values: size = 10, d = 10. Maximum Values: size = 65, d = 30.|
 
-## Date/Time Datatype:
+### Date/Time Datatype:
 
 > The datatype available in SQL to handle Date/Time operations effectively are called the Date/Time datatype. <br /> The table listed below all the Date/Time variables in SQL along with their description:
 
@@ -78,7 +78,7 @@
 | TIMESTAMP(fsp)	|It stores values relative to the Unix Epoch, basically a Unix Timestamp. Values lie in the range of ‘1970-01-01 00:00:01’ UTC to ‘2038-01-09 03:14:07’ UTC.|
 | YEAR	|Stores values of years as a 4digit number format, with a range lying between -1901 to 2155.|
 
-# Tables
+## Tables
 
 | COMMAND  | SYNTAX | DESCRIPTION |
 | ------------- | ------------- |--------|
@@ -86,7 +86,7 @@
 | DROP DATABASE  | CREATE DATABASE database-name  | Used to drop the existing database   |
 |TRUNCATE TABLE|TRUNCATE TABLE table_name|used to delete the data inside a table, but not the table itself.|
 
-## Alter Table
+### Alter Table
 
 | COMMAND  | SYNTAX | DESCRIPTION |
 | ------------- | ------------- |--------|
@@ -94,28 +94,28 @@
 | ALTER TABLE DROP  | ALTER TABLE table_name DROP COLUMN column_name  | Used to drop column in existing table   |
 | ALTER TABLE MODIFY|ALTER TABLE table_name MODIFY COLUMN column_name datatype |Used to modify column in existing table |
 
-## Insert Table
+### Insert Table
 
 | COMMAND  | SYNTAX | DESCRIPTION |
 | ------------- | ------------- |--------|
 | INSERT INTO| INSERT INTO table_name (column1, column2, column3, ...) VALUES (value1, value2, value3, ...); | Used to insert data for particular columnn to add new records into  existing table        |
 | INSERT INTO  |INSERT INTO table_name VALUES (value1, value2, value3, ...);  | used to insert new record in existing table with all column  |
 
-## Update Table
+### Update Table
 
 | COMMAND  | SYNTAX | DESCRIPTION |
 | ------------- | ------------- |--------|
 | UPDATE| UPDATE table_name SET column1 = value1, column2 = value2, ... WHERE condition;  | Used to update data for particular row for existing records in existing table        |
 | UPDATE| UPDATE table_name SET column1 = value1, column2 = value2, ... ;| Used to update data for all row exist in existing table        |
 
-## Delete Table 
+### Delete Table 
 
 | COMMAND  | SYNTAX | DESCRIPTION |
 | ------------- | ------------- |--------|
 | DELETE|DELETE FROM table_name WHERE condition;  | Used to delete data for particular row for existing records in existing table        |
 | DELETE| DELETE FROM table_name;| Used to delete data for all row exist in existing table        |
 
-# Important-Sql-Keywords
+## Important-Sql-Keywords
 
 |Keyword |	Description |	Example|
 |----------|---------|------------|
@@ -153,7 +153,7 @@
 |GROUP BY|	Groups rows that have the same values into summary rows.|	SELECT COUNT(StudentID), State FROM Students GROUP BY State|
 |HAVING	|Enables the user to specify conditions that filter which group results appear in the results.|	HAVING COUNT(CustomerID) > 5|
 
-# clauses-in-SQL
+## clauses-in-SQL
 
 |Name|	Description|	Example|
 |-------|-------|-------|
@@ -166,11 +166,11 @@
 |GROUP BY|	Groups rows that have the same values into summary rows.|	SELECT COUNT(StudentID), State FROM Students GROUP BY State;|
 |HAVING	|It performs the same as the WHERE clause but can also be used with aggregate functions.|	SELECT COUNT(ID), AGE FROM Students GROUP BY AGE HAVING COUNT(ID) > 5;|
 
- # SQL-Operators
+## SQL-Operators
 
  There are 3 main types of operators: Arithmetic, Comparision and Logical operators, each of which will be described below.
 
-## Arithmetic Operators
+### Arithmetic Operators
 
 Arithmetic Operators allows the user to perform arithmetic operations in SQL. The table below shows the list of arithmetic operators available in SQL:
 
@@ -182,7 +182,7 @@ Arithmetic Operators allows the user to perform arithmetic operations in SQL. Th
 | / |	Division|
 | % |	Modulo|
 
-## Bitwise Operators
+### Bitwise Operators
 
 Bitwise operators are used to performing Bit manipulation operations in SQL. The table below shows the list of bitwise operators available in SQL:
 
@@ -192,7 +192,7 @@ Bitwise operators are used to performing Bit manipulation operations in SQL. The
 | ![image](https://user-images.githubusercontent.com/47249568/197326193-77622f96-20cd-4f8f-b4b6-997fb54b2d69.png)|	Bitwise OR|
 |^|	Bitwise XOR|
 
-## Relational Operators
+### Relational Operators
 
 Relational operators are used to performing relational expressions in SQL, i.e those expressions whose value either result in true or false. The table below shows the list of relational operators available in SQL:
 
@@ -205,7 +205,7 @@ Relational operators are used to performing relational expressions in SQL, i.e t
 |<=|	Less than or equal to|
 |<>|	Not equal to|
 
-## Compound Operators
+### Compound Operators
 
 Compound operators are basically a combination of 2 or more arithmetic or relational operator, which can be used as a shorthand while writing code. The table below shows the list of compound operators available in SQL:
 
@@ -220,7 +220,7 @@ Compound operators are basically a combination of 2 or more arithmetic or relati
 | ![image](https://user-images.githubusercontent.com/47249568/197326390-7087561c-34d3-450e-aacb-0282cfd17922.png)= |	OR equals|
 |^=|	XOR equals|
 
-## Logical Operators
+### Logical Operators
 
 Logical operators are used to combining 2 or more relational statements into 1 compound statement whose truth value is evaluated as a whole. The table below shows the SQL logical operators with their description:
 
@@ -237,9 +237,9 @@ Logical operators are used to combining 2 or more relational statements into 1 c
 |OR|	Returns True if any of the conditions turn out to be True|
 |SOME|	Returns True if any of the Subqueries meet the given condition.|
 
-# Function in sql
+## Function in sql
 
-## SQL Server Numeric Functions
+### SQL Server Numeric Functions
 
 The table below lists some of the Numeric functions in SQL with their description:
 
@@ -256,7 +256,7 @@ The table below lists some of the Numeric functions in SQL with their descriptio
 |SQRT|	Returns the square root of a number.|
 |SUM|	Returns the sum of a set of values.|
 
-## SQL Server Date Functions
+### SQL Server Date Functions
 
 The table below lists some of the Date functions in SQL with their description:
 
@@ -269,7 +269,7 @@ The table below lists some of the Date functions in SQL with their description:
 |DAY|	Returns the day of the month for a specified date.|
 |GETDATE|	Returns the current date and time from the database.|
 
-## SQL Server Advanced Functions
+### SQL Server Advanced Functions
 
 The table below lists some of the Advanced functions in SQL with their description:
 
@@ -283,7 +283,7 @@ The table below lists some of the Advanced functions in SQL with their descripti
 |SYSTEM_USER|	Returns the login name for the current user|
 |USER_NAME|	Returns the database user name based on the specified id.|
 
-# Joins in SQL
+## Joins in SQL
 
 | COMMAND  | SYNTAX | DESCRIPTION |
 | ------------- | ------------- |--------|
