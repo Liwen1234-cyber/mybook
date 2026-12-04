@@ -146,36 +146,6 @@ module.exports = {
         },
       ],
     },
-    footer: {
-      style: 'dark',
-      links: [
-        {
-          title: '核心技术专栏',
-          items: [
-            { label: 'LLM 实战手记', to: '/llm-notebooks/' },
-            { label: 'AI 与生成模型', to: '/study/' },
-            { label: '计算机与算法体系', to: '/coder/' },
-            { label: '数学基础与优化', to: '/math/' },
-          ],
-        },
-        {
-          title: '人文与探索',
-          items: [
-            { label: '读书笔记', to: '/reading-notes/' },
-            { label: '高性价比人生与分享', to: '/share/' },
-            { label: '全局知识图谱', to: '/graph/' },
-          ],
-        },
-        {
-          title: '链接',
-          items: [
-            { label: '个人主站 minddiy.top', href: 'https://minddiy.top' },
-            { label: 'GitHub', href: 'https://github.com/Liwen1234-cyber' },
-          ],
-        },
-      ],
-      copyright: `Copyright © ${new Date().getFullYear()} Coisini · Built with Docusaurus`,
-    },
     mermaid: {
       theme: { light: 'neutral', dark: 'forest' },
     },
