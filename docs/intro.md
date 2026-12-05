@@ -75,6 +75,9 @@ image: /img/social-card.png
   </thead>
   <tbody>
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=W-EmjMaNa8E"><img width="200px" src="https://i.ytimg.com/vi/W-EmjMaNa8E/hqdefault.jpg" alt="剑拔弩张：黄仁勋美国国会听证会精华版（中英字幕）" /></a></td>
+<td><a href="https://www.youtube.com/watch?v=W-EmjMaNa8E">剑拔弩张：黄仁勋美国国会听证会精华版（中英字幕）</a></td>
+<td>Dec 4, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=DqOdnoPTMXs"><img width="200px" src="https://i.ytimg.com/vi/DqOdnoPTMXs/hqdefault.jpg" alt="秦城政治局：落马大佬们在秦城如何重组中央？" /></a></td>
 <td><a href="https://www.youtube.com/watch?v=DqOdnoPTMXs">秦城政治局：落马大佬们在秦城如何重组中央？</a></td>
 <td>Dec 1, 2026</td></tr>
@@ -129,9 +132,6 @@ image: /img/social-card.png
 <tr><td><a href="https://www.youtube.com/watch?v=wf9NVaqU2g8"><img width="200px" src="https://i.ytimg.com/vi/wf9NVaqU2g8/hqdefault.jpg" alt="小仙女和告洋状：流氓获益、好人吃亏的社会形态是怎么形成的？" /></a></td>
 <td><a href="https://www.youtube.com/watch?v=wf9NVaqU2g8">小仙女和告洋状：流氓获益、好人吃亏的社会形态是怎么形成的？</a></td>
 <td>Sep 10, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=DAMigPKjv3o"><img width="200px" src="https://i.ytimg.com/vi/DAMigPKjv3o/hqdefault.jpg" alt="移民的思考：我们该怎么融入新环境？" /></a></td>
-<td><a href="https://www.youtube.com/watch?v=DAMigPKjv3o">移民的思考：我们该怎么融入新环境？</a></td>
-<td>Sep 6, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Ct-mtWqV3Ro"><img width="200px" src="https://i.ytimg.com/vi/Ct-mtWqV3Ro/hqdefault.jpg" alt="Herdr Crash Course — Step-by-Step Setup" /></a></td>
 <td><a href="https://www.youtube.com/watch?v=Ct-mtWqV3Ro">Herdr Crash Course — Step-by-Step Setup</a></td>
 <td>Aug 27, 2026</td></tr><!-- YOUTUBE:END -->
