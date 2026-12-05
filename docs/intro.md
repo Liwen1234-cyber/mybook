@@ -141,8 +141,28 @@ image: /img/social-card.png
 ## 🔥GitHub Trending
 
 <!-- GITHUB:START -->
+### All language
+
+* 【2026-12-05】[thesysdev / openui](https://github.com/thesysdev/openui) - The Open Standard for Generative UI
+* 【2026-12-05】[ravindu644 / Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) - A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty
+
+### Python
+
+* 【2026-12-05】[nextlevelbuilder / ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+
+### JavaScript
+
+* 【2026-12-05】[Parcha-ai / agentrun](https://github.com/Parcha-ai/agentrun) - AgentRun is an open-source agent operating system that supercharges your agents. It adds self-improvement, durable execution and a control plane on top of your choice of agent harness, compute and models. Your agents become smarter, more fault-tolerant, and use fewer tokens with every run.
+
 ### TypeScript
 
+* 【2026-12-05】[margelo / nitro-ui](https://github.com/margelo/nitro-ui) - Build native iOS and Android apps with React and TypeScript.
+* 【2026-12-05】[e2e-inc / e2e](https://github.com/e2e-inc/e2e) - Next generation e2e testing framework for web and mobile apps.
+* 【2026-12-05】[flyhero / antumi](https://github.com/flyhero/antumi) - 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.
+* 【2026-12-05】[Hao0321 / Editkin](https://github.com/Hao0321/Editkin) - Community source for Editkin, a local-first video editor with an editable timeline and structured AI commands
+* 【2026-12-05】[pmndrs / react-three-rapier](https://github.com/pmndrs/react-three-rapier) - 🤺 Rapier physics in React
+* 【2026-12-05】[deepcoldy / botmux](https://github.com/deepcoldy/botmux) - Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-streaming CLI session
+* 【2026-12-05】[WhiteTowerAI / ohmygame](https://github.com/WhiteTowerAI/ohmygame) - The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key.
 * 【2026-12-01】[hieunc229 / mailflare](https://github.com/hieunc229/mailflare) - Email for professionals and teams
 
 ### Go
@@ -151,6 +171,23 @@ image: /img/social-card.png
 
 ### Rust
 
+* 【2026-12-05】[dmtrKovalenko / fframes](https://github.com/dmtrKovalenko/fframes) - programmatic video rendering framework that is actually fast
+* 【2026-12-05】[rustls / rustls](https://github.com/rustls/rustls) - A modern TLS library in Rust
+* 【2026-12-05】[trymirai / uzu](https://github.com/trymirai/uzu) - A high-performance inference engine for AI models
 * 【2026-12-02】[oxc-project / tsrs](https://github.com/oxc-project/tsrs) - Rust port of the TypeScript 7 type checker
 * 【2026-12-01】[lbjlaq / Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) - Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。
+
+### C
+
+* 【2026-12-05】[facebookincubator / muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk) - Open source SDK to build Muse gadgets
+* 【2026-12-05】[Gamer92000 / echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) - Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
+
+### HTML
+
+* 【2026-12-05】[jasonku09 / grill-with-ui](https://github.com/jasonku09/grill-with-ui) - Agent-agnostic skill: run a grilling design interview on a local browser page instead of the terminal
+* 【2026-12-05】[Ale7208 / Geometry-Dash-Webport](https://github.com/Ale7208/Geometry-Dash-Webport) - Geometry Dash Webport. Play directly in your browser without installing the original game. Offline play is supported with a downloaded copy. Bug reports and feedback are welcome! Read README.md for more information.
+
+### Unknown
+
+* 【2026-12-05】[Ryze-AI-Adgent / marketing-engineering-skills](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) - Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp
 <!-- GITHUB:END -->
