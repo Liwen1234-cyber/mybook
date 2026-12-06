@@ -104,9 +104,9 @@ module.exports = {
       theme: themes.oneLight,
       darkTheme: themes.oneDark,
       additionalLanguages: [
-        'java', 'python', 'cpp', 'c', 'csharp',
-        'bash', 'shell-session', 'sql', 'json', 'yaml', 'toml',
-        'docker', 'nginx', 'php', 'kotlin', 'go', 'rust', 'latex',
+        'c', 'cpp', 'csharp', 'java', 'kotlin', 'python', 'go', 'rust',
+        'bash', 'shell-session', 'sql', 'json', 'yaml', 'toml', 'properties',
+        'docker', 'nginx', 'lua', 'matlab', 'powershell', 'latex',
       ],
     },
     navbar: {
