@@ -143,11 +143,14 @@ image: /img/social-card.png
 <!-- GITHUB:START -->
 ### All language
 
+* 【2026-12-06】[Niko1221 / Strata](https://github.com/Niko1221/Strata) - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+* 【2026-12-06】[ArnasDon / wacrm](https://github.com/ArnasDon/wacrm) - Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
 * 【2026-12-05】[thesysdev / openui](https://github.com/thesysdev/openui) - The Open Standard for Generative UI
 * 【2026-12-05】[ravindu644 / Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) - A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty
 
 ### Python
 
+* 【2026-12-06】[Jakeschincariol / instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) - Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.
 * 【2026-12-05】[nextlevelbuilder / ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 
 ### JavaScript
@@ -156,6 +159,10 @@ image: /img/social-card.png
 
 ### TypeScript
 
+* 【2026-12-06】[m14r41 / PentestingEverything](https://github.com/m14r41/PentestingEverything) - Complete Solution for VAPT/AppSec and Pentesting Guide: Web | Mobile | API | Thick Client | Source Code Review | DevSecOps | Wireless | Network Pentesting | SAST | DAST etc...
+* 【2026-12-06】[GTAI-1 / flow-mcp](https://github.com/GTAI-1/flow-mcp) - Drive Google Flow from Claude, Codex or a local control panel, on Mac or Windows — using your Google AI subscription credits instead of the pay-per-use video API. No browser extension.
+* 【2026-12-06】[trailhq / Trail-Code](https://github.com/trailhq/Trail-Code) - One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.
+* 【2026-12-06】[Vincentwei1021 / video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) - AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.
 * 【2026-12-05】[margelo / nitro-ui](https://github.com/margelo/nitro-ui) - Build native iOS and Android apps with React and TypeScript.
 * 【2026-12-05】[e2e-inc / e2e](https://github.com/e2e-inc/e2e) - Next generation e2e testing framework for web and mobile apps.
 * 【2026-12-05】[flyhero / antumi](https://github.com/flyhero/antumi) - 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.
@@ -167,23 +174,40 @@ image: /img/social-card.png
 
 ### Go
 
+* 【2026-12-06】[grafana / agento11y](https://github.com/grafana/agento11y) - Actually Useful Agent Observability
+* 【2026-12-06】[misakano7545 / workbuddy2api-panel](https://github.com/misakano7545/workbuddy2api-panel) - 把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支
+* 【2026-12-06】[linguo2625469 / workbuddy2api-panel](https://github.com/linguo2625469/workbuddy2api-panel) - 把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支
 * 【2026-12-03】[jiwoochris / artex-global](https://github.com/jiwoochris/artex-global) - Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)
 
 ### Rust
 
+* 【2026-12-06】[xai-org / x-algorithm](https://github.com/xai-org/x-algorithm) - Algorithm powering the For You feed on X
+* 【2026-12-06】[donutbrowser / donutbrowser](https://github.com/donutbrowser/donutbrowser) - The Most Private Anti-Detect Browser 🍩
+* 【2026-12-06】[hydra-db / hydradb](https://github.com/hydra-db/hydradb) - HydraDB - fast graph database on object storage
 * 【2026-12-05】[dmtrKovalenko / fframes](https://github.com/dmtrKovalenko/fframes) - programmatic video rendering framework that is actually fast
 * 【2026-12-05】[rustls / rustls](https://github.com/rustls/rustls) - A modern TLS library in Rust
 * 【2026-12-05】[trymirai / uzu](https://github.com/trymirai/uzu) - A high-performance inference engine for AI models
 * 【2026-12-02】[oxc-project / tsrs](https://github.com/oxc-project/tsrs) - Rust port of the TypeScript 7 type checker
 * 【2026-12-01】[lbjlaq / Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) - Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。
 
+### Java
+
+* 【2026-12-06】[MorpheApp / morphe-patches](https://github.com/MorpheApp/morphe-patches) - Morphe Patches
+* 【2026-12-06】[SysAdminDoc / HushGram](https://github.com/SysAdminDoc/HushGram) - HushGram v0.0.23: Morphe patches for Instagram that hide ads, suggested posts and much more. 212 patches for Instagram 457.0.0.55.73.
+
+### C++
+
+* 【2026-12-06】[yuan278501381 / Tools3000](https://github.com/yuan278501381/Tools3000) - Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & &lt;2 MB viewer.
+
 ### C
 
+* 【2026-12-06】[ROCm / hrx-system](https://github.com/ROCm/hrx-system) - HRX: Hip Runtime Extended, and Loom
 * 【2026-12-05】[facebookincubator / muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk) - Open source SDK to build Muse gadgets
 * 【2026-12-05】[Gamer92000 / echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) - Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
 
 ### HTML
 
+* 【2026-12-06】[braedonsaunders / codeflow](https://github.com/braedonsaunders/codeflow) - Paste any GitHub URL → interactive architecture map. See how files connect, find what breaks if you change something. No install, no accounts — runs entirely in your browser.
 * 【2026-12-05】[jasonku09 / grill-with-ui](https://github.com/jasonku09/grill-with-ui) - Agent-agnostic skill: run a grilling design interview on a local browser page instead of the terminal
 * 【2026-12-05】[Ale7208 / Geometry-Dash-Webport](https://github.com/Ale7208/Geometry-Dash-Webport) - Geometry Dash Webport. Play directly in your browser without installing the original game. Offline play is supported with a downloaded copy. Bug reports and feedback are welcome! Read README.md for more information.
 
