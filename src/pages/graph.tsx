@@ -248,8 +248,8 @@ export default function KnowledgeGraphPage() {
 
     const draw = () => {
       const dark = isDarkTheme();
-      const labelColor = dark ? '#e2e8f0' : '#1f2329';
-      const edgeColor = dark ? 'rgba(148,163,184,.28)' : 'rgba(120,130,150,.35)';
+      const labelColor = dark ? '#F4F0EB' : '#2E2B29'; // Arena --text-primary
+      const edgeColor = dark ? 'rgba(199, 194, 188, 0.24)' : 'rgba(103, 98, 91, 0.28)'; // Arena 暖石连线色
       ctx.clearRect(0, 0, sim.W, sim.H);
       ctx.lineWidth = 1;
       ctx.strokeStyle = edgeColor;

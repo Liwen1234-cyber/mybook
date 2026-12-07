@@ -7,15 +7,8 @@
  * work well for content-centric websites.
  */
 
-/* You can override the default Infima variables here. */
+/* 主题色（--ifm-color-primary 等）已统一由文件末尾的 Arena.ai 令牌块提供。 */
 :root {
-  --ifm-color-primary: #5ece71;
-  --ifm-color-primary-dark: #349b50;
-  --ifm-color-primary-darker: #31924c;
-  --ifm-color-primary-darkest: #29783e;
-  --ifm-color-primary-light: #40bd62;
-  --ifm-color-primary-lighter: #47c168;
-  --ifm-color-primary-lightest: #61ca7e;
   --ifm-code-font-size: 95%;
 }
 
@@ -256,4 +249,414 @@ figure img {
   .navbar__title {
     max-width: 3.6rem;
   }
+}
+
+/* ==========================================================================
+   Arena.ai Background Palette, Surface Hierarchy & Subtle Sheen System
+   Source tokens aligned with https://arena.ai/ (:root / .dark)
+   ========================================================================== */
+
+:root {
+  /* 1. Arena.ai 原生浅色语义令牌 (Warm Ivory Paper + Crisp Porcelain) */
+  --arena-surface-primary: #fcfaf8;       /* hsl(36 45% 98%) 主画布 & 侧边栏 */
+  --arena-surface-secondary: #ffffff;     /* hsl(0 0% 100%)  浮层卡片 & 搜索框 */
+  --arena-surface-tertiary: #f4f0eb;      /* hsl(33 31% 94%) 侧边栏选中 & 胶囊底 */
+  --arena-surface-floating: #fbf5ef;      /* hsl(33 60% 96%) 暖香槟柔光层 */
+  --arena-surface-raised: #f0ebe5;        /* hsl(33 28% 92%) 悬停加深态 */
+
+  --arena-border-faint: #eeedec;          /* hsl(30 5% 93%)  1px 极细分割线 */
+  --arena-border-medium: #e1dedb;         /* hsl(30 9% 87%)  卡片悬停/输入框边框 */
+  --arena-border-strong: #d8d4d0;         /* hsl(30 9% 83%)  强调边框 */
+
+  --arena-header-primary: #252523;        /* hsl(60 3% 14%)  标题色 & 主按钮 */
+  --arena-text-primary: #2e2b29;          /* hsl(24 6% 17%)  正文主色 (13.5:1) */
+  --arena-text-secondary: #413d39;        /* hsl(30 7% 24%)  次级正文 */
+  --arena-text-tertiary: #67625b;         /* hsl(35 6% 38%)  侧边栏常规项 & 目录 */
+  --arena-text-muted: #8b867e;            /* hsl(37 5% 52%)  日期与辅助元信息 */
+
+  --arena-link: #1d74c6;                  /* 正文链接色（兼顾 Arena 蓝与亮底 AA 对比度） */
+  --arena-link-hover: #155ca0;
+  --arena-cta-bg: #252523;
+  --arena-cta-hover: #3e3a37;
+  --arena-cta-fg: #fcfaf8;
+  --arena-status-green: #38a341;          /* hsl(125 49% 43%) */
+
+  /* 顶部环境丝绸柔光 (Ambient Silk Sheen) + 卡片边缘高光 */
+  --arena-page-sheen:
+    radial-gradient(85% 380px at 50% -40px, rgba(255, 255, 255, 0.95) 0%, rgba(251, 245, 239, 0.58) 46%, rgba(252, 250, 248, 0) 100%),
+    radial-gradient(50% 260px at 14% 0%, rgba(235, 176, 47, 0.055) 0%, rgba(252, 250, 248, 0) 75%);
+  --arena-dot-grid: radial-gradient(rgba(37, 37, 35, 0.055) 1px, transparent 1px);
+  --arena-navbar-glass: rgba(252, 250, 248, 0.84);
+  --arena-card-sheen-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 1px 2px rgba(46, 43, 41, 0.04),
+    0 6px 20px -6px rgba(46, 43, 41, 0.06);
+  --arena-card-hover-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 10px 26px -8px rgba(46, 43, 41, 0.11);
+
+  /* 2. 映射到 Docusaurus Infima 全局变量 */
+  --ifm-background-color: var(--arena-surface-primary);
+  --ifm-background-surface-color: var(--arena-surface-secondary);
+  --ifm-font-color-base: var(--arena-text-primary);
+  --ifm-font-color-secondary: var(--arena-text-tertiary);
+  --ifm-heading-color: var(--arena-header-primary);
+
+  --ifm-color-primary: #1d74c6;
+  --ifm-color-primary-dark: #1966af;
+  --ifm-color-primary-darker: #1760a5;
+  --ifm-color-primary-darkest: #134f88;
+  --ifm-color-primary-light: #2682d9;
+  --ifm-color-primary-lighter: #328be0;
+  --ifm-color-primary-lightest: #549fe5;
+  --ifm-link-color: var(--arena-link);
+  --ifm-link-hover-color: var(--arena-link-hover);
+
+  --ifm-toc-border-color: var(--arena-border-faint);
+  --ifm-hr-border-color: var(--arena-border-faint);
+  --ifm-table-border-color: var(--arena-border-medium);
+  --ifm-table-stripe-background: rgba(244, 240, 235, 0.55);
+  --ifm-code-background: var(--arena-surface-tertiary);
+  --ifm-blockquote-background-color: var(--arena-surface-tertiary);
+  --ifm-blockquote-border-left-width: 3px;
+  --ifm-blockquote-color: var(--arena-text-secondary);
+  --ifm-hover-overlay: var(--arena-surface-tertiary);
+
+  --ifm-menu-color: var(--arena-text-tertiary);
+  --ifm-menu-color-active: var(--arena-header-primary);
+  --ifm-menu-color-background-active: var(--arena-surface-tertiary);
+  --ifm-menu-color-background-hover: var(--arena-surface-tertiary);
+
+  --ifm-color-emphasis-100: #f4f0eb;
+  --ifm-color-emphasis-200: #eeedec;
+  --ifm-color-emphasis-300: #e1dedb;
+  --ifm-color-emphasis-400: #d8d4d0;
+  --ifm-color-emphasis-600: #8b867e;
+  --ifm-color-emphasis-700: #67625b;
+  --ifm-color-emphasis-800: #413d39;
+
+  --docusaurus-collapse-button-bg: transparent;
+  --docusaurus-collapse-button-bg-hover: var(--arena-surface-tertiary);
+
+  /* 3. 同步映射首页门户 (HomepagePortal --hp-*) 到 Arena 暖瓷光泽体系 */
+  --hp-surface: var(--arena-surface-secondary);
+  --hp-surface-subtle: var(--arena-surface-tertiary);
+  --hp-surface-hover: var(--arena-surface-raised);
+  --hp-border: var(--arena-border-faint);
+  --hp-border-strong: var(--arena-border-medium);
+  --hp-text: var(--arena-header-primary);
+  --hp-text-secondary: var(--arena-text-secondary);
+  --hp-text-muted: var(--arena-text-muted);
+  --hp-accent: var(--arena-link);
+  --hp-accent-soft: rgba(29, 116, 198, 0.09);
+  --hp-emerald: var(--arena-status-green);
+  --hp-emerald-soft: rgba(56, 163, 65, 0.14);
+  --hp-shadow-sm: var(--arena-card-sheen-shadow);
+  --hp-shadow-md: var(--arena-card-hover-shadow);
+  --hp-hero-bg:
+    radial-gradient(125% 140% at 0% 0%, rgba(235, 176, 47, 0.11) 0%, rgba(251, 245, 239, 0.86) 46%, #ffffff 100%);
+
+  /* 4. 同步 Algolia DocSearch 搜索框与弹窗 */
+  --docsearch-primary-color: var(--arena-link);
+  --docsearch-text-color: var(--arena-text-primary);
+  --docsearch-muted-color: var(--arena-text-muted);
+  --docsearch-container-background: rgba(37, 37, 35, 0.42);
+  --docsearch-modal-background: var(--arena-surface-primary);
+  --docsearch-searchbox-background: var(--arena-surface-tertiary);
+  --docsearch-searchbox-focus-background: var(--arena-surface-secondary);
+  --docsearch-hit-background: var(--arena-surface-secondary);
+  --docsearch-hit-color: var(--arena-text-primary);
+  --docsearch-footer-background: var(--arena-surface-secondary);
+}
+
+html[data-theme='dark'] {
+  /* 1. Arena.ai 原生暗色语义令牌 (Warm Obsidian Charcoal + Elevated Graphite) */
+  --arena-surface-primary: #252523;       /* hsl(60 3% 14%)    主画布 & 侧边栏 */
+  --arena-surface-secondary: #2c2b28;     /* hsl(45 4.8% 16.5%) 浮层卡片 */
+  --arena-surface-tertiary: #1b1a19;      /* hsl(30 3.8% 10.2%) 代码块深底 & 页脚 */
+  --arena-surface-floating: #221f1b;      /* hsl(35 12% 12%)   浮层菜单 */
+  --arena-surface-raised: #413c3a;        /* hsl(24 6% 24%)    侧边栏选中/悬停胶囊 */
+
+  --arena-border-faint: #413d39;          /* hsl(30 7% 24%) */
+  --arena-border-medium: #524c47;         /* hsl(30 7% 30%) */
+  --arena-border-strong: #5f5a54;         /* hsl(33 6% 35%) */
+
+  --arena-header-primary: #ffffff;        /* hsl(0 0% 100%) */
+  --arena-text-primary: #f4f0eb;          /* hsl(33 31% 94%)   暖羊皮纸白正文 (13.5:1) */
+  --arena-text-secondary: #e7e1da;        /* hsl(35 20% 88%) */
+  --arena-text-tertiary: #c7c2bc;         /* hsl(33 9% 76%) */
+  --arena-text-muted: #9c9891;            /* hsl(37 5% 59%) */
+
+  --arena-link: #299bff;                  /* hsl(208 100% 58%) */
+  --arena-link-hover: #5bb3ff;
+  --arena-cta-bg: #fcfaf8;
+  --arena-cta-hover: #f4f0eb;
+  --arena-cta-fg: #252523;
+  --arena-status-green: #41be4b;          /* hsl(125 49% 50%) */
+
+  /* 暗色顶部暖曜石环境光泽 + 卡片上沿 1px 微高光 (Specular Rim Light) */
+  --arena-page-sheen:
+    radial-gradient(85% 380px at 50% -50px, rgba(65, 60, 58, 0.52) 0%, rgba(233, 166, 44, 0.048) 44%, rgba(37, 37, 35, 0) 100%),
+    radial-gradient(50% 240px at 15% 0%, rgba(233, 166, 44, 0.04) 0%, rgba(37, 37, 35, 0) 75%);
+  --arena-dot-grid: radial-gradient(rgba(255, 255, 255, 0.075) 1px, transparent 1px);
+  --arena-navbar-glass: rgba(37, 37, 35, 0.84);
+  --arena-card-sheen-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.055),
+    0 2px 8px rgba(0, 0, 0, 0.24);
+  --arena-card-hover-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.09),
+    0 12px 28px -8px rgba(0, 0, 0, 0.48);
+
+  /* 2. Docusaurus 暗色变量映射 */
+  --ifm-background-color: var(--arena-surface-primary);
+  --ifm-background-surface-color: var(--arena-surface-secondary);
+  --ifm-font-color-base: var(--arena-text-primary);
+  --ifm-font-color-secondary: var(--arena-text-tertiary);
+  --ifm-heading-color: var(--arena-header-primary);
+
+  --ifm-color-primary: #299bff;
+  --ifm-color-primary-dark: #0a8cff;
+  --ifm-color-primary-darker: #0084f9;
+  --ifm-color-primary-darkest: #006dcd;
+  --ifm-color-primary-light: #48aaff;
+  --ifm-color-primary-lighter: #57b2ff;
+  --ifm-color-primary-lightest: #85c7ff;
+  --ifm-link-color: var(--arena-link);
+  --ifm-link-hover-color: var(--arena-link-hover);
+
+  --ifm-toc-border-color: var(--arena-border-faint);
+  --ifm-hr-border-color: var(--arena-border-faint);
+  --ifm-table-border-color: var(--arena-border-faint);
+  --ifm-table-stripe-background: rgba(27, 26, 25, 0.55);
+  --ifm-code-background: var(--arena-surface-raised);
+  --ifm-blockquote-background-color: rgba(44, 43, 40, 0.72);
+  --ifm-blockquote-color: var(--arena-text-secondary);
+  --ifm-hover-overlay: var(--arena-surface-raised);
+
+  --ifm-menu-color: var(--arena-text-tertiary);
+  --ifm-menu-color-active: var(--arena-header-primary);
+  --ifm-menu-color-background-active: var(--arena-surface-raised);
+  --ifm-menu-color-background-hover: rgba(65, 60, 58, 0.65);
+
+  --ifm-color-emphasis-100: #1b1a19;
+  --ifm-color-emphasis-200: #413d39;
+  --ifm-color-emphasis-300: #524c47;
+  --ifm-color-emphasis-400: #5f5a54;
+  --ifm-color-emphasis-600: #9c9891;
+  --ifm-color-emphasis-700: #c7c2bc;
+  --ifm-color-emphasis-800: #e7e1da;
+
+  --docusaurus-collapse-button-bg: transparent;
+  --docusaurus-collapse-button-bg-hover: var(--arena-surface-raised);
+
+  /* 3. 首页门户 (HomepagePortal --hp-*) 暗色同步 */
+  --hp-surface: var(--arena-surface-secondary);
+  --hp-surface-subtle: var(--arena-surface-tertiary);
+  --hp-surface-hover: var(--arena-surface-raised);
+  --hp-border: var(--arena-border-faint);
+  --hp-border-strong: var(--arena-border-medium);
+  --hp-text: var(--arena-header-primary);
+  --hp-text-secondary: var(--arena-text-secondary);
+  --hp-text-muted: var(--arena-text-muted);
+  --hp-accent: var(--arena-link);
+  --hp-accent-soft: rgba(41, 155, 255, 0.14);
+  --hp-emerald: var(--arena-status-green);
+  --hp-emerald-soft: rgba(65, 190, 75, 0.18);
+  --hp-shadow-sm: var(--arena-card-sheen-shadow);
+  --hp-shadow-md: var(--arena-card-hover-shadow);
+  --hp-hero-bg:
+    radial-gradient(125% 140% at 0% 0%, rgba(233, 166, 44, 0.12) 0%, rgba(65, 60, 58, 0.5) 48%, #2c2b28 100%);
+
+  /* 4. Algolia DocSearch 暗色同步 */
+  --docsearch-primary-color: var(--arena-link);
+  --docsearch-text-color: var(--arena-text-primary);
+  --docsearch-muted-color: var(--arena-text-muted);
+  --docsearch-container-background: rgba(15, 14, 13, 0.68);
+  --docsearch-modal-background: var(--arena-surface-primary);
+  --docsearch-searchbox-background: var(--arena-surface-tertiary);
+  --docsearch-searchbox-focus-background: var(--arena-surface-secondary);
+  --docsearch-hit-background: var(--arena-surface-secondary);
+  --docsearch-hit-color: var(--arena-text-primary);
+  --docsearch-footer-background: var(--arena-surface-tertiary);
+}
+
+/* ==========================================================================
+   全局画布环境光泽层 (Ambient Top Sheen + Subtle Fade Dot Matrix)
+   ========================================================================== */
+html,
+body {
+  background-color: var(--arena-surface-primary);
+}
+
+.main-wrapper {
+  position: relative;
+  isolation: isolate;
+  background-color: var(--arena-surface-primary);
+  background-image: var(--arena-page-sheen);
+  background-repeat: no-repeat;
+}
+
+/* 顶部渐隐微点阵纹理（复刻 arena.ai 的 radial-gradient 1px + mask-image 渐隐光泽） */
+.main-wrapper::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 340px;
+  pointer-events: none;
+  z-index: -1;
+  background-image: var(--arena-dot-grid);
+  background-size: 20px 20px;
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.65) 0%, transparent 100%);
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.65) 0%, transparent 100%);
+}
+
+/* ==========================================================================
+   顶部导航栏：半透明磨砂玻璃 + 1px 暖石细线（去除生硬阴影）
+   ========================================================================== */
+.navbar {
+  background-color: var(--arena-navbar-glass) !important;
+  -webkit-backdrop-filter: saturate(150%) blur(12px);
+  backdrop-filter: saturate(150%) blur(12px);
+  border-bottom: 1px solid var(--arena-border-faint);
+  box-shadow: none !important;
+}
+
+.navbar--sidebar-show {
+  background-color: var(--arena-surface-primary) !important;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+/* Algolia 搜索按钮对齐 Arena 胶囊输入框质感 */
+.DocSearch-Button {
+  background: var(--arena-surface-secondary) !important;
+  border: 1px solid var(--arena-border-medium) !important;
+  border-radius: 10px !important;
+  box-shadow: var(--arena-card-sheen-shadow) !important;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease !important;
+}
+
+.DocSearch-Button:hover {
+  border-color: var(--arena-border-strong) !important;
+  background: var(--arena-surface-secondary) !important;
+}
+
+/* ==========================================================================
+   左侧边栏：对齐 Arena.ai `bg-sidebar` + `rounded-md` 紧凑圆角胶囊选中态
+   ========================================================================== */
+.theme-doc-sidebar-container {
+  background-color: var(--arena-surface-primary);
+  border-right: 1px solid var(--arena-border-faint) !important;
+}
+
+.menu__link {
+  border-radius: 7px;
+  font-size: 0.9rem;
+  line-height: 1.35;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.menu__link--active:not(.menu__link--sublist) {
+  font-weight: 600;
+  background-color: var(--arena-surface-tertiary);
+  color: var(--arena-header-primary);
+}
+
+html[data-theme='dark'] .menu__link--active:not(.menu__link--sublist) {
+  background-color: var(--arena-surface-raised);
+}
+
+/* ==========================================================================
+   首页门户 (HomepagePortal) 按钮与卡片边缘微高光调优
+   ========================================================================== */
+.hp-hero {
+  box-shadow: var(--arena-card-sheen-shadow);
+}
+
+/* 主按钮对齐 Arena 标志性深墨黑 / 暖白反转 CTA */
+.hp-btn--primary {
+  background: var(--arena-cta-bg) !important;
+  color: var(--arena-cta-fg) !important;
+  border-color: var(--arena-cta-bg) !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.12) !important;
+}
+
+.hp-btn--primary:hover {
+  background: var(--arena-cta-hover) !important;
+  color: var(--arena-cta-fg) !important;
+  filter: none !important;
+}
+
+.hp-pill--active {
+  background: var(--arena-cta-bg) !important;
+  border-color: var(--arena-cta-bg) !important;
+  color: var(--arena-cta-fg) !important;
+}
+
+.hp-featured-card:hover,
+.hp-video-card:hover,
+.hp-repo-card:hover {
+  border-color: var(--arena-border-strong);
+}
+
+/* ==========================================================================
+   文档正文卡片、代码块、上下篇翻页卡与页脚统一暖色表面
+   ========================================================================== */
+/* 代码块外框：浅色纯瓷白卡片 / 深色曜石黑凹陷槽 + 1px 暖石边框 */
+div[class*='codeBlockContainer'] {
+  border: 1px solid var(--arena-border-faint);
+  border-radius: 12px;
+  box-shadow: var(--arena-card-sheen-shadow) !important;
+  overflow: hidden;
+}
+
+html[data-theme='light'] pre.prism-code,
+:root:not([data-theme='dark']) pre.prism-code {
+  background-color: #ffffff !important;
+}
+
+html[data-theme='dark'] pre.prism-code {
+  background-color: #1b1a19 !important;
+}
+
+/* 行内代码胶囊 */
+.markdown code:not(pre code) {
+  background-color: var(--arena-surface-tertiary);
+  border: 1px solid var(--arena-border-faint);
+  border-radius: 5px;
+  padding: 0.12rem 0.36rem;
+}
+
+/* 底部上一篇/下一篇卡片与分类索引卡片 */
+.pagination-nav__link,
+.card {
+  background-color: var(--arena-surface-secondary);
+  border: 1px solid var(--arena-border-faint) !important;
+  border-radius: 12px;
+  box-shadow: var(--arena-card-sheen-shadow) !important;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease;
+}
+
+.pagination-nav__link:hover,
+.card:hover {
+  border-color: var(--arena-border-strong) !important;
+  box-shadow: var(--arena-card-hover-shadow) !important;
+}
+
+/* 消除页脚默认冷灰蓝 (#303846)，融入 Arena 暖调体系 */
+.footer,
+.footer--dark {
+  --ifm-footer-background-color: var(--arena-surface-tertiary);
+  --ifm-footer-color: var(--arena-text-secondary);
+  --ifm-footer-title-color: var(--arena-header-primary);
+  --ifm-footer-link-color: var(--arena-text-tertiary);
+  --ifm-footer-link-hover-color: var(--arena-header-primary);
+  background-color: var(--arena-surface-tertiary) !important;
+  border-top: 1px solid var(--arena-border-faint);
+}
+
+/* 文字划选高亮对齐 Arena 暖金 / 翠绿调 */
+::selection {
+  background-color: rgba(244, 196, 6, 0.28);
+  color: var(--arena-header-primary);
 }
