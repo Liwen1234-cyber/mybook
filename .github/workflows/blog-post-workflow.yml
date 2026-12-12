@@ -1,9 +1,8 @@
 name: blog-post-workflow
 
 on:
-  # 2026-12-09 暂停：定时触发已关闭，只留手动按钮。恢复时取消下面两行注释即可。
-  # schedule:
-  #   - cron: '5 0 * * *' # 每 12 小时自动抓取订阅源
+  schedule:
+    - cron: '5 7,15,23 * * *' # 每日 3 次，排在 Trending 抓取之后 20 分钟错峰
   workflow_dispatch:
 
 # 与 YouTube / GitHub Trending 串行排队，杜绝并发写 docs/intro.md 冲突

@@ -1,10 +1,10 @@
 name: Deploy to GitHub Pages
 
 on:
-  # 2026-12-09 暂停：定时触发已关闭，只留手动按钮。恢复时取消下面三行注释即可。
-  # schedule:
-  #   # UTC 00:50 = 北京时间每天早上 08:50（排在 06:45 Trending / 08:00 Blog / 08:15 YouTube 全部完成后统一部署 1 次）
-  #   - cron: '50 0 * * *'
+  schedule:
+    # 每日 3 次：UTC 07:50 / 15:50 / 23:50 = 北京时间 15:50 / 23:50 / 07:50
+    # 排在同批 Trending / Blog / YouTube 抓取全部完成后统一部署
+    - cron: '50 7,15,23 * * *'
   workflow_dispatch: # 保留手动按钮，需要立即上线时点一下即可强制部署
 
 concurrency:
