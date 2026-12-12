@@ -27,8 +27,9 @@ jobs:
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
           comment_tag_name: "BLOG"
-          feed_list: "https://mobius.blog/feed/,http://feeds.feedburner.com/ruanyifeng/,https://stephenleng.com/cn/feed/,https://feeds.feedburner.com/initiative,https://spaces.ac.cn/feed,https://bltx.fyi/atom.xml"
-          feed_names: "mobius,ruanyifeng,stephenleng,est,sci_spaces,bltx"
+          # 2026-12-12 移除 bltx.fyi：该站全线 526（Cloudflare 回源 SSL 握手失败），恢复后把它的 feed 和名称加回来即可
+          feed_list: "https://mobius.blog/feed/,http://feeds.feedburner.com/ruanyifeng/,https://stephenleng.com/cn/feed/,https://feeds.feedburner.com/initiative,https://spaces.ac.cn/feed"
+          feed_names: "mobius,ruanyifeng,stephenleng,est,sci_spaces"
           date_format: "mmm d, yyyy"
           readme_path: "./docs/intro.md"
           max_post_count: 40
