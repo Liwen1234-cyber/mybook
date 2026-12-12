@@ -143,6 +143,10 @@ image: /img/social-card.png
 <!-- GITHUB:START -->
 ### All language
 
+* 【2026-12-12】[KKKKhazix / khazix-skills](https://github.com/KKKKhazix/khazix-skills) - 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
+* 【2026-12-12】[hindsightai / hindsight](https://github.com/hindsightai/hindsight) - Hindsight: Agent Memory That Learns
+* 【2026-12-12】[MiniMax-AI / minimax-code](https://github.com/MiniMax-AI/minimax-code) - MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
+* 【2026-12-12】[zed-industries / gpui](https://github.com/zed-industries/gpui) - A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
 * 【2026-12-08】[flectar / mail](https://github.com/flectar/mail) - Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
 * 【2026-12-07】[jesdga95 / basalt](https://github.com/jesdga95/basalt) - Local inference engine optimized for NVIDIA Blackwell
 * 【2026-12-07】[RinDig / icm-architect](https://github.com/RinDig/icm-architect) - Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
@@ -153,6 +157,9 @@ image: /img/social-card.png
 
 ### Python
 
+* 【2026-12-12】[google-research / harness2](https://github.com/google-research/harness2) - 
+* 【2026-12-12】[majidmanzarpour / threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) - Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.
+* 【2026-12-12】[usemoss / moss](https://github.com/usemoss/moss) - Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.
 * 【2026-12-08】[jaredpalmer / kev](https://github.com/jaredpalmer/kev) - Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and run on your own
 * 【2026-12-08】[ffroliva / gflow-cli](https://github.com/ffroliva/gflow-cli) - MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen images from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Free, MIT, on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google.
 * 【2026-12-08】[turboderp-org / exllamav3](https://github.com/turboderp-org/exllamav3) - An optimized quantization and inference library for running LLMs locally on modern consumer-class GPUs
@@ -166,6 +173,11 @@ image: /img/social-card.png
 
 ### TypeScript
 
+* 【2026-12-12】[genspark-ai / genoffice](https://github.com/genspark-ai/genoffice) - Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.
+* 【2026-12-12】[arduino / arduino-ide](https://github.com/arduino/arduino-ide) - Arduino IDE 2.x
+* 【2026-12-12】[AienTech / dossier](https://github.com/AienTech/dossier) - A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.
+* 【2026-12-12】[tradingview / lightweight-charts](https://github.com/tradingview/lightweight-charts) - Performant financial charts built with HTML5 canvas
+* 【2026-12-12】[netease-youdao / LobsterAI](https://github.com/netease-youdao/LobsterAI) - Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.
 * 【2026-12-08】[simplifaisoul / osiris](https://github.com/simplifaisoul/osiris) - Open Source Global Intelligence Platform - Real-Time OSINT Dashboard - A Palantir Alternative - 2nZNHm3Lr9umG3DVrzYwHgktwkuKuJRXqqRqs3ewpump
 * 【2026-12-08】[bookorbit / bookorbit](https://github.com/bookorbit/bookorbit) - BookOrbit: Your Reading Space
 * 【2026-12-07】[cheaper-inference / OmniRoute](https://github.com/cheaper-inference/OmniRoute) - ~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.
@@ -189,6 +201,11 @@ image: /img/social-card.png
 
 ### Go
 
+* 【2026-12-12】[yetone / magpie](https://github.com/yetone/magpie) - Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
+* 【2026-12-12】[HelixDB / helix-foundry](https://github.com/HelixDB/helix-foundry) - Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.
+* 【2026-12-12】[RuoJi6 / ARTEX](https://github.com/RuoJi6/ARTEX) - Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.
+* 【2026-12-12】[BaaRai / ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+* 【2026-12-12】[GitHubSecurityLab / gh-secure](https://github.com/GitHubSecurityLab/gh-secure) - A GitHub CLI extension to enable security features on repositories following best practices from GitHub Security Lab.
 * 【2026-12-08】[jundizhou / easy-stock](https://github.com/jundizhou/easy-stock) - A股 AI 投研
 * 【2026-12-06】[grafana / agento11y](https://github.com/grafana/agento11y) - Actually Useful Agent Observability
 * 【2026-12-06】[misakano7545 / workbuddy2api-panel](https://github.com/misakano7545/workbuddy2api-panel) - 把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支
@@ -197,6 +214,9 @@ image: /img/social-card.png
 
 ### Rust
 
+* 【2026-12-12】[jub0t / Concat](https://github.com/jub0t/Concat) - The open-source CapCut alternative (with MCP).
+* 【2026-12-12】[longbridge / gpui-kit](https://github.com/longbridge/gpui-kit) - Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
+* 【2026-12-12】[ShayanAbbas1 / dbdelve](https://github.com/ShayanAbbas1/dbdelve) - Fast and lightweight DB Client made in Rust and GPUI.
 * 【2026-12-08】[GeorgeXie2333 / usque-app](https://github.com/GeorgeXie2333/usque-app) - Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.
 * 【2026-12-08】[storytold / photocraft](https://github.com/storytold/photocraft) - PhotoCraft: An open-source photo editor written from scratch in pure Rust
 * 【2026-12-06】[xai-org / x-algorithm](https://github.com/xai-org/x-algorithm) - Algorithm powering the For You feed on X
@@ -215,6 +235,7 @@ image: /img/social-card.png
 
 ### C++
 
+* 【2026-12-12】[LingCore / WinShun](https://github.com/LingCore/WinShun) - Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-text search, clipboard history, MCP server. Everything/Listary alternative.
 * 【2026-12-06】[yuan278501381 / Tools3000](https://github.com/yuan278501381/Tools3000) - Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & &lt;2 MB viewer.
 
 ### C
@@ -226,8 +247,13 @@ image: /img/social-card.png
 * 【2026-12-05】[facebookincubator / muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk) - Open source SDK to build Muse gadgets
 * 【2026-12-05】[Gamer92000 / echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) - Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
 
+### Jupyter-Notebook
+
+* 【2026-12-12】[jsboige / CoursIA](https://github.com/jsboige/CoursIA) - Dépôt contenant les ressources et TPs d'un cours en IA en Python, C# et en Lean4
+
 ### HTML
 
+* 【2026-12-12】[nautilus-os / GUST](https://github.com/nautilus-os/GUST) - GUST is a powerful, modern web proxy designed by the Nautilus Labs dev team. It's a fully static, single HTML file, which allows it to be downloaded, shared, and distributed with ease, and with no reliance on serviceworkers, GUST can be used without the need to host it on an admin-blockable website. Join the Discord! https://discord.gg/Vvwf4rT5uF
 * 【2026-12-08】[chen-006 / meow-ai-arena](https://github.com/chen-006/meow-ai-arena) - AI 算法对抗大赛
 * 【2026-12-08】[frank890417 / taiwan-md](https://github.com/frank890417/taiwan-md) - 🇹🇼 讓全世界完整認識台灣 | An open-source, AI-friendly knowledge base about Taiwan
 * 【2026-12-06】[braedonsaunders / codeflow](https://github.com/braedonsaunders/codeflow) - Paste any GitHub URL → interactive architecture map. See how files connect, find what breaks if you change something. No install, no accounts — runs entirely in your browser.
