@@ -21,24 +21,37 @@ image: /img/social-card.png
 
 <ul>
 <!-- BLOG:START -->
-<li data-author="mobius" data-date="Nov 30, 2026"><a href="https://mobius.blog/26304.html">一小时内能完成什么？</a> - by mobius - Nov 30, 2026</li>
-<li data-author="mobius" data-date="Nov 29, 2026"><a href="https://mobius.blog/26316.html">≡ 022｜如何让分心分得更有效率？</a> - by mobius - Nov 29, 2026</li>
+<li data-author="mobius" data-date="Dec 12, 2026"><a href="https://mobius.blog/26472.html">面孔贩卖机</a> - by mobius - Dec 12, 2026</li>
+<li data-author="mobius" data-date="Dec 11, 2026"><a href="https://mobius.blog/26460.html">AI is 0 and 1, life is e.</a> - by mobius - Dec 11, 2026</li>
+<li data-author="ruanyifeng" data-date="Dec 10, 2026"><a href="https://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html">科技爱好者周刊（第 423 期）：密码学发生了什么事</a> - by ruanyifeng - Dec 10, 2026</li>
+<li data-author="sci_spaces" data-date="Dec 10, 2026"><a href="https://spaces.ac.cn/archives/12045">如何让GDN2更稳定一些？（三）</a> - by sci_spaces - Dec 10, 2026</li>
+<li data-author="mobius" data-date="Dec 10, 2026"><a href="https://mobius.blog/26450.html">没有爽文，看着好压抑</a> - by mobius - Dec 10, 2026</li>
+<li data-author="est" data-date="Dec 10, 2026"><a href="https://blog.est.im/2026/stderr-36">小路</a> - by est - Dec 10, 2026</li>
+<li data-author="mobius" data-date="Dec 9, 2026"><a href="https://mobius.blog/26442.html">以爱之名捆绑恶</a> - by mobius - Dec 9, 2026</li>
+<li data-author="mobius" data-date="Dec 8, 2026"><a href="https://mobius.blog/26434.html">起风了</a> - by mobius - Dec 8, 2026</li>
+<li data-author="est" data-date="Dec 7, 2026"><a href="https://blog.est.im/2026/stderr-35">父权解构之后，生物爹该何去何从</a> - by est - Dec 7, 2026</li>
+<li data-author="sci_spaces" data-date="Dec 7, 2026"><a href="https://spaces.ac.cn/archives/12042">最优截断阈值的Scaling Law</a> - by sci_spaces - Dec 7, 2026</li>
+<li data-author="mobius" data-date="Dec 7, 2026"><a href="https://mobius.blog/26383.html">少年白</a> - by mobius - Dec 7, 2026</li>
+<li data-author="mobius" data-date="Dec 6, 2026"><a href="https://mobius.blog/26417.html">又捧又杀</a> - by mobius - Dec 6, 2026</li>
+<li data-author="est" data-date="Dec 6, 2026"><a href="https://blog.est.im/2026/stdin-24">黄仁勋：我从不搞末位淘汰</a> - by est - Dec 6, 2026</li>
+<li data-author="mobius" data-date="Dec 6, 2026"><a href="https://mobius.blog/26387.html">≡ 023｜AI 对于写作真的有危害吗？</a> - by mobius - Dec 6, 2026</li>
+<li data-author="mobius" data-date="Dec 5, 2026"><a href="https://mobius.blog/26410.html">打码</a> - by mobius - Dec 5, 2026</li>
+<li data-author="sci_spaces" data-date="Dec 4, 2026"><a href="https://spaces.ac.cn/archives/12036">从子串到词：无监督分词的边界校准</a> - by sci_spaces - Dec 4, 2026</li>
+<li data-author="mobius" data-date="Dec 4, 2026"><a href="https://mobius.blog/26371.html">屎里有玉米很正常，但玉米沾屎就说不过去了</a> - by mobius - Dec 4, 2026</li>
+<li data-author="ruanyifeng" data-date="Dec 4, 2026"><a href="https://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html">科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI</a> - by ruanyifeng - Dec 4, 2026</li>
+<li data-author="sci_spaces" data-date="Dec 2, 2026"><a href="https://spaces.ac.cn/archives/12029">如何让GDN2更稳定一些？（二）</a> - by sci_spaces - Dec 2, 2026</li>
+<li data-author="est" data-date="Dec 2, 2026"><a href="https://blog.est.im/2026/stderr-34">LLMs are prokaryotes: AI slop as the Great Oxidation Event</a> - by est - Dec 2, 2026</li>
+<li data-author="est" data-date="Dec 2, 2026"><a href="https://blog.est.im/2026/stdin-23">假如没有两次世界大战</a> - by est - Dec 2, 2026</li>
+<li data-author="est" data-date="Dec 1, 2026"><a href="https://blog.est.im/2026/stderr-33">硅基 原核生命 的曙光</a> - by est - Dec 1, 2026</li>
+<li data-author="stephenleng" data-date="Nov 30, 2026"><a href="https://stephenleng.com/cn/jing-zhi-zhu-yi/">论精致主义</a> - by stephenleng - Nov 30, 2026</li>
 <li data-author="sci_spaces" data-date="Nov 28, 2026"><a href="https://spaces.ac.cn/archives/12024">Bytepiece 0.8.0：更高效的Unigram Tokenizer</a> - by sci_spaces - Nov 28, 2026</li>
-<li data-author="mobius" data-date="Nov 28, 2026"><a href="https://mobius.blog/26309.html">人们对 AI 的运用都快成假阳具插飞机杯了</a> - by mobius - Nov 28, 2026</li>
 <li data-author="est" data-date="Nov 27, 2026"><a href="https://blog.est.im/2026/stdout-43">Ladybird Browser Launch Options</a> - by est - Nov 27, 2026</li>
 <li data-author="est" data-date="Nov 27, 2026"><a href="https://blog.est.im/2026/stdout-42">Ladybird Browser Keyboard Shortcuts</a> - by est - Nov 27, 2026</li>
-<li data-author="mobius" data-date="Nov 27, 2026"><a href="https://mobius.blog/26300.html">被记忆覆盖的感情</a> - by mobius - Nov 27, 2026</li>
 <li data-author="ruanyifeng" data-date="Nov 27, 2026"><a href="https://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html">科技爱好者周刊（第 421 期）：AI 的疯狂造富</a> - by ruanyifeng - Nov 27, 2026</li>
-<li data-author="mobius" data-date="Nov 26, 2026"><a href="https://mobius.blog/26293.html">那个在夏天执意空调开28℃的人，会在冬天执意开窗通风吗？</a> - by mobius - Nov 26, 2026</li>
 <li data-author="est" data-date="Nov 25, 2026"><a href="https://blog.est.im/2026/stdin-22">说点什么</a> - by est - Nov 25, 2026</li>
-<li data-author="mobius" data-date="Nov 25, 2026"><a href="https://mobius.blog/26287.html">文具多才是创造“差生”的原因？</a> - by mobius - Nov 25, 2026</li>
-<li data-author="mobius" data-date="Nov 24, 2026"><a href="https://mobius.blog/26255.html">我真是个努力的人啊～</a> - by mobius - Nov 24, 2026</li>
 <li data-author="est" data-date="Nov 23, 2026"><a href="https://blog.est.im/2026/stderr-32">三种学习</a> - by est - Nov 23, 2026</li>
 <li data-author="est" data-date="Nov 23, 2026"><a href="https://blog.est.im/2026/stderr-31">2025 PISA 和 科举</a> - by est - Nov 23, 2026</li>
 <li data-author="sci_spaces" data-date="Nov 23, 2026"><a href="https://spaces.ac.cn/archives/12014">Muon背后的优化理论：1. 全量、随机与动量</a> - by sci_spaces - Nov 23, 2026</li>
-<li data-author="mobius" data-date="Nov 23, 2026"><a href="https://mobius.blog/26248.html">篱笆、女人和狗</a> - by mobius - Nov 23, 2026</li>
-<li data-author="mobius" data-date="Nov 22, 2026"><a href="https://mobius.blog/26236.html">≡ 021｜做饭是需要被看见的？</a> - by mobius - Nov 22, 2026</li>
-<li data-author="mobius" data-date="Nov 21, 2026"><a href="https://mobius.blog/26243.html">格斗游戏</a> - by mobius - Nov 21, 2026</li>
 <li data-author="est" data-date="Nov 20, 2026"><a href="https://blog.est.im/2026/stdin-21">Lean 证明意味着什么——黎曼猜想证明闲谈</a> - by est - Nov 20, 2026</li>
 <li data-author="ruanyifeng" data-date="Nov 20, 2026"><a href="https://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html">科技爱好者周刊（第 420 期）：最分心的一年</a> - by ruanyifeng - Nov 20, 2026</li>
 <li data-author="stephenleng" data-date="Nov 17, 2026"><a href="https://stephenleng.com/cn/nei-juan-tui-chu/">内卷的退出机制：以及为什么项飙是错误且危险的</a> - by stephenleng - Nov 17, 2026</li>
@@ -47,20 +60,7 @@ image: /img/social-card.png
 <li data-author="stephenleng" data-date="Nov 12, 2026"><a href="https://stephenleng.com/cn/nei-juan-you-ji-zhu-yi/">中国内卷式优绩主义的根源</a> - by stephenleng - Nov 12, 2026</li>
 <li data-author="sci_spaces" data-date="Nov 9, 2026"><a href="https://spaces.ac.cn/archives/12003">让炼丹更科学一些（十一）：无调度学习率新思路</a> - by sci_spaces - Nov 9, 2026</li>
 <li data-author="est" data-date="Nov 9, 2026"><a href="https://blog.est.im/2026/stdin-20">Minimal WebRTC handshake</a> - by est - Nov 9, 2026</li>
-<li data-author="ruanyifeng" data-date="Nov 5, 2026"><a href="https://www.ruanyifeng.com/blog/2026/11/weekly-issue-418.html">科技爱好者周刊（第 418 期）：如果科技停止在21世纪初</a> - by ruanyifeng - Nov 5, 2026</li>
-<li data-author="est" data-date="Nov 5, 2026"><a href="https://blog.est.im/2026/stdout-41">一键清理所有高科技水印工具 「蒸矢」for macOS</a> - by est - Nov 5, 2026</li>
-<li data-author="sci_spaces" data-date="Nov 1, 2026"><a href="https://spaces.ac.cn/archives/11993">平均之路：从Attention到TTT</a> - by sci_spaces - Nov 1, 2026</li>
-<li data-author="ruanyifeng" data-date="Oct 30, 2026"><a href="https://www.ruanyifeng.com/blog/2026/10/weekly-issue-417.html">科技爱好者周刊（第 417 期）：不要让 AI 代表你</a> - by ruanyifeng - Oct 30, 2026</li>
-<li data-author="sci_spaces" data-date="Oct 27, 2026"><a href="https://spaces.ac.cn/archives/11985">从参数对称性到有效学习率</a> - by sci_spaces - Oct 27, 2026</li>
-<li data-author="stephenleng" data-date="Oct 27, 2026"><a href="https://stephenleng.com/cn/ge-ren-chao-yue-wen-hua/">论个人超越于文化</a> - by stephenleng - Oct 27, 2026</li>
-<li data-author="ruanyifeng" data-date="Oct 23, 2026"><a href="https://www.ruanyifeng.com/blog/2026/10/weekly-issue-416.html">科技爱好者周刊（第 416 期）：编程已经面目全非</a> - by ruanyifeng - Oct 23, 2026</li>
-<li data-author="stephenleng" data-date="Oct 19, 2026"><a href="https://stephenleng.com/cn/jian-xie-qi-gao-bie/">间歇期与告别</a> - by stephenleng - Oct 19, 2026</li>
-<li data-author="sci_spaces" data-date="Oct 19, 2026"><a href="https://spaces.ac.cn/archives/11980">连续化 Softmax Attention</a> - by sci_spaces - Oct 19, 2026</li>
-<li data-author="sci_spaces" data-date="Oct 15, 2026"><a href="https://spaces.ac.cn/archives/11964">慢即是快：2. Adam的尽头还是Muon？</a> - by sci_spaces - Oct 15, 2026</li>
-<li data-author="stephenleng" data-date="Oct 12, 2026"><a href="https://stephenleng.com/cn/shi-chang-she-hui-jing-shen-cheng-guo/">市场社会是违反人类直觉的精神成果</a> - by stephenleng - Oct 12, 2026</li>
-<li data-author="est" data-date="Oct 12, 2026"><a href="https://blog.est.im/2026/stdout-40">HTML里的“宏”</a> - by est - Oct 12, 2026</li>
-<li data-author="est" data-date="Oct 11, 2026"><a href="https://blog.est.im/2026/stdout-39">浏览器点2下就能让小爱音箱播放http音乐！</a> - by est - Oct 11, 2026</li>
-<li data-author="sci_spaces" data-date="Oct 9, 2026"><a href="https://spaces.ac.cn/archives/11945">如何让GDN2更稳定一些？</a> - by sci_spaces - Oct 9, 2026</li><!-- BLOG:END -->
+<li data-author="ruanyifeng" data-date="Nov 5, 2026"><a href="https://www.ruanyifeng.com/blog/2026/11/weekly-issue-418.html">科技爱好者周刊（第 418 期）：如果科技停止在21世纪初</a> - by ruanyifeng - Nov 5, 2026</li><!-- BLOG:END -->
 </ul>
 
 ## 📹Latest VIDEOS
