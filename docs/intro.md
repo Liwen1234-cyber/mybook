@@ -75,6 +75,9 @@ image: /img/social-card.png
   </thead>
   <tbody>
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=-61vf5elaso"><img width="200px" src="https://i.ytimg.com/vi/-61vf5elaso/hqdefault.jpg" alt="梁杰财悲歌：一个华人厨师之死" /></a></td>
+<td><a href="https://www.youtube.com/watch?v=-61vf5elaso">梁杰财悲歌：一个华人厨师之死</a></td>
+<td>Dec 9, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=W-EmjMaNa8E"><img width="200px" src="https://i.ytimg.com/vi/W-EmjMaNa8E/hqdefault.jpg" alt="剑拔弩张：黄仁勋美国国会听证会精华版（中英字幕）" /></a></td>
 <td><a href="https://www.youtube.com/watch?v=W-EmjMaNa8E">剑拔弩张：黄仁勋美国国会听证会精华版（中英字幕）</a></td>
 <td>Dec 4, 2026</td></tr>
@@ -129,9 +132,6 @@ image: /img/social-card.png
 <tr><td><a href="https://www.youtube.com/watch?v=z6eYKpVrKzo"><img width="200px" src="https://i.ytimg.com/vi/z6eYKpVrKzo/hqdefault.jpg" alt="雨穴燒腦懸疑神作《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（上集）｜漢森白JW" /></a></td>
 <td><a href="https://www.youtube.com/watch?v=z6eYKpVrKzo">雨穴燒腦懸疑神作《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（上集）｜漢森白JW</a></td>
 <td>Sep 21, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=wf9NVaqU2g8"><img width="200px" src="https://i.ytimg.com/vi/wf9NVaqU2g8/hqdefault.jpg" alt="小仙女和告洋状：流氓获益、好人吃亏的社会形态是怎么形成的？" /></a></td>
-<td><a href="https://www.youtube.com/watch?v=wf9NVaqU2g8">小仙女和告洋状：流氓获益、好人吃亏的社会形态是怎么形成的？</a></td>
-<td>Sep 10, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Ct-mtWqV3Ro"><img width="200px" src="https://i.ytimg.com/vi/Ct-mtWqV3Ro/hqdefault.jpg" alt="Herdr Crash Course — Step-by-Step Setup" /></a></td>
 <td><a href="https://www.youtube.com/watch?v=Ct-mtWqV3Ro">Herdr Crash Course — Step-by-Step Setup</a></td>
 <td>Aug 27, 2026</td></tr><!-- YOUTUBE:END -->
