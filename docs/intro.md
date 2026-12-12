@@ -21,6 +21,7 @@ image: /img/social-card.png
 
 <ul>
 <!-- BLOG:START -->
+<li data-author="sci_spaces" data-date="Dec 12, 2026"><a href="https://spaces.ac.cn/archives/12048">Any-Gram：迈向任意阶的统计语言模型</a> - by sci_spaces - Dec 12, 2026</li>
 <li data-author="mobius" data-date="Dec 12, 2026"><a href="https://mobius.blog/26472.html">面孔贩卖机</a> - by mobius - Dec 12, 2026</li>
 <li data-author="mobius" data-date="Dec 11, 2026"><a href="https://mobius.blog/26460.html">AI is 0 and 1, life is e.</a> - by mobius - Dec 11, 2026</li>
 <li data-author="ruanyifeng" data-date="Dec 10, 2026"><a href="https://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html">科技爱好者周刊（第 423 期）：密码学发生了什么事</a> - by ruanyifeng - Dec 10, 2026</li>
@@ -59,8 +60,7 @@ image: /img/social-card.png
 <li data-author="ruanyifeng" data-date="Nov 13, 2026"><a href="https://www.ruanyifeng.com/blog/2026/11/weekly-issue-419.html">科技爱好者周刊（第 419 期）：机房来了，写字楼走了</a> - by ruanyifeng - Nov 13, 2026</li>
 <li data-author="stephenleng" data-date="Nov 12, 2026"><a href="https://stephenleng.com/cn/nei-juan-you-ji-zhu-yi/">中国内卷式优绩主义的根源</a> - by stephenleng - Nov 12, 2026</li>
 <li data-author="sci_spaces" data-date="Nov 9, 2026"><a href="https://spaces.ac.cn/archives/12003">让炼丹更科学一些（十一）：无调度学习率新思路</a> - by sci_spaces - Nov 9, 2026</li>
-<li data-author="est" data-date="Nov 9, 2026"><a href="https://blog.est.im/2026/stdin-20">Minimal WebRTC handshake</a> - by est - Nov 9, 2026</li>
-<li data-author="ruanyifeng" data-date="Nov 5, 2026"><a href="https://www.ruanyifeng.com/blog/2026/11/weekly-issue-418.html">科技爱好者周刊（第 418 期）：如果科技停止在21世纪初</a> - by ruanyifeng - Nov 5, 2026</li><!-- BLOG:END -->
+<li data-author="est" data-date="Nov 9, 2026"><a href="https://blog.est.im/2026/stdin-20">Minimal WebRTC handshake</a> - by est - Nov 9, 2026</li><!-- BLOG:END -->
 </ul>
 
 ## 📹Latest VIDEOS
