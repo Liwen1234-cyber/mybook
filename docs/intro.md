@@ -21,6 +21,8 @@ image: /img/social-card.png
 
 <ul>
 <!-- BLOG:START -->
+<li data-author="est" data-date="Dec 13, 2026"><a href="https://blog.est.im/2026/stdin-25">gpt-6.3 和 GTA6</a> - by est - Dec 13, 2026</li>
+<li data-author="mobius" data-date="Dec 13, 2026"><a href="https://mobius.blog/26479.html">≡ 024｜帮你筛选好“优质内容”的服务究竟有没有用？</a> - by mobius - Dec 13, 2026</li>
 <li data-author="sci_spaces" data-date="Dec 12, 2026"><a href="https://spaces.ac.cn/archives/12048">Any-Gram：迈向任意阶的统计语言模型</a> - by sci_spaces - Dec 12, 2026</li>
 <li data-author="mobius" data-date="Dec 12, 2026"><a href="https://mobius.blog/26472.html">面孔贩卖机</a> - by mobius - Dec 12, 2026</li>
 <li data-author="mobius" data-date="Dec 11, 2026"><a href="https://mobius.blog/26460.html">AI is 0 and 1, life is e.</a> - by mobius - Dec 11, 2026</li>
@@ -38,7 +40,6 @@ image: /img/social-card.png
 <li data-author="mobius" data-date="Dec 6, 2026"><a href="https://mobius.blog/26387.html">≡ 023｜AI 对于写作真的有危害吗？</a> - by mobius - Dec 6, 2026</li>
 <li data-author="mobius" data-date="Dec 5, 2026"><a href="https://mobius.blog/26410.html">打码</a> - by mobius - Dec 5, 2026</li>
 <li data-author="sci_spaces" data-date="Dec 4, 2026"><a href="https://spaces.ac.cn/archives/12036">从子串到词：无监督分词的边界校准</a> - by sci_spaces - Dec 4, 2026</li>
-<li data-author="mobius" data-date="Dec 4, 2026"><a href="https://mobius.blog/26371.html">屎里有玉米很正常，但玉米沾屎就说不过去了</a> - by mobius - Dec 4, 2026</li>
 <li data-author="ruanyifeng" data-date="Dec 4, 2026"><a href="https://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html">科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI</a> - by ruanyifeng - Dec 4, 2026</li>
 <li data-author="sci_spaces" data-date="Dec 2, 2026"><a href="https://spaces.ac.cn/archives/12029">如何让GDN2更稳定一些？（二）</a> - by sci_spaces - Dec 2, 2026</li>
 <li data-author="est" data-date="Dec 2, 2026"><a href="https://blog.est.im/2026/stderr-34">LLMs are prokaryotes: AI slop as the Great Oxidation Event</a> - by est - Dec 2, 2026</li>
@@ -59,8 +60,7 @@ image: /img/social-card.png
 <li data-author="sci_spaces" data-date="Nov 17, 2026"><a href="https://spaces.ac.cn/archives/12010">最佳学习率调度的变分估计</a> - by sci_spaces - Nov 17, 2026</li>
 <li data-author="ruanyifeng" data-date="Nov 13, 2026"><a href="https://www.ruanyifeng.com/blog/2026/11/weekly-issue-419.html">科技爱好者周刊（第 419 期）：机房来了，写字楼走了</a> - by ruanyifeng - Nov 13, 2026</li>
 <li data-author="stephenleng" data-date="Nov 12, 2026"><a href="https://stephenleng.com/cn/nei-juan-you-ji-zhu-yi/">中国内卷式优绩主义的根源</a> - by stephenleng - Nov 12, 2026</li>
-<li data-author="sci_spaces" data-date="Nov 9, 2026"><a href="https://spaces.ac.cn/archives/12003">让炼丹更科学一些（十一）：无调度学习率新思路</a> - by sci_spaces - Nov 9, 2026</li>
-<li data-author="est" data-date="Nov 9, 2026"><a href="https://blog.est.im/2026/stdin-20">Minimal WebRTC handshake</a> - by est - Nov 9, 2026</li><!-- BLOG:END -->
+<li data-author="sci_spaces" data-date="Nov 9, 2026"><a href="https://spaces.ac.cn/archives/12003">让炼丹更科学一些（十一）：无调度学习率新思路</a> - by sci_spaces - Nov 9, 2026</li><!-- BLOG:END -->
 </ul>
 
 ## 📹Latest VIDEOS
