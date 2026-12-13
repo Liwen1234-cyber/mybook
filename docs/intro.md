@@ -75,6 +75,9 @@ image: /img/social-card.png
   </thead>
   <tbody>
 <!-- YOUTUBE:START -->
+<tr><td><a href="https://www.youtube.com/watch?v=eDfqTw7BPr4"><img width="200px" src="https://i.ytimg.com/vi/eDfqTw7BPr4/hqdefault.jpg" alt="美国华人大游行：他们都想说什么？" /></a></td>
+<td><a href="https://www.youtube.com/watch?v=eDfqTw7BPr4">美国华人大游行：他们都想说什么？</a></td>
+<td>Dec 13, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=-61vf5elaso"><img width="200px" src="https://i.ytimg.com/vi/-61vf5elaso/hqdefault.jpg" alt="梁杰财悲歌：一个华人厨师之死" /></a></td>
 <td><a href="https://www.youtube.com/watch?v=-61vf5elaso">梁杰财悲歌：一个华人厨师之死</a></td>
 <td>Dec 9, 2026</td></tr>
@@ -122,9 +125,6 @@ image: /img/social-card.png
 <td>Sep 28, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=Y2KBwB9nbbM"><img width="200px" src="https://i.ytimg.com/vi/Y2KBwB9nbbM/hqdefault.jpg" alt="所有線索終於連上了！雨穴懸疑推理《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（下集）｜漢森白JW" /></a></td>
 <td><a href="https://www.youtube.com/watch?v=Y2KBwB9nbbM">所有線索終於連上了！雨穴懸疑推理《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（下集）｜漢森白JW</a></td>
-<td>Sep 25, 2026</td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=F24wItiYYNs"><img width="200px" src="https://i.ytimg.com/vi/F24wItiYYNs/hqdefault.jpg" alt="中美共治：习川会后的国际新秩序" /></a></td>
-<td><a href="https://www.youtube.com/watch?v=F24wItiYYNs">中美共治：习川会后的国际新秩序</a></td>
 <td>Sep 25, 2026</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=N6PiRZVM4gc"><img width="200px" src="https://i.ytimg.com/vi/N6PiRZVM4gc/hqdefault.jpg" alt="細思極恐！雨穴懸疑推理《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（中集）｜漢森白JW" /></a></td>
 <td><a href="https://www.youtube.com/watch?v=N6PiRZVM4gc">細思極恐！雨穴懸疑推理《怪地圖謎案》漫畫+解説！沉浸式懸疑推理（中集）｜漢森白JW</a></td>
