@@ -21,6 +21,7 @@ image: /img/social-card.png
 
 <ul>
 <!-- BLOG:START -->
+<li data-author="mobius" data-date="Dec 14, 2026"><a href="https://mobius.blog/26558.html">莫比乌斯在 ChatGPT 算法里的 2026 年</a> - by mobius - Dec 14, 2026</li>
 <li data-author="est" data-date="Dec 13, 2026"><a href="https://blog.est.im/2026/stdin-25">gpt-6.3 和 GTA6</a> - by est - Dec 13, 2026</li>
 <li data-author="mobius" data-date="Dec 13, 2026"><a href="https://mobius.blog/26479.html">≡ 024｜帮你筛选好“优质内容”的服务究竟有没有用？</a> - by mobius - Dec 13, 2026</li>
 <li data-author="sci_spaces" data-date="Dec 12, 2026"><a href="https://spaces.ac.cn/archives/12048">Any-Gram：迈向任意阶的统计语言模型</a> - by sci_spaces - Dec 12, 2026</li>
@@ -38,7 +39,6 @@ image: /img/social-card.png
 <li data-author="mobius" data-date="Dec 6, 2026"><a href="https://mobius.blog/26417.html">又捧又杀</a> - by mobius - Dec 6, 2026</li>
 <li data-author="est" data-date="Dec 6, 2026"><a href="https://blog.est.im/2026/stdin-24">黄仁勋：我从不搞末位淘汰</a> - by est - Dec 6, 2026</li>
 <li data-author="mobius" data-date="Dec 6, 2026"><a href="https://mobius.blog/26387.html">≡ 023｜AI 对于写作真的有危害吗？</a> - by mobius - Dec 6, 2026</li>
-<li data-author="mobius" data-date="Dec 5, 2026"><a href="https://mobius.blog/26410.html">打码</a> - by mobius - Dec 5, 2026</li>
 <li data-author="sci_spaces" data-date="Dec 4, 2026"><a href="https://spaces.ac.cn/archives/12036">从子串到词：无监督分词的边界校准</a> - by sci_spaces - Dec 4, 2026</li>
 <li data-author="ruanyifeng" data-date="Dec 4, 2026"><a href="https://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html">科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI</a> - by ruanyifeng - Dec 4, 2026</li>
 <li data-author="sci_spaces" data-date="Dec 2, 2026"><a href="https://spaces.ac.cn/archives/12029">如何让GDN2更稳定一些？（二）</a> - by sci_spaces - Dec 2, 2026</li>
