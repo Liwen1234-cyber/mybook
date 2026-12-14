@@ -133,6 +133,45 @@ figure img {
     white-space: nowrap;
   }
 
+  /*
+   * Docusaurus v3 会在 <996px 时把 NavbarMobileSidebar 渲染进 DOM，
+   * 抽屉本体是一张 fixed 卡片；必须显式给它视口高度，否则它会按内容
+   * （只有一个 60px 顶栏）收缩成 59px，菜单项被 overflow 裁掉，看起来
+   * 就是“点开了但没东西”。同时让两个横向面板继承剩余高度并独立滚动。
+   */
+  .navbar.navbar-sidebar--show .navbar-sidebar {
+    height: 100vh;
+    height: 100dvh;
+    max-height: none;
+    overflow: hidden !important;
+  }
+
+  .navbar.navbar-sidebar--show .navbar-sidebar__items {
+    flex: 1 1 auto;
+    min-height: 0;
+    height: calc(100vh - var(--ifm-navbar-height));
+    height: calc(100dvh - var(--ifm-navbar-height));
+    overflow: hidden;
+  }
+
+  .navbar.navbar-sidebar--show .navbar-sidebar__item {
+    height: 100%;
+    min-height: 0;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* 无文档侧栏页面的快捷入口浮层：盖在空白 secondary 面板之上。 */
+  .navbar-sidebar__quick-links-fallback {
+    position: absolute;
+    inset: var(--ifm-navbar-height) 0 0 0;
+    z-index: 2;
+    padding: 0.5rem;
+    background: var(--ifm-background-surface-color);
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
   /* Quick links pinned at top of mobile docs sidebar */
   .mobile-quick-links {
     margin: 0 0 0.35rem;
