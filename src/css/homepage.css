@@ -161,7 +161,7 @@
 
 @media (max-width: 768px) {
   .hp-featured-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -394,7 +394,7 @@
 /* 视频卡片网格（替代原有的窄乱 Table） */
 .hp-video-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(230px, 100%), 1fr));
   gap: 1rem;
   margin-bottom: 1.75rem;
 }
@@ -493,7 +493,7 @@
 /* GitHub Trending 仓库网格 */
 .hp-repo-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
   gap: 0.85rem;
 }
 

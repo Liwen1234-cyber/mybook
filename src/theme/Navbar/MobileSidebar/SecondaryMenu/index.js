@@ -22,8 +22,13 @@ function SecondaryMenuBackButton(props) {
 export default function NavbarMobileSidebarSecondaryMenu() {
   const isPrimaryMenuEmpty = useThemeConfig().navbar.items.length === 0;
   const secondaryMenu = useNavbarSecondaryMenu();
+  const {content} = secondaryMenu;
   const mobileSidebar = useNavbarMobileSidebar();
   const close = () => mobileSidebar.toggle();
+
+  if (!content) {
+    return null;
+  }
 
   return (
     <>
@@ -47,7 +52,7 @@ export default function NavbarMobileSidebarSecondaryMenu() {
           </a>
         </li>
       </ul>
-      {secondaryMenu.content}
+      {content}
     </>
   );
 }
