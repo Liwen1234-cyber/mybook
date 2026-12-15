@@ -136,8 +136,12 @@ figure img {
   /*
    * Docusaurus v3 会在 <996px 时把 NavbarMobileSidebar 渲染进 DOM，
    * 抽屉本体是一张 fixed 卡片；必须显式给它视口高度，否则它会按内容
-   * （只有一个 60px 顶栏）收缩成 59px，菜单项被 overflow 裁掉，看起来
-   * 就是“点开了但没东西”。同时让两个横向面板继承剩余高度并独立滚动。
+   * （只有一个 60px 顶栏）收缩成 59px，菜单项被裁掉，看起来就是
+   * “点开了但没东西”。
+   *
+   * 注意：不要给 .navbar-sidebar__items 设置 overflow: hidden。
+   * 该容器会被 translateX(-100%) 平移，secondary 面板位于容器右半侧；
+   * 设置裁切后 secondary 面板会被裁掉，打开抽屉只剩空白。
    */
   .navbar.navbar-sidebar--show .navbar-sidebar {
     height: 100vh;
@@ -146,28 +150,9 @@ figure img {
     overflow: hidden !important;
   }
 
-  .navbar.navbar-sidebar--show .navbar-sidebar__items {
-    flex: 1 1 auto;
-    min-height: 0;
-    height: calc(100vh - var(--ifm-navbar-height));
-    height: calc(100dvh - var(--ifm-navbar-height));
-    overflow: hidden;
-  }
-
   .navbar.navbar-sidebar--show .navbar-sidebar__item {
     height: 100%;
     min-height: 0;
-    overflow-y: auto;
-    -webkit-overflow-scrolling: touch;
-  }
-
-  /* 无文档侧栏页面的快捷入口浮层：盖在空白 secondary 面板之上。 */
-  .navbar-sidebar__quick-links-fallback {
-    position: absolute;
-    inset: var(--ifm-navbar-height) 0 0 0;
-    z-index: 2;
-    padding: 0.5rem;
-    background: var(--ifm-background-surface-color);
     overflow-y: auto;
     -webkit-overflow-scrolling: touch;
   }
