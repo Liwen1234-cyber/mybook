@@ -143,6 +143,7 @@ image: /img/social-card.png
 <!-- GITHUB:START -->
 ### All language
 
+* 【2026-12-16】[danieldaeschle / rusty-teams](https://github.com/danieldaeschle/rusty-teams) - A fast, native Microsoft Teams chat client.
 * 【2026-12-12】[KKKKhazix / khazix-skills](https://github.com/KKKKhazix/khazix-skills) - 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
 * 【2026-12-12】[hindsightai / hindsight](https://github.com/hindsightai/hindsight) - Hindsight: Agent Memory That Learns
 * 【2026-12-12】[MiniMax-AI / minimax-code](https://github.com/MiniMax-AI/minimax-code) - MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
@@ -184,6 +185,8 @@ image: /img/social-card.png
 
 ### TypeScript
 
+* 【2026-12-16】[konvajs / konva](https://github.com/konvajs/konva) - Konva.js is an HTML5 Canvas JavaScript framework for interactive graphics, design editors, whiteboards, and diagrams. Scene graph with events, drag and drop, transforms, animations, and export.
+* 【2026-12-16】[ocsjs / ocsjs](https://github.com/ocsjs/ocsjs) - OCS 网课助手，刷课脚本，网课脚本，帮助大学生解决网课难题，支持【超星学习通】【知道智慧树】【职教云】【智慧职教】【中国大学MOOC】等网课 ， 可以在 脚本猫 以及 油猴 等开源脚本管理器下运行。
 * 【2026-12-15】[arjun988 / blender-skills](https://github.com/arjun988/blender-skills) - 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -&gt; MCP-powered production pipeline from blockout to engine export.
 * 【2026-12-15】[callstack / agent-device](https://github.com/callstack/agent-device) - Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud.
 * 【2026-12-15】[koush / scrypted](https://github.com/koush/scrypted) - Scrypted is a high performance video integration and automation platform
@@ -229,6 +232,7 @@ image: /img/social-card.png
 
 ### Go
 
+* 【2026-12-16】[razeencheng / iosbackup](https://github.com/razeencheng/iosbackup) - A self-hosted iPhone/iPad backup tool for NAS/Linux, with USB/Wi-Fi support, scheduled backups, encryption, and notifications. 丨 自托管的 iPhone/iPad 备份工具，通过 USB 或 Wi-Fi 备份到 NAS/Linux，支持定时备份、加密和通知。
 * 【2026-12-14】[d2lang / d2](https://github.com/d2lang/d2) - D2 is a modern diagram scripting language that turns text to diagrams.
 * 【2026-12-12】[yetone / magpie](https://github.com/yetone/magpie) - Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
 * 【2026-12-12】[HelixDB / helix-foundry](https://github.com/HelixDB/helix-foundry) - Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.
@@ -244,6 +248,7 @@ image: /img/social-card.png
 
 ### Rust
 
+* 【2026-12-16】[NextAgentX / qoder-trae-workbuddy-switch](https://github.com/NextAgentX/qoder-trae-workbuddy-switch) - WorkBuddy / Trae / Qoder国内和国际版账号切换桌面 App（Tauri），支持积分到期监控/签到/转Api。 WorkBuddy / Trae / Qoder domestic and international version account switching desktop app (Tauri), supports points expiration monitoring / check-in / transfer to API.
 * 【2026-12-15】[cube-js / cube](https://github.com/cube-js/cube) - 📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics
 * 【2026-12-14】[verus-lang / verus](https://github.com/verus-lang/verus) - Verified Rust for low-level systems code
 * 【2026-12-12】[jub0t / Concat](https://github.com/jub0t/Concat) - The open-source CapCut alternative (with MCP).
@@ -265,6 +270,8 @@ image: /img/social-card.png
 
 ### Java
 
+* 【2026-12-16】[terrakube-io / terrakube](https://github.com/terrakube-io/terrakube) - Open source IaC Automation and Collaboration Software.
+* 【2026-12-16】[SysAdminDoc / HushFacebook](https://github.com/SysAdminDoc/HushFacebook) - Hushfacebook Morphe patches for Facebook. Hide ads, suggested posts, save videos and photos, tune playback and Reels, and use a focused Marketplace mode, and much more.
 * 【2026-12-15】[ghorbelhamdi / buddy-android](https://github.com/ghorbelhamdi/buddy-android) - Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.
 * 【2026-12-15】[hxreborn / morphe-patches](https://github.com/hxreborn/morphe-patches) - 🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.
 * 【2026-12-15】[Leviidev / Husk](https://github.com/Leviidev/Husk) - Run Android on iOS. Natively or Emulated.
@@ -275,6 +282,7 @@ image: /img/social-card.png
 
 ### C++
 
+* 【2026-12-16】[DanielSWolf / rhubarb-lip-sync](https://github.com/DanielSWolf/rhubarb-lip-sync) - Rhubarb Lip Sync is a command-line tool that automatically creates 2D mouth animation from voice recordings. You can use it for characters in computer games, in animated cartoons, or in any other project that requires animating mouths based on existing recordings.
 * 【2026-12-15】[NuoRan / GameScrcpy](https://github.com/NuoRan/GameScrcpy) - 在 Windows 上用键盘、鼠标和手柄玩安卓手机游戏：低延迟投屏、键位映射、蓝图与 TypeScript 逻辑。Play Android games on Windows with a keyboard, a mouse and a gamepad.
 * 【2026-12-15】[mw00 / project-maya](https://github.com/mw00/project-maya) - Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.
 * 【2026-12-15】[nyosegawa / speech.cpp](https://github.com/nyosegawa/speech.cpp) - Speech synthesis, speech recognition and voice activity detection for voice conversation, in C++ on ggml: Qwen3-TTS, Irodori-TTS, Qwen3-ASR, ReazonSpeech, parakeet and Silero VAD on Metal, Vulkan and the CPU, with an OpenAI-compatible server and live transcription.
@@ -284,6 +292,8 @@ image: /img/social-card.png
 
 ### C
 
+* 【2026-12-16】[shirudo-dev / shirudo](https://github.com/shirudo-dev/shirudo) - eBPF-based security platform
+* 【2026-12-16】[PureDarwin / PureDarwin](https://github.com/PureDarwin/PureDarwin) - Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.
 * 【2026-12-15】[iDroid-Project / openiBoot](https://github.com/iDroid-Project/openiBoot) - Collaborative development of openiBoot for the iDroid Project
 * 【2026-12-15】[daijro / camoucat](https://github.com/daijro/camoucat) - 🐱 Anti-detect browser based on Mozilla's Firefox
 * 【2026-12-15】[X-F1REBALL-X / HearBridge-PS5](https://github.com/X-F1REBALL-X/HearBridge-PS5) - Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5
@@ -301,6 +311,7 @@ image: /img/social-card.png
 
 ### HTML
 
+* 【2026-12-16】[open-knowledge-format / open-knowledge-format](https://github.com/open-knowledge-format/open-knowledge-format) - 
 * 【2026-12-15】[UnderleveledBuilder / awesome-short-drama-skills](https://github.com/UnderleveledBuilder/awesome-short-drama-skills) - AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedance / 可灵 / MiniMax 视频提示词，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for AI short drama, micro drama / microdrama, vertical drama and manju (AI comic drama): screenwriting, storyboards, Seedance / Kling / MiniMax video prompts
 * 【2026-12-12】[nautilus-os / GUST](https://github.com/nautilus-os/GUST) - GUST is a powerful, modern web proxy designed by the Nautilus Labs dev team. It's a fully static, single HTML file, which allows it to be downloaded, shared, and distributed with ease, and with no reliance on serviceworkers, GUST can be used without the need to host it on an admin-blockable website. Join the Discord! https://discord.gg/Vvwf4rT5uF
 * 【2026-12-12】[Vxtzq / CrowdGPT](https://github.com/Vxtzq/CrowdGPT) - CrowdGPT is an opensource framework that aims to train AI without any datacenters
