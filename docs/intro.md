@@ -21,6 +21,7 @@ image: /img/social-card.png
 
 <ul>
 <!-- BLOG:START -->
+<li data-author="est" data-date="Dec 15, 2026"><a href="https://blog.est.im/2026/stdout-44">Goodbye, Douban</a> - by est - Dec 15, 2026</li>
 <li data-author="mobius" data-date="Dec 15, 2026"><a href="https://mobius.blog/26567.html">致歉信（2026 年版）</a> - by mobius - Dec 15, 2026</li>
 <li data-author="mobius" data-date="Dec 14, 2026"><a href="https://mobius.blog/26558.html">莫比乌斯在 ChatGPT 算法里的 2026 年</a> - by mobius - Dec 14, 2026</li>
 <li data-author="est" data-date="Dec 13, 2026"><a href="https://blog.est.im/2026/stdin-25">gpt-6.3 和 GTA6</a> - by est - Dec 13, 2026</li>
@@ -46,7 +47,7 @@ image: /img/social-card.png
 <li data-author="est" data-date="Dec 2, 2026"><a href="https://blog.est.im/2026/stdin-23">假如没有两次世界大战</a> - by est - Dec 2, 2026</li>
 <li data-author="est" data-date="Dec 1, 2026"><a href="https://blog.est.im/2026/stderr-33">硅基 原核生命 的曙光</a> - by est - Dec 1, 2026</li>
 <li data-author="stephenleng" data-date="Nov 30, 2026"><a href="https://stephenleng.com/cn/jing-zhi-zhu-yi/">论精致主义</a> - by stephenleng - Nov 30, 2026</li>
-<li data-author="sci_spaces" data-date="Nov 28, 2026"><a href="https://spaces.ac.cn/archives/12024">Bytepiece 0.8.0：更高效的Unigram Tokenizer</a> - by sci_spaces - Nov 28, 2026</li>
+<li data-author="sci_spaces" data-date="Nov 28, 2026"><a href="https://spaces.ac.cn/archives/12024">BytePiece 0.8.0：更高效的Unigram Tokenizer</a> - by sci_spaces - Nov 28, 2026</li>
 <li data-author="est" data-date="Nov 27, 2026"><a href="https://blog.est.im/2026/stdout-43">Ladybird Browser Launch Options</a> - by est - Nov 27, 2026</li>
 <li data-author="est" data-date="Nov 27, 2026"><a href="https://blog.est.im/2026/stdout-42">Ladybird Browser Keyboard Shortcuts</a> - by est - Nov 27, 2026</li>
 <li data-author="ruanyifeng" data-date="Nov 27, 2026"><a href="https://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html">科技爱好者周刊（第 421 期）：AI 的疯狂造富</a> - by ruanyifeng - Nov 27, 2026</li>
@@ -59,8 +60,7 @@ image: /img/social-card.png
 <li data-author="stephenleng" data-date="Nov 17, 2026"><a href="https://stephenleng.com/cn/nei-juan-tui-chu/">内卷的退出机制：以及为什么项飙是错误且危险的</a> - by stephenleng - Nov 17, 2026</li>
 <li data-author="sci_spaces" data-date="Nov 17, 2026"><a href="https://spaces.ac.cn/archives/12010">最佳学习率调度的变分估计</a> - by sci_spaces - Nov 17, 2026</li>
 <li data-author="ruanyifeng" data-date="Nov 13, 2026"><a href="https://www.ruanyifeng.com/blog/2026/11/weekly-issue-419.html">科技爱好者周刊（第 419 期）：机房来了，写字楼走了</a> - by ruanyifeng - Nov 13, 2026</li>
-<li data-author="stephenleng" data-date="Nov 12, 2026"><a href="https://stephenleng.com/cn/nei-juan-you-ji-zhu-yi/">中国内卷式优绩主义的根源</a> - by stephenleng - Nov 12, 2026</li>
-<li data-author="sci_spaces" data-date="Nov 9, 2026"><a href="https://spaces.ac.cn/archives/12003">让炼丹更科学一些（十一）：无调度学习率新思路</a> - by sci_spaces - Nov 9, 2026</li><!-- BLOG:END -->
+<li data-author="stephenleng" data-date="Nov 12, 2026"><a href="https://stephenleng.com/cn/nei-juan-you-ji-zhu-yi/">中国内卷式优绩主义的根源</a> - by stephenleng - Nov 12, 2026</li><!-- BLOG:END -->
 </ul>
 
 ## 📹Latest VIDEOS
