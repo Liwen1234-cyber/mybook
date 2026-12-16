@@ -21,6 +21,7 @@ image: /img/social-card.png
 
 <ul>
 <!-- BLOG:START -->
+<li data-author="mobius" data-date="Dec 16, 2026"><a href="https://mobius.blog/26663.html">亲情真的是英雄的软肋吗？</a> - by mobius - Dec 16, 2026</li>
 <li data-author="est" data-date="Dec 15, 2026"><a href="https://blog.est.im/2026/stdout-44">Goodbye, Douban</a> - by est - Dec 15, 2026</li>
 <li data-author="mobius" data-date="Dec 15, 2026"><a href="https://mobius.blog/26567.html">致歉信（2026 年版）</a> - by mobius - Dec 15, 2026</li>
 <li data-author="mobius" data-date="Dec 14, 2026"><a href="https://mobius.blog/26558.html">莫比乌斯在 ChatGPT 算法里的 2026 年</a> - by mobius - Dec 14, 2026</li>
@@ -38,7 +39,6 @@ image: /img/social-card.png
 <li data-author="est" data-date="Dec 7, 2026"><a href="https://blog.est.im/2026/stderr-35">父权解构之后，生物爹该何去何从</a> - by est - Dec 7, 2026</li>
 <li data-author="sci_spaces" data-date="Dec 7, 2026"><a href="https://spaces.ac.cn/archives/12042">最优截断阈值的Scaling Law</a> - by sci_spaces - Dec 7, 2026</li>
 <li data-author="mobius" data-date="Dec 7, 2026"><a href="https://mobius.blog/26383.html">少年白</a> - by mobius - Dec 7, 2026</li>
-<li data-author="mobius" data-date="Dec 6, 2026"><a href="https://mobius.blog/26417.html">又捧又杀</a> - by mobius - Dec 6, 2026</li>
 <li data-author="est" data-date="Dec 6, 2026"><a href="https://blog.est.im/2026/stdin-24">黄仁勋：我从不搞末位淘汰</a> - by est - Dec 6, 2026</li>
 <li data-author="sci_spaces" data-date="Dec 4, 2026"><a href="https://spaces.ac.cn/archives/12036">从子串到词：无监督分词的边界校准</a> - by sci_spaces - Dec 4, 2026</li>
 <li data-author="ruanyifeng" data-date="Dec 4, 2026"><a href="https://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html">科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI</a> - by ruanyifeng - Dec 4, 2026</li>
