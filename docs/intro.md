@@ -143,6 +143,7 @@ image: /img/social-card.png
 <!-- GITHUB:START -->
 ### All language
 
+* 【2026-12-18】[fastrepl / anarlog](https://github.com/fastrepl/anarlog) - Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
 * 【2026-12-16】[danieldaeschle / rusty-teams](https://github.com/danieldaeschle/rusty-teams) - A fast, native Microsoft Teams chat client.
 * 【2026-12-16】[Zaneris / passenger](https://github.com/Zaneris/passenger) - An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
 * 【2026-12-12】[KKKKhazix / khazix-skills](https://github.com/KKKKhazix/khazix-skills) - 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
@@ -160,6 +161,8 @@ image: /img/social-card.png
 
 ### Python
 
+* 【2026-12-18】[timschneeb / awesome-shizuku](https://github.com/timschneeb/awesome-shizuku) - Curated list of awesome Android apps making use of Shizuku
+* 【2026-12-18】[digitalsamba / agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) - Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents
 * 【2026-12-17】[Wan-Video / Wan2.1](https://github.com/Wan-Video/Wan2.1) - Wan: Open and Advanced Large-Scale Video Generative Models
 * 【2026-12-15】[Jakeschincariol / youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) - Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.
 * 【2026-12-14】[Wan-Video / Wan2.2](https://github.com/Wan-Video/Wan2.2) - Wan: Open and Advanced Large-Scale Video Generative Models
@@ -193,6 +196,8 @@ image: /img/social-card.png
 
 ### TypeScript
 
+* 【2026-12-18】[monid-ai / monid](https://github.com/monid-ai/monid) - Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8
+* 【2026-12-18】[vega-org / vega-app](https://github.com/vega-org/vega-app) - A app to Play, Stream or Cast Media for andorid.
 * 【2026-12-17】[Leonxlnx / cinetic](https://github.com/Leonxlnx/cinetic) - Cinematic launch films and motion design from code, directed by your coding agent.
 * 【2026-12-17】[CodeWithCJ / SparkyFitness](https://github.com/CodeWithCJ/SparkyFitness) - SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together.
 * 【2026-12-17】[sun168567 / cc-desk-tunnel](https://github.com/sun168567/cc-desk-tunnel) - 在一台服务器上集中运行 Claude Code，让它在你的多台电脑上执行开发和操作，无公网的机器也能连入；会话在桌面、手机和终端之间共用 · Runs Claude Code centrally on a server and lets it work on your computers, including ones without a public IP; sessions are shared across desktop, phone and terminal
@@ -249,6 +254,8 @@ image: /img/social-card.png
 
 ### Go
 
+* 【2026-12-18】[skydive-project / skydive](https://github.com/skydive-project/skydive) - An open source real-time network topology and protocols analyzer
+* 【2026-12-18】[getopenpost / openpost](https://github.com/getopenpost/openpost) - Create, adapt, schedule, and track social posts. Open-source, hosted or self-hosted.
 * 【2026-12-16】[razeencheng / iosbackup](https://github.com/razeencheng/iosbackup) - A self-hosted iPhone/iPad backup tool for NAS/Linux, with USB/Wi-Fi support, scheduled backups, encryption, and notifications. 丨 自托管的 iPhone/iPad 备份工具，通过 USB 或 Wi-Fi 备份到 NAS/Linux，支持定时备份、加密和通知。
 * 【2026-12-16】[yreidev / workbuddy2api-panel](https://github.com/yreidev/workbuddy2api-panel) - 把腾讯 WorkBuddy 账号变成 OpenAI 兼容 API 的多账号网关。请求头照官方桌面端逐项对齐，主备入口 + HTTPDNS 自动切换，国内 / 国际双域合池，企业号可用 Claude，签到与成长任务全自动，React 管理面板支持一键更新。原版 workbuddy2api-panel 的持续同步增强版，Docker / 单文件部署。
 * 【2026-12-14】[d2lang / d2](https://github.com/d2lang/d2) - D2 is a modern diagram scripting language that turns text to diagrams.
@@ -266,6 +273,10 @@ image: /img/social-card.png
 
 ### Rust
 
+* 【2026-12-18】[grapedjuice / ytm-rs](https://github.com/grapedjuice/ytm-rs) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
+* 【2026-12-18】[longbridge / nsh](https://github.com/longbridge/nsh) - Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.
+* 【2026-12-18】[huggingface / tokenizers](https://github.com/huggingface/tokenizers) - 💥 Fast State-of-the-Art Tokenizers optimized for Research and Production
+* 【2026-12-18】[lexmount / moli](https://github.com/lexmount/moli) - Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust
 * 【2026-12-17】[degenview / degenview](https://github.com/degenview/degenview) - Open-source TradingView alternative with Pine script support
 * 【2026-12-17】[storytold / pdfcraft](https://github.com/storytold/pdfcraft) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust
 * 【2026-12-17】[FortoGraphy / prism-download-manager](https://github.com/FortoGraphy/prism-download-manager) - Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.
@@ -292,6 +303,7 @@ image: /img/social-card.png
 
 ### Java
 
+* 【2026-12-18】[yashoncode / meetube](https://github.com/yashoncode/meetube) - MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs and Android Auto.
 * 【2026-12-16】[terrakube-io / terrakube](https://github.com/terrakube-io/terrakube) - Open source IaC Automation and Collaboration Software.
 * 【2026-12-16】[SysAdminDoc / HushFacebook](https://github.com/SysAdminDoc/HushFacebook) - Hushfacebook Morphe patches for Facebook. Hide ads, suggested posts, save videos and photos, tune playback and Reels, and use a focused Marketplace mode, and much more.
 * 【2026-12-16】[xD3I / PZ_Optimization](https://github.com/xD3I/PZ_Optimization) - Project Zomboid Build 42 performance work: class overrides, harness, findings
@@ -316,6 +328,7 @@ image: /img/social-card.png
 
 ### C
 
+* 【2026-12-18】[MacsInSpace / mib-cluster-map](https://github.com/MacsInSpace/mib-cluster-map) - Your phone's map on the digital cluster of VW-group cars with a Harman MIB2/MIB2.5: FREE! Android Auto and Car Play (testing) maps, or turn-arrow, SD-card installer. Pulling as many other projects fixes and ideas as we can find to build support for the widest supporting range of cars. Credits below.
 * 【2026-12-17】[wasm-micro-runtime / wasm-micro-runtime](https://github.com/wasm-micro-runtime/wasm-micro-runtime) - WebAssembly Micro Runtime (WAMR)
 * 【2026-12-17】[Revivedx / SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp) - Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.
 * 【2026-12-16】[shirudo-dev / shirudo](https://github.com/shirudo-dev/shirudo) - eBPF-based security platform
@@ -340,6 +353,7 @@ image: /img/social-card.png
 
 ### HTML
 
+* 【2026-12-18】[kaankiziltug / logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) - A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.
 * 【2026-12-16】[open-knowledge-format / open-knowledge-format](https://github.com/open-knowledge-format/open-knowledge-format) - 
 * 【2026-12-16】[deanpeters / Product-Manager-Skills](https://github.com/deanpeters/Product-Manager-Skills) - Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.
 * 【2026-12-15】[UnderleveledBuilder / awesome-short-drama-skills](https://github.com/UnderleveledBuilder/awesome-short-drama-skills) - AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedance / 可灵 / MiniMax 视频提示词，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for AI short drama, micro drama / microdrama, vertical drama and manju (AI comic drama): screenwriting, storyboards, Seedance / Kling / MiniMax video prompts
@@ -363,6 +377,7 @@ image: /img/social-card.png
 
 ### Unknown
 
+* 【2026-12-18】[VoltAgent / claude-code-skills](https://github.com/VoltAgent/claude-code-skills) - Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.
 * 【2026-12-15】[JoasASantos / Offensive-Security-AI-Models](https://github.com/JoasASantos/Offensive-Security-AI-Models) - Uncensored AI models or those fine-tuned for cybersecurity tasks.
 * 【2026-12-15】[yihui-dev / awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) - A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.
 * 【2026-12-12】[XiaomingX / indie-hacker-tools-plus](https://github.com/XiaomingX/indie-hacker-tools-plus) - 为独立开发者准备的精选技术栈和工具仓库来了！这里有你最需要的工具，帮你提升开发效率、节约成本，最重要的是——这些工具都是市场上热门的，经过验证的。🚀A curated collection of tech stacks and tools tailored for independent developers is here! these are proven, popular tools widely used in the industry. 🚀
