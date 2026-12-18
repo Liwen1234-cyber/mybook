@@ -21,6 +21,8 @@ image: /img/social-card.png
 
 <ul>
 <!-- BLOG:START -->
+<li data-author="est" data-date="Dec 18, 2026"><a href="https://blog.est.im/2026/stderr-38">登味反鸡汤「让自己快乐」</a> - by est - Dec 18, 2026</li>
+<li data-author="mobius" data-date="Dec 18, 2026"><a href="https://mobius.blog/26883.html">终于找到莫比乌斯使用 AI 写文章的证据啦！</a> - by mobius - Dec 18, 2026</li>
 <li data-author="ruanyifeng" data-date="Dec 18, 2026"><a href="https://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html">科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome</a> - by ruanyifeng - Dec 18, 2026</li>
 <li data-author="mobius" data-date="Dec 17, 2026"><a href="https://mobius.blog/26793.html">好好的你查他干什么玩意呢</a> - by mobius - Dec 17, 2026</li>
 <li data-author="sci_spaces" data-date="Dec 17, 2026"><a href="https://spaces.ac.cn/archives/12052">BytePiece 1.0.0：通往高阶分词之路</a> - by sci_spaces - Dec 17, 2026</li>
@@ -38,7 +40,6 @@ image: /img/social-card.png
 <li data-author="mobius" data-date="Dec 10, 2026"><a href="https://mobius.blog/26450.html">没有爽文，看着好压抑</a> - by mobius - Dec 10, 2026</li>
 <li data-author="est" data-date="Dec 10, 2026"><a href="https://blog.est.im/2026/stderr-36">小路</a> - by est - Dec 10, 2026</li>
 <li data-author="mobius" data-date="Dec 9, 2026"><a href="https://mobius.blog/26442.html">以爱之名捆绑恶</a> - by mobius - Dec 9, 2026</li>
-<li data-author="mobius" data-date="Dec 8, 2026"><a href="https://mobius.blog/26434.html">起风了</a> - by mobius - Dec 8, 2026</li>
 <li data-author="est" data-date="Dec 7, 2026"><a href="https://blog.est.im/2026/stderr-35">父权解构之后，生物爹该何去何从</a> - by est - Dec 7, 2026</li>
 <li data-author="sci_spaces" data-date="Dec 7, 2026"><a href="https://spaces.ac.cn/archives/12042">最优截断阈值的Scaling Law</a> - by sci_spaces - Dec 7, 2026</li>
 <li data-author="est" data-date="Dec 6, 2026"><a href="https://blog.est.im/2026/stdin-24">黄仁勋：我从不搞末位淘汰</a> - by est - Dec 6, 2026</li>
@@ -59,8 +60,7 @@ image: /img/social-card.png
 <li data-author="sci_spaces" data-date="Nov 23, 2026"><a href="https://spaces.ac.cn/archives/12014">Muon背后的优化理论：1. 全量、随机与动量</a> - by sci_spaces - Nov 23, 2026</li>
 <li data-author="est" data-date="Nov 20, 2026"><a href="https://blog.est.im/2026/stdin-21">Lean 证明意味着什么——黎曼猜想证明闲谈</a> - by est - Nov 20, 2026</li>
 <li data-author="ruanyifeng" data-date="Nov 20, 2026"><a href="https://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html">科技爱好者周刊（第 420 期）：最分心的一年</a> - by ruanyifeng - Nov 20, 2026</li>
-<li data-author="stephenleng" data-date="Nov 17, 2026"><a href="https://stephenleng.com/cn/nei-juan-tui-chu/">内卷的退出机制：以及为什么项飙是错误且危险的</a> - by stephenleng - Nov 17, 2026</li>
-<li data-author="sci_spaces" data-date="Nov 17, 2026"><a href="https://spaces.ac.cn/archives/12010">最佳学习率调度的变分估计</a> - by sci_spaces - Nov 17, 2026</li><!-- BLOG:END -->
+<li data-author="stephenleng" data-date="Nov 17, 2026"><a href="https://stephenleng.com/cn/nei-juan-tui-chu/">内卷的退出机制：以及为什么项飙是错误且危险的</a> - by stephenleng - Nov 17, 2026</li><!-- BLOG:END -->
 </ul>
 
 ## 📹Latest VIDEOS
