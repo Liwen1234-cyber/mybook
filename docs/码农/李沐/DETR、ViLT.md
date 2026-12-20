@@ -419,3 +419,8 @@ logits, bboxes = detr(inputs)
 * 使用 masked vision-language modeling，即图像部分也做掩码重建（完形填空）。后续 [VL-BEiT](https://paperswithcode.com/paper/vl-beit-generative-vision-language) 做到了这一点。
 * 数据增强：消融试验中数据增强的提升是最大的，作者希望可以优化这一块。
 
+<!-- related-reading -->
+
+## 相关阅读
+
+- [Deformable DETR 细节解析](../../学习/AI/大模型系统与源码/04-其他模型与基础/02-Deformable-DETR细节解析.md)

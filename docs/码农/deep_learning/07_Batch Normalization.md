@@ -284,3 +284,9 @@ https://arxiv.org/abs/1602.07868
 Spectrum Normalization
 https://arxiv.org/abs/1705.10941
 
+---
+
+## 延伸说明与常见问答
+
+- **图像与 NLP 维度类比及 BN 归一化维度勘误**：图像张量 `(N, C, H, W)` 与 NLP 序列张量 `(B, S, E)` 类比时，应将通道维 `C` 对应到特征/嵌入维 `E`，将空间维 `H×W` 对应到序列长度 `S`（即对应 `(B, E, S)`）。BatchNorm 是对特征维**之外**的维度求均值和方差，因此 PyTorch `BatchNorm1d` 处理序列数据时通常要求输入形状为 `(N, C, L)`（需将长度维 `L` 与特征维 `C` 交换）。
+- **LayerNorm 的统计粒度**：LayerNorm 针对**单个样本（或单个 token）内部的特征维度**计算均值和方差，不跨 batch 也不跨序列位置统计。

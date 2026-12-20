@@ -839,3 +839,21 @@ Masked MSA是为了解决合并窗口中各个窗口应该单独计算的问题�
 > * 太阳花的小绿豆：[代码地址](https://github.com/WZMIAOMIAO/deep-learning-for-image-processing/tree/master/pytorch_classification/vision_transformer)、[代码讲解视频](https://www.bilibili.com/video/BV1yg411K7Yc/?spm_id_from=333.788&vd_source=21011151235423b801d3f3ae98b91e94)
 > * [《Swin Transformer 论文详解及程序解读》](https://zhuanlan.zhihu.com/p/401661320)
 
+---
+
+## 延伸说明与常见问答
+
+- **Patch Embedding 与 Token Embedding 的关系**：在 ViT 中，切分后的每个图像 patch 类比于 BERT 中的 token，因此“token embedding”与论文公式里的“patch embedding”指的是同一操作。
+- **ViT 中是否使用卷积做 Patch Embedding？**
+  - **论文定义层面**：标准 ViT 不依赖卷积特征提取，而是将图像切成固定大小的 patch，展平后经过线性映射（`linearly embed`）。
+  - **代码实现层面**：不少实现用 `kernel_size=patch_size, stride=patch_size`（无激活函数）的二维卷积一步完成“分块 + 展平 + 线性变换”，这在数学上与线性映射完全等价，且卷积核同样参与训练。
+  - **Hybrid 模型**：论文中的 Hybrid 版本才是真正先使用 CNN（如 ResNet）提取特征再送入 Transformer；其在小数据集上优于纯 ViT，但数据规模增大后该优势会消失。
+- **1-D 与 2-D 绝对位置编码的差异**：两者虽都为可学习参数，但 1-D 编码中各 patch 的位置向量彼此独立更新；2-D 编码（例如分别学习 `x`、`y` 方向嵌入再组合）会让同行或同列的 patch 共享部分位置参数，引入了显式的空间结构关联。
+- **Swin Transformer Masked Attention 构造思路**：以 `7×7` 窗口（共 49 个 patch）为例，展平后 Q、K 对应的注意力矩阵为 `49×49`。对于包含多个来自不同原始区域子块的 shifted window（如 window 3），只需让同一原始区域编号的位置正常计算注意力（mask 为 0），不同编号的位置加上大负数屏蔽即可，避免跨区域错误交互。
+
+<!-- related-reading -->
+
+## 相关阅读
+
+- [Qwen2.5-VL 实现细节](../../学习/AI/大模型系统与源码/04-其他模型与基础/03-Qwen2.5-VL实现细节.md)
+- [Deformable DETR 细节解析](../../学习/AI/大模型系统与源码/04-其他模型与基础/02-Deformable-DETR细节解析.md)

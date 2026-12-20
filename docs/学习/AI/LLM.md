@@ -508,3 +508,13 @@ T0其实理解起来也很简单，相较于FLAN，T0使用了一个更小的11B
 到此，你已经完整的了解了OpenAI截止InstructGPT的相关技术原理
 
 > 相关长文：[一站式 LLM 入门](./一站式LLM入门.md)（百科式全景）、[LLM 预训练数据工程](./LLM_pretrain.md)（工业界配比经验）、[LLM 笔记](/llm-notebooks)（从零手写代码的 39 节系列）。
+
+<!-- related-reading -->
+
+## 相关阅读
+
+- [FlashAttention V1（硬件到计算逻辑）](./大模型系统与源码/03-推理加速与vLLM源码/01-FlashAttention-V1.md)
+- [FlashAttention V2（原理与并行计算）](./大模型系统与源码/03-推理加速与vLLM源码/02-FlashAttention-V2.md)
+- [MLA 细节解析](./大模型系统与源码/03-推理加速与vLLM源码/11-MLA细节解析.md)
+- [vLLM V1 系列 1：整体流程](./大模型系统与源码/03-推理加速与vLLM源码/12-vLLM-V1系列1-整体流程.md)
+- [Codex 代码能力解析](./大模型系统与源码/04-其他模型与基础/04-Codex代码能力.md)

@@ -1490,3 +1490,11 @@ for mini_batch in batch_data.sample(mini_batch_size):
 ## 一点碎碎念
 
 不过随着技术的演进，现在GRPO把critic model优化掉了，用数学题这种可以通过function而非model来给定reward的方式把reward model优化掉了，最近又有提出可以不用kld约束，把reference model也优化掉了。现在糊一个RLHF流程的难度大大下降了，之后是否仍然会回到SPMD为主的范式，尚未可知。
+
+<!-- related-reading -->
+
+## 相关阅读
+
+- [OpenRLHF 基于 Ray 的分布式训练流程](./大模型系统与源码/02-微调与RL工程/03-OpenRLHF基于Ray的分布式训练流程.md)
+- [vLLM V1 系列 1：整体流程](./大模型系统与源码/03-推理加速与vLLM源码/12-vLLM-V1系列1-整体流程.md)
+- [vLLM V1 系列 7：AsyncLLM 异步推理](./大模型系统与源码/03-推理加速与vLLM源码/18-vLLM-V1系列7-AsyncLLM异步推理.md)
