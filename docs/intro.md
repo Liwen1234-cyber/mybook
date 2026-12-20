@@ -21,6 +21,7 @@ image: /img/social-card.png
 
 <ul>
 <!-- BLOG:START -->
+<li data-author="mobius" data-date="Dec 20, 2026"><a href="https://mobius.blog/26948.html">≡ 025｜赋予意义有何意义？</a> - by mobius - Dec 20, 2026</li>
 <li data-author="mobius" data-date="Dec 19, 2026"><a href="https://mobius.blog/26960.html">οὐροβόρος:0</a> - by mobius - Dec 19, 2026</li>
 <li data-author="est" data-date="Dec 19, 2026"><a href="https://blog.est.im/2026/stderr-39">职场上的霸凌式提问</a> - by est - Dec 19, 2026</li>
 <li data-author="est" data-date="Dec 18, 2026"><a href="https://blog.est.im/2026/stderr-38">登味反鸡汤「让自己快乐」</a> - by est - Dec 18, 2026</li>
@@ -39,7 +40,6 @@ image: /img/social-card.png
 <li data-author="mobius" data-date="Dec 11, 2026"><a href="https://mobius.blog/26460.html">AI is 0 and 1, life is e.</a> - by mobius - Dec 11, 2026</li>
 <li data-author="ruanyifeng" data-date="Dec 10, 2026"><a href="https://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html">科技爱好者周刊（第 423 期）：密码学发生了什么事</a> - by ruanyifeng - Dec 10, 2026</li>
 <li data-author="sci_spaces" data-date="Dec 10, 2026"><a href="https://spaces.ac.cn/archives/12045">如何让GDN2更稳定一些？（三）</a> - by sci_spaces - Dec 10, 2026</li>
-<li data-author="mobius" data-date="Dec 10, 2026"><a href="https://mobius.blog/26450.html">没有爽文，看着好压抑</a> - by mobius - Dec 10, 2026</li>
 <li data-author="est" data-date="Dec 10, 2026"><a href="https://blog.est.im/2026/stderr-36">小路</a> - by est - Dec 10, 2026</li>
 <li data-author="est" data-date="Dec 7, 2026"><a href="https://blog.est.im/2026/stderr-35">父权解构之后，生物爹该何去何从</a> - by est - Dec 7, 2026</li>
 <li data-author="sci_spaces" data-date="Dec 7, 2026"><a href="https://spaces.ac.cn/archives/12042">最优截断阈值的Scaling Law</a> - by sci_spaces - Dec 7, 2026</li>
