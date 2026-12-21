@@ -23,7 +23,8 @@ const SKIP_DIRS = new Set(['images', 'img', 'assets', 'node_modules']);
 function walkMd(dir, files = []) {
   if (!fs.existsSync(dir)) return files;
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-    if (entry.name.startsWith('.')) continue;
+    // Docusaurus 忽略下划线前缀的文件/目录，图谱保持一致，避免死链节点
+    if (entry.name.startsWith('.') || entry.name.startsWith('_')) continue;
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) {
       if (!SKIP_DIRS.has(entry.name)) walkMd(full, files);
