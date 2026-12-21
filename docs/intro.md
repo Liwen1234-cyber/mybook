@@ -21,6 +21,9 @@ image: /img/social-card.png
 
 <ul>
 <!-- BLOG:START -->
+<li data-author="est" data-date="Dec 21, 2026"><a href="https://blog.est.im/2026/stdout-45">Year review 2026 回顾</a> - by est - Dec 21, 2026</li>
+<li data-author="mobius" data-date="Dec 21, 2026"><a href="https://mobius.blog/27329.html">耶诞、圣诞，和洋节</a> - by mobius - Dec 21, 2026</li>
+<li data-author="est" data-date="Dec 21, 2026"><a href="https://blog.est.im/2026/stdin-26">人类的未来是 Platonic 主宰的吗？</a> - by est - Dec 21, 2026</li>
 <li data-author="mobius" data-date="Dec 20, 2026"><a href="https://mobius.blog/26948.html">≡ 025｜赋予意义有何意义？</a> - by mobius - Dec 20, 2026</li>
 <li data-author="mobius" data-date="Dec 19, 2026"><a href="https://mobius.blog/26960.html">οὐροβόρος:0</a> - by mobius - Dec 19, 2026</li>
 <li data-author="est" data-date="Dec 19, 2026"><a href="https://blog.est.im/2026/stderr-39">职场上的霸凌式提问</a> - by est - Dec 19, 2026</li>
@@ -37,7 +40,6 @@ image: /img/social-card.png
 <li data-author="mobius" data-date="Dec 13, 2026"><a href="https://mobius.blog/26479.html">≡ 024｜帮你筛选好“优质内容”的服务究竟有没有用？</a> - by mobius - Dec 13, 2026</li>
 <li data-author="sci_spaces" data-date="Dec 12, 2026"><a href="https://spaces.ac.cn/archives/12048">Any-Gram：迈向任意阶的统计语言模型</a> - by sci_spaces - Dec 12, 2026</li>
 <li data-author="mobius" data-date="Dec 12, 2026"><a href="https://mobius.blog/26472.html">面孔贩卖机</a> - by mobius - Dec 12, 2026</li>
-<li data-author="mobius" data-date="Dec 11, 2026"><a href="https://mobius.blog/26460.html">AI is 0 and 1, life is e.</a> - by mobius - Dec 11, 2026</li>
 <li data-author="ruanyifeng" data-date="Dec 10, 2026"><a href="https://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html">科技爱好者周刊（第 423 期）：密码学发生了什么事</a> - by ruanyifeng - Dec 10, 2026</li>
 <li data-author="sci_spaces" data-date="Dec 10, 2026"><a href="https://spaces.ac.cn/archives/12045">如何让GDN2更稳定一些？（三）</a> - by sci_spaces - Dec 10, 2026</li>
 <li data-author="est" data-date="Dec 10, 2026"><a href="https://blog.est.im/2026/stderr-36">小路</a> - by est - Dec 10, 2026</li>
@@ -58,9 +60,7 @@ image: /img/social-card.png
 <li data-author="est" data-date="Nov 25, 2026"><a href="https://blog.est.im/2026/stdin-22">说点什么</a> - by est - Nov 25, 2026</li>
 <li data-author="est" data-date="Nov 23, 2026"><a href="https://blog.est.im/2026/stderr-32">三种学习</a> - by est - Nov 23, 2026</li>
 <li data-author="est" data-date="Nov 23, 2026"><a href="https://blog.est.im/2026/stderr-31">2025 PISA 和 科举</a> - by est - Nov 23, 2026</li>
-<li data-author="sci_spaces" data-date="Nov 23, 2026"><a href="https://spaces.ac.cn/archives/12014">Muon背后的优化理论：1. 全量、随机与动量</a> - by sci_spaces - Nov 23, 2026</li>
-<li data-author="est" data-date="Nov 20, 2026"><a href="https://blog.est.im/2026/stdin-21">Lean 证明意味着什么——黎曼猜想证明闲谈</a> - by est - Nov 20, 2026</li>
-<li data-author="ruanyifeng" data-date="Nov 20, 2026"><a href="https://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html">科技爱好者周刊（第 420 期）：最分心的一年</a> - by ruanyifeng - Nov 20, 2026</li><!-- BLOG:END -->
+<li data-author="sci_spaces" data-date="Nov 23, 2026"><a href="https://spaces.ac.cn/archives/12014">Muon背后的优化理论：1. 全量、随机与动量</a> - by sci_spaces - Nov 23, 2026</li><!-- BLOG:END -->
 </ul>
 
 ## 📹Latest VIDEOS
