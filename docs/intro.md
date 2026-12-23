@@ -21,6 +21,8 @@ image: /img/social-card.png
 
 <ul>
 <!-- BLOG:START -->
+<li data-author="est" data-date="Dec 23, 2026"><a href="https://blog.est.im/2026/stdout-46">小诗一首——《⏚》</a> - by est - Dec 23, 2026</li>
+<li data-author="mobius" data-date="Dec 23, 2026"><a href="https://mobius.blog/27446.html">如何让一个女人破大防？</a> - by mobius - Dec 23, 2026</li>
 <li data-author="mobius" data-date="Dec 22, 2026"><a href="https://mobius.blog/27410.html">写一封信的技巧是什么？</a> - by mobius - Dec 22, 2026</li>
 <li data-author="mobius" data-date="Dec 22, 2026"><a href="https://mobius.blog/27298.html">写在 2027 年新年之前</a> - by mobius - Dec 22, 2026</li>
 <li data-author="est" data-date="Dec 21, 2026"><a href="https://blog.est.im/2026/stdout-45">Year review 2026 回顾</a> - by est - Dec 21, 2026</li>
@@ -37,7 +39,6 @@ image: /img/social-card.png
 <li data-author="mobius" data-date="Dec 16, 2026"><a href="https://mobius.blog/26663.html">亲情真的是英雄的软肋吗？</a> - by mobius - Dec 16, 2026</li>
 <li data-author="est" data-date="Dec 15, 2026"><a href="https://blog.est.im/2026/stdout-44">Goodbye, Douban</a> - by est - Dec 15, 2026</li>
 <li data-author="mobius" data-date="Dec 15, 2026"><a href="https://mobius.blog/26567.html">致歉信（2026 年版）</a> - by mobius - Dec 15, 2026</li>
-<li data-author="mobius" data-date="Dec 14, 2026"><a href="https://mobius.blog/26558.html">莫比乌斯在 ChatGPT 算法里的 2026 年</a> - by mobius - Dec 14, 2026</li>
 <li data-author="est" data-date="Dec 13, 2026"><a href="https://blog.est.im/2026/stdin-25">gpt-6.3 和 GTA6</a> - by est - Dec 13, 2026</li>
 <li data-author="sci_spaces" data-date="Dec 12, 2026"><a href="https://spaces.ac.cn/archives/12048">Any-Gram：迈向任意阶的统计语言模型</a> - by sci_spaces - Dec 12, 2026</li>
 <li data-author="ruanyifeng" data-date="Dec 10, 2026"><a href="https://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html">科技爱好者周刊（第 423 期）：密码学发生了什么事</a> - by ruanyifeng - Dec 10, 2026</li>
@@ -59,8 +60,7 @@ image: /img/social-card.png
 <li data-author="ruanyifeng" data-date="Nov 27, 2026"><a href="https://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html">科技爱好者周刊（第 421 期）：AI 的疯狂造富</a> - by ruanyifeng - Nov 27, 2026</li>
 <li data-author="est" data-date="Nov 25, 2026"><a href="https://blog.est.im/2026/stdin-22">说点什么</a> - by est - Nov 25, 2026</li>
 <li data-author="est" data-date="Nov 23, 2026"><a href="https://blog.est.im/2026/stderr-32">三种学习</a> - by est - Nov 23, 2026</li>
-<li data-author="est" data-date="Nov 23, 2026"><a href="https://blog.est.im/2026/stderr-31">2025 PISA 和 科举</a> - by est - Nov 23, 2026</li>
-<li data-author="sci_spaces" data-date="Nov 23, 2026"><a href="https://spaces.ac.cn/archives/12014">Muon背后的优化理论：1. 全量、随机与动量</a> - by sci_spaces - Nov 23, 2026</li><!-- BLOG:END -->
+<li data-author="est" data-date="Nov 23, 2026"><a href="https://blog.est.im/2026/stderr-31">2025 PISA 和 科举</a> - by est - Nov 23, 2026</li><!-- BLOG:END -->
 </ul>
 
 ## 📹Latest VIDEOS
