@@ -165,6 +165,7 @@ image: /img/social-card.png
 
 ### Python
 
+* 【2026-12-24】[deepspeedai / DeepSpeed](https://github.com/deepspeedai/DeepSpeed) - DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.
 * 【2026-12-22】[QwenLM / Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) - Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Group, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning.
 * 【2026-12-21】[lcy362 / agnes-video-generator](https://github.com/lcy362/agnes-video-generator) - Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.
 * 【2026-12-21】[NVIDIA / NOCA](https://github.com/NVIDIA/NOCA) - NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
@@ -210,6 +211,7 @@ image: /img/social-card.png
 
 ### TypeScript
 
+* 【2026-12-24】[vercel-labs / zerolang](https://github.com/vercel-labs/zerolang) - The toolchain for agent-written machine code
 * 【2026-12-22】[elie222 / rakazo](https://github.com/elie222/rakazo) - Open-source Grok Bot alternative. Choose your own model and sandbox.
 * 【2026-12-22】[chatfire-AI / huobao-drama](https://github.com/chatfire-AI/huobao-drama) - 🎬 火宝短剧 - 基于AI的一站式短剧生成平台 《一句话生成完整短剧，从剧本到成片全自动化》 Huobao Drama - An AI-Powered End-to-End Short Drama Generator "One Sentence to Complete Drama: Fully Automated from Script to Final Video"
 * 【2026-12-22】[l0ng-ai / openidea](https://github.com/l0ng-ai/openidea) - The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.
@@ -308,6 +310,10 @@ image: /img/social-card.png
 
 ### Rust
 
+* 【2026-12-24】[pnpm / pnpm](https://github.com/pnpm/pnpm) - Fast, disk space efficient package manager
+* 【2026-12-24】[rust-lang / cargo](https://github.com/rust-lang/cargo) - The Rust package manager
+* 【2026-12-24】[clap-rs / clap](https://github.com/clap-rs/clap) - A full featured, fast Command Line Argument Parser for Rust
+* 【2026-12-24】[NVIDIA / cuda-rust](https://github.com/NVIDIA/cuda-rust) - NVIDIA's CUDA platform for Rust. Host runtime crates plus Tile (cutile-rs) and SIMT (cuda-oxide) kernel programming models in idiomatic Rust.
 * 【2026-12-22】[ZSeven-W / op-studio](https://github.com/ZSeven-W/op-studio) - OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.
 * 【2026-12-22】[wezterm / wezterm](https://github.com/wezterm/wezterm) - A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
 * 【2026-12-22】[storytold / effectcraft](https://github.com/storytold/effectcraft) - EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust
@@ -432,11 +438,13 @@ image: /img/social-card.png
 
 ### Markdown
 
+* 【2026-12-24】[zeelsheladiya / Awesome-IDEs](https://github.com/zeelsheladiya/Awesome-IDEs) - A curated list of Integrated Development Environments (IDEs) and related tools that can enhance your coding experience and boost your productivity.
 * 【2026-12-17】[searxng / searx-instances-uptime](https://github.com/searxng/searx-instances-uptime) - Uptime of all SearXNG public instances
 * 【2026-12-14】[promptdriven / pdd](https://github.com/promptdriven/pdd) - Prompt Driven Development (PDD): The Last Programming Language™. Prompt files are source; code is generated output.
 
 ### Unknown
 
+* 【2026-12-24】[benchflow-ai / awesome-evals](https://github.com/benchflow-ai/awesome-evals) - A curated, non-BS library of the best resources for building and evaluating AI agents — papers, blogs, talks, tools, benchmarks. Maintained by BenchFlow.
 * 【2026-12-21】[AgentPhone-AI / skills](https://github.com/AgentPhone-AI/skills) - AgentPhone plugin for Claude Code — phone calls, SMS, and voice for AI agents
 * 【2026-12-21】[zenfyrdev / bootloader-unlock-wall-of-shame](https://github.com/zenfyrdev/bootloader-unlock-wall-of-shame) - Keeping track of companies that "care about your data 🥺"
 * 【2026-12-18】[VoltAgent / claude-code-skills](https://github.com/VoltAgent/claude-code-skills) - Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.
