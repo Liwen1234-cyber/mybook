@@ -143,6 +143,9 @@ image: /img/social-card.png
 <!-- GITHUB:START -->
 ### All language
 
+* 【2026-12-24】[google-gemini / demolab](https://github.com/google-gemini/demolab) - Skills, prompts, and scripts used to build and reproduce Gemini model demos
+* 【2026-12-24】[anthropics / sandbox-runtime](https://github.com/anthropics/sandbox-runtime) - A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.
+* 【2026-12-24】[x119 / OpenIHU](https://github.com/x119/OpenIHU) - Take control of your Volvo.
 * 【2026-12-20】[openhackai / OpenHack](https://github.com/openhackai/OpenHack) - The #1 Open Source Pentest Harness
 * 【2026-12-20】[ZigZagBoi1 / V14.00-v14.23-Research](https://github.com/ZigZagBoi1/V14.00-v14.23-Research) - Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.
 * 【2026-12-19】[google / GNM](https://github.com/google/GNM) - An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
@@ -190,6 +193,7 @@ image: /img/social-card.png
 
 ### JavaScript
 
+* 【2026-12-24】[RxinnotRstar / Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum) - 收录某些奇怪的视频。
 * 【2026-12-22】[wheresryan22 / anatomy](https://github.com/wheresryan22/anatomy) - An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.
 * 【2026-12-21】[InukaAsith / TwinDesk](https://github.com/InukaAsith/TwinDesk) - All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.
 * 【2026-12-20】[aston314 / hongguo-tv-releases](https://github.com/aston314/hongguo-tv-releases) - 红果短剧 Android TV 及webOS、Mac、Windows 、Linux正式安装包、版本信息与更新说明 Android TV,webOS,Mac,Windows,Linux app for Hongguo short dramas.
@@ -212,6 +216,7 @@ image: /img/social-card.png
 ### TypeScript
 
 * 【2026-12-24】[vercel-labs / zerolang](https://github.com/vercel-labs/zerolang) - The toolchain for agent-written machine code
+* 【2026-12-24】[kortix-ai / CompanyOS](https://github.com/kortix-ai/CompanyOS) - Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.
 * 【2026-12-22】[elie222 / rakazo](https://github.com/elie222/rakazo) - Open-source Grok Bot alternative. Choose your own model and sandbox.
 * 【2026-12-22】[chatfire-AI / huobao-drama](https://github.com/chatfire-AI/huobao-drama) - 🎬 火宝短剧 - 基于AI的一站式短剧生成平台 《一句话生成完整短剧，从剧本到成片全自动化》 Huobao Drama - An AI-Powered End-to-End Short Drama Generator "One Sentence to Complete Drama: Fully Automated from Script to Final Video"
 * 【2026-12-22】[l0ng-ai / openidea](https://github.com/l0ng-ai/openidea) - The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.
@@ -314,6 +319,12 @@ image: /img/social-card.png
 * 【2026-12-24】[rust-lang / cargo](https://github.com/rust-lang/cargo) - The Rust package manager
 * 【2026-12-24】[clap-rs / clap](https://github.com/clap-rs/clap) - A full featured, fast Command Line Argument Parser for Rust
 * 【2026-12-24】[NVIDIA / cuda-rust](https://github.com/NVIDIA/cuda-rust) - NVIDIA's CUDA platform for Rust. Host runtime crates plus Tile (cutile-rs) and SIMT (cuda-oxide) kernel programming models in idiomatic Rust.
+* 【2026-12-24】[jazzenchen / agent-hud-open](https://github.com/jazzenchen/agent-hud-open) - A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.
+* 【2026-12-24】[opengeos / RustGIS](https://github.com/opengeos/RustGIS) - A fast, free and open-source GIS in pure Rust.
+* 【2026-12-24】[RamazanKara / nightjar](https://github.com/RamazanKara/nightjar) - Play your PC games, or work on your PC, from your phone, handheld, TV or computer. Free and open source, no accounts, no ads: low latency, HDR, any controller, one library for all your stores. Works with Rubylight, Sunshine, Apollo, Vibepollo and other Moonlight hosts.
+* 【2026-12-24】[mozilla / sccache](https://github.com/mozilla/sccache) - Sccache is a ccache-like tool. It is used as a compiler wrapper and avoids compilation when possible. Sccache has the capability to utilize caching in remote storage environments, including various cloud storage options, or alternatively, in local storage.
+* 【2026-12-24】[daijro / honeydew](https://github.com/daijro/honeydew) - An open-source, clean-room reimplementation of FL Studio Mobile, rebuilt in pure Rust.
+* 【2026-12-24】[woijfwefw / Tai](https://github.com/woijfwefw/Tai) - 在Windows上统计软件使用时长和网站浏览时长
 * 【2026-12-22】[ZSeven-W / op-studio](https://github.com/ZSeven-W/op-studio) - OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.
 * 【2026-12-22】[wezterm / wezterm](https://github.com/wezterm/wezterm) - A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
 * 【2026-12-22】[storytold / effectcraft](https://github.com/storytold/effectcraft) - EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust
@@ -372,6 +383,7 @@ image: /img/social-card.png
 
 ### C++
 
+* 【2026-12-24】[islandmed / SculptForge](https://github.com/islandmed/SculptForge) - Free, open-source 3D sculpting for Windows, macOS and Linux: dense meshes, remeshing, painting, built-in AI (image/text to 3D), Send to Unreal, game-ready LODs, Gaussian splats and OpenUSD. Mobile apps for Google Play and the App Store are coming soon.
 * 【2026-12-21】[IPADS-SAI / Mobiinfer-Android](https://github.com/IPADS-SAI/Mobiinfer-Android) - MobiInfer runs 35B-A3B-class MoE models fully on-device on the Qualcomm Hexagon NPU, streaming experts from flash with prefetch scheduling and speculative speculation.
 * 【2026-12-20】[ARMSX2 / ARMSX3](https://github.com/ARMSX2/ARMSX3) - Android port of RPCS3 for ARM64 devices. From one of the founders of ARMSX2: jpolo1224
 * 【2026-12-20】[ZimengXiong / PancakeSlicer](https://github.com/ZimengXiong/PancakeSlicer) - Self-hosted 3D printing slicer with a web UI, built on the OrcaSlicer engine, with non-planar slicing. Docker (amd64/arm64) + desktop.
@@ -387,6 +399,7 @@ image: /img/social-card.png
 
 ### C
 
+* 【2026-12-24】[EthanArbuckle / fairplay-decrypt](https://github.com/EthanArbuckle/fairplay-decrypt) - Offline FairPlay App Store IPA decryption with independent key derivation
 * 【2026-12-22】[AOMediaCodec / SVT-AV2](https://github.com/AOMediaCodec/SVT-AV2) - SVT-AV2 is an open-source software encoder for AV2, the video coding format of the Alliance for Open Media (AOMedia). It consists of the encoder library and the command-line application, both named svtav2.
 * 【2026-12-22】[Zagitta / gpu-unlock](https://github.com/Zagitta/gpu-unlock) - Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput
 * 【2026-12-21】[onomondo / onomondo-uicc](https://github.com/onomondo/onomondo-uicc) - Onomondo UICC - a software implementation of SIM/UICC/USIM
@@ -417,6 +430,8 @@ image: /img/social-card.png
 
 ### HTML
 
+* 【2026-12-24】[Moh4696 / 300-free-resource-websites](https://github.com/Moh4696/300-free-resource-websites) - 300 hand-picked free websites across 19 categories, each with an honest one-line review.
+* 【2026-12-24】[ZWD11 / house-plan-designer](https://github.com/ZWD11/house-plan-designer) - 一张户型图，一句话，Agent 就把它还原成可 2D/3D 直接设计的装修设计器网页（单文件 HTML，离线可用）。适用于任何支持 Skill 的 Agent｜注：要想达到满血效果不推荐使用诸如豆包等大模型
 * 【2026-12-21】[op7418 / guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill) - 🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对
 * 【2026-12-18】[kaankiziltug / logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) - A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.
 * 【2026-12-16】[open-knowledge-format / open-knowledge-format](https://github.com/open-knowledge-format/open-knowledge-format) - 
