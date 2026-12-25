@@ -21,6 +21,8 @@ image: /img/social-card.png
 
 <ul>
 <!-- BLOG:START -->
+<li data-author="mobius" data-date="Dec 25, 2026"><a href="https://mobius.blog/27479.html">Marry Christmas！</a> - by mobius - Dec 25, 2026</li>
+<li data-author="ruanyifeng" data-date="Dec 25, 2026"><a href="https://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html">科技爱好者周刊（第 425 期）：数学末日</a> - by ruanyifeng - Dec 25, 2026</li>
 <li data-author="mobius" data-date="Dec 24, 2026"><a href="https://mobius.blog/27463.html">杀狗</a> - by mobius - Dec 24, 2026</li>
 <li data-author="mobius" data-date="Dec 24, 2026"><a href="https://mobius.blog/27456.html">2027 年创作圈要完蛋吧</a> - by mobius - Dec 24, 2026</li>
 <li data-author="est" data-date="Dec 23, 2026"><a href="https://blog.est.im/2026/stdout-46">小诗一首——《⏚》</a> - by est - Dec 23, 2026</li>
@@ -36,7 +38,6 @@ image: /img/social-card.png
 <li data-author="est" data-date="Dec 18, 2026"><a href="https://blog.est.im/2026/stderr-38">登味反鸡汤「让自己快乐」</a> - by est - Dec 18, 2026</li>
 <li data-author="mobius" data-date="Dec 18, 2026"><a href="https://mobius.blog/26883.html">终于找到莫比乌斯使用 AI 写文章的证据啦！</a> - by mobius - Dec 18, 2026</li>
 <li data-author="ruanyifeng" data-date="Dec 18, 2026"><a href="https://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html">科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome</a> - by ruanyifeng - Dec 18, 2026</li>
-<li data-author="mobius" data-date="Dec 17, 2026"><a href="https://mobius.blog/26793.html">好好的你查他干什么玩意呢</a> - by mobius - Dec 17, 2026</li>
 <li data-author="sci_spaces" data-date="Dec 17, 2026"><a href="https://spaces.ac.cn/archives/12052">BytePiece 1.0.0：通往高阶分词之路</a> - by sci_spaces - Dec 17, 2026</li>
 <li data-author="est" data-date="Dec 15, 2026"><a href="https://blog.est.im/2026/stdout-44">Goodbye, Douban</a> - by est - Dec 15, 2026</li>
 <li data-author="est" data-date="Dec 13, 2026"><a href="https://blog.est.im/2026/stdin-25">gpt-6.3 和 GTA6</a> - by est - Dec 13, 2026</li>
@@ -59,8 +60,7 @@ image: /img/social-card.png
 <li data-author="est" data-date="Nov 27, 2026"><a href="https://blog.est.im/2026/stdout-42">Ladybird Browser Keyboard Shortcuts</a> - by est - Nov 27, 2026</li>
 <li data-author="ruanyifeng" data-date="Nov 27, 2026"><a href="https://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html">科技爱好者周刊（第 421 期）：AI 的疯狂造富</a> - by ruanyifeng - Nov 27, 2026</li>
 <li data-author="est" data-date="Nov 25, 2026"><a href="https://blog.est.im/2026/stdin-22">说点什么</a> - by est - Nov 25, 2026</li>
-<li data-author="est" data-date="Nov 23, 2026"><a href="https://blog.est.im/2026/stderr-32">三种学习</a> - by est - Nov 23, 2026</li>
-<li data-author="est" data-date="Nov 23, 2026"><a href="https://blog.est.im/2026/stderr-31">2025 PISA 和 科举</a> - by est - Nov 23, 2026</li><!-- BLOG:END -->
+<li data-author="est" data-date="Nov 23, 2026"><a href="https://blog.est.im/2026/stderr-32">三种学习</a> - by est - Nov 23, 2026</li><!-- BLOG:END -->
 </ul>
 
 ## 📹Latest VIDEOS
