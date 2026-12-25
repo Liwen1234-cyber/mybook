@@ -21,6 +21,7 @@ image: /img/social-card.png
 
 <ul>
 <!-- BLOG:START -->
+<li data-author="stephenleng" data-date="Dec 25, 2026"><a href="https://stephenleng.com/cn/tui-chu-quan/">公共生活与私人生活中的退出权</a> - by stephenleng - Dec 25, 2026</li>
 <li data-author="mobius" data-date="Dec 25, 2026"><a href="https://mobius.blog/27479.html">Marry Christmas！</a> - by mobius - Dec 25, 2026</li>
 <li data-author="ruanyifeng" data-date="Dec 25, 2026"><a href="https://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html">科技爱好者周刊（第 425 期）：数学末日</a> - by ruanyifeng - Dec 25, 2026</li>
 <li data-author="mobius" data-date="Dec 24, 2026"><a href="https://mobius.blog/27463.html">杀狗</a> - by mobius - Dec 24, 2026</li>
@@ -59,8 +60,7 @@ image: /img/social-card.png
 <li data-author="est" data-date="Nov 27, 2026"><a href="https://blog.est.im/2026/stdout-43">Ladybird Browser Launch Options</a> - by est - Nov 27, 2026</li>
 <li data-author="est" data-date="Nov 27, 2026"><a href="https://blog.est.im/2026/stdout-42">Ladybird Browser Keyboard Shortcuts</a> - by est - Nov 27, 2026</li>
 <li data-author="ruanyifeng" data-date="Nov 27, 2026"><a href="https://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html">科技爱好者周刊（第 421 期）：AI 的疯狂造富</a> - by ruanyifeng - Nov 27, 2026</li>
-<li data-author="est" data-date="Nov 25, 2026"><a href="https://blog.est.im/2026/stdin-22">说点什么</a> - by est - Nov 25, 2026</li>
-<li data-author="est" data-date="Nov 23, 2026"><a href="https://blog.est.im/2026/stderr-32">三种学习</a> - by est - Nov 23, 2026</li><!-- BLOG:END -->
+<li data-author="est" data-date="Nov 25, 2026"><a href="https://blog.est.im/2026/stdin-22">说点什么</a> - by est - Nov 25, 2026</li><!-- BLOG:END -->
 </ul>
 
 ## 📹Latest VIDEOS
