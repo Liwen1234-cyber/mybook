@@ -143,6 +143,8 @@ image: /img/social-card.png
 <!-- GITHUB:START -->
 ### All language
 
+* 【2026-12-25】[ccch1mneyyy / dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) - dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+* 【2026-12-25】[ccch1mneyyy / dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) - DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装
 * 【2026-12-24】[google-gemini / demolab](https://github.com/google-gemini/demolab) - Skills, prompts, and scripts used to build and reproduce Gemini model demos
 * 【2026-12-24】[anthropics / sandbox-runtime](https://github.com/anthropics/sandbox-runtime) - A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.
 * 【2026-12-24】[x119 / OpenIHU](https://github.com/x119/OpenIHU) - Take control of your Volvo.
@@ -168,6 +170,10 @@ image: /img/social-card.png
 
 ### Python
 
+* 【2026-12-25】[nv-tlabs / kimodo](https://github.com/nv-tlabs/kimodo) - Official implementation of Kimodo, a kinematic motion diffusion model for high-quality human(oid) motion generation.
+* 【2026-12-25】[sergebulaev / linkedin-skills](https://github.com/sergebulaev/linkedin-skills) - Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
+* 【2026-12-25】[apple-aiml-research / ml-sharp](https://github.com/apple-aiml-research/ml-sharp) - Sharp Monocular View Synthesis in Less Than a Second
+* 【2026-12-25】[future-agi / future-agi](https://github.com/future-agi/future-agi) - Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.
 * 【2026-12-24】[deepspeedai / DeepSpeed](https://github.com/deepspeedai/DeepSpeed) - DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.
 * 【2026-12-22】[QwenLM / Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) - Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Group, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning.
 * 【2026-12-21】[lcy362 / agnes-video-generator](https://github.com/lcy362/agnes-video-generator) - Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.
@@ -194,6 +200,7 @@ image: /img/social-card.png
 ### JavaScript
 
 * 【2026-12-25】[elvisc06 / antigravity-context-viewer](https://github.com/elvisc06/antigravity-context-viewer) - Real-time context window inspector, 5H/7D model quota tracker, multi-account auto-switcher, generation speed & 52-week token analytics for Google Antigravity Desktop & CLI (21 UI languages).
+* 【2026-12-25】[lemomo-ai / lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) - A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
 * 【2026-12-24】[RxinnotRstar / Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum) - 收录某些奇怪的视频。
 * 【2026-12-22】[wheresryan22 / anatomy](https://github.com/wheresryan22/anatomy) - An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.
 * 【2026-12-21】[InukaAsith / TwinDesk](https://github.com/InukaAsith/TwinDesk) - All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.
@@ -216,6 +223,9 @@ image: /img/social-card.png
 
 ### TypeScript
 
+* 【2026-12-25】[TanStack / table](https://github.com/TanStack/table) - 🤖 Headless UI for building powerful tables & datagrids for TS/JS - React-Table, Vue-Table, Solid-Table, Svelte-Table
+* 【2026-12-25】[a2ui-project / a2ui](https://github.com/a2ui-project/a2ui) - Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.
+* 【2026-12-25】[clauderic / dnd-kit](https://github.com/clauderic/dnd-kit) - The modern toolkit for building drag and drop interfaces
 * 【2026-12-24】[vercel-labs / zerolang](https://github.com/vercel-labs/zerolang) - The toolchain for agent-written machine code
 * 【2026-12-24】[kortix-ai / CompanyOS](https://github.com/kortix-ai/CompanyOS) - Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.
 * 【2026-12-22】[elie222 / rakazo](https://github.com/elie222/rakazo) - Open-source Grok Bot alternative. Choose your own model and sandbox.
@@ -290,6 +300,7 @@ image: /img/social-card.png
 
 ### Go
 
+* 【2026-12-25】[bex-co / bex](https://github.com/bex-co/bex) - The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.
 * 【2026-12-22】[aoci-spec / aoci-code](https://github.com/aoci-spec/aoci-code) - A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.
 * 【2026-12-22】[armanlife / arman-vpn-client](https://github.com/armanlife/arman-vpn-client) - Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.
 * 【2026-12-20】[Silo-Server / silo-server](https://github.com/Silo-Server/silo-server) - Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.
@@ -316,6 +327,11 @@ image: /img/social-card.png
 
 ### Rust
 
+* 【2026-12-25】[storytold / craft-libs](https://github.com/storytold/craft-libs) - Rust libraries for the Craft Apps
+* 【2026-12-25】[zalify / offdesk](https://github.com/zalify/offdesk) - Run a team of AI Agents on your own computers. Self-hosted, with Claude Code, Codex and Antigravity.
+* 【2026-12-25】[zerodha / kite-cli](https://github.com/zerodha/kite-cli) - The official command-line interface and terminal UI (TUI) for Zerodha Kite.
+* 【2026-12-25】[SenseiIssei / Caruspex](https://github.com/SenseiIssei/Caruspex) - Free, open source car diagnostics for every brand: OBD-II, every control unit over UDS, BMW ENET, DoIP, KKL, EV battery health. Works with ELM327 (USB, Bluetooth, Wi-Fi), OBDLink, J2534 and SocketCAN. 18 languages. Windows, Linux, macOS, Android; iPhone in beta.
+* 【2026-12-25】[thisnick / agent-wechat](https://github.com/thisnick/agent-wechat) - Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
 * 【2026-12-24】[pnpm / pnpm](https://github.com/pnpm/pnpm) - Fast, disk space efficient package manager
 * 【2026-12-24】[rust-lang / cargo](https://github.com/rust-lang/cargo) - The Rust package manager
 * 【2026-12-24】[clap-rs / clap](https://github.com/clap-rs/clap) - A full featured, fast Command Line Argument Parser for Rust
@@ -423,6 +439,7 @@ image: /img/social-card.png
 
 ### Jupyter-Notebook
 
+* 【2026-12-25】[broadinstitute / warp](https://github.com/broadinstitute/warp) - Warp Analysis Research Pipelines
 * 【2026-12-19】[GoogleCloudPlatform / devrel-demos](https://github.com/GoogleCloudPlatform/devrel-demos) - This repo is for code that supports talks, blogs, and other activities the Google Cloud Developer Relations team engages in.
 * 【2026-12-17】[Azure-Samples / AnomalyDetector](https://github.com/Azure-Samples/AnomalyDetector) - Samples for the Anomaly Detection API documentation:
 * 【2026-12-17】[facebookexperimental / Robyn](https://github.com/facebookexperimental/Robyn) - Robyn is an experimental, AI/ML-powered and open sourced Marketing Mix Modeling (MMM) package from Meta Marketing Science. Our mission is to democratise modeling knowledge, inspire the industry through innovation, reduce human bias in the modeling process & build a strong open source marketing science community.
@@ -460,6 +477,7 @@ image: /img/social-card.png
 
 ### Unknown
 
+* 【2026-12-25】[zhuyansen / awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) - Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.
 * 【2026-12-24】[benchflow-ai / awesome-evals](https://github.com/benchflow-ai/awesome-evals) - A curated, non-BS library of the best resources for building and evaluating AI agents — papers, blogs, talks, tools, benchmarks. Maintained by BenchFlow.
 * 【2026-12-21】[AgentPhone-AI / skills](https://github.com/AgentPhone-AI/skills) - AgentPhone plugin for Claude Code — phone calls, SMS, and voice for AI agents
 * 【2026-12-21】[zenfyrdev / bootloader-unlock-wall-of-shame](https://github.com/zenfyrdev/bootloader-unlock-wall-of-shame) - Keeping track of companies that "care about your data 🥺"
