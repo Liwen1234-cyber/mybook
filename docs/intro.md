@@ -21,6 +21,7 @@ image: /img/social-card.png
 
 <ul>
 <!-- BLOG:START -->
+<li data-author="mobius" data-date="Dec 26, 2026"><a href="https://mobius.blog/27504.html">森林通报</a> - by mobius - Dec 26, 2026</li>
 <li data-author="stephenleng" data-date="Dec 25, 2026"><a href="https://stephenleng.com/cn/tui-chu-quan/">公共生活与私人生活中的退出权</a> - by stephenleng - Dec 25, 2026</li>
 <li data-author="mobius" data-date="Dec 25, 2026"><a href="https://mobius.blog/27479.html">Marry Christmas！</a> - by mobius - Dec 25, 2026</li>
 <li data-author="ruanyifeng" data-date="Dec 25, 2026"><a href="https://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html">科技爱好者周刊（第 425 期）：数学末日</a> - by ruanyifeng - Dec 25, 2026</li>
@@ -37,7 +38,6 @@ image: /img/social-card.png
 <li data-author="mobius" data-date="Dec 19, 2026"><a href="https://mobius.blog/26960.html">οὐροβόρος:0</a> - by mobius - Dec 19, 2026</li>
 <li data-author="est" data-date="Dec 19, 2026"><a href="https://blog.est.im/2026/stderr-39">职场上的霸凌式提问</a> - by est - Dec 19, 2026</li>
 <li data-author="est" data-date="Dec 18, 2026"><a href="https://blog.est.im/2026/stderr-38">登味反鸡汤「让自己快乐」</a> - by est - Dec 18, 2026</li>
-<li data-author="mobius" data-date="Dec 18, 2026"><a href="https://mobius.blog/26883.html">终于找到莫比乌斯使用 AI 写文章的证据啦！</a> - by mobius - Dec 18, 2026</li>
 <li data-author="ruanyifeng" data-date="Dec 18, 2026"><a href="https://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html">科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome</a> - by ruanyifeng - Dec 18, 2026</li>
 <li data-author="sci_spaces" data-date="Dec 17, 2026"><a href="https://spaces.ac.cn/archives/12052">BytePiece 1.0.0：通往高阶分词之路</a> - by sci_spaces - Dec 17, 2026</li>
 <li data-author="est" data-date="Dec 15, 2026"><a href="https://blog.est.im/2026/stdout-44">Goodbye, Douban</a> - by est - Dec 15, 2026</li>
